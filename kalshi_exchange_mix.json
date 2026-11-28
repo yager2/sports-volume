@@ -1,43 +1,43 @@
 {
- "as_of": "2026-11-18",
- "sampled_trades": 6423014,
- "avg_price": 0.1746,
+ "as_of": "2026-11-28",
+ "sampled_trades": 1050032,
+ "avg_price": 0.1358,
  "groups": [
   {
    "name": "Combos & exotics",
-   "contracts_pct": 67.82,
-   "notional_pct": 14.52
+   "contracts_pct": 70.03,
+   "notional_pct": 16.83
   },
   {
    "name": "Sports",
-   "contracts_pct": 15.12,
-   "notional_pct": 38.86
+   "contracts_pct": 14.8,
+   "notional_pct": 46.23
   },
   {
    "name": "Crypto",
-   "contracts_pct": 14.06,
-   "notional_pct": 39.32
+   "contracts_pct": 13.3,
+   "notional_pct": 30.63
   },
   {
    "name": "Politics & elections",
-   "contracts_pct": 0.24,
-   "notional_pct": 0.24
+   "contracts_pct": 0.14,
+   "notional_pct": 0.23
   },
   {
    "name": "Economics & financials",
-   "contracts_pct": 2.5,
-   "notional_pct": 6.59
+   "contracts_pct": 1.6,
+   "notional_pct": 5.79
   },
   {
    "name": "Other",
-   "contracts_pct": 0.25,
-   "notional_pct": 0.47
+   "contracts_pct": 0.14,
+   "notional_pct": 0.29
   }
  ],
  "parlay": {
-  "contracts_pct": 67.82,
-  "notional_pct": 14.519,
-  "pct_of_sports_contracts": 81.77,
-  "pct_of_sports_notional": 27.2
+  "contracts_pct": 70.027,
+  "notional_pct": 16.834,
+  "pct_of_sports_contracts": 82.56,
+  "pct_of_sports_notional": 26.7
  }
 }
