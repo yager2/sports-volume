@@ -1,0 +1,112 @@
+[
+ {
+  "kickoff_utc": "2026-11-29T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "NO",
+  "home": "CIN",
+  "away_score": 9,
+  "home_score": 19,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-29T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "NYG",
+  "home": "IND",
+  "away_score": 34,
+  "home_score": 30,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-29T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "NYJ",
+  "home": "MIA",
+  "away_score": 23,
+  "home_score": 12,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-29T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "ATL",
+  "home": "MIN",
+  "away_score": 14,
+  "home_score": 28,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-29T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "TEN",
+  "home": "JAX",
+  "away_score": 20,
+  "home_score": 37,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-29T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "BAL",
+  "home": "HOU",
+  "away_score": 23,
+  "home_score": 26,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-29T21:05Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "NE",
+  "home": "LAC",
+  "away_score": 35,
+  "home_score": 10,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-29T21:25Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "WSH",
+  "home": "ARI",
+  "away_score": 27,
+  "home_score": 17,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-29T21:25Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "SEA",
+  "home": "SF",
+  "away_score": 17,
+  "home_score": 20,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-11-30T01:20Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 12,
+  "away": "LV",
+  "home": "CLE",
+  "away_score": 16,
+  "home_score": 13,
+  "final": true
+ }
+]
