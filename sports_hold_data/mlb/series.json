@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-23T21:35:01.435078+00:00",
+ "as_of": "2026-11-30T22:45:44.813820+00:00",
  "series": {
   "KXMLBASGAME": {
    "fee_multiplier": 1.0,
@@ -30,6 +30,12 @@
    "fee_type": "quadratic",
    "product": "game_prop",
    "title": "Mobile Legends Bang Bang Game"
+  },
+  "KXMLBCBATERMS": {
+   "fee_multiplier": 1.0,
+   "fee_type": "quadratic",
+   "product": "game_prop",
+   "title": "MLB CBA Terms"
   },
   "KXMLBDELAY": {
    "fee_multiplier": 1.0,
