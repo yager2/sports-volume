@@ -1,0 +1,134 @@
+[
+ {
+  "kickoff_utc": "2026-12-06T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "DET",
+  "home": "ATL",
+  "away_score": 20,
+  "home_score": 12,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "JAX",
+  "home": "CHI",
+  "away_score": 9,
+  "home_score": 27,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "CIN",
+  "home": "CLE",
+  "away_score": 10,
+  "home_score": 27,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "WSH",
+  "home": "TEN",
+  "away_score": 20,
+  "home_score": 27,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "GB",
+  "home": "NO",
+  "away_score": 33,
+  "home_score": 20,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "SF",
+  "home": "NYG",
+  "away_score": 33,
+  "home_score": 23,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "LAC",
+  "home": "TB",
+  "away_score": 12,
+  "home_score": 20,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T21:05Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "MIA",
+  "home": "DEN",
+  "away_score": 10,
+  "home_score": 41,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T21:05Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "PHI",
+  "home": "ARI",
+  "away_score": 38,
+  "home_score": 39,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T21:25Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "CAR",
+  "home": "MIN",
+  "away_score": 17,
+  "home_score": 30,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-06T21:25Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "BUF",
+  "home": "NE",
+  "away_score": 24,
+  "home_score": 26,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-07T01:20Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 13,
+  "away": "HOU",
+  "home": "PIT",
+  "away_score": 10,
+  "home_score": 13,
+  "final": true
+ }
+]
