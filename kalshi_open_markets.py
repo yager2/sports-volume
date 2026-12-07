@@ -19,7 +19,9 @@ Output: kalshi_open_markets_by_category.csv
 
 Usage:
     python kalshi_open_markets.py
-    python kalshi_open_markets.py --no-combos     # skip the (large) combo pass
+    python kalshi_open_markets.py --combos   # also count combo/parlay markets
+                                             # (1.25M+ open on 2026-12-07: ~20+ min,
+                                             #  hits the public rate limit)
 """
 
 import collections
@@ -43,13 +45,13 @@ DELAY = 0.12  # ~8 req/s, under the public (Basic tier) read limit
 
 def get(path, params):
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
-    for attempt in range(6):
+    for attempt in range(10):
         try:
             with urllib.request.urlopen(url, timeout=60) as r:
                 time.sleep(DELAY)
                 return json.load(r)
         except Exception as e:  # 429 / transient network
-            wait = 2 ** attempt
+            wait = min(2 ** attempt, 60)
             print(f"  retry {attempt + 1} in {wait}s: {e}", file=sys.stderr)
             time.sleep(wait)
     raise RuntimeError(f"giving up on {url}")
@@ -111,7 +113,7 @@ def snapshot(include_combos=True):
 
 
 def main():
-    include_combos = "--no-combos" not in sys.argv
+    include_combos = "--combos" in sys.argv
     now = datetime.now(timezone.utc)
     stamp = now.strftime("%Y-%m-%dT%H:%MZ")
     agg = snapshot(include_combos)
