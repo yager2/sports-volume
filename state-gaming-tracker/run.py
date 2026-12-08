@@ -73,6 +73,8 @@ def main(argv):
         print(msg, flush=True)
         log.append(msg)
     combine()
+    from tracker.sources import write_markdown
+    write_markdown(os.path.join(os.path.dirname(os.path.abspath(__file__)), "SOURCES.md"))
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(os.path.join(DATA_DIR, "run_log.txt"), "w") as f:
         f.write(f"run {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}\n" + "\n".join(log) + "\n")

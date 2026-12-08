@@ -1,2 +1,2 @@
-run 2026-12-08 15:02 UTC
-OK    PA   10908 rows scraped,  10908 stored, latest 2026-10  (2s)
+run 2026-12-08 15:24 UTC
+OK    TN      68 rows scraped,     68 stored, latest 2026-10  (0s)

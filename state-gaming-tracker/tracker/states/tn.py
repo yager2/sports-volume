@@ -35,7 +35,7 @@ def scrape():
         if not period or period < START_PERIOD:
             continue
         for l in lines:
-            lab = re.sub(r"^[o\s]+", "", l[0]).strip() if l else ""
+            lab = re.sub(r"^[^A-Za-z]*(?:o[^A-Za-z]+)?", "", l[0]).strip() if l else ""  # bullet "o" + mojibake
             v = next((num(x) for x in l[1:] if num(x) is not None), None)
             if v is None:
                 continue

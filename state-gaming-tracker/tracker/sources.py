@@ -48,50 +48,55 @@ SOURCES = [
      "https://gaming.ny.gov/revenue-reports", "Weekly + monthly PDF by operator", "Handle, GGR (cash basis), tax (51%)",
      "Site is behind a Cloudflare bot challenge; enter figures in data/manual/ny.csv.", "manual"),
     ("MA", "Gaming Commission (MGC)", "OSB (Cat. 3), retail SB",
-     "https://massgaming.com/regulations/revenue/", "Monthly PDF per operator + summary", "Handle, taxable GGR, tax", "Promos not deductible.", "todo"),
+     "https://massgaming.com/regulations/revenue/", "Monthly PDF per operator + summary", "Handle, taxable GGR, tax",
+     "Promos not deductible. Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/ma.csv.", "manual"),
     ("AZ", "Department of Gaming", "OSB, retail SB",
      "https://gaming.az.gov/resources/reports", "Monthly PDF (EW Website Revenue Report)",
-     "Gross wagers, payouts, free-bet deduction, adjusted gross receipts, privilege fee", "", "todo"),
+     "Gross wagers, payouts, free-bet deduction, adjusted gross receipts, privilege fee", "Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/az.csv.", "manual"),
     ("CO", "Division of Gaming", "OSB, retail SB",
-     "https://sbg.colorado.gov/sports-betting-proceeds", "Monthly PDF summary", "Wagers, GGR, free bets, net sports betting proceeds, tax", "", "todo"),
-    ("VA", "Virginia Lottery", "OSB",
-     "https://rga.lis.virginia.gov/ (monthly 'Sports Betting Report' RD documents)", "Monthly PDF letter",
-     "Wagers, winnings, eligible promotions, AGR, tax", "", "todo"),
+     "https://sbg.colorado.gov/sports-betting-proceeds", "Monthly PDF summary", "Wagers, GGR, free bets, net sports betting proceeds, tax", "Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/co.csv.", "manual"),
+    ("VA", "Virginia Lottery", "OSB + retail SB (combined)",
+     "https://rga.lis.virginia.gov/Published/2026/RD532 (monthly 'Sports Betting Report' letters to the General Assembly)", "Monthly PDF letter",
+     "Wagers, winnings, eligible promotions, voids, AGR, tax", "No online/retail split. New letters found by probing RD numbers.", "automated"),
     ("NC", "Lottery Commission", "OSB",
-     "https://ncgaming.gov/about/reports/", "Monthly PDF", "Paid + promo wagers, gross wagering revenue, tax", "", "todo"),
+     "https://ncgaming.gov/about/reports/", "Monthly PDF", "Paid + promo wagers, gross wagering revenue, tax", "Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/nc.csv.", "manual"),
     ("MD", "Lottery and Gaming", "OSB, retail SB",
      "https://www.mdgaming.com/maryland-sports-wagering/revenue-reports/", "Monthly PDF",
-     "Handle, prizes, promo play, taxable win, tax", "", "todo"),
-    ("WV", "West Virginia Lottery", "OSB, iGaming",
-     "https://wvlottery.com/requests-reports/", "Weekly", "Handle, GGR (iGaming + sports)", "Weekly; months must be built from weeks.", "todo"),
-    ("DE", "Delaware Lottery", "OSB, iGaming",
-     "https://www.delottery.com/", "Monthly", "Handle, revenue (iGaming by game, sports)", "", "todo"),
-    ("RI", "Rhode Island Lottery", "OSB, iGaming",
-     "https://www.rilot.com/en-us/about-us/financial-reports.html", "Monthly", "Handle, revenue", "", "todo"),
+     "Handle, prizes, promo play, taxable win, tax", "Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/md.csv.", "manual"),
+    ("WV", "West Virginia Lottery", "OSB + retail SB (combined), iGaming",
+     "https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm (Lottery 'Monthly Report on Lottery Operations')", "Monthly PDF financial statements (some scanned: OCR)",
+     "Sports AGR + tax, iGaming AGR + tax", "wvlottery.com only shows weekly data in a JS app. No handle or promo. Months whose OCR fails the tax-rate check are dropped.", "automated"),
+    ("DE", "Delaware Lottery", "Sports Lottery (online+retail), iGaming",
+     "https://www.delottery.com/More/iGaming/Monthly-Net-Proceeds | https://www.delottery.com/Sports-Lottery/Monthly-Net-Proceeds", "Monthly HTML tables per fiscal year",
+     "iGaming bets, promo, NGR by game & casino; sports sales, amount won, state share", "Sports months are Lottery accounting periods (4-5 weeks).", "automated"),
+    ("RI", "Rhode Island Lottery", "OSB, retail SB, iGaming",
+     "https://www.rilot.com/en-us/about-us/financials.html", "Fiscal-year PDFs (Sportsbook Summary, iGaming Website Data)",
+     "Write/wagers, payouts/prizes, book revenue / NGR", "No promo figures.", "automated"),
     ("KS", "Kansas Lottery", "OSB, retail SB",
-     "https://www.kslottery.gov/", "Monthly PDF (summary + detail)", "Settled wagers, promo deductions, net revenue, state share", "", "todo"),
+     "https://www.kslottery.gov/", "Monthly PDF (summary + detail)", "Settled wagers, promo deductions, net revenue, state share", "Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/ks.csv.", "manual"),
     ("IA", "Racing and Gaming Commission", "OSB, retail SB",
-     "https://irgc.iowa.gov/publications-reports/gaming-revenue", "Monthly PDF by operator", "Handle, payouts, net receipts", "", "todo"),
+     "https://irgc.iowa.gov/publications-reports/sports-wagering-revenue", "Monthly PDF by casino (+ FY PDFs in archive)", "Handle, payouts, net receipts, state tax", "No promo figures.", "automated"),
     ("KY", "Horse Racing and Gaming Corp.", "OSB, retail SB",
-     "https://khrc.ky.gov/", "Monthly PDF", "Handle, AGR, excise tax", "", "todo"),
-    ("LA", "Gaming Control Board / State Police", "OSB, retail SB",
-     "https://lsp.org/ (Gaming Enforcement > revenue reports)", "Monthly PDF (mobile + retail)",
-     "Handle, promo deductions, net proceeds, tax", "", "todo"),
+     "https://public.tableau.com/app/profile/khrc.sports.wagering/viz/SportsWageringMarketReport/SWStory", "Tableau Public dashboard (older: PDFs on khrc.ky.gov)",
+     "Handle, AGR, excise tax", "Now published only as an interactive Tableau dashboard; enter figures in data/manual/ky.csv.", "manual"),
+    ("LA", "State Police - Gaming Enforcement (Gaming Audit)", "OSB, retail SB",
+     "https://lsp.org/about/leadershipsections/bureau-of-investigation/gaming-enforcement-division/gaming-revenue-reports/", "Monthly xlsx + PDF (mobile, retail), FY history sheets",
+     "Wagers written, promo deduction, net proceeds, taxes paid", "", "automated"),
     ("ME", "Gambling Control Unit", "OSB",
      "https://www.maine.gov/dps/gcu/sports-wagering/sports-wagering-revenue", "Monthly PDF per operator",
-     "Handle, GGR, promo, AGR", "iGaming legalised 2026 but not launched as of Dec 2026.", "todo"),
+     "Handle, GGR, promo, AGR", "iGaming legalised 2026 but not launched as of Dec 2026. Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/me.csv.", "manual"),
     ("MO", "Gaming Commission", "OSB, retail SB",
-     "https://www.mgc.dps.mo.gov/SportsWagering/", "Monthly PDF", "Handle, promo credits, revenue, tax", "Launched Dec 2025.", "todo"),
+     "https://www.mgc.dps.mo.gov/SportsWagering/", "Monthly PDF", "Handle, promo credits, revenue, tax", "Launched Dec 2025. Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/mo.csv.", "manual"),
     ("DC", "Office of Lottery and Gaming", "OSB",
      "https://olg.dc.gov/", "Monthly", "Handle, revenue", "", "todo"),
     ("NH", "New Hampshire Lottery", "OSB (DraftKings monopoly)",
      "https://www.nhlottery.com/", "Monthly", "Handle, revenue", "", "todo"),
     ("VT", "Dept. of Liquor and Lottery", "OSB",
-     "https://liquorandlottery.vermont.gov/monthly-reports", "Monthly PDF", "Handle, payouts, promos+voids+tax (combined), AGR", "", "todo"),
+     "https://liquorandlottery.vermont.gov/monthly-reports", "Monthly PDF", "Handle, payouts, promos+voids+tax (combined), AGR, state revenue share", "Some months are not posted.", "automated"),
     ("WY", "Gaming Commission", "OSB",
-     "https://gaming.wyo.gov/", "Monthly", "Handle, GGR, tax", "", "todo"),
+     "https://gaming.wyo.gov/revenue-reports", "Monthly (Google Drive / Sheets links)", "Handle, GGR, tax", "Files are on Google Drive; not automated yet.", "todo"),
     ("AR", "Racing Commission", "OSB, retail SB", "https://www.dfa.arkansas.gov/", "Monthly", "Handle, revenue",
-     "Online and retail are usually not split.", "todo"),
+     "Online and retail are usually not split. Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/ar.csv.", "manual"),
     ("OR", "Oregon Lottery (DraftKings)", "OSB", "https://www.oregonlottery.org/", "Monthly", "Handle, revenue",
      "Excludes tribal sports betting.", "todo"),
     ("NV", "Gaming Control Board", "OSB (mobile), retail SB",
@@ -112,3 +117,31 @@ FIELDS = ["state", "regulator", "products", "url", "cadence", "metrics", "notes"
 
 def as_dicts():
     return [dict(zip(FIELDS, s)) for s in SOURCES]
+
+
+def write_markdown(path):
+    """SOURCES.md: the catalog as a table, grouped by status."""
+    order = {"automated": 0, "manual": 1, "todo": 2, "none": 3}
+    head = {"automated": "Automated (scraped every run)",
+            "manual": "Manual entry (official data exists but blocks automated download)",
+            "todo": "Source identified, not automated yet",
+            "none": "No usable public data"}
+    out = ["# Sources", "",
+           "Generated from `tracker/sources.py`. Every number in the workbook carries the URL of the",
+           "exact file it came from (Data sheet, `source_url` column).", ""]
+    rows = sorted(as_dicts(), key=lambda d: (order[d["status"]], d["state"]))
+    for status in order:
+        group = [d for d in rows if d["status"] == status]
+        if not group:
+            continue
+        out += [f"## {head[status]} ({len(group)})", "",
+                "| State | Regulator | Products | Source | Format | Metrics | Notes |",
+                "|---|---|---|---|---|---|---|"]
+        for d in group:
+            url = " / ".join(f"<{u.split(' ')[0]}>" if u.startswith("http") else u
+                             for u in d["url"].split(" | "))
+            cells = [d["state"], d["regulator"], d["products"], url, d["cadence"], d["metrics"], d["notes"]]
+            out.append("| " + " | ".join(c.replace("|", "/") for c in cells) + " |")
+        out.append("")
+    with open(path, "w") as f:
+        f.write("\n".join(out))

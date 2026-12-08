@@ -1,0 +1,239 @@
+state,period,product,operator,metric,value,label,source_url
+IA,2024-01,osb,TOTAL,ggr,20532544.77,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,TOTAL,handle,238415488.06,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,retail_sb,TOTAL,ggr,1532152.58,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,retail_sb,TOTAL,handle,21053307.15,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,sb_total,TOTAL,ggr,22064697.35,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,sb_total,TOTAL,handle,259468795.21,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,sb_total,TOTAL,tax,1493906.3,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,TOTAL,ggr,13824183.62,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,TOTAL,handle,203835485.36,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,retail_sb,TOTAL,ggr,-215240.65,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,retail_sb,TOTAL,handle,16748246.19,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,sb_total,TOTAL,ggr,13608942.97,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,sb_total,TOTAL,handle,220583731.55,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,sb_total,TOTAL,tax,936744.24,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,TOTAL,ggr,16538740.49,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,TOTAL,handle,251964433.41,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,retail_sb,TOTAL,ggr,1656173.86,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,retail_sb,TOTAL,handle,20401780.69,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,sb_total,TOTAL,ggr,18194914.35,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,sb_total,TOTAL,handle,272366214.1,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,sb_total,TOTAL,tax,1215324.67,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,TOTAL,ggr,15715036.72,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,TOTAL,handle,196573845.57,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,retail_sb,TOTAL,ggr,812305.03,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,retail_sb,TOTAL,handle,12949065.13,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,sb_total,TOTAL,ggr,16527341.75,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,sb_total,TOTAL,handle,209522910.7,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,sb_total,TOTAL,tax,1121383.41,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,TOTAL,ggr,14944611.04,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,TOTAL,handle,169461338.84,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,retail_sb,TOTAL,ggr,1752985.36,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,retail_sb,TOTAL,handle,12999987.48,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,sb_total,TOTAL,ggr,16697596.4,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,sb_total,TOTAL,handle,182461326.32,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,sb_total,TOTAL,tax,1122675.17,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,TOTAL,ggr,11931217.2,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,TOTAL,handle,136696703.22,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,retail_sb,TOTAL,ggr,562885.88,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,retail_sb,TOTAL,handle,9986214.34,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,sb_total,TOTAL,ggr,12494103.08,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,sb_total,TOTAL,handle,146682917.56,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,sb_total,TOTAL,tax,843301.21,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-07,osb,TOTAL,ggr,12930755.81,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,TOTAL,handle,130623913.24,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,retail_sb,TOTAL,ggr,949444.49,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,retail_sb,TOTAL,handle,7512703.22,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,sb_total,TOTAL,ggr,13880200.3,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,sb_total,TOTAL,handle,138136616.46,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,sb_total,TOTAL,tax,936488.81,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,TOTAL,ggr,13048770.1,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,TOTAL,handle,156108842.48,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,retail_sb,TOTAL,ggr,2706416.71,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,retail_sb,TOTAL,handle,10878701.75,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,sb_total,TOTAL,ggr,15755186.81,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,sb_total,TOTAL,handle,166987544.23,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,sb_total,TOTAL,tax,1058864.13,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,TOTAL,ggr,24510499.97,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,TOTAL,handle,252257651.56,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,retail_sb,TOTAL,ggr,2948991.07,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,retail_sb,TOTAL,handle,18595655.97,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,sb_total,TOTAL,ggr,27459491.04,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,sb_total,TOTAL,handle,270853307.53,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,sb_total,TOTAL,tax,1853541.68,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,TOTAL,ggr,17752232.5,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,TOTAL,handle,275032448.73,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,retail_sb,TOTAL,ggr,691631.93,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,retail_sb,TOTAL,handle,19899220.12,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,sb_total,TOTAL,ggr,18443864.43,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,sb_total,TOTAL,handle,294931668.85,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,sb_total,TOTAL,tax,1245829.93,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,TOTAL,ggr,27267250.15,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,TOTAL,handle,293934572.16,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,retail_sb,TOTAL,ggr,2802469.46,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,retail_sb,TOTAL,handle,21286669.19,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,sb_total,TOTAL,ggr,30069719.61,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,sb_total,TOTAL,handle,315221241.35,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,sb_total,TOTAL,tax,2028995.35,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,TOTAL,ggr,13831518.92,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,TOTAL,handle,273120427.27,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,retail_sb,TOTAL,ggr,-544795.36,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,retail_sb,TOTAL,handle,20002879.49,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,sb_total,TOTAL,ggr,13286723.56,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,sb_total,TOTAL,handle,293123306.76,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,sb_total,TOTAL,tax,924259.62,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,TOTAL,ggr,25501072.1,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,TOTAL,handle,268957734.64,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,retail_sb,TOTAL,ggr,687743.69,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,retail_sb,TOTAL,handle,20772474.25,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,sb_total,TOTAL,ggr,26188815.79,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,sb_total,TOTAL,handle,289730208.89,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,sb_total,TOTAL,tax,1751827.09,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,TOTAL,ggr,20918392.8,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,TOTAL,handle,203512724.23,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,retail_sb,TOTAL,ggr,354551.64,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,retail_sb,TOTAL,handle,12938889.6,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,sb_total,TOTAL,ggr,21272944.44,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,sb_total,TOTAL,handle,216451613.83,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,sb_total,TOTAL,tax,1447792.85,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,TOTAL,ggr,15060426.87,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,TOTAL,handle,268107649.23,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,retail_sb,TOTAL,ggr,688892.77,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,retail_sb,TOTAL,handle,19719095.71,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,sb_total,TOTAL,ggr,15749319.64,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,sb_total,TOTAL,handle,287826744.94,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,sb_total,TOTAL,tax,1064422.64,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,TOTAL,ggr,18461583.81,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,TOTAL,handle,203813913.35,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,retail_sb,TOTAL,ggr,296240.51,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,retail_sb,TOTAL,handle,11741459.44,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,sb_total,TOTAL,ggr,18757824.32,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,sb_total,TOTAL,handle,215555372.79,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,sb_total,TOTAL,tax,1262556.2,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,TOTAL,ggr,18903105.88,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,TOTAL,handle,190932661.11,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,retail_sb,TOTAL,ggr,1156382.65,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,retail_sb,TOTAL,handle,11640703.74,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,sb_total,TOTAL,ggr,20059488.53,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,sb_total,TOTAL,handle,202573364.85,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,sb_total,TOTAL,tax,1354895.79,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,TOTAL,ggr,18369923.0,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,TOTAL,handle,158888182.03,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,retail_sb,TOTAL,ggr,840787.78,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,retail_sb,TOTAL,handle,9280948.21,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,sb_total,TOTAL,ggr,19210710.78,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,sb_total,TOTAL,handle,168169130.24,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,sb_total,TOTAL,tax,1285089.24,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-07,osb,TOTAL,ggr,16431133.44,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,TOTAL,handle,139376359.59,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,retail_sb,TOTAL,ggr,1564443.34,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,retail_sb,TOTAL,handle,7342211.97,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,sb_total,TOTAL,ggr,17995576.78,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,sb_total,TOTAL,handle,146718571.56,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,sb_total,TOTAL,tax,1214230.79,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,TOTAL,ggr,19689068.76,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,TOTAL,handle,172218991.53,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,retail_sb,TOTAL,ggr,2380449.27,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,retail_sb,TOTAL,handle,9393633.6,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,sb_total,TOTAL,ggr,22069518.03,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,sb_total,TOTAL,handle,181612625.13,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,sb_total,TOTAL,tax,1483295.09,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,TOTAL,ggr,20635309.76,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,TOTAL,handle,271692402.94,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,retail_sb,TOTAL,ggr,2070245.37,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,retail_sb,TOTAL,handle,18540157.37,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,sb_total,TOTAL,ggr,22705555.13,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,sb_total,TOTAL,handle,290232560.31,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,sb_total,TOTAL,tax,1529268.46,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,TOTAL,ggr,26812866.04,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,TOTAL,handle,301953806.09,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,retail_sb,TOTAL,ggr,2071202.36,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,retail_sb,TOTAL,handle,18921968.38,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,sb_total,TOTAL,ggr,28884068.4,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,sb_total,TOTAL,handle,320875774.47,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,sb_total,TOTAL,tax,1949674.61,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,TOTAL,ggr,29828480.37,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,TOTAL,handle,303055716.86,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,retail_sb,TOTAL,ggr,1610384.9,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,retail_sb,TOTAL,handle,17944970.35,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,sb_total,TOTAL,ggr,31438865.27,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,sb_total,TOTAL,handle,321000687.21,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,sb_total,TOTAL,tax,2122123.4,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,TOTAL,ggr,28096488.52,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,TOTAL,handle,262055658.94,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,retail_sb,TOTAL,ggr,2021970.03,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,retail_sb,TOTAL,handle,13549055.1,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,sb_total,TOTAL,ggr,30118458.55,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,sb_total,TOTAL,handle,275604714.04,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,sb_total,TOTAL,tax,2032995.94,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,TOTAL,ggr,26287801.47,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,TOTAL,handle,247658529.42,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,retail_sb,TOTAL,ggr,1512463.05,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,retail_sb,TOTAL,handle,14672252.72,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,sb_total,TOTAL,ggr,27800264.52,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,sb_total,TOTAL,handle,262330782.14,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,sb_total,TOTAL,tax,1877472.07,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,TOTAL,ggr,19440128.28,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,TOTAL,handle,203452256.54,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,retail_sb,TOTAL,ggr,381012.62,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,retail_sb,TOTAL,handle,10194246.33,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,sb_total,TOTAL,ggr,19821140.9,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,sb_total,TOTAL,handle,213646502.87,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,sb_total,TOTAL,tax,1340060.97,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,TOTAL,ggr,23034224.16,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,TOTAL,handle,253389288.64,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,retail_sb,TOTAL,ggr,1531096.84,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,retail_sb,TOTAL,handle,14839863.7,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,sb_total,TOTAL,ggr,24565321.0,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,sb_total,TOTAL,handle,268229152.34,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,sb_total,TOTAL,tax,1657064.99,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,TOTAL,ggr,20840261.65,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,TOTAL,handle,201172237.77,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,retail_sb,TOTAL,ggr,1015338.04,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,retail_sb,TOTAL,handle,9286053.33,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,sb_total,TOTAL,ggr,21855599.69,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,sb_total,TOTAL,handle,210458291.1,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,sb_total,TOTAL,tax,1475836.58,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,TOTAL,ggr,19631097.57,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,TOTAL,handle,181499185.45,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,retail_sb,TOTAL,ggr,1154737.29,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,retail_sb,TOTAL,handle,9613248.13,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,sb_total,TOTAL,ggr,20785834.86,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,sb_total,TOTAL,handle,191112433.58,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,sb_total,TOTAL,tax,1400505.54,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,TOTAL,ggr,15518103.75,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,TOTAL,handle,176733267.78,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,retail_sb,TOTAL,ggr,895884.26,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,retail_sb,TOTAL,handle,8683796.58,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,sb_total,TOTAL,ggr,16413988.01,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,sb_total,TOTAL,handle,185417064.36,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,sb_total,TOTAL,tax,1107904.93,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-07,osb,TOTAL,ggr,16786386.62,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,TOTAL,handle,173175506.24,Internet Handle (Totals column),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,retail_sb,TOTAL,ggr,1181058.48,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,retail_sb,TOTAL,handle,9586354.11,Retail Handle (Totals column),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,sb_total,TOTAL,ggr,17967445.1,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,sb_total,TOTAL,handle,182761860.35,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,sb_total,TOTAL,tax,1213194.27,State Tax (Totals column),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-08,osb,TOTAL,ggr,16009797.84,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,TOTAL,handle,178229863.2,Internet Handle (Totals column),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,retail_sb,TOTAL,ggr,1105474.24,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,retail_sb,TOTAL,handle,7269494.08,Retail Handle (Totals column),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,sb_total,TOTAL,ggr,17115272.08,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,sb_total,TOTAL,handle,185499357.28,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,sb_total,TOTAL,tax,1154889.19,State Tax (Totals column),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-09,osb,TOTAL,ggr,21585019.54,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,TOTAL,handle,276095667.86,Internet Handle (Totals column),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,retail_sb,TOTAL,ggr,2160891.93,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,retail_sb,TOTAL,handle,14143380.56,Retail Handle (Totals column),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,sb_total,TOTAL,ggr,23745911.47,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,sb_total,TOTAL,handle,290239048.42,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,sb_total,TOTAL,tax,1602849.01,State Tax (Totals column),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-10,osb,TOTAL,ggr,26052235.53,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,TOTAL,handle,299600433.87,Internet Handle (Totals column),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,retail_sb,TOTAL,ggr,2131612.17,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,retail_sb,TOTAL,handle,14897311.1,Retail Handle (Totals column),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,sb_total,TOTAL,ggr,28183847.7,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,sb_total,TOTAL,handle,314497744.97,Sports Wagering Handle (Totals column),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,sb_total,TOTAL,tax,1902409.73,State Tax (Totals column),https://irgc.iowa.gov/media/529/download?inline

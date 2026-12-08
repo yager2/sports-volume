@@ -1,0 +1,341 @@
+state,period,product,operator,metric,value,label,source_url
+LA,2024-01,osb,TOTAL,ggr,49557362.09,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-01,osb,TOTAL,handle,317844143.8,Wagers Written (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-01,osb,TOTAL,ngr,35770628.35,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-01,osb,TOTAL,promo,13786733.74,Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-01,osb,TOTAL,tax,5341122.78,Taxes Paid (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-01,retail_sb,TOTAL,ggr,3237005.26,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-01,retail_sb,TOTAL,handle,28476763.39,Wagers Written (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-01,retail_sb,TOTAL,ngr,3220055.26,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-01,retail_sb,TOTAL,promo,16950.0,Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-01,retail_sb,TOTAL,tax,339928.77,Taxes Paid (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-02,osb,TOTAL,ggr,30474329.17,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-02,osb,TOTAL,handle,253069041.38,Wagers Written (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-02,osb,TOTAL,ngr,25854759.89,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-02,osb,TOTAL,promo,4619569.28,Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-02,osb,TOTAL,tax,3859246.78,Taxes Paid (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-02,retail_sb,TOTAL,ggr,794693.49,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-02,retail_sb,TOTAL,handle,21706913.84,Wagers Written (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-02,retail_sb,TOTAL,ngr,780013.49,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-02,retail_sb,TOTAL,promo,14680.0,Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-02,retail_sb,TOTAL,tax,128140.31,Taxes Paid (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-03,osb,TOTAL,ggr,35595258.83,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-03,osb,TOTAL,handle,319378657.93,Wagers Written (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-03,osb,TOTAL,ngr,33580644.82,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-03,osb,TOTAL,promo,2014614.01,Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-03,osb,TOTAL,tax,5243894.98,Taxes Paid (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-03,retail_sb,TOTAL,ggr,2158135.83,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-03,retail_sb,TOTAL,handle,30627898.85,Wagers Written (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-03,retail_sb,TOTAL,ngr,2139875.83,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-03,retail_sb,TOTAL,promo,18260.0,Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-03,retail_sb,TOTAL,tax,167067.83,Taxes Paid (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-04,osb,TOTAL,ggr,39124280.19,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-04,osb,TOTAL,handle,263246414.12,Wagers Written (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-04,osb,TOTAL,ngr,37482170.69,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-04,osb,TOTAL,promo,1642109.5,Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-04,osb,TOTAL,tax,6107287.55,Taxes Paid (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-04,retail_sb,TOTAL,ggr,1325458.31,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-04,retail_sb,TOTAL,handle,19813469.5,Wagers Written (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-04,retail_sb,TOTAL,ngr,1305028.31,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-04,retail_sb,TOTAL,promo,20430.0,Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-04,retail_sb,TOTAL,tax,118818.11,Taxes Paid (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-05,osb,TOTAL,ggr,32529178.32,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-05,osb,TOTAL,handle,238268986.63,Wagers Written (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-05,osb,TOTAL,ngr,31351279.37,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-05,osb,TOTAL,promo,1177898.95,Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-05,osb,TOTAL,tax,5523167.43,Taxes Paid (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-05,retail_sb,TOTAL,ggr,2291939.63,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-05,retail_sb,TOTAL,handle,18391010.2,Wagers Written (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-05,retail_sb,TOTAL,ngr,2274320.63,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-05,retail_sb,TOTAL,promo,17619.0,Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-05,retail_sb,TOTAL,tax,244589.68,Taxes Paid (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-06,osb,TOTAL,ggr,25896399.26,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-06,osb,TOTAL,handle,195824917.5,Wagers Written (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-06,osb,TOTAL,ngr,24920934.41,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-06,osb,TOTAL,promo,975464.85,Promo Deduct. (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-06,osb,TOTAL,tax,3734081.91,Taxes Paid (sheet FY24),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-06,retail_sb,TOTAL,ggr,1434502.87,DERIVED: Net Proceeds + Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-06,retail_sb,TOTAL,handle,16231625.69,Wagers Written (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-06,retail_sb,TOTAL,ngr,1411892.87,Net Proceeds (taxable) (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-06,retail_sb,TOTAL,promo,22610.0,Promo Deduct. (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-06,retail_sb,TOTAL,tax,115955.17,Taxes Paid (sheet FY24),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-07,osb,TOTAL,ggr,23612677.9,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-07,osb,TOTAL,handle,172237023.11,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-07,osb,TOTAL,ngr,22608526.32,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-07,osb,TOTAL,promo,1004151.58,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-07,osb,TOTAL,tax,3359949.63,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-07,retail_sb,TOTAL,ggr,1575425.77,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-07,retail_sb,TOTAL,handle,12306513.91,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-07,retail_sb,TOTAL,ngr,1565195.77,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-07,retail_sb,TOTAL,promo,10230.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-07,retail_sb,TOTAL,tax,152312.85,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-08,osb,TOTAL,ggr,23892212.78,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-08,osb,TOTAL,handle,207275385.76,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-08,osb,TOTAL,ngr,22401812.33,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-08,osb,TOTAL,promo,1490400.45,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-08,osb,TOTAL,tax,3365495.6,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-08,retail_sb,TOTAL,ggr,2708145.81,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-08,retail_sb,TOTAL,handle,16309347.98,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-08,retail_sb,TOTAL,ngr,2688049.31,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-08,retail_sb,TOTAL,promo,20096.5,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-08,retail_sb,TOTAL,tax,269193.14,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-09,osb,TOTAL,ggr,50319360.68,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-09,osb,TOTAL,handle,320030024.11,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-09,osb,TOTAL,ngr,47659547.55,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-09,osb,TOTAL,promo,2659813.13,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-09,osb,TOTAL,tax,7112214.95,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-09,retail_sb,TOTAL,ggr,5337638.89,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-09,retail_sb,TOTAL,handle,31660784.09,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-09,retail_sb,TOTAL,ngr,5314170.64,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-09,retail_sb,TOTAL,promo,23468.25,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-09,retail_sb,TOTAL,tax,530174.31,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-10,osb,TOTAL,ggr,42750721.16,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-10,osb,TOTAL,handle,368253997.34,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-10,osb,TOTAL,ngr,41494677.22,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-10,osb,TOTAL,promo,1256043.94,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-10,osb,TOTAL,tax,6108757.72,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-10,retail_sb,TOTAL,ggr,506833.03,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-10,retail_sb,TOTAL,handle,33593977.41,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-10,retail_sb,TOTAL,ngr,477128.03,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-10,retail_sb,TOTAL,promo,29705.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-10,retail_sb,TOTAL,tax,122430.06,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-11,osb,TOTAL,ggr,54156623.22,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-11,osb,TOTAL,handle,380829685.66,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-11,osb,TOTAL,ngr,52356711.17,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-11,osb,TOTAL,promo,1799912.05,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-11,osb,TOTAL,tax,7819630.24,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-11,retail_sb,TOTAL,ggr,4278433.92,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-11,retail_sb,TOTAL,handle,32635845.51,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-11,retail_sb,TOTAL,ngr,4239108.92,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-11,retail_sb,TOTAL,promo,39325.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-11,retail_sb,TOTAL,tax,355857.84,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-12,osb,TOTAL,ggr,35553836.41,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-12,osb,TOTAL,handle,362311307.91,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-12,osb,TOTAL,ngr,34985408.58,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-12,osb,TOTAL,promo,568427.83,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-12,osb,TOTAL,tax,6388880.86,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2024-12,retail_sb,TOTAL,ggr,-348987.43,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-12,retail_sb,TOTAL,handle,28416358.78,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-12,retail_sb,TOTAL,ngr,-452032.43,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-12,retail_sb,TOTAL,promo,103045.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2024-12,retail_sb,TOTAL,tax,52965.82,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-01,osb,TOTAL,ggr,51923230.94,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-01,osb,TOTAL,handle,360078061.45,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-01,osb,TOTAL,ngr,39227117.31,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-01,osb,TOTAL,promo,12696113.63,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-01,osb,TOTAL,tax,5884067.6,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-01,retail_sb,TOTAL,ggr,2677765.52,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-01,retail_sb,TOTAL,handle,27889167.31,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-01,retail_sb,TOTAL,ngr,2560305.52,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-01,retail_sb,TOTAL,promo,117460.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-01,retail_sb,TOTAL,tax,174081.88,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-02,osb,TOTAL,ggr,51298658.99,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-02,osb,TOTAL,handle,355711471.95,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-02,osb,TOTAL,ngr,45058126.95,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-02,osb,TOTAL,promo,6240532.04,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-02,osb,TOTAL,tax,6893235.31,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-02,retail_sb,TOTAL,ggr,2577481.16,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-02,retail_sb,TOTAL,handle,25532895.72,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-02,retail_sb,TOTAL,ngr,2548176.16,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-02,retail_sb,TOTAL,promo,29305.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-02,retail_sb,TOTAL,tax,276229.23,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-03,osb,TOTAL,ggr,30409676.45,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-03,osb,TOTAL,handle,361329554.77,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-03,osb,TOTAL,ngr,26445949.22,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-03,osb,TOTAL,promo,3963727.23,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-03,osb,TOTAL,tax,4101408.65,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-03,retail_sb,TOTAL,ggr,1388345.11,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-03,retail_sb,TOTAL,handle,25098382.24,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-03,retail_sb,TOTAL,ngr,1364380.11,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-03,retail_sb,TOTAL,promo,23965.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-03,retail_sb,TOTAL,tax,108278.65,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-04,osb,TOTAL,ggr,39474252.75,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-04,osb,TOTAL,handle,326070615.44,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-04,osb,TOTAL,ngr,37268409.99,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-04,osb,TOTAL,promo,2205842.76,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-04,osb,TOTAL,tax,5716452.91,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-04,retail_sb,TOTAL,ggr,1192849.44,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-04,retail_sb,TOTAL,handle,17767867.11,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-04,retail_sb,TOTAL,ngr,1161179.44,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-04,retail_sb,TOTAL,promo,31670.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-04,retail_sb,TOTAL,tax,117431.72,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-05,osb,TOTAL,ggr,45118064.51,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-05,osb,TOTAL,handle,284092998.28,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-05,osb,TOTAL,ngr,43223848.52,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-05,osb,TOTAL,promo,1894215.99,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-05,osb,TOTAL,tax,6480498.3,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-05,retail_sb,TOTAL,ggr,2397360.94,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-05,retail_sb,TOTAL,handle,16575113.8,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-05,retail_sb,TOTAL,ngr,2374435.94,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-05,retail_sb,TOTAL,promo,22925.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-05,retail_sb,TOTAL,tax,234923.31,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-06,osb,TOTAL,ggr,32259349.44,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-06,osb,TOTAL,handle,231550534.62,Wagers Written (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-06,osb,TOTAL,ngr,30726062.91,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-06,osb,TOTAL,promo,1533286.53,Promo Deduct. (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-06,osb,TOTAL,tax,4608909.44,Taxes Paid (sheet FY25),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-06,retail_sb,TOTAL,ggr,1311620.58,DERIVED: Net Proceeds + Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-06,retail_sb,TOTAL,handle,13796864.46,Wagers Written (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-06,retail_sb,TOTAL,ngr,1289050.58,Net Proceeds (taxable) (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-06,retail_sb,TOTAL,promo,22570.0,Promo Deduct. (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-06,retail_sb,TOTAL,tax,136488.1,Taxes Paid (sheet FY25),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-07,osb,TOTAL,ggr,31323313.5,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-07,osb,TOTAL,handle,213408817.68,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-07,osb,TOTAL,ngr,30130998.3,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-07,osb,TOTAL,promo,1192315.2,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-07,osb,TOTAL,tax,4519649.73,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-07,retail_sb,TOTAL,ggr,1209053.0,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-07,retail_sb,TOTAL,handle,12924092.0,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-07,retail_sb,TOTAL,ngr,1187708.0,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-07,retail_sb,TOTAL,promo,21345.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-07,retail_sb,TOTAL,tax,124779.0,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-08,osb,TOTAL,ggr,31013698.72,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-08,osb,TOTAL,handle,251770106.18,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-08,osb,TOTAL,ngr,30229019.99,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-08,osb,TOTAL,promo,784678.73,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-08,osb,TOTAL,tax,6499239.3,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-08,retail_sb,TOTAL,ggr,3348511.59,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-08,retail_sb,TOTAL,handle,19645999.06,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-08,retail_sb,TOTAL,ngr,3327931.59,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-08,retail_sb,TOTAL,promo,20580.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-08,retail_sb,TOTAL,tax,306279.43,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-09,osb,TOTAL,ggr,45392366.82,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-09,osb,TOTAL,handle,367719778.65,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-09,osb,TOTAL,ngr,44232689.49,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-09,osb,TOTAL,promo,1159677.33,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-09,osb,TOTAL,tax,9510028.25,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-09,retail_sb,TOTAL,ggr,3003724.62,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-09,retail_sb,TOTAL,handle,33786074.87,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-09,retail_sb,TOTAL,ngr,2976389.62,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-09,retail_sb,TOTAL,promo,27335.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-09,retail_sb,TOTAL,tax,296847.78,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-10,osb,TOTAL,ggr,49157188.89,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-10,osb,TOTAL,handle,430838919.14,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-10,osb,TOTAL,ngr,47864056.95,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-10,osb,TOTAL,promo,1293131.94,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-10,osb,TOTAL,tax,10290772.24,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-10,retail_sb,TOTAL,ggr,3679317.07,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-10,retail_sb,TOTAL,handle,27998398.49,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-10,retail_sb,TOTAL,ngr,3651267.07,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-10,retail_sb,TOTAL,promo,28050.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-10,retail_sb,TOTAL,tax,357352.33,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-11,osb,TOTAL,ggr,61223030.56,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-11,osb,TOTAL,handle,414649231.98,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-11,osb,TOTAL,ngr,60190699.79,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-11,osb,TOTAL,promo,1032330.77,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-11,osb,TOTAL,tax,12941000.45,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-11,retail_sb,TOTAL,ggr,3007169.62,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-11,retail_sb,TOTAL,handle,28833606.54,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-11,retail_sb,TOTAL,ngr,2977824.62,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-11,retail_sb,TOTAL,promo,29345.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-11,retail_sb,TOTAL,tax,313775.27,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-12,osb,TOTAL,ggr,59667443.71,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-12,osb,TOTAL,handle,373352043.28,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-12,osb,TOTAL,ngr,58166038.02,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-12,osb,TOTAL,promo,1501405.69,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-12,osb,TOTAL,tax,12505698.17,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2025-12,retail_sb,TOTAL,ggr,3361422.76,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-12,retail_sb,TOTAL,handle,24654503.59,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-12,retail_sb,TOTAL,ngr,3337542.76,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-12,retail_sb,TOTAL,promo,23880.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2025-12,retail_sb,TOTAL,tax,328013.24,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-01,osb,TOTAL,ggr,52012737.17,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-01,osb,TOTAL,handle,358845556.18,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-01,osb,TOTAL,ngr,40028701.43,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-01,osb,TOTAL,promo,11984035.74,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-01,osb,TOTAL,tax,8606170.81,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-01,retail_sb,TOTAL,ggr,3737426.34,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-01,retail_sb,TOTAL,handle,22838149.41,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-01,retail_sb,TOTAL,ngr,3716326.34,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-01,retail_sb,TOTAL,promo,21100.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-01,retail_sb,TOTAL,tax,364751.65,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-02,osb,TOTAL,ggr,36849495.82,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-02,osb,TOTAL,handle,289398361.55,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-02,osb,TOTAL,ngr,31659078.57,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-02,osb,TOTAL,promo,5190417.25,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-02,osb,TOTAL,tax,6806701.89,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-02,retail_sb,TOTAL,ggr,596229.56,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-02,retail_sb,TOTAL,handle,15552784.7,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-02,retail_sb,TOTAL,ngr,578174.56,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-02,retail_sb,TOTAL,promo,18055.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-02,retail_sb,TOTAL,tax,75713.86,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-03,osb,TOTAL,ggr,48114772.87,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-03,osb,TOTAL,handle,372517926.01,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-03,osb,TOTAL,ngr,42753032.32,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-03,osb,TOTAL,promo,5361740.55,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-03,osb,TOTAL,tax,9191901.96,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-03,retail_sb,TOTAL,ggr,2422336.78,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-03,retail_sb,TOTAL,handle,19997882.31,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-03,retail_sb,TOTAL,ngr,2413681.78,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-03,retail_sb,TOTAL,promo,8655.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-03,retail_sb,TOTAL,tax,238187.06,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-04,osb,TOTAL,ggr,45844177.7,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-04,osb,TOTAL,handle,324485986.53,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-04,osb,TOTAL,ngr,42801960.72,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-04,osb,TOTAL,promo,3042216.98,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-04,osb,TOTAL,tax,9202421.56,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-04,retail_sb,TOTAL,ggr,2736983.54,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-04,retail_sb,TOTAL,handle,13543029.22,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-04,retail_sb,TOTAL,ngr,2730368.54,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-04,retail_sb,TOTAL,promo,6615.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-04,retail_sb,TOTAL,tax,269183.09,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-05,osb,TOTAL,ggr,44596519.46,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-05,osb,TOTAL,handle,304217765.05,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-05,osb,TOTAL,ngr,43448715.22,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-05,osb,TOTAL,promo,1147804.24,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-05,osb,TOTAL,tax,9341473.77,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-05,retail_sb,TOTAL,ggr,1348639.36,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-05,retail_sb,TOTAL,handle,13756604.18,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-05,retail_sb,TOTAL,ngr,1347364.36,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-05,retail_sb,TOTAL,promo,1275.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-05,retail_sb,TOTAL,tax,136123.22,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-06,osb,TOTAL,ggr,34826457.12,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-06,osb,TOTAL,handle,294672428.98,Wagers Written (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-06,osb,TOTAL,ngr,33599449.57,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-06,osb,TOTAL,promo,1227007.55,Promo Deduct. (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-06,osb,TOTAL,tax,7223881.66,Taxes Paid (sheet FY26),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-06,retail_sb,TOTAL,ggr,1187311.26,DERIVED: Net Proceeds + Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-06,retail_sb,TOTAL,handle,11380299.58,Wagers Written (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-06,retail_sb,TOTAL,ngr,1181126.26,Net Proceeds (taxable) (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-06,retail_sb,TOTAL,promo,6185.0,Promo Deduct. (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-06,retail_sb,TOTAL,tax,117163.43,Taxes Paid (sheet FY26),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-07,osb,TOTAL,ggr,34402388.07,DERIVED: Net Proceeds + Promo Deduct. (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-07,osb,TOTAL,handle,269266659.55,Wagers Written (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-07,osb,TOTAL,ngr,33317113.73,Net Proceeds (taxable) (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-07,osb,TOTAL,promo,1085274.34,Promo Deduct. (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-07,osb,TOTAL,tax,7163179.47,Taxes Paid (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-07,retail_sb,TOTAL,ggr,1319044.13,DERIVED: Net Proceeds + Promo Deduct. (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-07,retail_sb,TOTAL,handle,10216807.95,Wagers Written (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-07,retail_sb,TOTAL,ngr,1318209.13,Net Proceeds (taxable) (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-07,retail_sb,TOTAL,promo,835.0,Promo Deduct. (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-07,retail_sb,TOTAL,tax,147257.51,Taxes Paid (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-08,osb,TOTAL,ggr,32020969.58,DERIVED: Net Proceeds + Promo Deduct. (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-08,osb,TOTAL,handle,260713718.81,Wagers Written (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-08,osb,TOTAL,ngr,31065025.12,Net Proceeds (taxable) (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-08,osb,TOTAL,promo,955944.46,Promo Deduct. (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-08,osb,TOTAL,tax,6678980.4,Taxes Paid (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-08,retail_sb,TOTAL,ggr,1747428.5,DERIVED: Net Proceeds + Promo Deduct. (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-08,retail_sb,TOTAL,handle,11430495.78,Wagers Written (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-08,retail_sb,TOTAL,ngr,1746648.5,Net Proceeds (taxable) (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-08,retail_sb,TOTAL,promo,780.0,Promo Deduct. (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-08,retail_sb,TOTAL,tax,156639.36,Taxes Paid (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-09,osb,TOTAL,ggr,40858163.69,DERIVED: Net Proceeds + Promo Deduct. (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-09,osb,TOTAL,handle,384482737.89,Wagers Written (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-09,osb,TOTAL,ngr,39551076.78,Net Proceeds (taxable) (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-09,osb,TOTAL,promo,1307086.91,Promo Deduct. (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-09,osb,TOTAL,tax,8503481.52,Taxes Paid (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-09,retail_sb,TOTAL,ggr,3888364.96,DERIVED: Net Proceeds + Promo Deduct. (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-09,retail_sb,TOTAL,handle,20612887.74,Wagers Written (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-09,retail_sb,TOTAL,ngr,3885784.96,Net Proceeds (taxable) (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-09,retail_sb,TOTAL,promo,2580.0,Promo Deduct. (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-09,retail_sb,TOTAL,tax,378407.08,Taxes Paid (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-10,osb,TOTAL,ggr,57428805.02,DERIVED: Net Proceeds + Promo Deduct. (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-10,osb,TOTAL,handle,428120251.36,Wagers Written (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-10,osb,TOTAL,ngr,56619835.95,Net Proceeds (taxable) (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-10,osb,TOTAL,promo,808969.07,Promo Deduct. (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-10,osb,TOTAL,tax,12173264.73,Taxes Paid (sheet FY27),https://lsp.org/media/usnbleq3/fy27_mobile_sb_2026_10.xlsx
+LA,2026-10,retail_sb,TOTAL,ggr,2745276.0,DERIVED: Net Proceeds + Promo Deduct. (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-10,retail_sb,TOTAL,handle,22130308.5,Wagers Written (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-10,retail_sb,TOTAL,ngr,2737736.0,Net Proceeds (taxable) (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-10,retail_sb,TOTAL,promo,7540.0,Promo Deduct. (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx
+LA,2026-10,retail_sb,TOTAL,tax,281416.33,Taxes Paid (sheet FY27),https://lsp.org/media/bn2l4f52/fy27_retail_sb_2026_10.xlsx

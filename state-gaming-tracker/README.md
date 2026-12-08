@@ -1,0 +1,67 @@
+# State Gaming Tracker
+
+Monthly **online sports betting (OSB)** and **iGaming** figures for every US state
+that publishes them, pulled straight from each regulator and assembled into one
+Excel workbook: **handle, GGR, promos, NGR / taxable revenue and tax**.
+
+Open **`state_gaming_tracker.xlsx`**:
+
+| Sheet | What it shows |
+|---|---|
+| Read Me | Definitions and how each state's figures map to the columns |
+| Latest Month | One row per state: latest month's handle, GGR, hold %, promo, promo % of GGR, NGR, tax, YoY |
+| OSB Handle / GGR / Promo / NGR / Hold % | State x month grids with a trend chart (yellow = online + retail combined) |
+| iGaming GGR / NGR / Promo / Handle / Hold % | Same for online casino |
+| One sheet per state | Every metric for that state, plus a GGR chart |
+| Operators | Operator / licensee level rows where the state publishes them |
+| Data | Every number in long format **with the URL of the exact file it came from** |
+| Sources | The regulator, URL, format and caveats for every state |
+
+Hold %, promo % and YoY are live Excel formulas.
+
+## Coverage
+
+- **Automated (15)**: CT, DE, IA, IL, IN, LA, MI, NJ, OH, PA, RI, TN, VA, VT, WV
+- **Manual entry (11)**: AR, AZ, CO, KS, KY, MA, MD, ME, MO, NC, NY. These states publish data, but their sites block
+  automated downloads (Cloudflare and other bot challenges, or a Tableau-only dashboard). Type the
+  figures into `data/manual/<st>.csv` and they flow into the workbook. See `data/manual/README.md`.
+- **Source found, not automated yet (8)**: DC, MS, MT, NH, NV, OR, SD, WY. Mostly small or retail-only markets.
+- **No usable public data (6)**: FL, ND, NE, NM, WA, WI
+
+Full detail, with links, is in [SOURCES.md](SOURCES.md).
+
+## Definitions used
+
+| Column | Meaning |
+|---|---|
+| handle | Amount wagered, as the state defines it |
+| ggr | Handle minus payouts (before promo deductions) |
+| promo | Promotional credits / free bets the state reports (deducted or not) |
+| ngr | Revenue after the state's allowed deductions, usually the taxable base |
+| tax | State tax / revenue share for the month |
+
+When a state does not publish a figure directly but publishes its parts, the value is
+**derived**, and its label in the Data sheet starts with `DERIVED:` and gives the formula
+(e.g. Michigan promo = gross receipts - adjusted gross receipts).
+
+## Running it
+
+```bash
+sudo apt-get install poppler-utils tesseract-ocr     # pdftotext; OCR for WV's scanned statements
+pip install -r requirements.txt
+python run.py                 # all states, then rebuild the workbook
+python run.py pa nj           # just some states
+python run.py --no-excel      # data only
+```
+
+Results: `data/states/<st>.csv` (one per state, merged so history is kept),
+`data/all_states_long.csv`, `data/run_log.txt`, `SOURCES.md`, `state_gaming_tracker.xlsx`.
+Downloads are cached in `.cache/`. `START_PERIOD` (default `2024-01`) sets the earliest month.
+
+`.github/workflows/update.yml` runs everything every three days on GitHub Actions and
+commits the new data and workbook.
+
+## Adding a state
+
+Write `tracker/states/<st>.py` with `STATE = "XX"` and a `scrape()` that returns `Row`s
+(see `tracker/common.py`), then set its status to `automated` in `tracker/sources.py`.

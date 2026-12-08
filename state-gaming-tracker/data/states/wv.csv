@@ -1,0 +1,53 @@
+state,period,product,operator,metric,value,label,source_url
+WV,2024-07,igaming,TOTAL,ngr,20102108.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2025_26431.pdf
+WV,2024-07,igaming,TOTAL,tax,3015000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2025_26431.pdf
+WV,2024-07,sb_total,TOTAL,ggr,3046039.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2025_26431.pdf
+WV,2024-07,sb_total,TOTAL,tax,305000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2025_26431.pdf
+WV,2025-02,igaming,TOTAL,ngr,26821052.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2025_26671.pdf
+WV,2025-02,igaming,TOTAL,tax,4023000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2025_26671.pdf
+WV,2025-02,sb_total,TOTAL,ggr,4366430.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2025_26671.pdf
+WV,2025-02,sb_total,TOTAL,tax,437000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2025_26671.pdf
+WV,2025-07,igaming,TOTAL,ngr,29817341.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26787.pdf
+WV,2025-07,igaming,TOTAL,tax,4473000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26787.pdf
+WV,2025-07,sb_total,TOTAL,ggr,3104482.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26787.pdf
+WV,2025-07,sb_total,TOTAL,tax,310000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26787.pdf
+WV,2025-08,igaming,TOTAL,ngr,33436326.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26805.pdf
+WV,2025-08,igaming,TOTAL,tax,5015000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26805.pdf
+WV,2025-08,sb_total,TOTAL,ggr,4784516.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26805.pdf
+WV,2025-08,sb_total,TOTAL,tax,478000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26805.pdf
+WV,2025-09,sb_total,TOTAL,ggr,5363803.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26839.pdf
+WV,2025-09,sb_total,TOTAL,tax,536000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26839.pdf
+WV,2025-10,igaming,TOTAL,ngr,34130539.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26863.pdf
+WV,2025-10,igaming,TOTAL,tax,5120000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26863.pdf
+WV,2025-10,sb_total,TOTAL,ggr,5902767.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26863.pdf
+WV,2025-10,sb_total,TOTAL,tax,590000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26863.pdf
+WV,2025-11,igaming,TOTAL,ngr,37198210.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26896.pdf
+WV,2025-11,igaming,TOTAL,tax,5580000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26896.pdf
+WV,2025-11,sb_total,TOTAL,ggr,7887798.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26896.pdf
+WV,2025-11,sb_total,TOTAL,tax,789000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26896.pdf
+WV,2025-12,sb_total,TOTAL,ggr,7238265.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26950.pdf
+WV,2025-12,sb_total,TOTAL,tax,724000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26950.pdf
+WV,2026-01,igaming,TOTAL,ngr,38195941.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26977.pdf
+WV,2026-01,igaming,TOTAL,tax,5729000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26977.pdf
+WV,2026-01,sb_total,TOTAL,ggr,5692111.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26977.pdf
+WV,2026-01,sb_total,TOTAL,tax,569000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26977.pdf
+WV,2026-02,igaming,TOTAL,ngr,37091206.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26995.pdf
+WV,2026-02,igaming,TOTAL,tax,5564000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26995.pdf
+WV,2026-02,sb_total,TOTAL,ggr,3729872.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26995.pdf
+WV,2026-02,sb_total,TOTAL,tax,373000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_26995.pdf
+WV,2026-03,igaming,TOTAL,ngr,42155359.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27015.pdf
+WV,2026-03,igaming,TOTAL,tax,6323000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27015.pdf
+WV,2026-03,sb_total,TOTAL,ggr,4071974.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27015.pdf
+WV,2026-03,sb_total,TOTAL,tax,407000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27015.pdf
+WV,2026-04,igaming,TOTAL,ngr,38280341.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27033.pdf
+WV,2026-04,igaming,TOTAL,tax,5742000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27033.pdf
+WV,2026-04,sb_total,TOTAL,ggr,4668769.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27033.pdf
+WV,2026-04,sb_total,TOTAL,tax,467000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27033.pdf
+WV,2026-05,igaming,TOTAL,ngr,39635476.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27051.pdf
+WV,2026-05,igaming,TOTAL,tax,5945000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27051.pdf
+WV,2026-05,sb_total,TOTAL,ggr,4203144.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27051.pdf
+WV,2026-05,sb_total,TOTAL,tax,420000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27051.pdf
+WV,2026-06,igaming,TOTAL,ngr,38741904.0,Interactive Wagering adjusted gross interactive gaming receipts,https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27075.pdf
+WV,2026-06,igaming,TOTAL,tax,5811000.0,"Interactive Wagering Privilege Tax (15%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27075.pdf
+WV,2026-06,sb_total,TOTAL,ggr,2951361.0,Sports Wagering adjusted gross wagering receipts (online + retail),https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27075.pdf
+WV,2026-06,sb_total,TOTAL,tax,295000.0,"Sports Wagering Privilege Tax (10%), current month, reported in $ thousands",https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_2026_27075.pdf

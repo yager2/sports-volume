@@ -198,7 +198,7 @@ def build(path=OUT):
         header(lm, r, cols, [7, 20, 11, 16, 15, 8, 14, 10, 15, 13, 15, 9, 38])
         r += 1
         for st in grid_states[group]:
-            have = [p for p in months if any(value(st, p, group, m)[0] is not None for m in ("ggr", "handle"))]
+            have = [p for p in months if any(value(st, p, group, m)[0] is not None for m in ("ggr", "handle", "ngr"))]
             if not have:
                 continue
             p = have[-1]
@@ -208,8 +208,14 @@ def build(path=OUT):
             pyg = value(st, py, group, "ggr")[0]
             lm.cell(row=r, column=1, value=st).font = FB
             which = [METRIC_NAMES[m].split(" /")[0] for m, (v, fb) in vals.items() if fb]
-            lm.cell(row=r, column=2, value=(PRODUCT_NAMES[group] if not combined else
-                                            f"Online; online+retail for: {', '.join(which)}")).font = F
+            online = [m for m, (v, fb) in vals.items() if v is not None and not fb]
+            if not combined:
+                prod_label = PRODUCT_NAMES[group]
+            elif not online:
+                prod_label = "Sports, online + retail combined"
+            else:
+                prod_label = f"Online; online+retail for: {', '.join(which)}"
+            lm.cell(row=r, column=2, value=prod_label).font = F
             lm.cell(row=r, column=3, value=p).font = F
             for col, m in [(4, "handle"), (5, "ggr"), (7, "promo"), (9, "ngr"), (10, "tax")]:
                 v = vals[m][0]
