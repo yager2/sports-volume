@@ -1,6 +1,44 @@
 state,period,product,operator,metric,value,label,source_url
 IA,2024-01,osb,TOTAL,ggr,20532544.77,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-01,osb,TOTAL,handle,238415488.06,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,American Wagering Inc.,ggr,1704657.47,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,American Wagering Inc.,handle,31801308.43,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Bally's Management Group, LLC",ggr,7568.66,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Bally's Management Group, LLC",handle,204850.92,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"BetMGM, LLC",ggr,1340999.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"BetMGM, LLC",handle,14730179.8,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Betfair Interactive US LLC,ggr,7910323.82,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Betfair Interactive US LLC,handle,66101441.19,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Betfred Sports (Iowa) LLC,ggr,112058.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Betfred Sports (Iowa) LLC,handle,1115049.47,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,BlueBet Iowa LLC,ggr,25599.08,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,BlueBet Iowa LLC,handle,315598.86,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Circa Sports Iowa LLC,ggr,-122358.43,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Circa Sports Iowa LLC,handle,2707737.3,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Crown IA Gaming, LLC",ggr,8048833.4,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Crown IA Gaming, LLC",handle,86630573.8,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Digital Gaming Corporation USA,ggr,31554.74,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Digital Gaming Corporation USA,handle,603644.62,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Dubuque Racing Association, Ltd.",ggr,-15585.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Dubuque Racing Association, Ltd.",handle,230372.31,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Elite Hospitality Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Elite Hospitality Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Hillside (Iowa) LLC,ggr,861658.78,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,Hillside (Iowa) LLC,handle,8254196.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Penn Sports Interactive, LLC",ggr,74728.76,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Penn Sports Interactive, LLC",handle,16724288.06,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"PointsBet Iowa, LLC",ggr,303014.42,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"PointsBet Iowa, LLC",handle,3523245.49,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Rush Street Interactive IA, LLC",ggr,246969.81,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Rush Street Interactive IA, LLC",handle,4119141.07,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"SBOpco, LLC",ggr,7008.2,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"SBOpco, LLC",handle,278338.69,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"SCE Partners, LLC",ggr,-8556.41,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Sports Information Group, LLC",ggr,29863.87,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Sports Information Group, LLC",handle,766858.54,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Tipico Iowa, LLC",ggr,-25793.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-01,osb,"Tipico Iowa, LLC",handle,308663.09,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-01,retail_sb,TOTAL,ggr,1532152.58,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-01,retail_sb,TOTAL,handle,21053307.15,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-01,sb_total,TOTAL,ggr,22064697.35,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
@@ -8,6 +46,44 @@ IA,2024-01,sb_total,TOTAL,handle,259468795.21,Sports Wagering Handle (Totals col
 IA,2024-01,sb_total,TOTAL,tax,1493906.3,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-02,osb,TOTAL,ggr,13824183.62,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-02,osb,TOTAL,handle,203835485.36,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,American Wagering Inc.,ggr,815159.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,American Wagering Inc.,handle,23233506.89,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Bally's Management Group, LLC",ggr,28927.82,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Bally's Management Group, LLC",handle,298044.57,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"BetMGM, LLC",ggr,1110591.45,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"BetMGM, LLC",handle,12013847.8,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Betfair Interactive US LLC,ggr,4646597.57,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Betfair Interactive US LLC,handle,55416990.86,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Betfred Sports (Iowa) LLC,ggr,82006.47,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Betfred Sports (Iowa) LLC,handle,1009720.76,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,BlueBet Iowa LLC,ggr,29078.35,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,BlueBet Iowa LLC,handle,460782.36,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Circa Sports Iowa LLC,ggr,41485.18,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Circa Sports Iowa LLC,handle,2344165.83,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Crown IA Gaming, LLC",ggr,5912905.4,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Crown IA Gaming, LLC",handle,81365222.22,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Digital Gaming Corporation USA,ggr,-14792.7,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Digital Gaming Corporation USA,handle,121376.43,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Dubuque Racing Association, Ltd.",ggr,13534.54,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Dubuque Racing Association, Ltd.",handle,47785.37,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Elite Hospitality Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Elite Hospitality Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Hillside (Iowa) LLC,ggr,388663.61,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,Hillside (Iowa) LLC,handle,7591279.89,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Penn Sports Interactive, LLC",ggr,518183.06,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Penn Sports Interactive, LLC",handle,10788570.13,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"PointsBet Iowa, LLC",ggr,75371.15,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"PointsBet Iowa, LLC",handle,4214998.24,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Rush Street Interactive IA, LLC",ggr,99336.97,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Rush Street Interactive IA, LLC",handle,3371396.56,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"SBOpco, LLC",ggr,-14946.6,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"SBOpco, LLC",handle,245922.99,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"SCE Partners, LLC",ggr,-1158.13,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Sports Information Group, LLC",ggr,66632.2,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Sports Information Group, LLC",handle,920167.39,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Tipico Iowa, LLC",ggr,26608.23,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-02,osb,"Tipico Iowa, LLC",handle,391707.07,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-02,retail_sb,TOTAL,ggr,-215240.65,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-02,retail_sb,TOTAL,handle,16748246.19,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-02,sb_total,TOTAL,ggr,13608942.97,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
@@ -15,6 +91,44 @@ IA,2024-02,sb_total,TOTAL,handle,220583731.55,Sports Wagering Handle (Totals col
 IA,2024-02,sb_total,TOTAL,tax,936744.24,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-03,osb,TOTAL,ggr,16538740.49,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-03,osb,TOTAL,handle,251964433.41,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,American Wagering Inc.,ggr,1445907.25,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,American Wagering Inc.,handle,30389417.76,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Bally's Management Group, LLC",ggr,-29585.28,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Bally's Management Group, LLC",handle,1114775.5,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"BetMGM, LLC",ggr,1114755.73,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"BetMGM, LLC",handle,17949016.71,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Betfair Interactive US LLC,ggr,5114956.94,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Betfair Interactive US LLC,handle,67698184.38,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Betfred Sports (Iowa) LLC,ggr,54869.87,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Betfred Sports (Iowa) LLC,handle,1055148.76,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,BlueBet Iowa LLC,ggr,41756.3,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,BlueBet Iowa LLC,handle,485323.88,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Circa Sports Iowa LLC,ggr,150498.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Circa Sports Iowa LLC,handle,2429219.4,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Crown IA Gaming, LLC",ggr,6653905.08,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Crown IA Gaming, LLC",handle,98816508.17,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Digital Gaming Corporation USA,ggr,-3358.73,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Digital Gaming Corporation USA,handle,110905.7,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Dubuque Racing Association, Ltd.",ggr,5787.36,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Dubuque Racing Association, Ltd.",handle,94508.2,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Elite Hospitality Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Elite Hospitality Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Hillside (Iowa) LLC,ggr,582305.57,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,Hillside (Iowa) LLC,handle,8839199.88,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Penn Sports Interactive, LLC",ggr,790871.18,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Penn Sports Interactive, LLC",handle,10724413.41,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"PointsBet Iowa, LLC",ggr,220611.33,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"PointsBet Iowa, LLC",handle,6714547.32,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Rush Street Interactive IA, LLC",ggr,240990.42,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Rush Street Interactive IA, LLC",handle,3509811.91,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"SBOpco, LLC",ggr,26007.79,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"SBOpco, LLC",handle,205443.53,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Sports Information Group, LLC",ggr,24780.68,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Sports Information Group, LLC",handle,746403.33,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Tipico Iowa, LLC",ggr,103680.95,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-03,osb,"Tipico Iowa, LLC",handle,1081605.57,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-03,retail_sb,TOTAL,ggr,1656173.86,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-03,retail_sb,TOTAL,handle,20401780.69,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-03,sb_total,TOTAL,ggr,18194914.35,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
@@ -22,6 +136,46 @@ IA,2024-03,sb_total,TOTAL,handle,272366214.1,Sports Wagering Handle (Totals colu
 IA,2024-03,sb_total,TOTAL,tax,1215324.67,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-04,osb,TOTAL,ggr,15715036.72,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-04,osb,TOTAL,handle,196573845.57,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,American Wagering Inc.,ggr,964045.56,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,American Wagering Inc.,handle,20626743.37,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Bally's Management Group, LLC",ggr,23027.45,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Bally's Management Group, LLC",handle,251401.71,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"BetMGM, LLC",ggr,934299.72,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"BetMGM, LLC",handle,14717098.49,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Betfair Interactive US LLC,ggr,5789460.35,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Betfair Interactive US LLC,handle,57375288.92,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Betfred Sports (Iowa) LLC,ggr,63965.44,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Betfred Sports (Iowa) LLC,handle,893739.03,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,BlueBet Iowa LLC,ggr,62365.81,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,BlueBet Iowa LLC,handle,458695.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Circa Sports Iowa LLC,ggr,-127944.18,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Circa Sports Iowa LLC,handle,2780726.25,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Crown IA Gaming, LLC",ggr,6180031.91,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Crown IA Gaming, LLC",handle,73090572.02,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Digital Gaming Corporation USA,ggr,23929.25,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Digital Gaming Corporation USA,handle,339728.36,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Dubuque Racing Association, Ltd.",ggr,-3480.13,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Dubuque Racing Association, Ltd.",handle,76929.05,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Elite Hospitality Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Elite Hospitality Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Hillside (Iowa) LLC,ggr,604958.39,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Hillside (Iowa) LLC,handle,8728393.99,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Penn Sports Interactive, LLC",ggr,765382.08,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Penn Sports Interactive, LLC",handle,7507349.14,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"PointsBet Iowa, LLC",ggr,292953.09,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"PointsBet Iowa, LLC",handle,5346946.13,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Rush Street Interactive IA, LLC",ggr,109446.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Rush Street Interactive IA, LLC",handle,2832053.59,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"SBOpco, LLC",ggr,-16629.76,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"SBOpco, LLC",handle,154228.86,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"SCE Partners, LLC",ggr,-4458.09,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Sports Information Group, LLC",ggr,-12804.45,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Sports Information Group, LLC",handle,542442.43,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Sporttrade Iowa LLC,ggr,-627.77,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,Sporttrade Iowa LLC,handle,3075.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Tipico Iowa, LLC",ggr,67115.54,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-04,osb,"Tipico Iowa, LLC",handle,848433.81,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-04,retail_sb,TOTAL,ggr,812305.03,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-04,retail_sb,TOTAL,handle,12949065.13,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-04,sb_total,TOTAL,ggr,16527341.75,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
@@ -29,6 +183,46 @@ IA,2024-04,sb_total,TOTAL,handle,209522910.7,Sports Wagering Handle (Totals colu
 IA,2024-04,sb_total,TOTAL,tax,1121383.41,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-05,osb,TOTAL,ggr,14944611.04,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-05,osb,TOTAL,handle,169461338.84,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,American Wagering Inc.,ggr,1341553.07,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,American Wagering Inc.,handle,18859622.25,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Bally's Management Group, LLC",ggr,15530.27,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Bally's Management Group, LLC",handle,94323.38,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"BetMGM, LLC",ggr,979292.98,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"BetMGM, LLC",handle,13070976.16,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Betfair Interactive US LLC,ggr,4898454.93,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Betfair Interactive US LLC,handle,43725116.59,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Betfred Sports (Iowa) LLC,ggr,43722.79,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Betfred Sports (Iowa) LLC,handle,738998.14,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,BlueBet Iowa LLC,ggr,41200.59,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,BlueBet Iowa LLC,handle,324179.37,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Circa Sports Iowa LLC,ggr,-15860.83,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Circa Sports Iowa LLC,handle,2331173.13,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Crown IA Gaming, LLC",ggr,5836832.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Crown IA Gaming, LLC",handle,66407998.68,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Digital Gaming Corporation USA,ggr,-15373.01,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Digital Gaming Corporation USA,handle,346380.2,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Dubuque Racing Association, Ltd.",ggr,14438.1,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Dubuque Racing Association, Ltd.",handle,80224.74,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Elite Hospitality Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Elite Hospitality Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Hillside (Iowa) LLC,ggr,649370.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Hillside (Iowa) LLC,handle,8552770.39,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Penn Sports Interactive, LLC",ggr,613643.34,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Penn Sports Interactive, LLC",handle,6687622.79,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"PointsBet Iowa, LLC",ggr,272043.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"PointsBet Iowa, LLC",handle,4189725.94,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Rush Street Interactive IA, LLC",ggr,187704.03,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Rush Street Interactive IA, LLC",handle,2775237.4,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"SBOpco, LLC",ggr,-2164.34,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"SBOpco, LLC",handle,163271.12,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Sports Information Group, LLC",ggr,-1798.6,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Sports Information Group, LLC",handle,55454.23,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Sporttrade Iowa LLC,ggr,35837.85,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,Sporttrade Iowa LLC,handle,564952.16,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Tipico Iowa, LLC",ggr,50182.97,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-05,osb,"Tipico Iowa, LLC",handle,493312.17,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-05,retail_sb,TOTAL,ggr,1752985.36,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-05,retail_sb,TOTAL,handle,12999987.48,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-05,sb_total,TOTAL,ggr,16697596.4,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
@@ -36,6 +230,46 @@ IA,2024-05,sb_total,TOTAL,handle,182461326.32,Sports Wagering Handle (Totals col
 IA,2024-05,sb_total,TOTAL,tax,1122675.17,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-06,osb,TOTAL,ggr,11931217.2,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-06,osb,TOTAL,handle,136696703.22,Internet Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,American Wagering Inc.,ggr,937010.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,American Wagering Inc.,handle,15946288.26,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Bally's Management Group, LLC",ggr,-11504.64,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Bally's Management Group, LLC",handle,249275.46,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"BetMGM, LLC",ggr,923256.08,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"BetMGM, LLC",handle,12535799.36,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Betfair Interactive US LLC,ggr,4272775.16,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Betfair Interactive US LLC,handle,33745273.69,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Betfred Sports (Iowa) LLC,ggr,50441.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Betfred Sports (Iowa) LLC,handle,736930.89,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,BlueBet Iowa LLC,ggr,20633.13,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,BlueBet Iowa LLC,handle,361461.29,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Circa Sports Iowa LLC,ggr,104995.57,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Circa Sports Iowa LLC,handle,1435135.04,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Crown IA Gaming, LLC",ggr,4093338.03,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Crown IA Gaming, LLC",handle,52995499.51,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Digital Gaming Corporation USA,ggr,2374.92,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Digital Gaming Corporation USA,handle,193878.04,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Dubuque Racing Association, Ltd.",ggr,11285.22,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Dubuque Racing Association, Ltd.",handle,74507.57,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Elite Hospitality Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Elite Hospitality Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Hillside (Iowa) LLC,ggr,668010.12,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Hillside (Iowa) LLC,handle,6831285.02,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Penn Sports Interactive, LLC",ggr,403960.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Penn Sports Interactive, LLC",handle,4851486.94,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"PointsBet Iowa, LLC",ggr,307736.4,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"PointsBet Iowa, LLC",handle,3395589.26,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Rush Street Interactive IA, LLC",ggr,49497.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Rush Street Interactive IA, LLC",handle,2374960.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"SBOpco, LLC",ggr,-6293.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"SBOpco, LLC",handle,159842.53,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Sports Information Group, LLC",ggr,-395.18,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Sporttrade Iowa LLC,ggr,73124.97,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,Sporttrade Iowa LLC,handle,563184.44,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Tipico Iowa, LLC",ggr,30971.24,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
+IA,2024-06,osb,"Tipico Iowa, LLC",handle,246305.5,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-06,retail_sb,TOTAL,ggr,562885.88,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-06,retail_sb,TOTAL,handle,9986214.34,Retail Handle (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-06,sb_total,TOTAL,ggr,12494103.08,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/335/download?inline
@@ -43,6 +277,42 @@ IA,2024-06,sb_total,TOTAL,handle,146682917.56,Sports Wagering Handle (Totals col
 IA,2024-06,sb_total,TOTAL,tax,843301.21,State Tax (Totals column),https://irgc.iowa.gov/media/335/download?inline
 IA,2024-07,osb,TOTAL,ggr,12930755.81,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-07,osb,TOTAL,handle,130623913.24,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,American Wagering Inc.,ggr,1375842.95,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,American Wagering Inc.,handle,14805681.92,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Bally's Management Group, LLC",ggr,6114.75,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Bally's Management Group, LLC",handle,339728.52,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"BetMGM, LLC",ggr,1009584.12,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"BetMGM, LLC",handle,11358260.54,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Betfair Interactive US LLC,ggr,3993855.02,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Betfair Interactive US LLC,handle,31662916.83,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Betfred Sports (Iowa) LLC,ggr,50753.94,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Betfred Sports (Iowa) LLC,handle,462939.6,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,BlueBet Iowa LLC,ggr,64969.26,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,BlueBet Iowa LLC,handle,479309.88,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Circa Sports Iowa LLC,ggr,95228.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Circa Sports Iowa LLC,handle,1565760.06,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Crown IA Gaming, LLC",ggr,4791351.92,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Crown IA Gaming, LLC",handle,53045286.91,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Digital Gaming Corporation USA,ggr,5567.78,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Digital Gaming Corporation USA,handle,39215.16,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Dubuque Racing Association, Ltd.",ggr,14886.22,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Dubuque Racing Association, Ltd.",handle,84277.17,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Hillside (Iowa) LLC,ggr,619983.34,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Hillside (Iowa) LLC,handle,6113254.58,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Penn Sports Interactive, LLC",ggr,457065.91,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Penn Sports Interactive, LLC",handle,4037815.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"PointsBet Iowa, LLC",ggr,317925.01,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"PointsBet Iowa, LLC",handle,4054855.03,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Rush Street Interactive IA, LLC",ggr,104688.99,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Rush Street Interactive IA, LLC",handle,2142195.73,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"SBOpco, LLC",ggr,5282.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"SBOpco, LLC",handle,65756.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Sports Information Group, LLC",ggr,-47.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Sporttrade Iowa LLC,ggr,17702.71,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-07,osb,Sporttrade Iowa LLC,handle,366658.39,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-07,retail_sb,TOTAL,ggr,949444.49,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-07,retail_sb,TOTAL,handle,7512703.22,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-07,sb_total,TOTAL,ggr,13880200.3,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -50,6 +320,42 @@ IA,2024-07,sb_total,TOTAL,handle,138136616.46,Sports Wagering Handle (Totals col
 IA,2024-07,sb_total,TOTAL,tax,936488.81,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-08,osb,TOTAL,ggr,13048770.1,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-08,osb,TOTAL,handle,156108842.48,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,American Wagering Inc.,ggr,993053.27,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,American Wagering Inc.,handle,16608168.65,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Bally's Management Group, LLC",ggr,16228.62,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Bally's Management Group, LLC",handle,292134.77,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"BetMGM, LLC",ggr,1442051.36,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"BetMGM, LLC",handle,13571411.48,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Betfair Interactive US LLC,ggr,3314140.78,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Betfair Interactive US LLC,handle,36943698.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Betfred Sports (Iowa) LLC,ggr,71372.53,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Betfred Sports (Iowa) LLC,handle,704437.62,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,BlueBet Iowa LLC,ggr,40877.18,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,BlueBet Iowa LLC,handle,433525.67,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Circa Sports Iowa LLC,ggr,91961.56,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Circa Sports Iowa LLC,handle,2058851.2,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Crown IA Gaming, LLC",ggr,5423760.09,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Crown IA Gaming, LLC",handle,64320280.39,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Dubuque Racing Association, Ltd.",ggr,12545.12,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Dubuque Racing Association, Ltd.",handle,128449.83,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Hillside (Iowa) LLC,ggr,692374.61,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Hillside (Iowa) LLC,handle,8103176.68,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Penn Sports Interactive, LLC",ggr,352479.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Penn Sports Interactive, LLC",handle,5073037.33,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"PointsBet Iowa, LLC",ggr,374327.74,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"PointsBet Iowa, LLC",handle,4763149.7,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Rush Street Interactive IA, LLC",ggr,214090.17,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Rush Street Interactive IA, LLC",handle,2302812.18,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"SBOpco, LLC",ggr,-1016.21,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"SBOpco, LLC",handle,-905.21,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Sporttrade Iowa LLC,ggr,10523.78,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-08,osb,Sporttrade Iowa LLC,handle,806613.23,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-08,retail_sb,TOTAL,ggr,2706416.71,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-08,retail_sb,TOTAL,handle,10878701.75,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-08,sb_total,TOTAL,ggr,15755186.81,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -57,6 +363,42 @@ IA,2024-08,sb_total,TOTAL,handle,166987544.23,Sports Wagering Handle (Totals col
 IA,2024-08,sb_total,TOTAL,tax,1058864.13,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-09,osb,TOTAL,ggr,24510499.97,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-09,osb,TOTAL,handle,252257651.56,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,American Wagering Inc.,ggr,2348584.77,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,American Wagering Inc.,handle,25780917.85,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Bally's Management Group, LLC",ggr,24679.23,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Bally's Management Group, LLC",handle,295965.94,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"BetMGM, LLC",ggr,1710756.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"BetMGM, LLC",handle,19808251.65,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Betfair Interactive US LLC,ggr,6935118.63,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Betfair Interactive US LLC,handle,64317456.74,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Betfred Sports (Iowa) LLC,ggr,129682.53,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Betfred Sports (Iowa) LLC,handle,1036869.72,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,BlueBet Iowa LLC,ggr,6724.24,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,BlueBet Iowa LLC,handle,63004.14,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Circa Sports Iowa LLC,ggr,-79531.85,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Circa Sports Iowa LLC,handle,3139296.1,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Crown IA Gaming, LLC",ggr,10757090.78,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Crown IA Gaming, LLC",handle,108418023.16,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Dubuque Racing Association, Ltd.",ggr,15773.88,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Dubuque Racing Association, Ltd.",handle,219804.81,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Hillside (Iowa) LLC,ggr,1153466.35,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Hillside (Iowa) LLC,handle,11282777.47,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Penn Sports Interactive, LLC",ggr,579873.99,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Penn Sports Interactive, LLC",handle,6213538.63,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"PointsBet Iowa, LLC",ggr,785491.44,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"PointsBet Iowa, LLC",handle,7989713.85,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Rush Street Interactive IA, LLC",ggr,167473.91,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Rush Street Interactive IA, LLC",handle,2519462.82,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"SBOpco, LLC",ggr,-9727.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"SBOpco, LLC",handle,-185.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Sports Information Group, LLC",ggr,-385.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Sporttrade Iowa LLC,ggr,-14570.58,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-09,osb,Sporttrade Iowa LLC,handle,1172753.68,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-09,retail_sb,TOTAL,ggr,2948991.07,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-09,retail_sb,TOTAL,handle,18595655.97,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-09,sb_total,TOTAL,ggr,27459491.04,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -64,6 +406,42 @@ IA,2024-09,sb_total,TOTAL,handle,270853307.53,Sports Wagering Handle (Totals col
 IA,2024-09,sb_total,TOTAL,tax,1853541.68,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-10,osb,TOTAL,ggr,17752232.5,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-10,osb,TOTAL,handle,275032448.73,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,American Wagering Inc.,ggr,1865660.19,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,American Wagering Inc.,handle,28009373.35,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Bally's Management Group, LLC",ggr,35548.73,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Bally's Management Group, LLC",handle,508881.86,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"BetMGM, LLC",ggr,1081919.19,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"BetMGM, LLC",handle,20283745.27,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Betfair Interactive US LLC,ggr,5777972.62,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Betfair Interactive US LLC,handle,76316065.95,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Betfred Sports (Iowa) LLC,ggr,50352.85,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Betfred Sports (Iowa) LLC,handle,1150284.7,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,BlueBet Iowa LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,BlueBet Iowa LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Circa Sports Iowa LLC,ggr,32143.43,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Circa Sports Iowa LLC,handle,2805477.17,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Crown IA Gaming, LLC",ggr,7190030.7,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Crown IA Gaming, LLC",handle,109816402.64,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Dubuque Racing Association, Ltd.",ggr,3586.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Dubuque Racing Association, Ltd.",handle,147418.09,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Hillside (Iowa) LLC,ggr,1109762.54,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Hillside (Iowa) LLC,handle,13807332.1,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Penn Sports Interactive, LLC",ggr,247374.54,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Penn Sports Interactive, LLC",handle,7853647.82,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"PointsBet Iowa, LLC",ggr,201808.64,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"PointsBet Iowa, LLC",handle,10514192.71,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Rush Street Interactive IA, LLC",ggr,157997.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Rush Street Interactive IA, LLC",handle,3048551.55,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"SBOpco, LLC",ggr,-1138.75,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"SBOpco, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Sports Information Group, LLC",ggr,-86.25,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Sporttrade Iowa LLC,ggr,-700.4,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-10,osb,Sporttrade Iowa LLC,handle,771075.52,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-10,retail_sb,TOTAL,ggr,691631.93,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-10,retail_sb,TOTAL,handle,19899220.12,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-10,sb_total,TOTAL,ggr,18443864.43,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -71,6 +449,42 @@ IA,2024-10,sb_total,TOTAL,handle,294931668.85,Sports Wagering Handle (Totals col
 IA,2024-10,sb_total,TOTAL,tax,1245829.93,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-11,osb,TOTAL,ggr,27267250.15,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-11,osb,TOTAL,handle,293934572.16,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,American Wagering Inc.,ggr,2174857.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,American Wagering Inc.,handle,30373738.01,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Bally's Management Group, LLC",ggr,57492.32,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Bally's Management Group, LLC",handle,548015.18,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"BetMGM, LLC",ggr,1541689.35,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"BetMGM, LLC",handle,23228454.11,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Betfair Interactive US LLC,ggr,8640008.59,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Betfair Interactive US LLC,handle,81086319.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Betfred Sports (Iowa) LLC,ggr,-19674.34,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Betfred Sports (Iowa) LLC,handle,184709.68,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,BlueBet Iowa LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,BlueBet Iowa LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Circa Sports Iowa LLC,ggr,-269932.45,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Circa Sports Iowa LLC,handle,3640587.74,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Crown IA Gaming, LLC",ggr,12147751.11,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Crown IA Gaming, LLC",handle,115817497.03,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Dubuque Racing Association, Ltd.",ggr,3308.76,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Dubuque Racing Association, Ltd.",handle,147596.64,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Hillside (Iowa) LLC,ggr,1203680.08,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Hillside (Iowa) LLC,handle,15725023.45,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Penn Sports Interactive, LLC",ggr,648286.74,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Penn Sports Interactive, LLC",handle,8732647.25,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"PointsBet Iowa, LLC",ggr,1017975.58,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"PointsBet Iowa, LLC",handle,9924151.67,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Rush Street Interactive IA, LLC",ggr,104847.43,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Rush Street Interactive IA, LLC",handle,3859119.8,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"SBOpco, LLC",ggr,-625.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"SBOpco, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Sporttrade Iowa LLC,ggr,17584.02,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-11,osb,Sporttrade Iowa LLC,handle,666712.18,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-11,retail_sb,TOTAL,ggr,2802469.46,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-11,retail_sb,TOTAL,handle,21286669.19,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-11,sb_total,TOTAL,ggr,30069719.61,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -78,6 +492,42 @@ IA,2024-11,sb_total,TOTAL,handle,315221241.35,Sports Wagering Handle (Totals col
 IA,2024-11,sb_total,TOTAL,tax,2028995.35,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-12,osb,TOTAL,ggr,13831518.92,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-12,osb,TOTAL,handle,273120427.27,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,American Wagering Inc.,ggr,1054958.28,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,American Wagering Inc.,handle,27259865.78,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Bally's Management Group, LLC",ggr,-37455.63,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Bally's Management Group, LLC",handle,860986.8,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"BetMGM, LLC",ggr,349751.91,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"BetMGM, LLC",handle,24130068.93,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Betfair Interactive US LLC,ggr,5168959.65,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Betfair Interactive US LLC,handle,78461668.53,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Betfred Sports (Iowa) LLC,ggr,-42090.99,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Betfred Sports (Iowa) LLC,handle,-151.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,BlueBet Iowa LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,BlueBet Iowa LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Circa Sports Iowa LLC,ggr,36062.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Circa Sports Iowa LLC,handle,3485576.81,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Crown IA Gaming, LLC",ggr,5592700.29,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Crown IA Gaming, LLC",handle,99380412.06,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Dubuque Racing Association, Ltd.",ggr,-6452.6,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Dubuque Racing Association, Ltd.",handle,99631.49,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Hillside (Iowa) LLC,ggr,978097.86,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Hillside (Iowa) LLC,handle,17414696.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Penn Sports Interactive, LLC",ggr,29516.3,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Penn Sports Interactive, LLC",handle,7968701.92,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"PointsBet Iowa, LLC",ggr,593024.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"PointsBet Iowa, LLC",handle,9499755.77,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Rush Street Interactive IA, LLC",ggr,158163.99,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Rush Street Interactive IA, LLC",handle,3534365.27,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"SBOpco, LLC",ggr,-8902.31,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"SBOpco, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Sports Information Group, LLC",ggr,-165.98,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Sporttrade Iowa LLC,ggr,-34649.7,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2024-12,osb,Sporttrade Iowa LLC,handle,1024848.01,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-12,retail_sb,TOTAL,ggr,-544795.36,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-12,retail_sb,TOTAL,handle,20002879.49,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2024-12,sb_total,TOTAL,ggr,13286723.56,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -85,6 +535,42 @@ IA,2024-12,sb_total,TOTAL,handle,293123306.76,Sports Wagering Handle (Totals col
 IA,2024-12,sb_total,TOTAL,tax,924259.62,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-01,osb,TOTAL,ggr,25501072.1,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-01,osb,TOTAL,handle,268957734.64,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,American Wagering Inc.,ggr,1959631.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,American Wagering Inc.,handle,28152483.6,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Bally's Management Group, LLC",ggr,73143.49,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Bally's Management Group, LLC",handle,766395.54,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"BetMGM, LLC",ggr,1579821.58,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"BetMGM, LLC",handle,19803927.7,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Betfair Interactive US LLC,ggr,8703418.21,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Betfair Interactive US LLC,handle,74395837.19,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Betfred Sports (Iowa) LLC,ggr,-9095.15,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Betfred Sports (Iowa) LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,BlueBet Iowa LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,BlueBet Iowa LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Circa Sports Iowa LLC,ggr,-54846.99,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Circa Sports Iowa LLC,handle,3456997.08,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Crown IA Gaming, LLC",ggr,10038065.09,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Crown IA Gaming, LLC",handle,98131157.38,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Dubuque Racing Association, Ltd.",ggr,-799.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Dubuque Racing Association, Ltd.",handle,91888.13,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Hillside (Iowa) LLC,ggr,1236370.59,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Hillside (Iowa) LLC,handle,19982740.38,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Penn Sports Interactive, LLC",ggr,565697.46,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Penn Sports Interactive, LLC",handle,9431088.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"PointsBet Iowa, LLC",ggr,1248421.57,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"PointsBet Iowa, LLC",handle,11306834.72,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Rush Street Interactive IA, LLC",ggr,157216.79,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Rush Street Interactive IA, LLC",handle,2749315.74,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"SBOpco, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"SBOpco, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Sports Information Group, LLC",ggr,-1694.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Sporttrade Iowa LLC,ggr,5722.81,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-01,osb,Sporttrade Iowa LLC,handle,689068.22,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-01,retail_sb,TOTAL,ggr,687743.69,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-01,retail_sb,TOTAL,handle,20772474.25,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-01,sb_total,TOTAL,ggr,26188815.79,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -92,6 +578,42 @@ IA,2025-01,sb_total,TOTAL,handle,289730208.89,Sports Wagering Handle (Totals col
 IA,2025-01,sb_total,TOTAL,tax,1751827.09,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-02,osb,TOTAL,ggr,20918392.8,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-02,osb,TOTAL,handle,203512724.23,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,American Wagering Inc.,ggr,1628017.37,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,American Wagering Inc.,handle,20151255.73,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Bally's Management Group, LLC",ggr,420.91,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Bally's Management Group, LLC",handle,178743.22,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"BetMGM, LLC",ggr,1768836.2,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"BetMGM, LLC",handle,15227631.24,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Betfair Interactive US LLC,ggr,6999160.46,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Betfair Interactive US LLC,handle,56225780.56,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Betfred Sports (Iowa) LLC,ggr,-3531.38,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Betfred Sports (Iowa) LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,BlueBet Iowa LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,BlueBet Iowa LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Circa Sports Iowa LLC,ggr,25962.22,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Circa Sports Iowa LLC,handle,3144439.5,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Crown IA Gaming, LLC",ggr,7733262.52,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Crown IA Gaming, LLC",handle,75178398.64,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Dubuque Racing Association, Ltd.",ggr,9858.6,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Dubuque Racing Association, Ltd.",handle,111970.8,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Hillside (Iowa) LLC,ggr,1138360.74,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Hillside (Iowa) LLC,handle,13619015.74,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Penn Sports Interactive, LLC",ggr,517341.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Penn Sports Interactive, LLC",handle,8050577.29,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"PointsBet Iowa, LLC",ggr,941064.15,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"PointsBet Iowa, LLC",handle,9007198.71,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Rush Street Interactive IA, LLC",ggr,103811.46,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Rush Street Interactive IA, LLC",handle,2109358.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"SBOpco, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"SBOpco, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Sporttrade Iowa LLC,ggr,55828.04,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-02,osb,Sporttrade Iowa LLC,handle,508353.84,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-02,retail_sb,TOTAL,ggr,354551.64,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-02,retail_sb,TOTAL,handle,12938889.6,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-02,sb_total,TOTAL,ggr,21272944.44,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -99,6 +621,42 @@ IA,2025-02,sb_total,TOTAL,handle,216451613.83,Sports Wagering Handle (Totals col
 IA,2025-02,sb_total,TOTAL,tax,1447792.85,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-03,osb,TOTAL,ggr,15060426.87,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-03,osb,TOTAL,handle,268107649.23,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,American Wagering Inc.,ggr,1691181.8,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,American Wagering Inc.,handle,30321467.09,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Bally's Management Group, LLC",ggr,35759.43,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Bally's Management Group, LLC",handle,343166.6,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"BetMGM, LLC",ggr,856434.7,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"BetMGM, LLC",handle,18317684.1,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Betfair Interactive US LLC,ggr,4366988.63,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Betfair Interactive US LLC,handle,76712818.16,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Betfred Sports (Iowa) LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Betfred Sports (Iowa) LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,BlueBet Iowa LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,BlueBet Iowa LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Circa Sports Iowa LLC,ggr,212483.29,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Circa Sports Iowa LLC,handle,3544967.55,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Crown IA Gaming, LLC",ggr,5613273.24,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Crown IA Gaming, LLC",handle,100928229.37,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Dubuque Racing Association, Ltd.",ggr,-25488.02,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Dubuque Racing Association, Ltd.",handle,491957.67,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Hillside (Iowa) LLC,ggr,587772.06,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Hillside (Iowa) LLC,handle,13831011.58,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Penn Sports Interactive, LLC",ggr,473836.82,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Penn Sports Interactive, LLC",handle,6844380.91,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"PointsBet Iowa, LLC",ggr,1055403.27,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"PointsBet Iowa, LLC",handle,13222144.18,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Rush Street Interactive IA, LLC",ggr,229255.49,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Rush Street Interactive IA, LLC",handle,2560416.18,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"SBOpco, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"SBOpco, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Sporttrade Iowa LLC,ggr,-36473.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-03,osb,Sporttrade Iowa LLC,handle,989405.84,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-03,retail_sb,TOTAL,ggr,688892.77,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-03,retail_sb,TOTAL,handle,19719095.71,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-03,sb_total,TOTAL,ggr,15749319.64,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -106,6 +664,42 @@ IA,2025-03,sb_total,TOTAL,handle,287826744.94,Sports Wagering Handle (Totals col
 IA,2025-03,sb_total,TOTAL,tax,1064422.64,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-04,osb,TOTAL,ggr,18461583.81,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-04,osb,TOTAL,handle,203813913.35,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,American Wagering Inc.,ggr,1579830.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,American Wagering Inc.,handle,19565705.62,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Bally's Management Group, LLC",ggr,27804.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Bally's Management Group, LLC",handle,456671.14,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"BetMGM, LLC",ggr,781103.52,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"BetMGM, LLC",handle,14104673.57,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Betfair Interactive US LLC,ggr,5933307.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Betfair Interactive US LLC,handle,62525990.66,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Betfred Sports (Iowa) LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Betfred Sports (Iowa) LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,BlueBet Iowa LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,BlueBet Iowa LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Circa Sports Iowa LLC,ggr,10799.6,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Circa Sports Iowa LLC,handle,3339707.02,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Crown IA Gaming, LLC",ggr,7474109.73,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Crown IA Gaming, LLC",handle,74517939.97,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Digital Gaming Corporation USA,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Digital Gaming Corporation USA,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Dubuque Racing Association, Ltd.",ggr,21425.88,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Dubuque Racing Association, Ltd.",handle,269233.26,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Hillside (Iowa) LLC,ggr,1056904.16,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Hillside (Iowa) LLC,handle,12587428.21,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Penn Sports Interactive, LLC",ggr,463981.57,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Penn Sports Interactive, LLC",handle,4432335.93,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"PointsBet Iowa, LLC",ggr,906374.25,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"PointsBet Iowa, LLC",handle,9028939.83,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Rush Street Interactive IA, LLC",ggr,125930.97,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Rush Street Interactive IA, LLC",handle,2412399.35,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"SBOpco, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"SBOpco, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Sporttrade Iowa LLC,ggr,80011.62,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-04,osb,Sporttrade Iowa LLC,handle,572888.79,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-04,retail_sb,TOTAL,ggr,296240.51,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-04,retail_sb,TOTAL,handle,11741459.44,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-04,sb_total,TOTAL,ggr,18757824.32,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -113,6 +707,32 @@ IA,2025-04,sb_total,TOTAL,handle,215555372.79,Sports Wagering Handle (Totals col
 IA,2025-04,sb_total,TOTAL,tax,1262556.2,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-05,osb,TOTAL,ggr,18903105.88,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-05,osb,TOTAL,handle,190932661.11,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,American Wagering Inc.,ggr,1417346.45,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,American Wagering Inc.,handle,20496041.04,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Bally's Management Group, LLC",ggr,19885.16,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Bally's Management Group, LLC",handle,541574.61,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"BetMGM, LLC",ggr,1177777.79,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"BetMGM, LLC",handle,14433333.28,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,Betfair Interactive US LLC,ggr,6098197.58,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,Betfair Interactive US LLC,handle,57481307.05,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,Circa Sports Iowa LLC,ggr,-57378.54,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,Circa Sports Iowa LLC,handle,2507661.49,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Crown IA Gaming, LLC",ggr,7859305.09,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Crown IA Gaming, LLC",handle,69757377.44,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Dubuque Racing Association, Ltd.",ggr,-361.71,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Dubuque Racing Association, Ltd.",handle,58458.64,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,FBG Iowa LLC,ggr,828349.47,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,FBG Iowa LLC,handle,8647543.26,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,Hillside (Iowa) LLC,ggr,882521.23,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,Hillside (Iowa) LLC,handle,9959212.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Penn Sports Interactive, LLC",ggr,512560.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Penn Sports Interactive, LLC",handle,4103963.46,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Rush Street Interactive IA, LLC",ggr,170842.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"Rush Street Interactive IA, LLC",handle,2555639.67,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,Sporttrade Iowa LLC,ggr,-5940.44,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-05,osb,Sporttrade Iowa LLC,handle,390548.27,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-05,retail_sb,TOTAL,ggr,1156382.65,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-05,retail_sb,TOTAL,handle,11640703.74,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-05,sb_total,TOTAL,ggr,20059488.53,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -120,6 +740,32 @@ IA,2025-05,sb_total,TOTAL,handle,202573364.85,Sports Wagering Handle (Totals col
 IA,2025-05,sb_total,TOTAL,tax,1354895.79,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-06,osb,TOTAL,ggr,18369923.0,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-06,osb,TOTAL,handle,158888182.03,Internet Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,American Wagering Inc.,ggr,1350500.66,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,American Wagering Inc.,handle,15441017.11,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Bally's Management Group, LLC",ggr,121067.91,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Bally's Management Group, LLC",handle,764005.1,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"BetMGM, LLC",ggr,1196904.02,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"BetMGM, LLC",handle,17954441.15,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,Betfair Interactive US LLC,ggr,5700178.06,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,Betfair Interactive US LLC,handle,42523083.62,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,Circa Sports Iowa LLC,ggr,87458.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,Circa Sports Iowa LLC,handle,2093463.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Crown IA Gaming, LLC",ggr,7558123.3,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Crown IA Gaming, LLC",handle,58268825.4,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,FBG Iowa LLC,ggr,1012290.23,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,FBG Iowa LLC,handle,6432181.94,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,Hillside (Iowa) LLC,ggr,776564.01,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,Hillside (Iowa) LLC,handle,8890736.29,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Penn Sports Interactive, LLC",ggr,332777.03,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Penn Sports Interactive, LLC",handle,3733938.58,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Rush Street Interactive IA, LLC",ggr,199917.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"Rush Street Interactive IA, LLC",handle,2496387.93,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,Sporttrade Iowa LLC,ggr,34142.22,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
+IA,2025-06,osb,Sporttrade Iowa LLC,handle,290100.95,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-06,retail_sb,TOTAL,ggr,840787.78,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-06,retail_sb,TOTAL,handle,9280948.21,Retail Handle (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-06,sb_total,TOTAL,ggr,19210710.78,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/425/download?inline
@@ -127,6 +773,32 @@ IA,2025-06,sb_total,TOTAL,handle,168169130.24,Sports Wagering Handle (Totals col
 IA,2025-06,sb_total,TOTAL,tax,1285089.24,State Tax (Totals column),https://irgc.iowa.gov/media/425/download?inline
 IA,2025-07,osb,TOTAL,ggr,16431133.44,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-07,osb,TOTAL,handle,139376359.59,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,American Wagering Inc.,ggr,1716950.71,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,American Wagering Inc.,handle,14496589.59,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Bally's Management Group, LLC",ggr,98788.36,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Bally's Management Group, LLC",handle,694728.07,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"BetMGM, LLC",ggr,1450385.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"BetMGM, LLC",handle,11443111.73,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,Betfair Interactive US LLC,ggr,4498428.66,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,Betfair Interactive US LLC,handle,40925390.35,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,Circa Sports Iowa LLC,ggr,66566.23,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,Circa Sports Iowa LLC,handle,2236730.2,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Crown IA Gaming, LLC",ggr,6436931.35,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Crown IA Gaming, LLC",handle,50957044.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,FBG Iowa LLC,ggr,713709.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,FBG Iowa LLC,handle,6322786.33,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,Hillside (Iowa) LLC,ggr,745269.06,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,Hillside (Iowa) LLC,handle,6712045.74,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Penn Sports Interactive, LLC",ggr,493646.91,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Penn Sports Interactive, LLC",handle,3336260.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Rush Street Interactive IA, LLC",ggr,207067.68,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"Rush Street Interactive IA, LLC",handle,1885689.59,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,Sporttrade Iowa LLC,ggr,3389.59,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-07,osb,Sporttrade Iowa LLC,handle,365982.67,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-07,retail_sb,TOTAL,ggr,1564443.34,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-07,retail_sb,TOTAL,handle,7342211.97,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-07,sb_total,TOTAL,ggr,17995576.78,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -134,6 +806,32 @@ IA,2025-07,sb_total,TOTAL,handle,146718571.56,Sports Wagering Handle (Totals col
 IA,2025-07,sb_total,TOTAL,tax,1214230.79,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-08,osb,TOTAL,ggr,19689068.76,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-08,osb,TOTAL,handle,172218991.53,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,American Wagering Inc.,ggr,1441813.06,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,American Wagering Inc.,handle,19125292.65,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Bally's Management Group, LLC",ggr,36217.48,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Bally's Management Group, LLC",handle,607418.2,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"BetMGM, LLC",ggr,1679547.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"BetMGM, LLC",handle,14413600.31,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,Betfair Interactive US LLC,ggr,5663007.41,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,Betfair Interactive US LLC,handle,45177045.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,Circa Sports Iowa LLC,ggr,174865.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,Circa Sports Iowa LLC,handle,2973162.54,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Crown IA Gaming, LLC",ggr,8215953.34,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Crown IA Gaming, LLC",handle,68244200.27,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,FBG Iowa LLC,ggr,853874.56,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,FBG Iowa LLC,handle,6454192.26,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,Hillside (Iowa) LLC,ggr,842308.86,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,Hillside (Iowa) LLC,handle,7337754.8,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Penn Sports Interactive, LLC",ggr,598841.39,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Penn Sports Interactive, LLC",handle,5390738.86,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Rush Street Interactive IA, LLC",ggr,165273.68,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"Rush Street Interactive IA, LLC",handle,2293121.85,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,Sporttrade Iowa LLC,ggr,17365.25,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-08,osb,Sporttrade Iowa LLC,handle,202463.83,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-08,retail_sb,TOTAL,ggr,2380449.27,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-08,retail_sb,TOTAL,handle,9393633.6,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-08,sb_total,TOTAL,ggr,22069518.03,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -141,6 +839,32 @@ IA,2025-08,sb_total,TOTAL,handle,181612625.13,Sports Wagering Handle (Totals col
 IA,2025-08,sb_total,TOTAL,tax,1483295.09,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-09,osb,TOTAL,ggr,20635309.76,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-09,osb,TOTAL,handle,271692402.94,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,American Wagering Inc.,ggr,1940711.74,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,American Wagering Inc.,handle,24713337.4,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Bally's Management Group, LLC",ggr,46733.37,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Bally's Management Group, LLC",handle,1077301.15,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"BetMGM, LLC",ggr,1302465.2,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"BetMGM, LLC",handle,19651974.18,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,Betfair Interactive US LLC,ggr,6444438.98,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,Betfair Interactive US LLC,handle,74820698.71,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,Circa Sports Iowa LLC,ggr,108458.52,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,Circa Sports Iowa LLC,handle,4619947.14,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Crown IA Gaming, LLC",ggr,8204688.31,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Crown IA Gaming, LLC",handle,111394201.02,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Dubuque Racing Association, Ltd.",ggr,-633.26,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,FBG Iowa LLC,ggr,718969.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,FBG Iowa LLC,handle,11265385.82,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,Hillside (Iowa) LLC,ggr,1173864.1,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,Hillside (Iowa) LLC,handle,12476430.56,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Penn Sports Interactive, LLC",ggr,432231.36,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Penn Sports Interactive, LLC",handle,7832890.35,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Rush Street Interactive IA, LLC",ggr,205577.28,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"Rush Street Interactive IA, LLC",handle,3026444.57,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,Sporttrade Iowa LLC,ggr,57804.2,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-09,osb,Sporttrade Iowa LLC,handle,813792.04,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-09,retail_sb,TOTAL,ggr,2070245.37,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-09,retail_sb,TOTAL,handle,18540157.37,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-09,sb_total,TOTAL,ggr,22705555.13,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -148,6 +872,32 @@ IA,2025-09,sb_total,TOTAL,handle,290232560.31,Sports Wagering Handle (Totals col
 IA,2025-09,sb_total,TOTAL,tax,1529268.46,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-10,osb,TOTAL,ggr,26812866.04,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-10,osb,TOTAL,handle,301953806.09,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,American Wagering Inc.,ggr,2435226.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,American Wagering Inc.,handle,30087154.91,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Bally's Management Group, LLC",ggr,78121.27,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Bally's Management Group, LLC",handle,1441845.33,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"BetMGM, LLC",ggr,2070216.93,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"BetMGM, LLC",handle,17380192.33,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,Betfair Interactive US LLC,ggr,7391092.51,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,Betfair Interactive US LLC,handle,89829388.41,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,Circa Sports Iowa LLC,ggr,256054.08,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,Circa Sports Iowa LLC,handle,3202951.19,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Crown IA Gaming, LLC",ggr,10721801.58,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Crown IA Gaming, LLC",handle,120434322.71,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,FBG Iowa LLC,ggr,1287503.24,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,FBG Iowa LLC,handle,13763669.43,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,Hillside (Iowa) LLC,ggr,1335425.29,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,Hillside (Iowa) LLC,handle,14446836.08,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Penn Sports Interactive, LLC",ggr,1004096.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Penn Sports Interactive, LLC",handle,8047533.63,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Rush Street Interactive IA, LLC",ggr,245593.46,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"Rush Street Interactive IA, LLC",handle,2570852.19,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,Sporttrade Iowa LLC,ggr,-12264.82,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-10,osb,Sporttrade Iowa LLC,handle,749059.88,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-10,retail_sb,TOTAL,ggr,2071202.36,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-10,retail_sb,TOTAL,handle,18921968.38,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-10,sb_total,TOTAL,ggr,28884068.4,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -155,6 +905,32 @@ IA,2025-10,sb_total,TOTAL,handle,320875774.47,Sports Wagering Handle (Totals col
 IA,2025-10,sb_total,TOTAL,tax,1949674.61,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-11,osb,TOTAL,ggr,29828480.37,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-11,osb,TOTAL,handle,303055716.86,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,American Wagering Inc.,ggr,1922465.44,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,American Wagering Inc.,handle,29143711.49,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Bally's Management Group, LLC",ggr,101167.32,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Bally's Management Group, LLC",handle,964921.23,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"BetMGM, LLC",ggr,1401234.07,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"BetMGM, LLC",handle,17352325.77,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,Betfair Interactive US LLC,ggr,11195307.68,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,Betfair Interactive US LLC,handle,89469169.43,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,Circa Sports Iowa LLC,ggr,-129963.99,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,Circa Sports Iowa LLC,handle,4849117.98,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Crown IA Gaming, LLC",ggr,11421056.33,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Crown IA Gaming, LLC",handle,122297057.24,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Dubuque Racing Association, Ltd.",ggr,-433.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,FBG Iowa LLC,ggr,1270033.69,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,FBG Iowa LLC,handle,14018338.46,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,Hillside (Iowa) LLC,ggr,1652359.87,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,Hillside (Iowa) LLC,handle,12832863.07,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Penn Sports Interactive, LLC",ggr,818833.45,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Penn Sports Interactive, LLC",handle,8662263.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Rush Street Interactive IA, LLC",ggr,135827.63,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"Rush Street Interactive IA, LLC",handle,2478545.62,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,Sporttrade Iowa LLC,ggr,40592.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-11,osb,Sporttrade Iowa LLC,handle,987402.67,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-11,retail_sb,TOTAL,ggr,1610384.9,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-11,retail_sb,TOTAL,handle,17944970.35,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-11,sb_total,TOTAL,ggr,31438865.27,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -162,6 +938,32 @@ IA,2025-11,sb_total,TOTAL,handle,321000687.21,Sports Wagering Handle (Totals col
 IA,2025-11,sb_total,TOTAL,tax,2122123.4,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-12,osb,TOTAL,ggr,28096488.52,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-12,osb,TOTAL,handle,262055658.94,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,American Wagering Inc.,ggr,1680841.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,American Wagering Inc.,handle,27839194.67,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Bally's Management Group, LLC",ggr,74616.44,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Bally's Management Group, LLC",handle,741514.37,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"BetMGM, LLC",ggr,1801453.9,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"BetMGM, LLC",handle,18094188.92,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,Betfair Interactive US LLC,ggr,9362872.9,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,Betfair Interactive US LLC,handle,73384651.39,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,Circa Sports Iowa LLC,ggr,-85453.46,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,Circa Sports Iowa LLC,handle,3918007.38,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Crown IA Gaming, LLC",ggr,11657553.61,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Crown IA Gaming, LLC",handle,104353500.47,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,FBG Iowa LLC,ggr,1325594.76,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,FBG Iowa LLC,handle,11938216.81,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,Hillside (Iowa) LLC,ggr,1346369.08,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,Hillside (Iowa) LLC,handle,12673130.88,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Penn Sports Interactive, LLC",ggr,711873.97,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Penn Sports Interactive, LLC",handle,6302887.72,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Rush Street Interactive IA, LLC",ggr,199881.13,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"Rush Street Interactive IA, LLC",handle,2341650.73,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,Sporttrade Iowa LLC,ggr,20884.3,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2025-12,osb,Sporttrade Iowa LLC,handle,468715.6,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-12,retail_sb,TOTAL,ggr,2021970.03,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-12,retail_sb,TOTAL,handle,13549055.1,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2025-12,sb_total,TOTAL,ggr,30118458.55,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -169,6 +971,32 @@ IA,2025-12,sb_total,TOTAL,handle,275604714.04,Sports Wagering Handle (Totals col
 IA,2025-12,sb_total,TOTAL,tax,2032995.94,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-01,osb,TOTAL,ggr,26287801.47,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-01,osb,TOTAL,handle,247658529.42,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,American Wagering Inc.,ggr,1809835.34,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,American Wagering Inc.,handle,22745609.31,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Bally's Management Group, LLC",ggr,74372.56,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Bally's Management Group, LLC",handle,773939.12,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"BetMGM, LLC",ggr,1889342.49,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"BetMGM, LLC",handle,15713052.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,Betfair Interactive US LLC,ggr,8176544.77,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,Betfair Interactive US LLC,handle,67305381.39,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,Circa Sports Iowa LLC,ggr,-47092.17,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,Circa Sports Iowa LLC,handle,2991610.34,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Crown IA Gaming, LLC",ggr,11095935.01,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Crown IA Gaming, LLC",handle,103273308.93,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,FBG Iowa LLC,ggr,1048381.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,FBG Iowa LLC,handle,12647004.58,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,Hillside (Iowa) LLC,ggr,1681789.98,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,Hillside (Iowa) LLC,handle,13334086.99,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Penn Sports Interactive, LLC",ggr,371668.44,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Penn Sports Interactive, LLC",handle,5281587.55,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Rush Street Interactive IA, LLC",ggr,206234.11,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"Rush Street Interactive IA, LLC",handle,3077007.66,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,Sporttrade Iowa LLC,ggr,-19211.02,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-01,osb,Sporttrade Iowa LLC,handle,515940.65,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-01,retail_sb,TOTAL,ggr,1512463.05,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-01,retail_sb,TOTAL,handle,14672252.72,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-01,sb_total,TOTAL,ggr,27800264.52,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -176,6 +1004,32 @@ IA,2026-01,sb_total,TOTAL,handle,262330782.14,Sports Wagering Handle (Totals col
 IA,2026-01,sb_total,TOTAL,tax,1877472.07,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-02,osb,TOTAL,ggr,19440128.28,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-02,osb,TOTAL,handle,203452256.54,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,American Wagering Inc.,ggr,1380270.94,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,American Wagering Inc.,handle,18512801.08,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Bally's Management Group, LLC",ggr,60113.7,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Bally's Management Group, LLC",handle,659284.41,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"BetMGM, LLC",ggr,1220177.96,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"BetMGM, LLC",handle,14406959.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,Betfair Interactive US LLC,ggr,5773867.93,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,Betfair Interactive US LLC,handle,51443824.54,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,Circa Sports Iowa LLC,ggr,160193.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,Circa Sports Iowa LLC,handle,3024739.95,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Crown IA Gaming, LLC",ggr,8159850.79,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Crown IA Gaming, LLC",handle,82926811.36,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,FBG Iowa LLC,ggr,1172519.71,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,FBG Iowa LLC,handle,13785724.94,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,Hillside (Iowa) LLC,ggr,1004832.53,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,Hillside (Iowa) LLC,handle,11727152.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Penn Sports Interactive, LLC",ggr,240331.88,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Penn Sports Interactive, LLC",handle,4358921.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Rush Street Interactive IA, LLC",ggr,231924.69,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"Rush Street Interactive IA, LLC",handle,2354321.15,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,Sporttrade Iowa LLC,ggr,36045.1,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-02,osb,Sporttrade Iowa LLC,handle,251715.31,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-02,retail_sb,TOTAL,ggr,381012.62,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-02,retail_sb,TOTAL,handle,10194246.33,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-02,sb_total,TOTAL,ggr,19821140.9,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -183,6 +1037,32 @@ IA,2026-02,sb_total,TOTAL,handle,213646502.87,Sports Wagering Handle (Totals col
 IA,2026-02,sb_total,TOTAL,tax,1340060.97,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-03,osb,TOTAL,ggr,23034224.16,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-03,osb,TOTAL,handle,253389288.64,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,American Wagering Inc.,ggr,1930455.68,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,American Wagering Inc.,handle,23511595.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Bally's Management Group, LLC",ggr,86346.75,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Bally's Management Group, LLC",handle,636521.43,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"BetMGM, LLC",ggr,1740343.75,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"BetMGM, LLC",handle,17123303.98,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,Betfair Interactive US LLC,ggr,6781841.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,Betfair Interactive US LLC,handle,65036516.54,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,Circa Sports Iowa LLC,ggr,104597.94,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,Circa Sports Iowa LLC,handle,3019503.22,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Crown IA Gaming, LLC",ggr,9169680.98,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Crown IA Gaming, LLC",handle,103472219.64,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,FBG Iowa LLC,ggr,1275433.11,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,FBG Iowa LLC,handle,16591555.17,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,Hillside (Iowa) LLC,ggr,1420685.47,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,Hillside (Iowa) LLC,handle,16373193.03,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Penn Sports Interactive, LLC",ggr,304378.8,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Penn Sports Interactive, LLC",handle,4610820.88,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Rush Street Interactive IA, LLC",ggr,155295.99,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"Rush Street Interactive IA, LLC",handle,2197823.39,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,Sporttrade Iowa LLC,ggr,65164.19,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-03,osb,Sporttrade Iowa LLC,handle,816235.46,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-03,retail_sb,TOTAL,ggr,1531096.84,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-03,retail_sb,TOTAL,handle,14839863.7,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-03,sb_total,TOTAL,ggr,24565321.0,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -190,6 +1070,32 @@ IA,2026-03,sb_total,TOTAL,handle,268229152.34,Sports Wagering Handle (Totals col
 IA,2026-03,sb_total,TOTAL,tax,1657064.99,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-04,osb,TOTAL,ggr,20840261.65,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-04,osb,TOTAL,handle,201172237.77,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,American Wagering Inc.,ggr,1837118.15,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,American Wagering Inc.,handle,17536358.11,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Bally's Management Group, LLC",ggr,44067.09,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Bally's Management Group, LLC",handle,544852.28,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"BetMGM, LLC",ggr,1360446.06,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"BetMGM, LLC",handle,13811856.01,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,Betfair Interactive US LLC,ggr,6934818.31,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,Betfair Interactive US LLC,handle,50561971.98,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,Circa Sports Iowa LLC,ggr,63432.17,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,Circa Sports Iowa LLC,handle,2605489.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Crown IA Gaming, LLC",ggr,7394585.95,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Crown IA Gaming, LLC",handle,78634598.1,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,FBG Iowa LLC,ggr,1126911.44,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,FBG Iowa LLC,handle,14680533.07,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,Hillside (Iowa) LLC,ggr,1618795.1,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,Hillside (Iowa) LLC,handle,14651347.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Penn Sports Interactive, LLC",ggr,354723.15,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Penn Sports Interactive, LLC",handle,3935627.22,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Rush Street Interactive IA, LLC",ggr,90542.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"Rush Street Interactive IA, LLC",handle,2520245.8,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,Sporttrade Iowa LLC,ggr,14822.23,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-04,osb,Sporttrade Iowa LLC,handle,1689357.88,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-04,retail_sb,TOTAL,ggr,1015338.04,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-04,retail_sb,TOTAL,handle,9286053.33,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-04,sb_total,TOTAL,ggr,21855599.69,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -197,6 +1103,32 @@ IA,2026-04,sb_total,TOTAL,handle,210458291.1,Sports Wagering Handle (Totals colu
 IA,2026-04,sb_total,TOTAL,tax,1475836.58,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-05,osb,TOTAL,ggr,19631097.57,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-05,osb,TOTAL,handle,181499185.45,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,American Wagering Inc.,ggr,1344744.73,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,American Wagering Inc.,handle,16232356.94,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Bally's Management Group, LLC",ggr,65474.32,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Bally's Management Group, LLC",handle,635391.76,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"BetMGM, LLC",ggr,1381550.81,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"BetMGM, LLC",handle,12908993.27,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,Betfair Interactive US LLC,ggr,6242745.3,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,Betfair Interactive US LLC,handle,47679149.27,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,Circa Sports Iowa LLC,ggr,-46424.5,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,Circa Sports Iowa LLC,handle,2008010.84,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Crown IA Gaming, LLC",ggr,8085600.04,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Crown IA Gaming, LLC",handle,72031137.15,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,FBG Iowa LLC,ggr,794661.59,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,FBG Iowa LLC,handle,11682986.93,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,Hillside (Iowa) LLC,ggr,1297967.78,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,Hillside (Iowa) LLC,handle,12430398.55,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Penn Sports Interactive, LLC",ggr,276358.71,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Penn Sports Interactive, LLC",handle,3633800.3,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Rush Street Interactive IA, LLC",ggr,139136.86,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"Rush Street Interactive IA, LLC",handle,2004973.22,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,Sporttrade Iowa LLC,ggr,49281.93,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-05,osb,Sporttrade Iowa LLC,handle,251987.22,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-05,retail_sb,TOTAL,ggr,1154737.29,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-05,retail_sb,TOTAL,handle,9613248.13,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-05,sb_total,TOTAL,ggr,20785834.86,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -204,6 +1136,32 @@ IA,2026-05,sb_total,TOTAL,handle,191112433.58,Sports Wagering Handle (Totals col
 IA,2026-05,sb_total,TOTAL,tax,1400505.54,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-06,osb,TOTAL,ggr,15518103.75,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-06,osb,TOTAL,handle,176733267.78,Internet Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,American Wagering Inc.,ggr,1357017.67,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,American Wagering Inc.,handle,17265989.91,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Bally's Management Group, LLC",ggr,83920.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Bally's Management Group, LLC",handle,683954.96,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"BetMGM, LLC",ggr,1069162.19,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"BetMGM, LLC",handle,10224482.47,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,Betfair Interactive US LLC,ggr,4387196.32,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,Betfair Interactive US LLC,handle,44139875.95,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,Circa Sports Iowa LLC,ggr,-2737.79,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,Circa Sports Iowa LLC,handle,1465930.7,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Crown IA Gaming, LLC",ggr,5864678.8,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Crown IA Gaming, LLC",handle,71536404.88,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Dubuque Racing Association, Ltd.",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Dubuque Racing Association, Ltd.",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,FBG Iowa LLC,ggr,861515.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,FBG Iowa LLC,handle,11097917.94,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,Hillside (Iowa) LLC,ggr,1311162.2,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,Hillside (Iowa) LLC,handle,14397869.83,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Penn Sports Interactive, LLC",ggr,378656.07,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Penn Sports Interactive, LLC",handle,3952548.68,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Rush Street Interactive IA, LLC",ggr,207532.45,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"Rush Street Interactive IA, LLC",handle,1968292.46,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,Sporttrade Iowa LLC,ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
+IA,2026-06,osb,Sporttrade Iowa LLC,handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-06,retail_sb,TOTAL,ggr,895884.26,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-06,retail_sb,TOTAL,handle,8683796.58,Retail Handle (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-06,sb_total,TOTAL,ggr,16413988.01,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/508/download?inline
@@ -211,6 +1169,30 @@ IA,2026-06,sb_total,TOTAL,handle,185417064.36,Sports Wagering Handle (Totals col
 IA,2026-06,sb_total,TOTAL,tax,1107904.93,State Tax (Totals column),https://irgc.iowa.gov/media/508/download?inline
 IA,2026-07,osb,TOTAL,ggr,16786386.62,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/505/download?inline
 IA,2026-07,osb,TOTAL,handle,173175506.24,Internet Handle (Totals column),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,American Wagering Inc.,ggr,1662357.97,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,American Wagering Inc.,handle,15555046.62,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Bally's Management Group, LLC",ggr,61744.55,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Bally's Management Group, LLC",handle,882027.77,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"BetMGM, LLC",ggr,1188123.91,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"BetMGM, LLC",handle,11350164.81,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,Betfair Interactive US LLC,ggr,5030116.83,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,Betfair Interactive US LLC,handle,44161632.6,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,Circa Sports Iowa LLC,ggr,-141680.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,Circa Sports Iowa LLC,handle,2004226.49,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Crown IA Gaming, LLC",ggr,6275740.6,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Crown IA Gaming, LLC",handle,70854042.34,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,FBG Iowa LLC,ggr,847380.14,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,FBG Iowa LLC,handle,8804510.81,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,Hillside (Iowa) LLC,ggr,1436063.31,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,Hillside (Iowa) LLC,handle,15154467.99,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Penn Sports Interactive, LLC",ggr,267142.75,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Penn Sports Interactive, LLC",handle,2898444.39,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Rush Street Interactive IA, LLC",ggr,159396.61,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Rush Street Interactive IA, LLC",handle,1510942.42,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
+IA,2026-07,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/505/download?inline
 IA,2026-07,retail_sb,TOTAL,ggr,1181058.48,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/505/download?inline
 IA,2026-07,retail_sb,TOTAL,handle,9586354.11,Retail Handle (Totals column),https://irgc.iowa.gov/media/505/download?inline
 IA,2026-07,sb_total,TOTAL,ggr,17967445.1,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/505/download?inline
@@ -218,6 +1200,30 @@ IA,2026-07,sb_total,TOTAL,handle,182761860.35,Sports Wagering Handle (Totals col
 IA,2026-07,sb_total,TOTAL,tax,1213194.27,State Tax (Totals column),https://irgc.iowa.gov/media/505/download?inline
 IA,2026-08,osb,TOTAL,ggr,16009797.84,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/514/download?inline
 IA,2026-08,osb,TOTAL,handle,178229863.2,Internet Handle (Totals column),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,American Wagering Inc.,ggr,1468187.53,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,American Wagering Inc.,handle,18747115.14,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Bally's Management Group, LLC",ggr,91155.89,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Bally's Management Group, LLC",handle,810625.86,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"BetMGM, LLC",ggr,718422.9,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"BetMGM, LLC",handle,10006476.47,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,Betfair Interactive US LLC,ggr,4123204.69,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,Betfair Interactive US LLC,handle,46673428.1,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,Circa Sports Iowa LLC,ggr,-44470.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,Circa Sports Iowa LLC,handle,2222801.76,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Crown IA Gaming, LLC",ggr,7288649.12,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Crown IA Gaming, LLC",handle,70930417.1,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,FBG Iowa LLC,ggr,1081246.71,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,FBG Iowa LLC,handle,12196500.74,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,Hillside (Iowa) LLC,ggr,839212.86,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,Hillside (Iowa) LLC,handle,11228368.15,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Penn Sports Interactive, LLC",ggr,337591.61,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Penn Sports Interactive, LLC",handle,3885585.98,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Rush Street Interactive IA, LLC",ggr,106597.37,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Rush Street Interactive IA, LLC",handle,1528543.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
+IA,2026-08,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/514/download?inline
 IA,2026-08,retail_sb,TOTAL,ggr,1105474.24,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/514/download?inline
 IA,2026-08,retail_sb,TOTAL,handle,7269494.08,Retail Handle (Totals column),https://irgc.iowa.gov/media/514/download?inline
 IA,2026-08,sb_total,TOTAL,ggr,17115272.08,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/514/download?inline
@@ -225,6 +1231,30 @@ IA,2026-08,sb_total,TOTAL,handle,185499357.28,Sports Wagering Handle (Totals col
 IA,2026-08,sb_total,TOTAL,tax,1154889.19,State Tax (Totals column),https://irgc.iowa.gov/media/514/download?inline
 IA,2026-09,osb,TOTAL,ggr,21585019.54,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/525/download?inline
 IA,2026-09,osb,TOTAL,handle,276095667.86,Internet Handle (Totals column),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,American Wagering Inc.,ggr,1856795.64,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,American Wagering Inc.,handle,23982629.26,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Bally's Management Group, LLC",ggr,93675.74,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Bally's Management Group, LLC",handle,832992.23,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"BetMGM, LLC",ggr,1401953.39,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"BetMGM, LLC",handle,13461270.9,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,Betfair Interactive US LLC,ggr,6034831.53,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,Betfair Interactive US LLC,handle,78262546.06,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,Circa Sports Iowa LLC,ggr,304674.2,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,Circa Sports Iowa LLC,handle,3312886.08,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Crown IA Gaming, LLC",ggr,8570466.05,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Crown IA Gaming, LLC",handle,117575439.31,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,FBG Iowa LLC,ggr,893061.52,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,FBG Iowa LLC,handle,16313599.35,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,Hillside (Iowa) LLC,ggr,2051552.33,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,Hillside (Iowa) LLC,handle,15590255.41,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Penn Sports Interactive, LLC",ggr,197803.48,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Penn Sports Interactive, LLC",handle,5002470.03,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Rush Street Interactive IA, LLC",ggr,180205.66,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Rush Street Interactive IA, LLC",handle,1761579.23,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
+IA,2026-09,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/525/download?inline
 IA,2026-09,retail_sb,TOTAL,ggr,2160891.93,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/525/download?inline
 IA,2026-09,retail_sb,TOTAL,handle,14143380.56,Retail Handle (Totals column),https://irgc.iowa.gov/media/525/download?inline
 IA,2026-09,sb_total,TOTAL,ggr,23745911.47,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/525/download?inline
@@ -232,6 +1262,30 @@ IA,2026-09,sb_total,TOTAL,handle,290239048.42,Sports Wagering Handle (Totals col
 IA,2026-09,sb_total,TOTAL,tax,1602849.01,State Tax (Totals column),https://irgc.iowa.gov/media/525/download?inline
 IA,2026-10,osb,TOTAL,ggr,26052235.53,Internet Net Receipts (Totals column),https://irgc.iowa.gov/media/529/download?inline
 IA,2026-10,osb,TOTAL,handle,299600433.87,Internet Handle (Totals column),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,American Wagering Inc.,ggr,2318674.17,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,American Wagering Inc.,handle,25267197.71,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Bally's Management Group, LLC",ggr,66334.98,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Bally's Management Group, LLC",handle,811390.05,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"BetMGM, LLC",ggr,1268090.56,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"BetMGM, LLC",handle,13236578.66,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,Betfair Interactive US LLC,ggr,7993072.66,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,Betfair Interactive US LLC,handle,87774614.78,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,Circa Sports Iowa LLC,ggr,-33385.3,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,Circa Sports Iowa LLC,handle,4022135.67,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Crown IA Gaming, LLC",ggr,10571203.97,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Crown IA Gaming, LLC",handle,129075971.84,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,FBG Iowa LLC,ggr,1530967.84,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,FBG Iowa LLC,handle,16736614.55,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,Hillside (Iowa) LLC,ggr,2116381.18,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,Hillside (Iowa) LLC,handle,16306663.05,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Penn Sports Interactive, LLC",ggr,141606.48,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Penn Sports Interactive, LLC",handle,4282277.36,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Rush Street Interactive IA, LLC",ggr,79288.99,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Rush Street Interactive IA, LLC",handle,2086990.2,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"SCE Partners, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"SCE Partners, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Sports Information Group, LLC",ggr,0.0,Internet Net Receipts (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
+IA,2026-10,osb,"Sports Information Group, LLC",handle,0.0,Internet Handle (Online Sports Wagering by Operator),https://irgc.iowa.gov/media/529/download?inline
 IA,2026-10,retail_sb,TOTAL,ggr,2131612.17,Retail Net Receipts (Totals column),https://irgc.iowa.gov/media/529/download?inline
 IA,2026-10,retail_sb,TOTAL,handle,14897311.1,Retail Handle (Totals column),https://irgc.iowa.gov/media/529/download?inline
 IA,2026-10,sb_total,TOTAL,ggr,28183847.7,Sports Wagering Net Receipts (Totals column),https://irgc.iowa.gov/media/529/download?inline

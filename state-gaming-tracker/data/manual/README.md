@@ -23,3 +23,10 @@ Example row (format only - not a real figure):
 ```
 NY,2026-10,osb,TOTAL,handle,2500000000,Handle (sum of weekly reports),https://gaming.ny.gov/revenue-reports
 ```
+
+## Operator mapping overrides
+
+`data/operator_map_overrides.csv` maps an operator name, exactly as the regulator reports it,
+to a brand and parent company. A row here wins over the rules in `tracker/operators.py`.
+Columns: `state, reported_name, brand, parent, basis`. Use a parent name from the By Company
+sheet (e.g. `DraftKings`, `Flutter (FanDuel)`) so it groups with the others.

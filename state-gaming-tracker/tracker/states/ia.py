@@ -11,6 +11,13 @@ not reported separately, so only handle, GGR (= net receipts) and tax exist.
   ggr    = INTERNET NET RECEIPTS / RETAIL NET RECEIPTS / SPORTS WAGERING NET RECEIPTS
   tax    = STATE TAX (reported for all sports wagering combined)
 Figures are the "Totals" column of the casino report.
+
+Operators: the "ONLINE SPORTS WAGERING BY OPERATOR" table gives online
+handle and net receipts per operating company (legal entity, e.g. "Crown IA
+Gaming, LLC" = DraftKings; see tracker/operators.py). Company names wrap over
+several header lines, so columns are identified by known entity-name keys,
+ordered left to right; a block with an unrecognised name is skipped with a
+warning rather than mis-assigned.
 """
 
 import re
@@ -73,6 +80,85 @@ def parse(text, url):
             prod, metric = LINES[lab.group(1)]
             rows.append(Row(STATE, period, prod, metric, nums[-1], url,
                             label=f"{lab.group(1).title()} (Totals column)"))
+        rows += parse_operators(part, period, url)
+    return rows
+
+
+# entity-name key (as printed on the first header line) -> name stored as operator
+ENTITIES = [
+    (r"\bAmerican\b", "American Wagering Inc."),
+    (r"Bally's", "Bally's Management Group, LLC"),
+    (r"Betfair", "Betfair Interactive US LLC"),
+    (r"BetMGM", "BetMGM, LLC"),
+    (r"Betfred", "Betfred Sports (Iowa) LLC"),
+    (r"BlueBet", "BlueBet Iowa LLC"),
+    (r"Circa", "Circa Sports Iowa LLC"),
+    (r"Crown", "Crown IA Gaming, LLC"),
+    (r"Digital\s+Gaming", "Digital Gaming Corporation USA"),
+    (r"Dubuque\s+Racing", "Dubuque Racing Association, Ltd."),
+    (r"Elite\s+Hospitality", "Elite Hospitality Group, LLC"),
+    (r"FBG", "FBG Iowa LLC"),
+    (r"Hillside", "Hillside (Iowa) LLC"),
+    (r"Penn\s+Sports", "Penn Sports Interactive, LLC"),
+    (r"PointsBet", "PointsBet Iowa, LLC"),
+    (r"Rush\s+Street", "Rush Street Interactive IA, LLC"),
+    (r"SBOpco", "SBOpco, LLC"),
+    (r"SCE", "SCE Partners, LLC"),
+    (r"Sports\s+Information", "Sports Information Group, LLC"),
+    (r"Sporttrade", "Sporttrade Iowa LLC"),
+    (r"Tipico", "Tipico Iowa, LLC"),
+    (r"Twin\s+River", "Twin River Management Group, Inc."),
+]
+NUM = re.compile(r"\(?\$[\d,]+\.\d\d\)?")
+OP_LINES = {"INTERNET HANDLE": "handle", "INTERNET NET RECEIPTS": "ggr"}
+
+
+def _money(tok):
+    v = float(tok.strip("()$").replace(",", ""))
+    return -v if tok.startswith("(") else v
+
+
+def parse_operators(part, period, url):
+    """Rows from the BY OPERATOR blocks of one month's section."""
+    i = part.find("BY OPERATOR")
+    if i < 0:
+        return []
+    rows, header, data = [], [], {}
+
+    def flush():
+        if not data:
+            return
+        found = []
+        for ln in header:
+            for pat, name in ENTITIES:
+                for m in re.finditer(pat, ln):
+                    if name not in [n for _, n in found]:
+                        found.append((m.start(), name))
+        found.sort()
+        n = len(next(iter(data.values())))
+        if len(found) != n:
+            print(f"  IA {period}: operator header not recognised ({len(found)} names, {n} columns) - block skipped")
+            return
+        for lab, vals in data.items():
+            for (_, name), v in zip(found, vals):
+                rows.append(Row(STATE, period, "osb", OP_LINES[lab], v, url, operator=name,
+                                label=f"{lab.title()} (Online Sports Wagering by Operator)"))
+
+    for line in part[i:].splitlines()[1:]:
+        m = re.match(r"\s*(INTERNET (?:NET RECEIPTS|HANDLE|PAYOUTS))\s", line)
+        if m:
+            if m.group(1) in OP_LINES:
+                data[m.group(1)] = [_money(t) for t in NUM.findall(line)]
+            continue
+        if not line.strip():
+            continue
+        if "REPORT" in line:
+            break
+        if data:
+            flush()
+            header, data = [], {}
+        header.append(line)
+    flush()
     return rows
 
 
@@ -81,5 +167,5 @@ def scrape():
     for u in _report_links():
         body = fetch(u, max_age_days=7)
         for r in parse(pdf_text(body), u):
-            rows[(r.period, r.product, r.metric)] = r  # monthly file wins over FY file
+            rows[(r.period, r.product, r.operator, r.metric)] = r  # monthly file wins over FY file
     return list(rows.values())

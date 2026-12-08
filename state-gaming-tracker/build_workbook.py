@@ -25,7 +25,9 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
 from tracker.common import DATA_DIR, ROOT
+from tracker.operators import classify
 from tracker.sources import as_dicts
+import build_companies
 
 OUT = os.path.join(ROOT, "state_gaming_tracker.xlsx")
 FONT = "Arial"
@@ -302,15 +304,17 @@ def build(path=OUT):
 
     # ------------------------------------------------------------ operators
     wo = wb.create_sheet("Operators")
-    header(wo, 1, ["State", "Month", "Product", "Operator / licensee", "Metric", "Value", "Regulator's label"],
-           [7, 10, 20, 42, 14, 16, 50])
+    header(wo, 1, ["State", "Month", "Product", "Operator / licensee (as reported)", "Brand", "Parent company",
+                   "Metric", "Value", "Regulator's label"],
+           [7, 10, 20, 42, 30, 30, 14, 16, 50])
     for i, r in enumerate(sorted(ops, key=lambda r: (r["state"], r["period"], r["product"], r["operator"], r["metric"])), 2):
-        for c, v in enumerate([r["state"], r["period"], PRODUCT_NAMES[r["product"]], r["operator"],
+        brand, parent, _ = classify(r["state"], r["operator"], r["product"])
+        for c, v in enumerate([r["state"], r["period"], PRODUCT_NAMES[r["product"]], r["operator"], brand, parent,
                                METRIC_NAMES[r["metric"]], r["value"], r["label"]], 1):
             cell = wo.cell(row=i, column=c, value=v)
             cell.font = F
-        wo.cell(row=i, column=6).number_format = MONEY
-    wo.auto_filter.ref = f"A1:G{len(ops) + 1}"
+        wo.cell(row=i, column=8).number_format = MONEY
+    wo.auto_filter.ref = f"A1:I{len(ops) + 1}"
     wo.freeze_panes = "A2"
 
     # ------------------------------------------------------------ data
@@ -352,7 +356,10 @@ def build(path=OUT):
         ("Latest Month - one row per state with its most recent month, hold, promo share and year-over-year change.", F),
         ("OSB ... / iGaming ... sheets - month x state grids with a chart of the largest states. Hold % sheets are formulas.", F),
         ("<ST> sheets - everything one state publishes, by month. Hover a column header to see the regulator's own label.", F),
-        ("Operators - operator / licensee detail where the state publishes it (filter by state, month, operator).", F),
+        ("By Company - GGR and handle by parent company (DraftKings, Flutter/FanDuel, BetMGM, ...) and their share of each state, latest month and last 12 months.", F),
+        ("Company Trend - monthly GGR and share by parent company across the states that report by brand.", F),
+        ("Operators - operator / licensee detail where the state publishes it, with brand and parent company (filter by state, month, operator).", F),
+        ("Operator Map - every name a regulator reports, the brand and parent it maps to, and why. PA and IL report casino licensees only, so they are not in company totals; map them by hand in data/operator_map_overrides.csv if you know the split.", F),
         ("Data - every statewide number with the regulator's wording and the exact source file.", F),
         ("Sources - all states, their regulator, link, cadence and whether they are automated yet.", F),
         ("", F),
@@ -377,7 +384,12 @@ def build(path=OUT):
         c.font = f
         c.alignment = Alignment(wrap_text=True)
 
-    # sheet order: Read Me, Latest Month, grids, states, operators, data, sources
+    # company sheets right after Latest Month; Operator Map next to Operators
+    build_companies.add_by_company(wb, ops, wb.sheetnames.index("Latest Month") + 1)
+    build_companies.add_trend(wb, ops, wb.sheetnames.index("By Company") + 1)
+    build_companies.add_operator_map(wb, ops)
+    wb.move_sheet("Operator Map", offset=wb.sheetnames.index("Operators") + 1 - wb.sheetnames.index("Operator Map"))
+    # sheet order: Read Me, Latest Month, By Company, Company Trend, grids, states, operators, map, data, sources
     wb.save(path)
     return path
 

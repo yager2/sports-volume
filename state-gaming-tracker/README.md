@@ -9,11 +9,14 @@ Open **`state_gaming_tracker.xlsx`**:
 | Sheet | What it shows |
 |---|---|
 | Read Me | Definitions and how each state's figures map to the columns |
+| By Company | GGR / handle by parent company (Flutter/FanDuel, DraftKings, BetMGM, Caesars, Fanatics, PENN, bet365, ...) and its share of each state: latest month and last 12 months, with share charts |
+| Company Trend | Monthly GGR and share by parent company over a fixed set of states, with a share chart |
 | Latest Month | One row per state: latest month's handle, GGR, hold %, promo, promo % of GGR, NGR, tax, YoY |
 | OSB Handle / GGR / Promo / NGR / Hold % | State x month grids with a trend chart (yellow = online + retail combined) |
 | iGaming GGR / NGR / Promo / Handle / Hold % | Same for online casino |
 | One sheet per state | Every metric for that state, plus a GGR chart |
-| Operators | Operator / licensee level rows where the state publishes them |
+| Operators | Operator / licensee level rows where the state publishes them, with brand and parent company |
+| Operator Map | Every name a regulator reports -> brand -> parent company, and the basis for each mapping |
 | Data | Every number in long format **with the URL of the exact file it came from** |
 | Sources | The regulator, URL, format and caveats for every state |
 
@@ -29,6 +32,22 @@ Hold %, promo % and YoY are live Excel formulas.
 - **No usable public data (6)**: FL, ND, NE, NM, WA, WI
 
 Full detail, with links, is in [SOURCES.md](SOURCES.md).
+
+## Company (operator) breakdown
+
+Regulators report operators at different levels, which decides what can be rolled up by company:
+
+| Level reported | States | In company totals? |
+|---|---|---|
+| Brand / app | IN (skin), MI (platform provider), NJ (brand; online sports from Dec 2025, iGaming from Jan 2025), OH (proprietor - brand) | yes |
+| Operating company | IA (entity; brand from the [IRGC licensee list](https://irgc.iowa.gov/licensing-information/sports-wagering)) | yes |
+| Licensee with one app each | CT (DraftKings, FanDuel, Fanatics) | yes |
+| Casino licensee only | PA, IL | no - the app-level split is not published |
+| State-run | DE, RI | no |
+
+The mapping lives in `tracker/operators.py`. If you know how a PA or IL licensee's revenue
+splits, add a row to `data/operator_map_overrides.csv` (state, reported_name, brand, parent,
+basis); it overrides the built-in rules on the next build.
 
 ## Definitions used
 

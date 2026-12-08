@@ -1,2 +1,16 @@
-run 2026-12-08 15:24 UTC
+run 2026-12-08 15:47 UTC
+OK    CT    2040 rows scraped,   2040 stored, latest 2026-10  (0s)
+OK    DE    2143 rows scraped,   2142 stored, latest 2026-10  (0s)
+OK    IA    1292 rows scraped,   1292 stored, latest 2026-10  (0s)
+OK    IL    4032 rows scraped,   4032 stored, latest 2026-09  (1s)
+OK    IN_   1020 rows scraped,   1020 stored, latest 2026-10  (3s)
+OK    LA     340 rows scraped,    340 stored, latest 2026-10  (0s)
+OK    MI    3858 rows scraped,   3858 stored, latest 2026-10  (2s)
+OK    NJ    1222 rows scraped,   1211 stored, latest 2026-10  (5s)
+OK    OH    4432 rows scraped,   4432 stored, latest 2026-10  (0s)
+OK    PA   10908 rows scraped,  10908 stored, latest 2026-10  (3s)
+OK    RI     628 rows scraped,    628 stored, latest 2026-10  (0s)
 OK    TN      68 rows scraped,     68 stored, latest 2026-10  (0s)
+OK    VA     170 rows scraped,    170 stored, latest 2026-10  (1s)
+OK    VT      92 rows scraped,     92 stored, latest 2026-10  (0s)
+OK    WV      52 rows scraped,     52 stored, latest 2026-06  (2s)
