@@ -82,7 +82,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
   <h1 id="title">US online gaming revenue, state by state</h1>
   <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports. <span id="load">Loading data…</span></p>
   <div class="ctl">
-    <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button></div>
+    <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button><button data-v="retail">Retail sports</button></div>
     <div class="seg" id="met" role="group" aria-label="Metric"></div>
     <span><label class="l" for="month">Month</label><select id="month"></select></span>
   </div>
@@ -158,7 +158,8 @@ const $=id=>document.getElementById(id);
 const NAMES={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"District of Columbia",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
 const GRID="AK0,0 ME10,0 VT9,1 NH10,1 WA0,2 ID1,2 MT2,2 ND3,2 MN4,2 IL5,2 WI6,2 MI7,2 NY8,2 RI9,2 MA10,2 OR0,3 NV1,3 WY2,3 SD3,3 IA4,3 IN5,3 OH6,3 PA7,3 NJ8,3 CT9,3 CA0,4 UT1,4 CO2,4 NE3,4 MO4,4 KY5,4 WV6,4 VA7,4 MD8,4 DE9,4 AZ1,5 NM2,5 KS3,5 AR4,5 TN5,5 NC6,5 SC7,5 DC8,5 OK3,6 LA4,6 MS5,6 AL6,6 GA7,6 HI0,7 TX3,7 FL8,7".split(" ").map(s=>{const m=s.match(/^([A-Z]{2})(\d+),(\d+)$/);return[m[1],+m[2],+m[3]]});
 const MET={osb:[["ggr","GGR"],["handle","Handle"],["hold","Hold"],["ngr","NGR"],["promo","Promos"],["tax","Tax"]],igaming:[["ggr","GGR"],["handle","Wagers"],["hold","Hold"],["ngr","NGR"],["promo","Promos"],["tax","Tax"]]};
-const VNAME={osb:"online sports",igaming:"online casino"};
+const VNAME={osb:"online sports",igaming:"online casino",retail:"retail sports"};
+MET.retail=MET.osb;
 const COL=["--c1","--c2","--c3","--c4","--c5","--c6","--c7","--c8"];
 const SHORT={"Flutter (FanDuel)":"FanDuel (Flutter)","BetMGM (MGM/Entain JV)":"BetMGM","PENN (theScore Bet / ESPN BET)":"PENN","Rush Street (BetRivers)":"BetRivers (RSI)","Other / independent":"All others"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

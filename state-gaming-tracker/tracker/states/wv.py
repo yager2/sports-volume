@@ -1,121 +1,147 @@
-"""West Virginia - WV Lottery Commission. Sports wagering (online + retail
-combined) and interactive gaming (iGaming).
+"""West Virginia - WV Lottery. Sports wagering (online / retail split, by app
+and casino) and interactive gaming (iGaming, by app and casino).
 
-The Lottery's own site (wvlottery.com) only shows weekly figures in a
-JavaScript app with no downloadable files. The source used here is the
-Lottery's monthly unaudited financial statements, which state law requires it
-to file with the Legislature ("Monthly Report on Lottery Operations"):
-  listing: https://www.wvlegislature.gov/Reports/Agency_Reports/agencylist_all.cfm
-  files:   https://www.wvlegislature.gov/legisdocs/reports/agency/L04_FY_<fy>_<id>.pdf
+Source page: https://business.wvlottery.com/resourcesPayments  ("Other reports")
+  Sports_Wagering_Monthly_Summary_by_Skin.zip   monthly, by casino + skin:
+      "Tix Sold" -> handle, "Taxable Revenue" -> ggr
+      (taxable receipts = tickets written - voids - tickets cashed; checked
+      against the weekly summary, so it is GGR: WV deducts no promos)
+      columns named "<casino> RETAIL" -> retail_sb, every other skin -> osb
+  i-Gaming_Monthly_Summary_by_Skin.zip          monthly, by casino + skin:
+      "Tix Sold" -> handle, "Taxable Revenue" -> ngr (the statute's adjusted
+      gross interactive gaming receipts, taxed at 15%)
+  Sports_Wagering.zip / i-Gaming.zip            weekly summaries (week ends Saturday)
 
-Read from each statement's notes:
-  NOTE 10 - SPORTS WAGERING: "adjusted gross wagering receipts for the month
-    ... were $X" -> sb_total ggr (online+retail; no split, no handle).
-    "Sports Wagering Privilege Tax" (10%, in $ thousands) -> sb_total tax.
-  NOTE 11 - INTERACTIVE WAGERING: "adjusted gross interactive gaming receipts
-    for the month ... were $X" -> igaming ngr (AGR is after promotional
-    credits, capped by statute), "Interactive Wagering Privilege Tax" (15%)
-    -> igaming tax.
-No handle and no promo figures are published in these statements.
+Months not yet in the monthly files are built from the weekly summaries: each
+week is spread evenly over its days (the fiscal year's first row covers only the
+days from 1 July), and a month with at least 14 days covered is scaled up to the
+full month at the covered days' average daily rate. Those rows are labelled
+ESTIMATE and are replaced by the official figures once the monthly file has the
+month. Back-testing on months that have both: the day-split weekly figure was
+within ~0.5-2.6% of the official monthly online handle.
+
+Tax: 10% of sports taxable receipts, 15% of iGaming taxable revenue (stated on
+the files); recorded as DERIVED.
 """
-
-import hashlib
+import io
 import re
-import subprocess
-import tempfile
-from pathlib import Path
+import zipfile
+from collections import defaultdict
+from datetime import date, datetime, timedelta
 
-from ..common import Row, fetch, month_from_text, pdf_text, START_PERIOD
+import openpyxl
+
+from ..common import Row, START_PERIOD, fetch, links
+from ..weekly import to_months
 
 STATE = "WV"
-BASE = "https://www.wvlegislature.gov"
-LISTING = BASE + "/Reports/Agency_Reports/agencylist_all.cfm"
-# Statements no longer on the listing page (it shows the latest fiscal year).
-EXTRA = [
-    "/legisdocs/reports/agency/L04_FY_2025_26431.pdf",
-    "/legisdocs/reports/agency/L04_FY_2025_26671.pdf",
-    "/legisdocs/reports/agency/L04_FY_2025_26834.pdf",
-]
-
-MONEY = r"\$\s*([\d,][\d,\s]*?\d)\s*(?:,\s*)?(?:and|respectively)\b"
+PAGE = "https://business.wvlottery.com/resourcesPayments"
 
 
-def _money(s):
-    # the PDF text layer puts stray spaces inside numbers: "$2,95 1 ,36 1"
-    # (OCR sometimes reads "$" as "§" or "S")
-    digits = re.sub(r"[^\d]", "", s)
-    return float(digits) if digits else None
+def _zip_url(html, name):
+    u = links(html, r"/" + re.escape(name) + r"\.zip$", PAGE)
+    return u[0] if u else None
 
 
-def parse(text, url):
-    t = re.sub(r"\s+", " ", text)
-    m = re.search(r"for the month end(?:ing|ed) (\w+) \d[\d ]*, ?((?:\d ?){4})", t, re.I)
-    period = month_from_text(f"{m.group(1)} {m.group(2).replace(' ', '')}") if m else None
-    if not period:
-        return []
-    rows = []
-    for pat, prod, metric, label in (
-        (r"Sports Wagering adjusted gross wagering receipts for the month.*?were " + MONEY,
-         "sb_total", "ggr", "Sports Wagering adjusted gross wagering receipts (online + retail)"),
-        (r"Interactive Wagering adjusted gross interactive gaming receipts for the month.*?were " + MONEY,
-         "igaming", "ngr", "Interactive Wagering adjusted gross interactive gaming receipts"),
-    ):
-        mm = re.search(pat, t, re.I)
-        if mm:
-            rows.append(Row(STATE, period, prod, metric, _money(mm.group(1)) or 0, url, label=label))
-    for line in text.splitlines():
-        for key, prod, label in (
-            ("Sports Wagering Privilege Tax", "sb_total", "Sports Wagering Privilege Tax (10%)"),
-            ("Interactive Wagering Privilege Tax", "igaming", "Interactive Wagering Privilege Tax (15%)"),
-        ):
-            if line.strip().startswith(key):
-                cells = [c for c in re.split(r"\s{2,}|\$", line[line.index(key) + len(key):]) if c.strip()]
-                if cells and not any(r.product == prod and r.metric == "tax" for r in rows):
-                    rows.append(Row(STATE, period, prod, "tax", (_money(cells[0]) or 0) * 1000, url,
-                                    label=label + ", current month, reported in $ thousands"))
-    # OCR guard: AGR and tax are reported independently, and tax is a flat
-    # rate of AGR (10% sports, 15% iGaming) - drop a pair that disagrees.
-    out = [r for r in rows if r.value is not None]
-    for prod, metric, rate in (("sb_total", "ggr", .10), ("igaming", "ngr", .15)):
-        agr = next((r for r in out if r.product == prod and r.metric == metric), None)
-        tax = next((r for r in out if r.product == prod and r.metric == "tax"), None)
-        if agr and tax and abs(tax.value / (agr.value * rate) - 1) > 0.02:
-            out = [r for r in out if r not in (agr, tax)]
+def _books(url):
+    z = zipfile.ZipFile(io.BytesIO(fetch(url, max_age_days=1)))
+    for n in sorted(z.namelist()):
+        if n.lower().endswith(".xlsx"):
+            yield n, openpyxl.load_workbook(io.BytesIO(z.read(n)), data_only=True, read_only=False)
+
+
+def _monthly(url, product_online, metric_rev):
+    """{(period, product, operator, metric): value} from a by-skin workbook zip."""
+    out = defaultdict(float)
+    for name, wb in _books(url):
+        ws = wb.worksheets[0]
+        skins = {c.column: str(c.value).strip() for c in ws[2] if c.value}
+        for row in ws.iter_rows(min_row=4):
+            d = row[0].value
+            if not isinstance(d, datetime):
+                continue
+            period = f"{d.year}-{d.month:02d}"
+            if period < START_PERIOD:
+                continue
+            for col, skin in skins.items():
+                h, g = row[col - 1].value, row[col].value
+                if h is None and g is None:
+                    continue
+                if "RETAIL" in skin.upper():
+                    prod, op = "retail_sb", skin.title()
+                else:
+                    prod, op = product_online, skin
+                out[(period, prod, op, "handle")] += h or 0
+                out[(period, prod, op, metric_rev)] += g or 0
     return out
 
 
-def _text(body):
-    """Text layer, or OCR (tesseract) for the statements filed as scans.
-    OCR output is cached next to the download cache."""
-    text = pdf_text(body)
-    if len(text.strip()) > 500:
-        return text
-    cache = Path(__file__).resolve().parents[2] / ".cache" / ("wv_ocr_" + hashlib.sha1(body).hexdigest() + ".txt")
-    if cache.exists():
-        return cache.read_text()
-    with tempfile.TemporaryDirectory() as d:
-        Path(d, "f.pdf").write_bytes(body)
-        subprocess.run(["pdftoppm", "-r", "200", "-gray", "-png", "f.pdf", "p"], cwd=d, check=True)
-        out = []
-        for png in sorted(Path(d).glob("p-*.png")):
-            r = subprocess.run(["tesseract", str(png), "-", "--psm", "6"], capture_output=True, text=True)
-            out.append(r.stdout)
-    text = "\n".join(out)
-    cache.parent.mkdir(exist_ok=True)
-    cache.write_text(text)
-    return text
+def _weekly(url, cols):
+    """[(week_end date, days in row, {metric: value})] from weekly summary zip; cols = {metric: header}."""
+    weeks = {}
+    for name, wb in _books(url):
+        ws = wb["Total"] if "Total" in wb.sheetnames else wb.worksheets[0]
+        hdr = None
+        for row in ws.iter_rows(values_only=True):
+            if hdr is None:
+                labels = {re.sub(r"\s+", " ", str(x)).strip(): i for i, x in enumerate(row) if x}
+                if all(any(h == k or k.startswith(h) for k in labels) for h in cols.values()):
+                    hdr = {m: next(i for k, i in labels.items() if k == h or k.startswith(h)) for m, h in cols.items()}
+                continue
+            d, days = row[0], 7
+            if isinstance(d, str):
+                mm = re.match(r"(\d+)/(\d+)/(\d{4})", d.strip())
+                if not mm:
+                    continue
+                d = datetime(int(mm.group(3)), int(mm.group(1)), int(mm.group(2)))
+                if "*" in row[0]:  # first row of a fiscal year: starts 1 July
+                    days = (d.date() - date(d.year, 7, 1)).days + 1
+            if not isinstance(d, datetime) or not isinstance(row[hdr[next(iter(cols))]], (int, float)):
+                continue
+            weeks[d.date()] = (days, {m: row[i] or 0 for m, i in hdr.items()})
+    return [(e, dd, v) for e, (dd, v) in sorted(weeks.items())]
+
+
+def _from_weeks(weeks, after, product, url, what):
+    """Rows for months after `after` (not yet in the monthly files) built from weekly rows."""
+    rows = []
+    for p, (vals, label, _) in to_months(weeks, what, "WV Lottery weekly summaries").items():
+        if p <= after or p < START_PERIOD:
+            continue
+        for m, v in vals.items():
+            rows.append(Row(STATE, p, product, m, v, url, label=label))
+    return rows
 
 
 def scrape():
-    html = fetch(LISTING, max_age_days=0.5, binary=False)
-    urls = re.findall(r'Lottery Commission\s*</b></td>\s*<td[^>]*>([^<]*)</td>.*?href="([^"]+L04_[^"]+\.pdf)"',
-                      html, re.S)
-    paths = {p for title, p in urls if re.search(r"Monthly|Operations", title)} | set(EXTRA)
+    html = fetch(PAGE, max_age_days=1, binary=False)
     rows = []
-    for p in sorted(paths):
-        try:
-            body = fetch(BASE + p)
-        except FileNotFoundError:
-            continue
-        rows += [r for r in parse(_text(body), BASE + p) if r.period >= START_PERIOD]
+    for prod, skin_zip, week_zip, rev, rate, cols in [
+        ("osb", "Sports_Wagering_Monthly_Summary_by_Skin", "Sports_Wagering", "ggr", 0.10,
+         {"handle": "Mobile Gross Tickets Written", "ggr": "Mobile Taxable Receipts"}),
+        ("igaming", "i-Gaming_Monthly_Summary_by_Skin", "i-Gaming", "ngr", 0.15,
+         {"handle": "Wagers", "ngr": "Revenue"}),
+    ]:
+        url = _zip_url(html, skin_zip)
+        if not url:
+            raise RuntimeError(f"WV: {skin_zip}.zip not linked on {PAGE}")
+        data = _monthly(url, prod, rev)
+        label_rev = ("Taxable Revenue (tickets written - voids - cashed)" if rev == "ggr"
+                     else "Taxable Revenue (adjusted gross interactive gaming receipts)")
+        totals = defaultdict(float)
+        for (p, pr, op, m), v in data.items():
+            rows.append(Row(STATE, p, pr, m, round(v, 2), url, operator=op,
+                            label="Tix Sold" if m == "handle" else label_rev))
+            totals[(p, pr, m)] += v
+        for (p, pr, m), v in totals.items():
+            rows.append(Row(STATE, p, pr, m, round(v, 2), url,
+                            label=("Tix Sold" if m == "handle" else label_rev) + " (sum of skins/casinos)"))
+            if m == rev:
+                rows.append(Row(STATE, p, pr, "tax", round(v * rate, 2), url,
+                                label=f"DERIVED: {rate:.0%} privilege tax on taxable revenue"))
+        last = max(p for p, pr, _ in totals if pr == prod)
+        wurl = _zip_url(html, week_zip)
+        if wurl:
+            what = "online sports" if prod == "osb" else "iGaming"
+            rows += _from_weeks(_weekly(wurl, cols), last, prod, wurl, what)
     return rows

@@ -41,12 +41,17 @@ the regulator document it came from.
 
 ## Coverage
 
-- **Automated (15)**: CT, DE, IA, IL, IN, LA, MI, NJ, OH, PA, RI, TN, VA, VT, WV
-- **Manual entry (11)**: AR, AZ, CO, KS, KY, MA, MD, ME, MO, NC, NY. These states publish data, but their sites block
-  automated downloads (Cloudflare and other bot challenges, or a Tableau-only dashboard). Type the
-  figures into `data/manual/<st>.csv` and they flow into the workbook. See `data/manual/README.md`.
-- **Source found, not automated yet (8)**: DC, MS, MT, NH, NV, OR, SD, WY. Mostly small or retail-only markets.
+- **Automated (20)**: CT, DC, DE, IA, IL, IN, LA, MI, MT, NH, NJ, OH, PA, RI, SD, TN, VA, VT, WV, WY
+- **Manual entry (12)**: AR, AZ, CO, KS, KY, MA, MD, ME, MO, MS, NC, NY. These states publish data, but their sites block
+  automated downloads (Cloudflare and other bot challenges, a firewall, or a Tableau-only dashboard). Type the
+  figures into `data/manual/<st>.csv` and they flow into the workbook and dashboard. See `data/manual/README.md`.
+- **Source found, not automated yet (2)**: NV, OR.
 - **No usable public data (6)**: FL, ND, NE, NM, WA, WI
+
+Weekly-only states (MT, and WV's newest month) are turned into calendar months by splitting each
+week evenly over its days (`tracker/weekly.py`); a month with missing days is scaled up and marked
+ESTIMATE. Tennessee's online GGR (it publishes handle only) is estimated from the other states'
+pooled hold (`tracker/estimates.py`). Every estimate is labelled as such in the data and dashboard.
 
 Full detail, with links, is in [SOURCES.md](SOURCES.md).
 
