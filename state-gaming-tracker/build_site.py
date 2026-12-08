@@ -1,0 +1,134 @@
+"""Export the tracker's data as site/data.json for the web dashboard (site/index.html).
+
+The page is static: open site/index.html through any web server (GitHub Pages,
+`python -m http.server -d site`, or a hosted artifact) and it fetches data.json.
+
+data.json layout
+  months   : ["2024-01", ...]                      every month on file, ascending
+  states   : {ST: {name, status, regulator, url, notes, products}}  all 40 catalogued states
+  totals   : {"ST|vertical|metric": [value or null per month]}
+  combined : ["ST", ...]  states whose "online sports" series is online + retail combined
+  src      : {"ST|vertical|metric": [url per month or null]}  (url index into urls)
+  urls     : [url, ...]
+  ops      : {"ST|vertical|metric": [[reported name, brand, parent, [values per month]], ...]}
+  parents  : display order of parent companies
+  rollup   : parents that count toward company totals (brand known)
+
+vertical is "osb" (online sports; falls back to the combined sb_total where a state
+publishes no online/retail split) or "igaming".
+"""
+import csv
+import json
+import os
+from collections import defaultdict
+from datetime import date
+
+from tracker.operators import NOT_REPORTED, PARENT_ORDER, STATE_RUN, classify, in_rollup
+from tracker.sources import as_dicts
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+METRICS = ["handle", "ggr", "ngr", "promo", "tax"]
+
+
+def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
+          out=os.path.join(HERE, "site", "data.json")):
+    rows = list(csv.DictReader(open(long_csv, newline="", encoding="utf-8")))
+    months = sorted({r["period"] for r in rows})
+    mi = {m: i for i, m in enumerate(months)}
+    urls, ui = [], {}
+
+    def uidx(u):
+        if u not in ui:
+            ui[u] = len(urls)
+            urls.append(u)
+        return ui[u]
+
+    tot = defaultdict(dict)          # (st, product, metric) -> {period: (value, url)}
+    ops = defaultdict(lambda: defaultdict(dict))
+    for r in rows:
+        if r["metric"] not in METRICS or not r["value"]:
+            continue
+        v = float(r["value"])
+        key = (r["state"], r["product"], r["metric"])
+        if r["operator"] == "TOTAL":
+            tot[key][r["period"]] = (v, r["source_url"])
+        elif r["product"] in ("osb", "igaming"):
+            d = ops[key][r["operator"]]
+            d[r["period"]] = d.get(r["period"], 0.0) + v
+
+    states_with = defaultdict(set)
+    for st, prod, _ in tot:
+        states_with[st].add(prod)
+
+    totals, src, combined = {}, {}, set()
+    for (st, prod, met), series in tot.items():
+        if prod == "igaming":
+            vert = "igaming"
+        elif prod == "osb":
+            vert = "osb"
+        elif prod == "sb_total" and "osb" not in states_with[st]:
+            vert = "osb"
+            combined.add(st)
+        else:
+            continue
+        k = f"{st}|{vert}|{met}"
+        vals = [None] * len(months)
+        us = [None] * len(months)
+        for p, (v, u) in series.items():
+            vals[mi[p]] = round(v)
+            us[mi[p]] = uidx(u)
+        totals[k], src[k] = vals, us
+
+    op_out = {}
+    for (st, prod, met), by_name in ops.items():
+        if met not in ("handle", "ggr", "ngr"):
+            continue
+        lst = []
+        for name, series in by_name.items():
+            brand, parent, _ = classify(st, name, prod)
+            vals = [None] * len(months)
+            for p, v in series.items():
+                vals[mi[p]] = round(v)
+            lst.append([name, brand, parent, vals])
+        lst.sort(key=lambda x: -sum(v or 0 for v in x[3][-12:]))
+        op_out[f"{st}|{prod}|{met}"] = lst
+
+    catalog = {}
+    for d in as_dicts():
+        catalog[d["state"]] = {k: d[k] for k in ("status", "regulator", "url", "notes", "products", "metrics")}
+
+    data = {
+        "built": date.today().isoformat(),
+        "months": months,
+        "states": catalog,
+        "totals": totals,
+        "src": src,
+        "urls": urls,
+        "combined": sorted(combined),
+        "ops": op_out,
+        "parents": PARENT_ORDER + [NOT_REPORTED, STATE_RUN],
+        "rollup": [p for p in PARENT_ORDER if in_rollup(p)],
+    }
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    blob = json.dumps(data, separators=(",", ":"))
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(blob)
+    page = open(os.path.join(HERE, "site", "index.html"), encoding="utf-8").read()
+    # Standalone copy: data inlined, so it opens straight from disk (no web server, no host).
+    inline = "<script>window.SGR_DATA=" + blob.replace("</", "<\\/") + "</script>\n<script>"
+    standalone = page.replace("<script>\n{", inline + "\n{", 1)
+    with open(os.path.join(HERE, "state_gaming_dashboard.html"), "w", encoding="utf-8") as f:
+        f.write(standalone)
+    # GitHub Pages copy at the repository root (Settings > Pages > folder /docs).
+    docs = os.path.join(os.path.dirname(HERE), "docs")
+    if os.path.isdir(docs):
+        with open(os.path.join(docs, "index.html"), "w", encoding="utf-8") as f:
+            f.write(page)
+        with open(os.path.join(docs, "data.json"), "w", encoding="utf-8") as f:
+            f.write(blob)
+    return out
+
+
+if __name__ == "__main__":
+    p = build()
+    print(p, os.path.getsize(p) // 1024, "KB")

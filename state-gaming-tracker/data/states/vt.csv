@@ -1,0 +1,93 @@
+state,period,product,operator,metric,value,label,source_url
+VT,2024-04,osb,TOTAL,ggr,1807282.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAPR202451024.pdf
+VT,2024-04,osb,TOTAL,handle,17083302.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAPR202451024.pdf
+VT,2024-04,osb,TOTAL,ngr,1658884.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAPR202451024.pdf
+VT,2024-04,osb,TOTAL,tax,532457.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAPR202451024.pdf
+VT,2024-08,osb,TOTAL,ggr,951673.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAugust2024.pdf
+VT,2024-08,osb,TOTAL,handle,11312536.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAugust2024.pdf
+VT,2024-08,osb,TOTAL,ngr,856707.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAugust2024.pdf
+VT,2024-08,osb,TOTAL,tax,273126.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAugust2024.pdf
+VT,2024-09,osb,TOTAL,ggr,2248257.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptSeptember2024.pdf
+VT,2024-09,osb,TOTAL,handle,16664999.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptSeptember2024.pdf
+VT,2024-09,osb,TOTAL,ngr,2066842.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptSeptember2024.pdf
+VT,2024-09,osb,TOTAL,tax,656455.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptSeptember2024.pdf
+VT,2024-10,osb,TOTAL,ggr,1164278.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptOctober20241.pdf
+VT,2024-10,osb,TOTAL,handle,17332715.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptOctober20241.pdf
+VT,2024-10,osb,TOTAL,ngr,1060726.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptOctober20241.pdf
+VT,2024-10,osb,TOTAL,tax,339378.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptOctober20241.pdf
+VT,2024-12,osb,TOTAL,ggr,1766156.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/UpdatedSWExecSumRptDecember2024111.pdf
+VT,2024-12,osb,TOTAL,handle,24453075.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/UpdatedSWExecSumRptDecember2024111.pdf
+VT,2024-12,osb,TOTAL,ngr,1653739.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/UpdatedSWExecSumRptDecember2024111.pdf
+VT,2024-12,osb,TOTAL,tax,527218.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/UpdatedSWExecSumRptDecember2024111.pdf
+VT,2025-01,osb,TOTAL,ggr,3242704.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptjanuary20251111.pdf
+VT,2025-01,osb,TOTAL,handle,23870533.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptjanuary20251111.pdf
+VT,2025-01,osb,TOTAL,ngr,2524674.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptjanuary20251111.pdf
+VT,2025-01,osb,TOTAL,tax,806070.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptjanuary20251111.pdf
+VT,2025-02,osb,TOTAL,ggr,2402541.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptFebruary2025.pdf
+VT,2025-02,osb,TOTAL,handle,21534379.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptFebruary2025.pdf
+VT,2025-02,osb,TOTAL,ngr,2181095.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptFebruary2025.pdf
+VT,2025-02,osb,TOTAL,tax,693284.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptFebruary2025.pdf
+VT,2025-04,osb,TOTAL,ggr,1655205.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptApril2025.pdf
+VT,2025-04,osb,TOTAL,handle,16238019.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptApril2025.pdf
+VT,2025-04,osb,TOTAL,ngr,1512321.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptApril2025.pdf
+VT,2025-04,osb,TOTAL,tax,482245.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptApril2025.pdf
+VT,2025-05,osb,TOTAL,ggr,1882399.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptMay2025.pdf
+VT,2025-05,osb,TOTAL,handle,16261329.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptMay2025.pdf
+VT,2025-05,osb,TOTAL,ngr,1777539.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptMay2025.pdf
+VT,2025-05,osb,TOTAL,tax,564762.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptMay2025.pdf
+VT,2025-06,osb,TOTAL,ggr,1530710.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptJune2025.pdf
+VT,2025-06,osb,TOTAL,handle,14004898.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptJune2025.pdf
+VT,2025-06,osb,TOTAL,ngr,1430845.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptJune2025.pdf
+VT,2025-06,osb,TOTAL,tax,454195.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptJune2025.pdf
+VT,2025-07,osb,TOTAL,ggr,1396731.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptJuly2025.pdf
+VT,2025-07,osb,TOTAL,handle,14828068.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptJuly2025.pdf
+VT,2025-07,osb,TOTAL,ngr,1279622.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptJuly2025.pdf
+VT,2025-07,osb,TOTAL,tax,405030.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptJuly2025.pdf
+VT,2025-08,osb,TOTAL,ggr,1716234.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAugust2025.pdf
+VT,2025-08,osb,TOTAL,handle,13457502.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAugust2025.pdf
+VT,2025-08,osb,TOTAL,ngr,1602942.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAugust2025.pdf
+VT,2025-08,osb,TOTAL,tax,507482.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptAugust2025.pdf
+VT,2025-09,osb,TOTAL,ggr,1510294.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptSeptember2025.pdf
+VT,2025-09,osb,TOTAL,handle,20032171.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptSeptember2025.pdf
+VT,2025-09,osb,TOTAL,ngr,1454875.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptSeptember2025.pdf
+VT,2025-09,osb,TOTAL,tax,461912.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SWExecSumRptSeptember2025.pdf
+VT,2026-01,osb,TOTAL,ggr,3081523.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_January_2026.pdf
+VT,2026-01,osb,TOTAL,handle,27409816.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_January_2026.pdf
+VT,2026-01,osb,TOTAL,ngr,2574165.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_January_2026.pdf
+VT,2026-01,osb,TOTAL,tax,818835.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_January_2026.pdf
+VT,2026-02,osb,TOTAL,ggr,2797167.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_February_2026.pdf
+VT,2026-02,osb,TOTAL,handle,21870154.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_February_2026.pdf
+VT,2026-02,osb,TOTAL,ngr,2640060.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_February_2026.pdf
+VT,2026-02,osb,TOTAL,tax,836413.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_February_2026.pdf
+VT,2026-03,osb,TOTAL,ggr,2050787.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_March_2026.pdf
+VT,2026-03,osb,TOTAL,handle,21844452.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_March_2026.pdf
+VT,2026-03,osb,TOTAL,ngr,1866871.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_March_2026.pdf
+VT,2026-03,osb,TOTAL,tax,591430.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_March_2026.pdf
+VT,2026-04,osb,TOTAL,ggr,2242208.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_April_2026.pdf
+VT,2026-04,osb,TOTAL,handle,17513177.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_April_2026.pdf
+VT,2026-04,osb,TOTAL,ngr,2112936.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_April_2026.pdf
+VT,2026-04,osb,TOTAL,tax,669702.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_April_2026.pdf
+VT,2026-05,osb,TOTAL,ggr,1955300.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_May_2026.pdf
+VT,2026-05,osb,TOTAL,handle,13986635.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_May_2026.pdf
+VT,2026-05,osb,TOTAL,ngr,1864714.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_May_2026.pdf
+VT,2026-05,osb,TOTAL,tax,591701.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_May_2026.pdf
+VT,2026-06,osb,TOTAL,ggr,1776979.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_June_2026.pdf
+VT,2026-06,osb,TOTAL,handle,13991232.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_June_2026.pdf
+VT,2026-06,osb,TOTAL,ngr,1673912.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_June_2026.pdf
+VT,2026-06,osb,TOTAL,tax,531140.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_June_2026.pdf
+VT,2026-07,osb,TOTAL,ggr,1612722.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_July_2026.pdf
+VT,2026-07,osb,TOTAL,handle,16234252.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_July_2026.pdf
+VT,2026-07,osb,TOTAL,ngr,1520270.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_July_2026.pdf
+VT,2026-07,osb,TOTAL,tax,480141.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_July_2026.pdf
+VT,2026-08,osb,TOTAL,ggr,1298722.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_August_2026.pdf
+VT,2026-08,osb,TOTAL,handle,13629196.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_August_2026.pdf
+VT,2026-08,osb,TOTAL,ngr,1198633.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_August_2026.pdf
+VT,2026-08,osb,TOTAL,tax,379788.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_August_2026.pdf
+VT,2026-09,osb,TOTAL,ggr,1922413.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_September_2026.pdf
+VT,2026-09,osb,TOTAL,handle,19758552.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_September_2026.pdf
+VT,2026-09,osb,TOTAL,ngr,1710695.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_September_2026.pdf
+VT,2026-09,osb,TOTAL,tax,542813.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_September_2026.pdf
+VT,2026-10,osb,TOTAL,ggr,2343308.0,DERIVED: Total Handle Receipts - Winning Payouts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_October_2026%20%281%29.pdf
+VT,2026-10,osb,TOTAL,handle,21417580.0,Total Handle Receipts,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_October_2026%20%281%29.pdf
+VT,2026-10,osb,TOTAL,ngr,2142215.0,Adjusted Gross Sports Wagering Revenue,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_October_2026%20%281%29.pdf
+VT,2026-10,osb,TOTAL,tax,680882.0,Vermont Revenue Share,https://liquorandlottery.vermont.gov/sites/liqlot/files/documents/SW_Exec_Sum_Rpt_October_2026%20%281%29.pdf

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>State Gaming Revenue</title>
+<meta name="claude:search" content="Interactive dashboard of US state online sports betting and online casino revenue, built from each regulator's monthly reports. Pick a month, vertical and metric to color a tile map of states, rank them, drill into one state's operators and parent companies, and follow every figure to its source document. Similar to a gaming revenue terminal or market-share tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a regulator-data desk, dense and exact
+   IDEA an audit ledger of state filings: every figure carries its receipt
+   PICTURE a tile map of the states coloured by the chosen metric, ranked bars beside it
+   COLOUR white / ink #101418, one warm-yellow slab behind the key figure, slate, blue sequential
+   TYPE Manrope 800 for titles and figures, Manrope for text
+   LAYOUT controls + KPI strip, then map | ranking, then trend | companies, then state drill, notes, coverage */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#e9edf2);--mute:light-dark(#5b6673,#9aa6b4);--line:light-dark(#e3e7ec,#262d36);--panel:light-dark(#f6f8fa,#161c23);--slab:#ffd84a;--slabink:#101418;--accent:light-dark(#257de0,#338ced);--up:light-dark(#0a7a2a,#3ecf6a);--down:light-dark(#c62828,#ff6b6b);--empty:light-dark(#eef1f4,#1d242c);
+--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--c4:light-dark(#f2a600,#d28e05);--c5:light-dark(#ee7fac,#e24d8b);--c6:light-dark(#008a17,#0aac23);--c7:light-dark(#6a4ce2,#9887ef);--c8:light-dark(#ec4647,#eb6263);--c9:light-dark(#a3acb6,#5d6670)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--accent)}
+.band{padding:clamp(18px,3vw,36px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{border-bottom:3px solid var(--ink);padding-bottom:18px}
+h1{font-size:clamp(26px,3.6vw,40px);line-height:1.08;letter-spacing:-.02em;margin:4px 0 6px;font-weight:800;text-wrap:balance}
+h2{font-size:21px;letter-spacing:-.01em;margin:0 0 4px;font-weight:800;text-wrap:balance}
+.sub{color:var(--mute);margin:0;max-width:75ch}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:16px}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.seg button{font:inherit;font-weight:700;background:none;color:var(--ink);border:0;padding:0 14px;min-height:40px;cursor:pointer}
+.seg button+button{border-left:1.5px solid var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible,select:focus-visible,.row:focus-visible,.tile:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+select{font:inherit;font-size:16px;font-weight:700;min-height:40px;padding:0 10px;border:1.5px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink)}
+label.l{font-size:13px;color:var(--mute);margin-right:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;margin-top:18px;border-top:1px solid var(--line)}
+.kpi{padding:12px 16px}
+.kpi .v{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.kpi .k{font-size:13px;color:var(--mute)}
+.kpi.hot{background:var(--slab);color:var(--slabink);padding-left:16px}
+.kpi.hot .k{color:#3a3a2a}
+.up{color:var(--up)}.down{color:var(--down)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;min-height:340px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Manrope,system-ui,sans-serif;fill:var(--ink)}
+.tile{cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.rank{max-height:480px;overflow:auto;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:3.2em minmax(0,1fr) 6.2em 4.6em;gap:8px;align-items:center;padding:6px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-size:14px}
+.row:hover,.row.sel{background:var(--panel)}
+.row .bar{height:14px;background:var(--accent);border-radius:0 4px 4px 0;min-width:2px}
+.row .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row .st{font-weight:800}
+.row.stale .bar{opacity:.4}
+.note{font-size:13px;color:var(--mute);margin:6px 0 0}
+.shares .row{grid-template-columns:minmax(8em,13em) minmax(0,1fr) 4.4em;cursor:default}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:700}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;white-space:nowrap}
+.s-automated{background:#d9f2e1;color:#0a5a22}.s-manual{background:#fff1c2;color:#6b4e00}.s-todo{background:#e4ebf5;color:#1d3b66}.s-none{background:#eceff2;color:#4a5560}
+.notes li{margin:6px 0}
+.panel{background:var(--panel);border-radius:10px;padding:16px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:8px 10px;border-radius:6px;max-width:280px;z-index:9;display:none;line-height:1.4}
+.back{font:inherit;font-weight:700;background:none;border:0;color:var(--accent);cursor:pointer;padding:0;min-height:32px}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+#load{color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mute)}.row{grid-template-columns:2.6em minmax(0,1fr) 5.6em 4em}}
+@media(prefers-reduced-motion:no-preference){.row .bar{transition:width .35s ease}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1 id="title">US online gaming revenue, state by state</h1>
+  <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports. <span id="load">Loading data…</span></p>
+  <div class="ctl">
+    <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button></div>
+    <div class="seg" id="met" role="group" aria-label="Metric"></div>
+    <span><label class="l" for="month">Month</label><select id="month"></select></span>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</div></header>
+
+<section class="band"><div class="wrap grid2">
+  <div>
+    <h2 id="mapT">Map</h2>
+    <p class="note" id="mapN">Click a state to open its operators.</p>
+    <div class="fig" id="mapF" style="min-height:360px"><svg id="map" role="img" aria-label="Tile map of states"></svg></div>
+    <div class="legend" id="mapL"></div>
+  </div>
+  <div>
+    <h2 id="rankT">Ranking</h2>
+    <p class="note" id="rankN"></p>
+    <div class="rank" id="rank"></div>
+  </div>
+</div></section>
+
+<section class="band" id="drill" style="background:var(--panel)"><div class="wrap">
+  <div style="display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between">
+    <h2 id="trT">Trend</h2>
+    <button class="back" id="allBtn" hidden>← Back to all states</button>
+  </div>
+  <p class="note" id="trN"></p>
+  <div class="fig" style="min-height:300px"><svg id="trend" role="img" aria-label="Monthly trend"></svg></div>
+</div></section>
+
+<section class="band" id="co"><div class="wrap grid2">
+  <div>
+    <h2 id="coT">Company share</h2>
+    <p class="note" id="coN"></p>
+    <div class="fig" style="min-height:300px"><svg id="share" role="img" aria-label="Monthly share by parent company"></svg></div>
+    <div class="legend" id="coL"></div>
+  </div>
+  <div>
+    <h2 id="ltmT">Last 12 months</h2>
+    <p class="note" id="ltmN"></p>
+    <div class="shares" id="ltm"></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 id="opT">Operators</h2>
+  <p class="note" id="opN"></p>
+  <div class="scroll"><table class="stack" id="ops"></table></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap grid2">
+  <div><h2>Data notes</h2><ul class="notes" id="notes"></ul></div>
+  <div><h2>How to read this</h2>
+    <ul class="notes">
+      <li><b>GGR</b> is gross gaming revenue: stakes kept after paying winners, before promotional credits. <b>NGR</b> is the regulator's taxable or adjusted figure after its allowed promo deduction. <b>Hold</b> is GGR ÷ handle.</li>
+      <li>Year-over-year changes compare only states that reported both months, so a newly launched or late-posting state never inflates growth.</li>
+      <li>Company shares use states whose reports name the app or brand. Pennsylvania and Illinois report only the casino licensee; Delaware and Rhode Island are state-run monopolies. Those count in state totals, not company shares.</li>
+      <li>A blank is deliberate: the regulator has not published that figure. Nothing is estimated.</li>
+    </ul></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Coverage and sources</h2>
+  <p class="note">Every legal online sports or online casino state, with what it publishes and where. Automated states refresh every three days.</p>
+  <div class="scroll"><table class="stack" id="cov"></table></div>
+</div></section>
+
+<footer class="band"><div class="wrap">Built from public regulator filings by the state-gaming-tracker scripts. Data: <a href="https://github.com/yager2/sports-volume">the GitHub repository (state-gaming-tracker/data)</a>. <span id="built"></span></div></footer>
+<div id="tip" role="tooltip"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const NAMES={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"District of Columbia",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
+const GRID="AK0,0 ME10,0 VT9,1 NH10,1 WA0,2 ID1,2 MT2,2 ND3,2 MN4,2 IL5,2 WI6,2 MI7,2 NY8,2 RI9,2 MA10,2 OR0,3 NV1,3 WY2,3 SD3,3 IA4,3 IN5,3 OH6,3 PA7,3 NJ8,3 CT9,3 CA0,4 UT1,4 CO2,4 NE3,4 MO4,4 KY5,4 WV6,4 VA7,4 MD8,4 DE9,4 AZ1,5 NM2,5 KS3,5 AR4,5 TN5,5 NC6,5 SC7,5 DC8,5 OK3,6 LA4,6 MS5,6 AL6,6 GA7,6 HI0,7 TX3,7 FL8,7".split(" ").map(s=>{const m=s.match(/^([A-Z]{2})(\d+),(\d+)$/);return[m[1],+m[2],+m[3]]});
+const MET={osb:[["ggr","GGR"],["handle","Handle"],["hold","Hold"],["ngr","NGR"],["promo","Promos"],["tax","Tax"]],igaming:[["ggr","GGR"],["handle","Wagers"],["hold","Hold"],["ngr","NGR"],["promo","Promos"],["tax","Tax"]]};
+const VNAME={osb:"online sports",igaming:"online casino"};
+const COL=["--c1","--c2","--c3","--c4","--c5","--c6","--c7","--c8"];
+const SHORT={"Flutter (FanDuel)":"FanDuel (Flutter)","BetMGM (MGM/Entain JV)":"BetMGM","PENN (theScore Bet / ESPN BET)":"PENN","Rush Street (BetRivers)":"BetRivers (RSI)","Other / independent":"All others"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=v=>{if(v==null||isNaN(v))return"–";const a=Math.abs(v),s=v<0?"-":"";return a>=1e9?s+"$"+(a/1e9).toFixed(2)+"B":a>=1e6?s+"$"+(a/1e6).toFixed(a>=1e8?0:1)+"M":a>=1e3?s+"$"+(a/1e3).toFixed(0)+"K":s+"$"+a.toFixed(0)};
+const pct=(v,d=1)=>v==null||!isFinite(v)?"–":(v*100).toFixed(d)+"%";
+const chg=v=>v==null||!isFinite(v)?"<span>–</span>":`<span class="${v>=0?"up":"down"}">${v>=0?"+":""}${(v*100).toFixed(1)}%</span>`;
+const mLab=(m,short)=>{const[y,mo]=m.split("-");const d=new Date(+y,+mo-1,1);return d.toLocaleString("en-US",{month:short?"short":"long"})+(short?" ’"+y.slice(2):" "+y)};
+const css=v=>getComputedStyle(document.body).getPropertyValue(v).trim();
+let D,S={v:"osb",m:"ggr",i:0,st:null};
+try{const s=JSON.parse(localStorage.getItem("sgr")||"{}");if(s.v)S.v=s.v;if(s.m)S.m=s.m}catch(e){}
+const tip=$("tip");
+const showTip=(e,h)=>{tip.innerHTML=h;tip.style.display="block";const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=e.clientY+16+tip.offsetHeight>innerHeight?e.clientY-tip.offsetHeight-10:e.clientY+16;tip.style.left=x+"px";tip.style.top=y+"px"};
+const hideTip=()=>tip.style.display="none";
+
+const raw=(st,v,m,i)=>{const s=D.totals[st+"|"+v+"|"+m];return s?s[i]:null};
+const val=(st,v,m,i)=>{if(m==="hold"){const g=raw(st,v,"ggr",i),h=raw(st,v,"handle",i);return g!=null&&h?g/h:null}return raw(st,v,m,i)};
+const srcUrl=(st,v,m,i)=>{const mm=m==="hold"?"ggr":m;const s=D.src[st+"|"+v+"|"+mm];return s&&s[i]!=null?D.urls[s[i]]:null};
+const statesFor=(v,m)=>Object.keys(D.states).filter(st=>D.totals[st+"|"+v+"|"+(m==="hold"?"ggr":m)]&&(m!=="hold"||D.totals[st+"|"+v+"|handle"]));
+const lastIdx=(st,v,m)=>{for(let i=D.months.length-1;i>=0;i--)if(val(st,v,m,i)!=null)return i;return-1};
+function agg(v,m,i,set){ // sum (or pooled ratio for hold) over states with data at i; same-state YoY
+  set=set||statesFor(v,m);let cur=0,n=0,a=0,b=0,yc=0,yp=0,yn=0,G=0,H=0,pg=0,ph=0;
+  for(const st of set){const x=val(st,v,m,i);if(x==null)continue;n++;
+    if(m==="hold"){G+=raw(st,v,"ggr",i);H+=raw(st,v,"handle",i);const pi=i-12;if(pi>=0&&val(st,v,m,pi)!=null){pg+=raw(st,v,"ggr",pi);ph+=raw(st,v,"handle",pi);yn++}}
+    else{cur+=x;const p=i>=12?val(st,v,m,i-12):null;if(p!=null){yc+=x;yp+=p;yn++}}}
+  if(m==="hold")return{v:H?G/H:null,n,yoy:ph?(G/H-pg/ph):null,yn,pp:true};
+  return{v:n?cur:null,n,yoy:yp?yc/yp-1:null,yn};
+}
+const lc=t=>/^[A-Z]{3}$/.test(t)?t:t.toLowerCase();
+const fmt=(m,x)=>m==="hold"?pct(x,1):money(x);
+const fmtChg=(m,x)=>m==="hold"?(x==null?"–":`<span class="${x>=0?"up":"down"}">${x>=0?"+":""}${(x*100).toFixed(1)} pts</span>`):chg(x);
+
+function setHash(){const h=S.st?"st-"+S.st.toLowerCase():"";if(location.hash.slice(1)!==h)history.replaceState(null,"",h?"#"+h:location.pathname+location.search)}
+function save(){try{localStorage.setItem("sgr",JSON.stringify({v:S.v,m:S.m}))}catch(e){}}
+
+function controls(){
+  for(const b of $("vert").children)b.setAttribute("aria-pressed",b.dataset.v===S.v);
+  $("met").innerHTML=MET[S.v].map(([k,l])=>`<button data-m="${k}" aria-pressed="${k===S.m}">${l}</button>`).join("");
+}
+function kpis(){
+  const i=S.i,v=S.v,set=S.st?[S.st]:null,where=S.st?NAMES[S.st]:"all reporting states";
+  const g=agg(v,"ggr",i,set),h=agg(v,"handle",i,set),ho=agg(v,"hold",i,set),pr=agg(v,"promo",i,set),ng=agg(v,"ngr",i,set);
+  const main=agg(v,S.m,i,set),ml=MET[v].find(x=>x[0]===S.m)[1];
+  const cells=[[`${ml}, ${mLab(D.months[i])}`,fmt(S.m,main.v),`${fmtChg(S.m,main.yoy)} vs a year earlier${main.yn&&!S.st?` (${main.yn} states with both months)`:""}`,true],
+    ["States reporting",main.n||"–",esc(where)],
+    [v==="osb"?"Handle":"Wagers",money(h.v),chg(h.yoy)+" YoY"],
+    ["Hold",pct(ho.v),fmtChg("hold",ho.yoy)+" YoY"],
+    ["Promos as % of GGR",pr.v&&g.v?pct(pr.v/agg(v,"ggr",i,S.st?[S.st]:statesFor(v,"promo")).v):"–","states that report promos"]];
+  $("kpis").innerHTML=cells.map(([k,val,sub,hot])=>`<div class="kpi${hot?" hot":""}"><div class="k">${esc(k)}</div><div class="v">${val}</div><div class="k">${sub}</div></div>`).join("");
+  const word=main.yoy==null?"":S.m==="hold"?` ${main.yoy>=0?"up":"down"} ${Math.abs(main.yoy*100).toFixed(1)} pts`:` ${main.yoy>=0?"up":"down"} ${Math.abs(main.yoy*100).toFixed(1)}% on the year`;
+  $("title").textContent=`${mLab(D.months[i])}: ${S.st?NAMES[S.st]+" ":""}${VNAME[v]} ${lc(ml)} ${fmt(S.m,main.v).replace("–","not reported")}${word}`;
+}
+function map(){
+  const s=$("map"),f=$("mapF"),v=S.v,m=S.m,i=S.i,ml=MET[v].find(x=>x[0]===m)[1];
+  $("mapT").textContent=`${ml} by state, ${mLab(D.months[i])}`;
+  const vals={};for(const st of statesFor(v,m)){const x=val(st,v,m,i);if(x!=null)vals[st]=x}
+  const mx=Math.max(...Object.values(vals),0),mn=m==="hold"?Math.min(...Object.values(vals)):0;
+  const ramp=["#cce3fd","#9dc8f7","#6aabf1","#338ced","#2370cd","#1757ac","#0e3d7e"];
+  const shade=x=>{const t=mx>mn?(m==="hold"?(x-mn)/(mx-mn):Math.sqrt(x/mx)):1;return ramp[Math.min(6,Math.floor(t*6.999))]};
+  const W=f.clientWidth,cell=Math.min((W-4)/11,64),gap=Math.max(2,cell*.07),H=cell*8+4;f.style.minHeight=H+"px";
+  const out=[`<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="${css("--empty")}"/><line x1="0" y1="0" x2="0" y2="6" stroke="#f2a600" stroke-width="2"/></pattern></defs>`];
+  for(const[st,c,r]of GRID){const cat=D.states[st],x=c*cell+2,y=r*cell+2,w=cell-gap,has=vals[st]!=null;
+    const fill=has?shade(vals[st]):cat&&cat.status==="manual"?"url(#hatch)":css("--empty");
+    const dark=has&&ramp.indexOf(fill)>=3,sel=S.st===st;
+    const sub=has?(cell>44?fmt(m,vals[st]):""):cat?"":"";
+    out.push(`<g class="tile" data-st="${st}" tabindex="${cat?0:-1}" role="button" aria-label="${NAMES[st]}"><rect x="${x}" y="${y}" width="${w}" height="${w}" rx="5" fill="${fill}" stroke="${sel?css("--ink"):cat&&!has?css("--line"):"none"}" stroke-width="${sel?3:1}"/>`+
+      `<text x="${x+w/2}" y="${y+w/2+(sub?-2:4)}" text-anchor="middle" font-size="${Math.max(10,cell*.24)}" font-weight="800" style="fill:${dark?"#fff":cat?css("--ink"):css("--mute")}">${st}</text>`+
+      (sub?`<text x="${x+w/2}" y="${y+w/2+cell*.22}" text-anchor="middle" font-size="${Math.max(9,cell*.17)}" style="fill:${dark?"#fff":css("--ink")}">${esc(sub)}</text>`:"")+`</g>`)}
+  s.innerHTML=out.join("");
+  $("mapL").innerHTML=`<span><span class="sw" style="background:${ramp[1]}"></span>lower</span><span><span class="sw" style="background:${ramp[6]}"></span>higher ${esc(ml.toLowerCase())}</span><span><span class="sw" style="background:repeating-linear-gradient(45deg,#f2a600 0 2px,${css("--empty")} 2px 5px)"></span>publishes, enter by hand (site blocks downloads)</span><span><span class="sw" style="background:${css("--empty")};outline:1px solid ${css("--line")}"></span>legal, not in this view</span>`;
+}
+function rank(){
+  const v=S.v,m=S.m,i=S.i,ml=MET[v].find(x=>x[0]===m)[1];
+  const rows=statesFor(v,m).map(st=>{let j=i,stale=false;if(val(st,v,m,i)==null){j=lastIdx(st,v,m);stale=j<i?true:false;if(j>i)j=-1}
+    const x=j>=0?val(st,v,m,j):null,p=j>=12?val(st,v,m,j-12):null;
+    return{st,x,j,stale,yoy:x!=null&&p!=null?(m==="hold"?x-p:x/p-1):null}}).filter(r=>r.x!=null).sort((a,b)=>b.x-a.x);
+  const mx=Math.max(...rows.map(r=>r.x));
+  $("rankT").textContent=`${ml} ranking`;
+  $("rankN").textContent=`Bars ${mLab(D.months[i])}; faded rows show the latest month a state has posted. Last column: change vs a year earlier.`;
+  $("rank").innerHTML=rows.map(r=>`<div class="row${r.stale?" stale":""}${S.st===r.st?" sel":""}" data-st="${r.st}" tabindex="0" title="${esc(NAMES[r.st])}${r.stale?" — latest: "+mLab(D.months[r.j]):""}${D.combined.includes(r.st)&&v==="osb"?" — online + retail combined":""}"><span class="st">${r.st}${D.combined.includes(r.st)&&v==="osb"?"*":""}</span><span><div class="bar" style="width:${Math.max(0,r.x/mx*100)}%"></div></span><span class="n">${fmt(m,r.x)}${r.stale?" <small>"+esc(mLab(D.months[r.j],true))+"</small>":""}</span><span class="n">${fmtChg(m,r.yoy)}</span></div>`).join("")+(v==="osb"?`<p class="note">* Online and retail sports combined: ${D.combined.map(esc).join(", ")} do not split them.</p>`:"");
+}
+function trend(){
+  const s=$("trend"),v=S.v,m=S.m,ml=MET[v].find(x=>x[0]===m)[1],n=D.months.length;
+  let set=S.st?[S.st]:statesFor(v,m).filter(st=>{for(let k=Math.max(0,S.i-23);k<=S.i;k++)if(val(st,v,m,k)==null)return false;return true});
+  const pts=D.months.map((mo,k)=>{const a=agg(v,m,k,set);return a.n===set.length?a.v:null});
+  $("trT").textContent=S.st?`${NAMES[S.st]}: monthly ${VNAME[v]} ${lc(ml)}`:`Monthly ${VNAME[v]} ${lc(ml)}, same states every month`;
+  $("trN").innerHTML=S.st?`Source for ${esc(mLab(D.months[S.i]))}: ${srcUrl(S.st,v,m,S.i)?`<a href="${esc(srcUrl(S.st,v,m,S.i))}">${esc(D.states[S.st].regulator)}</a>`:"not posted"}. Hover a bar for the figure and its change.`:`Sum of ${set.map(esc).join(", ")||"no states"}: the states with every month on file in the two years to the selected month, so the line is not bent by states joining. Click a state on the map to see it alone.`;
+  $("allBtn").hidden=!S.st;
+  const draw=()=>{const W=s.clientWidth,H=s.clientHeight,L=W<520?44:58,R=8,T=12,B=26,pw=W-L-R,ph=H-T-B;
+    const vals=pts.filter(x=>x!=null);if(!vals.length){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" style="fill:${css("--mute")}">No ${esc(ml.toLowerCase())} published for this selection</text>`;return}
+    let mx=Math.max(...vals),mn=Math.min(0,...vals);const step=Math.pow(10,Math.floor(Math.log10((mx-mn)||1)));const nice=[1,2,2.5,5,10].map(x=>x*step).find(x=>(mx-mn)/x<=5)||step*10;mx=Math.ceil(mx/nice)*nice;mn=Math.floor(mn/nice)*nice;
+    const y=x=>T+ph-(x-mn)/(mx-mn)*ph,bw=pw/n,out=[];
+    for(let t=mn;t<=mx+1e-9;t+=nice)out.push(`<line x1="${L}" x2="${W-R}" y1="${y(t)}" y2="${y(t)}" stroke="${css("--line")}"/><text x="${L-6}" y="${y(t)+4}" text-anchor="end" font-size="12" style="fill:${css("--mute")}">${esc(fmt(m,t))}</text>`);
+    pts.forEach((x,k)=>{if(x==null)return;const sel=k===S.i;out.push(`<rect class="tb" data-k="${k}" x="${L+k*bw+1}" y="${Math.min(y(x),y(0))}" width="${Math.max(1,bw-2)}" height="${Math.max(1,Math.abs(y(x)-y(0)))}" rx="2" fill="${sel?"#f2a600":css("--accent")}"/>`)});
+    D.months.forEach((mo,k)=>{if(mo.endsWith("-01")||(W>=520&&mo.endsWith("-07")))out.push(`<text x="${L+k*bw+bw/2}" y="${H-8}" text-anchor="middle" font-size="12" style="fill:${css("--mute")}">${esc(mLab(mo,true))}</text>`)});
+    s.innerHTML=out.join("");
+    s.onmousemove=e=>{const r=s.getBoundingClientRect(),k=Math.floor((e.clientX-r.left-L)/bw);if(k<0||k>=n||pts[k]==null)return hideTip();const p=k>=12?pts[k-12]:null;
+      showTip(e,`<b>${esc(mLab(D.months[k]))}</b><br>${esc(ml)}: ${esc(fmt(m,pts[k]))}<br>vs year earlier: ${p!=null?(m==="hold"?((pts[k]-p)*100).toFixed(1)+" pts":((pts[k]/p-1)*100).toFixed(1)+"%"):"–"}<br><small>Click to pick this month</small>`)};
+    s.onmouseleave=hideTip;s.onclick=e=>{const r=s.getBoundingClientRect(),k=Math.floor((e.clientX-r.left-L)/bw);if(k>=0&&k<n&&pts[k]!=null){S.i=k;$("month").value=k;render()}};
+  };
+  trend.draw=draw;draw();
+}
+function opsFor(st,v,m){return(D.ops[st+"|"+v+"|"+m]||[])}
+function shareData(){
+  const v=S.v,m=["ggr","handle","ngr"].includes(S.m)?S.m:"ggr",n=D.months.length;
+  let set;if(S.st)set=opsFor(S.st,v,m).some(r=>D.rollup.includes(r[2]))?[S.st]:[];else set=Object.keys(D.states).filter(st=>{const o=opsFor(st,v,m).filter(r=>D.rollup.includes(r[2]));if(!o.length)return false;for(let k=n-13;k<n-1;k++)if(!o.some(r=>r[3][k]!=null))return false;return true});
+  const by=D.months.map(()=>({}));
+  for(const st of set)for(const[,,p,vals]of opsFor(st,v,m)){if(!D.rollup.includes(p))continue;vals.forEach((x,k)=>{if(x!=null)by[k][p]=(by[k][p]||0)+x})}
+  return{m,set,by};
+}
+const colorOf=p=>{const top=["Flutter (FanDuel)","DraftKings","BetMGM (MGM/Entain JV)","Fanatics","Caesars","bet365","PENN (theScore Bet / ESPN BET)","Hard Rock Digital"];const k=top.indexOf(p);return k>=0?`var(${COL[k]})`:"var(--c9)"};
+const groupOf=p=>colorOf(p)==="var(--c9)"?"Other / independent":p;
+function companies(){
+  const{m,set,by}=shareData(),v=S.v,i=S.i,n=D.months.length,ml=m.toUpperCase()==="HANDLE"?"handle":m.toUpperCase();
+  const brandKnown=set.length>0;
+  $("coT").textContent=S.st?`${NAMES[S.st]}: ${VNAME[v]} ${ml} share by parent`:`Share of ${VNAME[v]} ${ml} by parent company`;
+  const why=S.st&&!brandKnown?"":"";
+  $("co").hidden=!brandKnown;
+  if(!brandKnown){$("coN").textContent=S.st?`${NAMES[S.st]} does not report ${VNAME[v]} revenue by app, so no company split. `+(["PA","IL"].includes(S.st)?"It names only the casino licensee.":["DE","RI"].includes(S.st)?"It is a state-run monopoly.":""):"No state reports this split.";$("share").innerHTML="";$("coL").innerHTML="";$("ltm").innerHTML="";$("ltmN").textContent="";return}
+  $("coN").textContent=`${S.st?"":"States: "+set.join(", ")+" (those naming the app every month of the last year). "}${S.m!==m?"Shown on GGR, as "+MET[v].find(x=>x[0]===S.m)[1]+" is not split by brand. ":""}Grey = BetRivers, Bally's and smaller brands.`;
+  const groups=[...new Set(D.rollup.map(groupOf))];
+  const series=by.map(o=>{const g={};let t=0;for(const p in o){const q=groupOf(p);g[q]=(g[q]||0)+o[p];t+=o[p]}return{g,t}});
+  const s=$("share");
+  const draw=()=>{const W=s.clientWidth,H=s.clientHeight,L=40,R=6,T=8,B=26,pw=W-L-R,ph=H-T-B,first=Math.max(0,n-24),cnt=n-first,bw=pw/cnt,out=[];
+    [0,.25,.5,.75,1].forEach(t=>out.push(`<line x1="${L}" x2="${W-R}" y1="${T+ph*(1-t)}" y2="${T+ph*(1-t)}" stroke="${css("--line")}"/><text x="${L-6}" y="${T+ph*(1-t)+4}" text-anchor="end" font-size="12" style="fill:${css("--mute")}">${t*100}%</text>`));
+    for(let k=first;k<n;k++){const{g,t}=series[k];if(!t)continue;let acc=0;for(const q of groups){const x=g[q]||0;if(!x)continue;const h=x/t*ph;out.push(`<rect x="${L+(k-first)*bw+1}" y="${T+ph-acc-h+1}" width="${Math.max(1,bw-2)}" height="${Math.max(0,h-2)}" fill="${colorOf(q)}" opacity="${k===i?1:.85}"/>`);acc+=h}
+      if(k===i)out.push(`<rect x="${L+(k-first)*bw}" y="${T}" width="${bw}" height="${ph}" fill="none" stroke="${css("--ink")}" stroke-width="2"/>`)}
+    for(let k=first;k<n;k++)if(D.months[k].endsWith("-01")||D.months[k].endsWith("-07"))out.push(`<text x="${L+(k-first)*bw+bw/2}" y="${H-8}" text-anchor="middle" font-size="12" style="fill:${css("--mute")}">${esc(mLab(D.months[k],true))}</text>`);
+    s.innerHTML=out.join("");
+    s.onmousemove=e=>{const r=s.getBoundingClientRect(),k=first+Math.floor((e.clientX-r.left-L)/bw);if(k<first||k>=n||!series[k].t)return hideTip();const{g,t}=series[k];
+      showTip(e,`<b>${esc(mLab(D.months[k]))}</b> · ${esc(money(t))}<br>`+groups.filter(q=>g[q]).sort((a,b)=>g[b]-g[a]).map(q=>`<span class="sw" style="background:${colorOf(q)}"></span>${esc(SHORT[q]||q)} ${pct(g[q]/t)}`).join("<br>"))};
+    s.onmouseleave=hideTip};
+  companies.draw=draw;draw();
+  $("coL").innerHTML=groups.map(q=>`<span><span class="sw" style="background:${colorOf(q)}"></span>${esc(SHORT[q]||q)}</span>`).join("");
+  const lo=Math.max(0,i-11),tot={};let all=0;for(let k=lo;k<=i;k++)for(const p in by[k]){tot[p]=(tot[p]||0)+by[k][p];all+=by[k][p]}
+  const ranked=Object.keys(tot).sort((a,b)=>tot[b]-tot[a]),mx=Math.max(...ranked.map(p=>tot[p]));
+  $("ltmT").textContent=`12 months to ${mLab(D.months[i])}`;
+  $("ltmN").textContent=`${money(all)} of ${ml} across ${S.st?NAMES[S.st]:set.join(", ")}.`;
+  $("ltm").innerHTML=ranked.map(p=>`<div class="row"><span>${esc(SHORT[p]||p)}</span><span><div class="bar" style="width:${tot[p]/mx*100}%;background:${colorOf(p)}"></div></span><span class="n">${pct(tot[p]/all)}</span></div>`).join("");
+}
+function opsTable(){
+  const v=S.v,i=S.i;
+  if(!S.st){$("opT").textContent="Operators";$("opN").textContent="Pick a state on the map or in the ranking to list every operator it reports, with its brand, parent company and source.";$("ops").innerHTML="";return}
+  const m=["ggr","handle","ngr"].includes(S.m)&&opsFor(S.st,v,S.m).length?S.m:"ggr",rows=opsFor(S.st,v,m);
+  $("opT").textContent=`${NAMES[S.st]}: ${VNAME[v]} operators`;
+  if(!rows.length){$("opN").textContent=`${NAMES[S.st]} publishes only a statewide ${VNAME[v]} total.`;$("ops").innerHTML="";return}
+  const lo=Math.max(0,i-11),cur=rows.reduce((a,r)=>a+(r[3][i]||0),0),ltm=rows.reduce((a,r)=>a+r[3].slice(lo,i+1).reduce((x,y)=>x+(y||0),0),0),u=srcUrl(S.st,v,m,i);
+  $("opN").innerHTML=`${["PA","IL"].includes(S.st)?"This state names only the casino licensee, not the app, so these rows are not counted in company shares. ":["DE","RI"].includes(S.st)?"State-run: not counted in company shares. ":""}${esc(m.toUpperCase())} as reported${u?`; source for ${esc(mLab(D.months[i]))}: <a href="${esc(u)}">${esc(D.states[S.st].regulator)}</a>`:""}. Statewide total: ${esc(money(raw(S.st,v,m,i)))}.`;
+  const sorted=rows.map(r=>({r,c:r[3][i],l:r[3].slice(lo,i+1).reduce((x,y)=>x+(y||0),0)})).sort((a,b)=>b.l-a.l);
+  $("ops").innerHTML=`<thead><tr><th>Reported as</th><th>Brand</th><th>Parent</th><th class="n">${esc(mLab(D.months[i],true))}</th><th class="n">Share</th><th class="n">Last 12 mo</th><th class="n">Share</th></tr></thead><tbody>`+
+    sorted.map(({r,c,l})=>`<tr><td data-l="Reported as">${esc(r[0])}</td><td data-l="Brand">${esc(r[1])}</td><td data-l="Parent"><span class="sw" style="background:${D.rollup.includes(r[2])?colorOf(r[2]):"transparent"}"></span>${esc(SHORT[r[2]]||r[2])}</td><td class="n" data-l="${esc(mLab(D.months[i],true))}">${money(c)}</td><td class="n" data-l="Share">${c!=null&&cur?pct(c/cur):"–"}</td><td class="n" data-l="Last 12 mo">${money(l)}</td><td class="n" data-l="Share">${ltm?pct(l/ltm):"–"}</td></tr>`).join("")+"</tbody>";
+}
+function notes(){
+  const i=S.i,mo=mLab(D.months[i]),out=[];
+  for(const v of["osb","igaming"]){const vn=VNAME[v];
+    const h=statesFor(v,"handle").filter(st=>val(st,v,"handle",i)!=null&&i>=12&&val(st,v,"handle",i-12)!=null);
+    if(h.length){const dn=h.filter(st=>val(st,v,"handle",i)<val(st,v,"handle",i-12));out.push(`${vn[0].toUpperCase()+vn.slice(1)} ${v==="osb"?"handle":"wagers"} fell year over year in ${dn.length} of ${h.length} states in ${mo}${dn.length?" ("+dn.join(", ")+")":""}.`)}
+    const g=statesFor(v,"ggr").filter(st=>val(st,v,"ggr",i)!=null&&i>=12&&val(st,v,"ggr",i-12)).map(st=>[st,val(st,v,"ggr",i)/val(st,v,"ggr",i-12)-1]).sort((a,b)=>b[1]-a[1]);
+    if(g.length>1)out.push(`Biggest ${vn} GGR change: ${NAMES[g[0][0]]} ${g[0][1]>=0?"+":""}${(g[0][1]*100).toFixed(1)}%; weakest: ${NAMES[g[g.length-1][0]]} ${(g[g.length-1][1]*100).toFixed(1)}%.`);
+    const ho=statesFor(v,"hold").map(st=>[st,val(st,v,"hold",i)]).filter(x=>x[1]!=null).sort((a,b)=>b[1]-a[1]);
+    if(ho.length>1)out.push(`${vn[0].toUpperCase()+vn.slice(1)} hold ranged from ${pct(ho[ho.length-1][1])} in ${NAMES[ho[ho.length-1][0]]} to ${pct(ho[0][1])} in ${NAMES[ho[0][0]]}.`);
+    const rec=statesFor(v,"ggr").filter(st=>{const x=val(st,v,"ggr",i);if(x==null)return false;for(let k=0;k<i;k++){const y=val(st,v,"ggr",k);if(y!=null&&y>=x)return false}return true});
+    if(rec.length)out.push(`Highest ${vn} GGR on file (since ${mLab(D.months[0])}): ${rec.map(st=>NAMES[st]).join(", ")}.`)}
+  const late=Object.keys(D.states).filter(st=>D.states[st].status==="automated"&&["osb","igaming"].every(v=>!D.totals[st+"|"+v+"|ggr"]&&!D.totals[st+"|"+v+"|handle"]||val(st,v,"ggr",i)==null&&val(st,v,"handle",i)==null&&val(st,v,"ngr",i)==null));
+  if(late.length)out.push(`Not yet posted for ${mo}: ${late.map(st=>NAMES[st]).join(", ")}.`);
+  $("notes").innerHTML=out.map(t=>`<li>${esc(t)}</li>`).join("");
+}
+function coverage(){
+  const order={automated:0,manual:1,todo:2,none:3},lab={automated:"Automated",manual:"Hand entry",todo:"Source found",none:"No public data"};
+  const rows=Object.entries(D.states).sort((a,b)=>order[a[1].status]-order[b[1].status]||a[0].localeCompare(b[0]));
+  const last=st=>{let b=-1;for(const v of["osb","igaming"])for(const m of["ggr","handle","ngr"]){const k=lastIdx(st,v,m);if(k>b&&D.totals[st+"|"+v+"|"+m])b=k}return b};
+  $("cov").innerHTML=`<thead><tr><th>State</th><th>Status</th><th>Products</th><th>Latest month</th><th>Regulator and source</th><th>Notes</th></tr></thead><tbody>`+
+    rows.map(([st,c])=>{const k=last(st),url=(c.url.match(/https?:\/\/\S+/)||[""])[0];return`<tr><td data-l="State"><b>${esc(NAMES[st]||st)}</b></td><td data-l="Status"><span class="chip s-${esc(c.status)}">${esc(lab[c.status]||c.status)}</span></td><td data-l="Products">${esc(c.products)}</td><td data-l="Latest month" style="white-space:nowrap">${k>=0?esc(mLab(D.months[k],true)):"–"}</td><td data-l="Source">${url?`<a href="${esc(url)}">${esc(c.regulator)}</a>`:esc(c.regulator)}</td><td data-l="Notes">${esc(c.notes)}</td></tr>`}).join("")+"</tbody>";
+}
+function render(){controls();kpis();map();rank();trend();companies();opsTable();notes();setHash();save()}
+function pick(st){S.st=st&&S.st!==st?st:null;if(S.st){const has=v=>Object.keys(D.totals).some(k=>k.startsWith(S.st+'|'+v+'|'));if(!has(S.v)&&has(S.v==='osb'?'igaming':'osb'))S.v=S.v==='osb'?'igaming':'osb';if(!statesFor(S.v,S.m).includes(S.st)){const f=['ggr','handle','ngr'].find(m=>statesFor(S.v,m).includes(S.st));if(f)S.m=f}}render();if(S.st)$("drill").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
+$("vert").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.v=b.dataset.v;render()};
+$("met").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.m=b.dataset.m;render()};
+$("month").onchange=e=>{S.i=+e.target.value;render()};
+$("allBtn").onclick=()=>{S.st=null;render()};
+const tileHit=e=>{const g=e.target.closest("[data-st]");return g&&D.states[g.dataset.st]?g.dataset.st:null};
+$("map").onclick=e=>{const st=tileHit(e);if(st)pick(st)};
+$("map").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){const st=tileHit(e);if(st){e.preventDefault();pick(st)}}};
+$("map").onmousemove=e=>{const st=tileHit(e);if(!st)return hideTip();const c=D.states[st],x=val(st,S.v,S.m,S.i);showTip(e,`<b>${esc(NAMES[st])}</b><br>${x!=null?esc(fmt(S.m,x))+" in "+esc(mLab(D.months[S.i])):c.status==="automated"?"Not in this view":"Status: "+esc(c.status)}<br><small>${esc(c.products)}</small>`)};
+$("map").onmouseleave=hideTip;
+$("rank").onclick=e=>{const r=e.target.closest(".row");if(r)pick(r.dataset.st)};
+$("rank").onkeydown=e=>{const r=e.target.closest(".row");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(r.dataset.st)}};
+const fromHash=()=>{const m=location.hash.match(/^#st-([a-z]{2})$/);const st=m?m[1].toUpperCase():null;if(D&&st!==S.st&&(!st||D.states[st])){S.st=st;render()}};
+addEventListener("hashchange",fromHash);
+const ro=new ResizeObserver(()=>{if(!D)return;map();trend.draw&&trend.draw();companies.draw&&companies.draw()});
+(window.SGR_DATA?Promise.resolve(window.SGR_DATA):fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})).then(d=>{D=d;
+  const n=D.months.length,cnt=k=>Object.keys(D.states).filter(st=>["osb","igaming"].some(v=>val(st,v,"ggr",k)!=null||val(st,v,"handle",k)!=null)).length;
+  const full=cnt(n-1)>=cnt(n-2)-1?n-1:n-2;S.i=full;
+  $("month").innerHTML=D.months.map((m,k)=>`<option value="${k}">${esc(mLab(m))}</option>`).reverse().join("");$("month").value=S.i;
+  $("load").textContent=`${Object.values(D.states).filter(c=>c.status==="automated").length} states automated, ${mLab(D.months[0])} to ${mLab(D.months[n-1])}.`;
+  $("built").textContent="Data built "+D.built+".";
+  const m=location.hash.match(/^#st-([a-z]{2})$/);if(m&&D.states[m[1].toUpperCase()])S.st=m[1].toUpperCase();
+  if(!MET[S.v].some(x=>x[0]===S.m))S.m="ggr";
+  coverage();render();ro.observe($("mapF"));ro.observe($("trend"));ro.observe($("share"));
+}).catch(e=>{$("load").textContent="Could not load data.json ("+e.message+"). Open this page through a web server, not as a local file."});
+}
+</script>
+</body>
+</html>

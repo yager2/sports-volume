@@ -1,0 +1,132 @@
+"""Map each operator name a regulator reports to a consumer BRAND and its
+PARENT company, so revenue can be rolled up to DraftKings, Flutter, etc.
+
+What regulators report differs by state:
+  brand / app      IN (skin domain), MI (platform provider), NJ (brand), OH ("proprietor - brand")
+  operating entity IA (legal entity; brand from the IRGC licensee list)
+  licensee         CT (one app per licensee), DE/RI (state-run), PA/IL (casino licensee)
+PA and IL report the casino licence holder only. A licence there can carry
+more than one app, and neither regulator publishes which app produced which
+dollars, so those rows stay "brand not reported" and are left out of
+parent-company totals. They can be mapped by hand in
+data/operator_map_overrides.csv (columns: state, reported_name, brand,
+parent, basis) - a row there wins over the rules below.
+
+Each rule records its BASIS so the mapping can be checked.
+"""
+
+import csv
+import os
+import re
+
+FLUTTER = "Flutter (FanDuel)"
+DK = "DraftKings"
+MGM = "BetMGM (MGM/Entain JV)"
+CZR = "Caesars"
+FAN = "Fanatics"
+PENN = "PENN (theScore Bet / ESPN BET)"
+RSI = "Rush Street (BetRivers)"
+B365 = "bet365"
+HRD = "Hard Rock Digital"
+BALLY = "Bally's"
+OTHER = "Other / independent"
+NOT_REPORTED = "Brand not reported (licensee only)"
+STATE_RUN = "State-run lottery"
+
+# Order of the main groups in charts and tables
+PARENT_ORDER = [FLUTTER, DK, MGM, CZR, FAN, PENN, RSI, B365, HRD, BALLY, OTHER]
+
+IRGC = "https://irgc.iowa.gov/licensing-information/sports-wagering"
+NAME = "brand named in the report"
+
+# (states or "*", regex on reported name, brand, parent, basis) - first match wins
+RULES = [
+    # --- Connecticut: three licences, each one app (law caps it at three) ---
+    ("CT", r"^MPI Master Wagering", "DraftKings", DK,
+     "CT licensee MPI (Mashantucket Pequot) operates DraftKings Sportsbook / DraftKings Casino"),
+    ("CT", r"^Mohegan Digital", "FanDuel Sportsbook", FLUTTER,
+     "CT licensee Mohegan Digital operates FanDuel Sportsbook (iGaming handled in classify())"),
+    ("CT", r"^CT Lottery|^CLC ", "Fanatics Sportsbook", FAN,
+     "CT Lottery's sports partner is Fanatics since Dec 2023 (replaced Rush Street): "
+     "https://www.legalsportsreport.com/153944/fanatics-sportsbook-replacing-rush-street-connecticut-lottery-sports-betting/"),
+    ("CT", r"On-Reservation", "Tribal on-reservation", OTHER, "tribal casino, not an app"),
+    # --- Iowa: legal entities; brands from the IRGC licensee list ---
+    ("IA", r"^American Wagering", "Caesars Sportsbook", CZR, f"IRGC: 'American Wagering Inc. d/b/a Caesars Sportsbook' {IRGC}"),
+    ("IA", r"^Betfair Interactive", "FanDuel", FLUTTER, f"IRGC: 'Betfair Interactive US LLC d/b/a FanDuel' {IRGC}"),
+    ("IA", r"^Crown IA", "DraftKings", DK, f"IRGC: 'Crown IA Gaming LLC d/b/a Draftkings' {IRGC}"),
+    ("IA", r"^FBG", "Fanatics Sportsbook", FAN, f"IRGC: 'FBG Iowa, LLC branded as Fanatics Sportsbook' {IRGC}"),
+    ("IA", r"^Hillside", "bet365", B365, f"IRGC: 'Hillside (Iowa) LLC d/b/a bet365' {IRGC}"),
+    ("IA", r"^Penn Sports", "theScore Bet (ESPN BET until Dec 2025)", PENN, f"IRGC: 'Penn Sports Interactive, LLC branded as theScore Bet' {IRGC}"),
+    ("IA", r"^SCE Partners", "Hard Rock Sportsbook", HRD, f"IRGC: 'SCE Partners, LLC - Hard Rock Sportsbook' {IRGC}"),
+    ("IA", r"^Rush Street", "BetRivers", RSI, f"IRGC licensee list {IRGC}"),
+    ("IA", r"^BetMGM", "BetMGM", MGM, f"IRGC licensee list {IRGC}"),
+    ("IA", r"^Bally's Management|^Twin River", "Bally Bet", BALLY, f"IRGC: 'Bally's Management Group, LLC d/b/a Bally Bet' {IRGC}"),
+    ("IA", r"^PointsBet", "PointsBet (bought by Fanatics 2023-24)", FAN, "PointsBet's US business was acquired by Fanatics Betting & Gaming"),
+    ("IA", r".", None, OTHER, f"smaller operator (IRGC licensee list {IRGC})"),
+    # --- state-run / licensee-only markets ---
+    ("DE", r".", "Delaware casinos (platform: BetRivers / Rush Street)", STATE_RUN,
+     "Delaware Lottery runs iGaming and sports; casinos are the reporting units"),
+    ("RI", r".", "Sportsbook Rhode Island", STATE_RUN, "Rhode Island Lottery runs sports betting"),
+    ("PA", r".", None, NOT_REPORTED, "PGCB reports by casino licence holder; app-level split not published"),
+    ("IL", r".", None, NOT_REPORTED, "IGB reports by licensee; app-level split not published"),
+    # --- brand names (IN, MI, NJ, OH) ---
+    ("*", r"fan ?duel|betfair", "FanDuel", FLUTTER, NAME),
+    ("*", r"poker ?stars", "PokerStars", FLUTTER, NAME + "; PokerStars is owned by Flutter"),
+    ("*", r"draft ?kings", "DraftKings", DK, NAME),
+    ("*", r"golden nugget", "Golden Nugget Online Gaming", DK, NAME + "; GNOG acquired by DraftKings 2022"),
+    ("*", r"jackpocket", "Jackpocket", DK, NAME + "; Jackpocket acquired by DraftKings 2024"),
+    ("*", r"betmgm|borgata|party ?poker", "BetMGM", MGM, NAME + "; Borgata Online and partypoker US are run by BetMGM"),
+    ("*", r"^(?!.*caesars).*\bwsop\b", "WSOP", OTHER, NAME + "; WSOP online sold by Caesars to NSUS (GGPoker) in 2024"),
+    ("*", r"caesars|william ?hill|tropicana|horseshoe|harrah", "Caesars", CZR, NAME),
+    ("*", r"fanatics|pointsbet", "Fanatics", FAN, NAME + "; PointsBet US acquired by Fanatics 2023-24"),
+    ("*", r"thescore|espn ?bet|penn interactive|barstool", "theScore Bet / ESPN BET", PENN, NAME),
+    ("*", r"betrivers|\brsi\b|rush street", "BetRivers", RSI, NAME),
+    ("*", r"bet ?365", "bet365", B365, NAME),
+    ("*", r"hard ?rock", "Hard Rock Bet", HRD, NAME),
+    ("*", r"bally", "Bally Bet", BALLY, NAME),
+    ("*", r"parx", "betPARX", OTHER, NAME + " (Greenwood Racing)"),
+    ("*", r".", None, OTHER, "not one of the large groups"),
+]
+
+
+def _clean(name):
+    return re.sub(r"[¹²³⁰-⁹]", "", re.sub(r"\s+", " ", name)).strip()
+
+
+def _overrides():
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "data", "operator_map_overrides.csv")
+    out = {}
+    if os.path.exists(path):
+        for r in csv.DictReader(open(path, newline="", encoding="utf-8")):
+            if r.get("state") and r.get("reported_name"):
+                out[(r["state"].strip().upper(), _clean(r["reported_name"]).lower())] = r
+    return out
+
+
+_OVR = None
+
+
+def classify(state, name, product=""):
+    """(brand, parent, basis) for a reported operator name."""
+    global _OVR
+    if _OVR is None:
+        _OVR = _overrides()
+    n = _clean(name)
+    o = _OVR.get((state, n.lower()))
+    if o:
+        return o.get("brand") or n, o.get("parent") or OTHER, "manual override: " + (o.get("basis") or "")
+    if state == "CT" and n.startswith("Mohegan Digital") and product.startswith("igaming"):
+        return ("Mohegan Sun Casino", OTHER,
+                "CT licensee Mohegan Digital; online casino brand is Mohegan Sun Casino (tribal-owned)")
+    for st, pat, brand, parent, basis in RULES:
+        if st not in ("*", state):
+            continue
+        if re.search(pat, n, re.I):
+            return brand or n, parent, basis
+    return n, OTHER, ""
+
+
+def in_rollup(parent):
+    """Parent-company totals use only rows where the brand is known."""
+    return parent not in (NOT_REPORTED, STATE_RUN)

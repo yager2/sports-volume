@@ -1,0 +1,104 @@
+# State Gaming Tracker
+
+Monthly **online sports betting (OSB)** and **iGaming** figures for every US state
+that publishes them, pulled straight from each regulator and assembled into one
+Excel workbook: **handle, GGR, promos, NGR / taxable revenue and tax**.
+
+Open **`state_gaming_tracker.xlsx`**:
+
+| Sheet | What it shows |
+|---|---|
+| Read Me | Definitions and how each state's figures map to the columns |
+| By Company | GGR / handle by parent company (Flutter/FanDuel, DraftKings, BetMGM, Caesars, Fanatics, PENN, bet365, ...) and its share of each state: latest month and last 12 months, with share charts |
+| Company Trend | Monthly GGR and share by parent company over a fixed set of states, with a share chart |
+| Latest Month | One row per state: latest month's handle, GGR, hold %, promo, promo % of GGR, NGR, tax, YoY |
+| OSB Handle / GGR / Promo / NGR / Hold % | State x month grids with a trend chart (yellow = online + retail combined) |
+| iGaming GGR / NGR / Promo / Handle / Hold % | Same for online casino |
+| One sheet per state | Every metric for that state, plus a GGR chart |
+| Operators | Operator / licensee level rows where the state publishes them, with brand and parent company |
+| Operator Map | Every name a regulator reports -> brand -> parent company, and the basis for each mapping |
+| Data | Every number in long format **with the URL of the exact file it came from** |
+| Sources | The regulator, URL, format and caveats for every state |
+
+Hold %, promo % and YoY are live Excel formulas.
+
+## Interactive dashboard
+
+`site/index.html` is a web dashboard over the same data: a tile map of the states coloured by
+the chosen metric, a ranking, the monthly trend, parent-company share, an operator table for
+any state you click, auto-written data notes and the full source list. Every figure links to
+the regulator document it came from.
+
+- Controls: vertical (online sports / online casino), metric (GGR, handle, hold, NGR, promos,
+  tax) and month. Click a state, or link straight to one with `#st-mi`.
+- `run.py` rewrites `site/data.json` on every run (`python build_site.py` does it alone).
+- **No hosting needed:** `state_gaming_dashboard.html` is the same page with the data built in.
+  Download it and double-click; it opens in any browser, offline.
+- **Free website:** `docs/` at the repository root holds a copy for GitHub Pages. In the repo's
+  Settings > Pages choose "Deploy from a branch", pick `main` and the `/docs` folder; the site
+  appears at https://yager2.github.io/sports-volume/.
+- To view the `site` folder locally: `python -m http.server -d site`, then open http://localhost:8000.
+
+## Coverage
+
+- **Automated (15)**: CT, DE, IA, IL, IN, LA, MI, NJ, OH, PA, RI, TN, VA, VT, WV
+- **Manual entry (11)**: AR, AZ, CO, KS, KY, MA, MD, ME, MO, NC, NY. These states publish data, but their sites block
+  automated downloads (Cloudflare and other bot challenges, or a Tableau-only dashboard). Type the
+  figures into `data/manual/<st>.csv` and they flow into the workbook. See `data/manual/README.md`.
+- **Source found, not automated yet (8)**: DC, MS, MT, NH, NV, OR, SD, WY. Mostly small or retail-only markets.
+- **No usable public data (6)**: FL, ND, NE, NM, WA, WI
+
+Full detail, with links, is in [SOURCES.md](SOURCES.md).
+
+## Company (operator) breakdown
+
+Regulators report operators at different levels, which decides what can be rolled up by company:
+
+| Level reported | States | In company totals? |
+|---|---|---|
+| Brand / app | IN (skin), MI (platform provider), NJ (brand; online sports from Dec 2025, iGaming from Jan 2025), OH (proprietor - brand) | yes |
+| Operating company | IA (entity; brand from the [IRGC licensee list](https://irgc.iowa.gov/licensing-information/sports-wagering)) | yes |
+| Licensee with one app each | CT (DraftKings, FanDuel, Fanatics) | yes |
+| Casino licensee only | PA, IL | no - the app-level split is not published |
+| State-run | DE, RI | no |
+
+The mapping lives in `tracker/operators.py`. If you know how a PA or IL licensee's revenue
+splits, add a row to `data/operator_map_overrides.csv` (state, reported_name, brand, parent,
+basis); it overrides the built-in rules on the next build.
+
+## Definitions used
+
+| Column | Meaning |
+|---|---|
+| handle | Amount wagered, as the state defines it |
+| ggr | Handle minus payouts (before promo deductions) |
+| promo | Promotional credits / free bets the state reports (deducted or not) |
+| ngr | Revenue after the state's allowed deductions, usually the taxable base |
+| tax | State tax / revenue share for the month |
+
+When a state does not publish a figure directly but publishes its parts, the value is
+**derived**, and its label in the Data sheet starts with `DERIVED:` and gives the formula
+(e.g. Michigan promo = gross receipts - adjusted gross receipts).
+
+## Running it
+
+```bash
+sudo apt-get install poppler-utils tesseract-ocr     # pdftotext; OCR for WV's scanned statements
+pip install -r requirements.txt
+python run.py                 # all states, then rebuild the workbook
+python run.py pa nj           # just some states
+python run.py --no-excel      # data only
+```
+
+Results: `data/states/<st>.csv` (one per state, merged so history is kept),
+`data/all_states_long.csv`, `data/run_log.txt`, `SOURCES.md`, `state_gaming_tracker.xlsx`.
+Downloads are cached in `.cache/`. `START_PERIOD` (default `2024-01`) sets the earliest month.
+
+`.github/workflows/state_gaming.yml` (at the repository root, so GitHub runs it) does all of
+this every three days on GitHub Actions once it is on `main`, and commits the new data, workbook
+and dashboard, which refreshes the GitHub Pages site.
+
+## Adding a state
+
+Write `tracker/states/<st>.py` with `STATE = "XX"` and a `scrape()` that returns `Row`s
+(see `tracker/common.py`), then set its status to `automated` in `tracker/sources.py`.

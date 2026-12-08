@@ -1,0 +1,65 @@
+name: state-gaming
+
+# Re-scrapes every state regulator, rebuilds the workbook and the dashboard,
+# and commits them. The website (GitHub Pages, folder /docs on main) then shows
+# the new months automatically. Regulators post between ~the 5th and 25th of
+# the following month, so every 3rd day catches each report soon after.
+
+on:
+  schedule:
+    - cron: "37 13 */3 * *"   # every 3rd day, 13:37 UTC (odd minute dodges GitHub's queue)
+  workflow_dispatch: {}        # "Run workflow" button for manual / first runs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state-gaming
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: System deps (pdftotext, OCR)
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils tesseract-ocr
+
+      - name: Python deps
+        run: pip install --quiet -r state-gaming-tracker/requirements.txt
+
+      - name: Keep downloaded reports between runs
+        uses: actions/cache@v4
+        with:
+          path: state-gaming-tracker/.cache
+          key: state-reports-${{ github.run_id }}
+          restore-keys: state-reports-
+
+      - name: Scrape states, build workbook + dashboard
+        working-directory: state-gaming-tracker
+        run: python run.py
+        continue-on-error: true   # one state's site being down shouldn't block the rest
+
+      - name: Commit refreshed data
+        if: ${{ always() }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state-gaming-tracker/data state-gaming-tracker/site state-gaming-tracker/state_gaming_dashboard.html \
+                  state-gaming-tracker/state_gaming_tracker.xlsx state-gaming-tracker/SOURCES.md docs
+          git commit -m "state gaming refresh $(date -u +'%Y-%m-%d %H:%M UTC')" || { echo "nothing to commit"; exit 0; }
+          git fetch origin main
+          if ! git rebase origin/main; then
+            echo "::warning::rebase conflict - skipping commit this run, data refreshes next run"
+            git rebase --abort
+            exit 0
+          fi
+          git push

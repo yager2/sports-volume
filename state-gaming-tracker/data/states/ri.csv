@@ -1,0 +1,629 @@
+state,period,product,operator,metric,value,label,source_url
+RI,2024-01,osb,TOTAL,ggr,3751831.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,osb,TOTAL,handle,34843880.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,retail_sb,TOTAL,ggr,1248090.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,retail_sb,TOTAL,handle,9964806.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,retail_sb,Tiverton Casino,ggr,402750.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,retail_sb,Tiverton Casino,handle,3563321.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,retail_sb,Twin River,ggr,845340.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,retail_sb,Twin River,handle,6401485.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,sb_total,TOTAL,ggr,4999921.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-01,sb_total,TOTAL,handle,44808686.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,osb,TOTAL,ggr,2394323.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,osb,TOTAL,handle,30375623.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,retail_sb,TOTAL,ggr,494020.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,retail_sb,TOTAL,handle,8382955.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,retail_sb,Tiverton Casino,ggr,287553.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,retail_sb,Tiverton Casino,handle,2405466.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,retail_sb,Twin River,ggr,206467.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,retail_sb,Twin River,handle,5977489.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,sb_total,TOTAL,ggr,2888343.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-02,sb_total,TOTAL,handle,38758578.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,igaming,TOTAL,ggr,1210547.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,igaming,TOTAL,handle,31108296.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,igaming,TOTAL,ngr,1210547.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,igaming_slots,TOTAL,ggr,971906.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,igaming_slots,TOTAL,handle,15471572.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,igaming_slots,TOTAL,ngr,971906.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,igaming_tables,TOTAL,ggr,238641.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,igaming_tables,TOTAL,handle,15636724.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,igaming_tables,TOTAL,ngr,238641.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-03,osb,TOTAL,ggr,2498983.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,osb,TOTAL,handle,37046965.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,retail_sb,TOTAL,ggr,604093.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,retail_sb,TOTAL,handle,7848429.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,retail_sb,Tiverton Casino,ggr,217730.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,retail_sb,Tiverton Casino,handle,2219317.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,retail_sb,Twin River,ggr,386363.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,retail_sb,Twin River,handle,5629112.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,sb_total,TOTAL,ggr,3103076.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-03,sb_total,TOTAL,handle,44895394.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,igaming,TOTAL,ggr,2081358.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,igaming,TOTAL,handle,48037330.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,igaming,TOTAL,ngr,2081358.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,igaming_slots,TOTAL,ggr,1340779.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,igaming_slots,TOTAL,handle,25528402.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,igaming_slots,TOTAL,ngr,1340779.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,igaming_tables,TOTAL,ggr,740579.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,igaming_tables,TOTAL,handle,22508928.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,igaming_tables,TOTAL,ngr,740579.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-04,osb,TOTAL,ggr,2569123.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,osb,TOTAL,handle,31370799.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,retail_sb,TOTAL,ggr,171658.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,retail_sb,TOTAL,handle,6338239.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,retail_sb,Tiverton Casino,ggr,94716.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,retail_sb,Tiverton Casino,handle,1748938.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,retail_sb,Twin River,ggr,76942.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,retail_sb,Twin River,handle,4589301.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,sb_total,TOTAL,ggr,2740781.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-04,sb_total,TOTAL,handle,37709038.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,igaming,TOTAL,ggr,2255696.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,igaming,TOTAL,handle,61231674.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,igaming,TOTAL,ngr,2255696.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,igaming_slots,TOTAL,ggr,1628224.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,igaming_slots,TOTAL,handle,33755856.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,igaming_slots,TOTAL,ngr,1628224.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,igaming_tables,TOTAL,ggr,627472.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,igaming_tables,TOTAL,handle,27475818.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,igaming_tables,TOTAL,ngr,627472.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-05,osb,TOTAL,ggr,2773827.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,osb,TOTAL,handle,30494955.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,retail_sb,TOTAL,ggr,569725.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,retail_sb,TOTAL,handle,6757584.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,retail_sb,Tiverton Casino,ggr,228297.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,retail_sb,Tiverton Casino,handle,1761334.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,retail_sb,Twin River,ggr,341428.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,retail_sb,Twin River,handle,4996250.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,sb_total,TOTAL,ggr,3343552.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-05,sb_total,TOTAL,handle,37252539.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,igaming,TOTAL,ggr,2335173.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,igaming,TOTAL,handle,61904718.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,igaming,TOTAL,ngr,2335173.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,igaming_slots,TOTAL,ggr,1759254.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,igaming_slots,TOTAL,handle,33662428.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,igaming_slots,TOTAL,ngr,1759254.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,igaming_tables,TOTAL,ggr,575919.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,igaming_tables,TOTAL,handle,28242290.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,igaming_tables,TOTAL,ngr,575919.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteData2024.pdf
+RI,2024-06,osb,TOTAL,ggr,2535266.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,osb,TOTAL,handle,26993071.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,retail_sb,TOTAL,ggr,129327.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,retail_sb,TOTAL,handle,6017430.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,retail_sb,Tiverton Casino,ggr,6381.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,retail_sb,Tiverton Casino,handle,1418878.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,retail_sb,Twin River,ggr,122946.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,retail_sb,Twin River,handle,4598552.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,sb_total,TOTAL,ggr,2664593.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-06,sb_total,TOTAL,handle,33010501.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookWebsiteData06.2024.pdf
+RI,2024-07,igaming,TOTAL,ggr,2598646.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,igaming,TOTAL,handle,67708601.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,igaming,TOTAL,ngr,2598646.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,igaming_slots,TOTAL,ggr,1788955.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,igaming_slots,TOTAL,handle,37571948.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,igaming_slots,TOTAL,ngr,1788955.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,igaming_tables,TOTAL,ggr,809691.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,igaming_tables,TOTAL,handle,30136653.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,igaming_tables,TOTAL,ngr,809691.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-07,osb,TOTAL,ggr,2320394.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,osb,TOTAL,handle,21002895.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,retail_sb,TOTAL,ggr,403395.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,retail_sb,TOTAL,handle,3845120.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,retail_sb,Tiverton Casino,ggr,125311.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,retail_sb,Tiverton Casino,handle,931062.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,retail_sb,Twin River,ggr,278084.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,retail_sb,Twin River,handle,2914058.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,sb_total,TOTAL,ggr,2723789.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-07,sb_total,TOTAL,handle,24848015.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,igaming,TOTAL,ggr,2967889.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,igaming,TOTAL,handle,74627446.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,igaming,TOTAL,ngr,2967889.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,igaming_slots,TOTAL,ggr,2128252.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,igaming_slots,TOTAL,handle,42148181.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,igaming_slots,TOTAL,ngr,2128252.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,igaming_tables,TOTAL,ggr,839637.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,igaming_tables,TOTAL,handle,32479265.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,igaming_tables,TOTAL,ngr,839637.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-08,osb,TOTAL,ggr,1710261.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,osb,TOTAL,handle,23625010.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,retail_sb,TOTAL,ggr,153818.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,retail_sb,TOTAL,handle,4746551.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,retail_sb,Tiverton Casino,ggr,13216.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,retail_sb,Tiverton Casino,handle,1099902.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,retail_sb,Twin River,ggr,140602.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,retail_sb,Twin River,handle,3646649.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,sb_total,TOTAL,ggr,1864079.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-08,sb_total,TOTAL,handle,28371561.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,igaming,TOTAL,ggr,3166811.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,igaming,TOTAL,handle,80781666.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,igaming,TOTAL,ngr,3166811.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,igaming_slots,TOTAL,ggr,2471559.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,igaming_slots,TOTAL,handle,49464938.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,igaming_slots,TOTAL,ngr,2471559.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,igaming_tables,TOTAL,ggr,695252.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,igaming_tables,TOTAL,handle,31316728.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,igaming_tables,TOTAL,ngr,695252.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-09,osb,TOTAL,ggr,4258599.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,osb,TOTAL,handle,34612396.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,retail_sb,TOTAL,ggr,1013457.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,retail_sb,TOTAL,handle,8992390.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,retail_sb,Tiverton Casino,ggr,395651.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,retail_sb,Tiverton Casino,handle,2006881.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,retail_sb,Twin River,ggr,617806.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,retail_sb,Twin River,handle,6985509.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,sb_total,TOTAL,ggr,5272056.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-09,sb_total,TOTAL,handle,43604786.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,igaming,TOTAL,ggr,3249047.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,igaming,TOTAL,handle,75136448.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,igaming,TOTAL,ngr,3249047.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,igaming_slots,TOTAL,ggr,2455520.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,igaming_slots,TOTAL,handle,49024726.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,igaming_slots,TOTAL,ngr,2455520.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,igaming_tables,TOTAL,ggr,793527.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,igaming_tables,TOTAL,handle,26111722.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,igaming_tables,TOTAL,ngr,793527.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-10,osb,TOTAL,ggr,2225739.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,osb,TOTAL,handle,39831547.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,retail_sb,TOTAL,ggr,-107537.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,retail_sb,TOTAL,handle,9572615.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,retail_sb,Tiverton Casino,ggr,-59353.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,retail_sb,Tiverton Casino,handle,2243810.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,retail_sb,Twin River,ggr,-48184.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,retail_sb,Twin River,handle,7328805.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,sb_total,TOTAL,ggr,2118202.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-10,sb_total,TOTAL,handle,49404162.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,igaming,TOTAL,ggr,2792184.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,igaming,TOTAL,handle,79748451.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,igaming,TOTAL,ngr,2792184.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,igaming_slots,TOTAL,ggr,2151895.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,igaming_slots,TOTAL,handle,47909251.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,igaming_slots,TOTAL,ngr,2151895.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,igaming_tables,TOTAL,ggr,640289.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,igaming_tables,TOTAL,handle,31839200.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,igaming_tables,TOTAL,ngr,640289.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-11,osb,TOTAL,ggr,4478489.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,osb,TOTAL,handle,40076726.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,retail_sb,TOTAL,ggr,529714.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,retail_sb,TOTAL,handle,10571264.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,retail_sb,Tiverton Casino,ggr,126220.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,retail_sb,Tiverton Casino,handle,2762662.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,retail_sb,Twin River,ggr,403494.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,retail_sb,Twin River,handle,7808602.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,sb_total,TOTAL,ggr,5008203.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-11,sb_total,TOTAL,handle,50647990.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,igaming,TOTAL,ggr,3692274.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,igaming,TOTAL,handle,97218726.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,igaming,TOTAL,ngr,3692274.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,igaming_slots,TOTAL,ggr,2541669.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,igaming_slots,TOTAL,handle,54518625.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,igaming_slots,TOTAL,ngr,2541669.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,igaming_tables,TOTAL,ggr,1150605.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,igaming_tables,TOTAL,handle,42700101.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,igaming_tables,TOTAL,ngr,1150605.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2024-12,osb,TOTAL,ggr,1266177.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,osb,TOTAL,handle,41820019.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,retail_sb,TOTAL,ggr,59142.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,retail_sb,TOTAL,handle,8554995.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,retail_sb,Tiverton Casino,ggr,16668.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,retail_sb,Tiverton Casino,handle,2236077.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,retail_sb,Twin River,ggr,42474.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,retail_sb,Twin River,handle,6318918.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,sb_total,TOTAL,ggr,1325319.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2024-12,sb_total,TOTAL,handle,50375014.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,igaming,TOTAL,ggr,3157000.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,igaming,TOTAL,handle,103562360.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,igaming,TOTAL,ngr,3157000.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,igaming_slots,TOTAL,ggr,2427166.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,igaming_slots,TOTAL,handle,60085880.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,igaming_slots,TOTAL,ngr,2427166.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,igaming_tables,TOTAL,ggr,729834.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,igaming_tables,TOTAL,handle,43476480.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,igaming_tables,TOTAL,ngr,729834.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-01,osb,TOTAL,ggr,4284050.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,osb,TOTAL,handle,39144841.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,retail_sb,TOTAL,ggr,790877.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,retail_sb,TOTAL,handle,8213960.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,retail_sb,Tiverton Casino,ggr,226292.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,retail_sb,Tiverton Casino,handle,2036777.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,retail_sb,Twin River,ggr,564585.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,retail_sb,Twin River,handle,6177183.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,sb_total,TOTAL,ggr,5074927.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-01,sb_total,TOTAL,handle,47358801.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,igaming,TOTAL,ggr,3797220.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,igaming,TOTAL,handle,109789038.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,igaming,TOTAL,ngr,3797220.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,igaming_slots,TOTAL,ggr,2669845.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,igaming_slots,TOTAL,handle,61139381.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,igaming_slots,TOTAL,ngr,2669845.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,igaming_tables,TOTAL,ggr,1127375.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,igaming_tables,TOTAL,handle,48649657.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,igaming_tables,TOTAL,ngr,1127375.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-02,osb,TOTAL,ggr,2769358.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,osb,TOTAL,handle,29690290.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,retail_sb,TOTAL,ggr,206951.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,retail_sb,TOTAL,handle,5474512.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,retail_sb,Tiverton Casino,ggr,76210.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,retail_sb,Tiverton Casino,handle,1458455.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,retail_sb,Twin River,ggr,130741.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,retail_sb,Twin River,handle,4016057.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,sb_total,TOTAL,ggr,2976309.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-02,sb_total,TOTAL,handle,35164802.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,igaming,TOTAL,ggr,5120545.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,igaming,TOTAL,handle,131164716.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,igaming,TOTAL,ngr,5120545.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,igaming_slots,TOTAL,ggr,3577927.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,igaming_slots,TOTAL,handle,77147506.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,igaming_slots,TOTAL,ngr,3577927.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,igaming_tables,TOTAL,ggr,1542618.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,igaming_tables,TOTAL,handle,54017210.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,igaming_tables,TOTAL,ngr,1542618.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-03,osb,TOTAL,ggr,1826066.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,osb,TOTAL,handle,37988770.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,retail_sb,TOTAL,ggr,416386.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,retail_sb,TOTAL,handle,5712843.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,retail_sb,Tiverton Casino,ggr,58511.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,retail_sb,Tiverton Casino,handle,1499602.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,retail_sb,Twin River,ggr,357875.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,retail_sb,Twin River,handle,4213241.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,sb_total,TOTAL,ggr,2242452.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-03,sb_total,TOTAL,handle,43701613.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,igaming,TOTAL,ggr,4746449.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,igaming,TOTAL,handle,126672152.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,igaming,TOTAL,ngr,4746449.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,igaming_slots,TOTAL,ggr,3635329.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,igaming_slots,TOTAL,handle,76733762.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,igaming_slots,TOTAL,ngr,3635329.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,igaming_tables,TOTAL,ggr,1111120.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,igaming_tables,TOTAL,handle,49938390.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,igaming_tables,TOTAL,ngr,1111120.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-04,osb,TOTAL,ggr,2624672.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,osb,TOTAL,handle,32122754.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,retail_sb,TOTAL,ggr,76798.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,retail_sb,TOTAL,handle,4483080.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,retail_sb,Tiverton Casino,ggr,32631.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,retail_sb,Tiverton Casino,handle,1245225.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,retail_sb,Twin River,ggr,44167.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,retail_sb,Twin River,handle,3237855.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,sb_total,TOTAL,ggr,2701470.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-04,sb_total,TOTAL,handle,36605834.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,igaming,TOTAL,ggr,4816636.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,igaming,TOTAL,handle,129130585.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,igaming,TOTAL,ngr,4816636.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,igaming_slots,TOTAL,ggr,3726502.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,igaming_slots,TOTAL,handle,82421325.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,igaming_slots,TOTAL,ngr,3726502.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,igaming_tables,TOTAL,ggr,1090134.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,igaming_tables,TOTAL,handle,46709260.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,igaming_tables,TOTAL,ngr,1090134.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-05,osb,TOTAL,ggr,2796031.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,osb,TOTAL,handle,31118996.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,retail_sb,TOTAL,ggr,522884.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,retail_sb,TOTAL,handle,4402604.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,retail_sb,Tiverton Casino,ggr,142698.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,retail_sb,Tiverton Casino,handle,1205232.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,retail_sb,Twin River,ggr,380186.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,retail_sb,Twin River,handle,3197372.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,sb_total,TOTAL,ggr,3318915.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-05,sb_total,TOTAL,handle,35521600.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,igaming,TOTAL,ggr,4889214.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,igaming,TOTAL,handle,123092646.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,igaming,TOTAL,ngr,4889214.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,igaming_slots,TOTAL,ggr,3719873.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,igaming_slots,TOTAL,handle,78091755.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,igaming_slots,TOTAL,ngr,3719873.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,igaming_tables,TOTAL,ggr,1169341.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,igaming_tables,TOTAL,handle,45000891.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,igaming_tables,TOTAL,ngr,1169341.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2025.pdf
+RI,2025-06,osb,TOTAL,ggr,2926689.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,osb,TOTAL,handle,24128962.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,retail_sb,TOTAL,ggr,240656.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,retail_sb,TOTAL,handle,3188489.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,retail_sb,Tiverton Casino,ggr,77113.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,retail_sb,Tiverton Casino,handle,869786.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,retail_sb,Twin River,ggr,163543.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,retail_sb,Twin River,handle,2318703.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,sb_total,TOTAL,ggr,3167345.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-06,sb_total,TOTAL,handle,27317451.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2025.pdf
+RI,2025-07,igaming,TOTAL,ggr,5053573.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,igaming,TOTAL,handle,120444030.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,igaming,TOTAL,ngr,5053573.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,igaming_slots,TOTAL,ggr,3980511.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,igaming_slots,TOTAL,handle,77572363.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,igaming_slots,TOTAL,ngr,3980511.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,igaming_tables,TOTAL,ggr,1073062.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,igaming_tables,TOTAL,handle,42871667.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,igaming_tables,TOTAL,ngr,1073062.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-07,osb,TOTAL,ggr,1480027.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,osb,TOTAL,handle,20085276.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,retail_sb,TOTAL,ggr,375059.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,retail_sb,TOTAL,handle,2502331.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,retail_sb,Tiverton Casino,ggr,125700.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,retail_sb,Tiverton Casino,handle,817821.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,retail_sb,Twin River,ggr,249359.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,retail_sb,Twin River,handle,1684510.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,sb_total,TOTAL,ggr,1855086.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-07,sb_total,TOTAL,handle,22587607.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,igaming,TOTAL,ggr,4807959.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,igaming,TOTAL,handle,127853962.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,igaming,TOTAL,ngr,4807959.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,igaming_slots,TOTAL,ggr,3850219.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,igaming_slots,TOTAL,handle,80107374.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,igaming_slots,TOTAL,ngr,3850219.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,igaming_tables,TOTAL,ggr,957740.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,igaming_tables,TOTAL,handle,47746588.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,igaming_tables,TOTAL,ngr,957740.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-08,osb,TOTAL,ggr,2456577.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,osb,TOTAL,handle,23716534.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,retail_sb,TOTAL,ggr,478452.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,retail_sb,TOTAL,handle,3300912.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,retail_sb,Tiverton Casino,ggr,152390.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,retail_sb,Tiverton Casino,handle,1025186.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,retail_sb,Twin River,ggr,326062.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,retail_sb,Twin River,handle,2275726.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,sb_total,TOTAL,ggr,2935029.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-08,sb_total,TOTAL,handle,27017446.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,igaming,TOTAL,ggr,4855688.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,igaming,TOTAL,handle,125542301.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,igaming,TOTAL,ngr,4855688.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,igaming_slots,TOTAL,ggr,3895737.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,igaming_slots,TOTAL,handle,78739282.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,igaming_slots,TOTAL,ngr,3895737.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,igaming_tables,TOTAL,ggr,959951.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,igaming_tables,TOTAL,handle,46803019.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,igaming_tables,TOTAL,ngr,959951.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-09,osb,TOTAL,ggr,2302914.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,osb,TOTAL,handle,33359426.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,retail_sb,TOTAL,ggr,549296.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,retail_sb,TOTAL,handle,5516124.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,retail_sb,Tiverton Casino,ggr,98190.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,retail_sb,Tiverton Casino,handle,1777006.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,retail_sb,Twin River,ggr,451106.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,retail_sb,Twin River,handle,3739118.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,sb_total,TOTAL,ggr,2852210.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-09,sb_total,TOTAL,handle,38875550.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,igaming,TOTAL,ggr,5395025.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,igaming,TOTAL,handle,130697888.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,igaming,TOTAL,ngr,5395025.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,igaming_slots,TOTAL,ggr,4393019.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,igaming_slots,TOTAL,handle,84289681.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,igaming_slots,TOTAL,ngr,4393019.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,igaming_tables,TOTAL,ggr,1002006.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,igaming_tables,TOTAL,handle,46408207.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,igaming_tables,TOTAL,ngr,1002006.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-10,osb,TOTAL,ggr,2632766.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,osb,TOTAL,handle,37933162.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,retail_sb,TOTAL,ggr,425156.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,retail_sb,TOTAL,handle,5774591.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,retail_sb,Tiverton Casino,ggr,-18175.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,retail_sb,Tiverton Casino,handle,1902395.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,retail_sb,Twin River,ggr,443331.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,retail_sb,Twin River,handle,3872196.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,sb_total,TOTAL,ggr,3057922.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-10,sb_total,TOTAL,handle,43707753.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,igaming,TOTAL,ggr,5563928.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,igaming,TOTAL,handle,135217170.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,igaming,TOTAL,ngr,5563928.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,igaming_slots,TOTAL,ggr,4615358.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,igaming_slots,TOTAL,handle,87029073.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,igaming_slots,TOTAL,ngr,4615358.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,igaming_tables,TOTAL,ggr,948570.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,igaming_tables,TOTAL,handle,48188097.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,igaming_tables,TOTAL,ngr,948570.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-11,osb,TOTAL,ggr,4903438.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,osb,TOTAL,handle,40910021.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,retail_sb,TOTAL,ggr,1036925.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,retail_sb,TOTAL,handle,6163686.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,retail_sb,Tiverton Casino,ggr,236340.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,retail_sb,Tiverton Casino,handle,2220470.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,retail_sb,Twin River,ggr,800585.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,retail_sb,Twin River,handle,3943216.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,sb_total,TOTAL,ggr,5940363.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-11,sb_total,TOTAL,handle,47073707.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,igaming,TOTAL,ggr,5800025.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,igaming,TOTAL,handle,139829394.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,igaming,TOTAL,ngr,5800025.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,igaming_slots,TOTAL,ggr,4636191.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,igaming_slots,TOTAL,handle,94318922.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,igaming_slots,TOTAL,ngr,4636191.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,igaming_tables,TOTAL,ggr,1163834.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,igaming_tables,TOTAL,handle,45510472.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,igaming_tables,TOTAL,ngr,1163834.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2025-12,osb,TOTAL,ggr,4064128.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,osb,TOTAL,handle,33017098.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,retail_sb,TOTAL,ggr,563901.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,retail_sb,TOTAL,handle,5752764.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,retail_sb,Tiverton Casino,ggr,225864.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,retail_sb,Tiverton Casino,handle,2080600.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,retail_sb,Twin River,ggr,338037.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,retail_sb,Twin River,handle,3672164.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,sb_total,TOTAL,ggr,4628029.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2025-12,sb_total,TOTAL,handle,38769862.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,igaming,TOTAL,ggr,5679562.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,igaming,TOTAL,handle,134485292.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,igaming,TOTAL,ngr,5679562.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,igaming_slots,TOTAL,ggr,4767636.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,igaming_slots,TOTAL,handle,95646303.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,igaming_slots,TOTAL,ngr,4767636.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,igaming_tables,TOTAL,ggr,911926.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,igaming_tables,TOTAL,handle,38838989.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,igaming_tables,TOTAL,ngr,911926.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-01,osb,TOTAL,ggr,2996138.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,osb,TOTAL,handle,34939756.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,retail_sb,TOTAL,ggr,432287.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,retail_sb,TOTAL,handle,5781373.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,retail_sb,Tiverton Casino,ggr,68521.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,retail_sb,Tiverton Casino,handle,1629937.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,retail_sb,Twin River,ggr,363766.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,retail_sb,Twin River,handle,4151436.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,sb_total,TOTAL,ggr,3428425.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-01,sb_total,TOTAL,handle,40721129.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,igaming,TOTAL,ggr,5843913.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,igaming,TOTAL,handle,139325435.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,igaming,TOTAL,ngr,5843913.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,igaming_slots,TOTAL,ggr,5224680.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,igaming_slots,TOTAL,handle,101931797.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,igaming_slots,TOTAL,ngr,5224680.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,igaming_tables,TOTAL,ggr,619233.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,igaming_tables,TOTAL,handle,37393638.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,igaming_tables,TOTAL,ngr,619233.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-02,osb,TOTAL,ggr,3133864.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,osb,TOTAL,handle,26028879.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,retail_sb,TOTAL,ggr,807828.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,retail_sb,TOTAL,handle,4302019.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,retail_sb,Tiverton Casino,ggr,197821.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,retail_sb,Tiverton Casino,handle,1084439.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,retail_sb,Twin River,ggr,610007.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,retail_sb,Twin River,handle,3217580.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,sb_total,TOTAL,ggr,3941692.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-02,sb_total,TOTAL,handle,30330898.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,igaming,TOTAL,ggr,6500653.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,igaming,TOTAL,handle,161943385.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,igaming,TOTAL,ngr,6500653.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,igaming_slots,TOTAL,ggr,5437092.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,igaming_slots,TOTAL,handle,110681726.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,igaming_slots,TOTAL,ngr,5437092.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,igaming_tables,TOTAL,ggr,1063561.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,igaming_tables,TOTAL,handle,51261659.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,igaming_tables,TOTAL,ngr,1063561.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-03,osb,TOTAL,ggr,2771171.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,osb,TOTAL,handle,31558264.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,retail_sb,TOTAL,ggr,72305.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,retail_sb,TOTAL,handle,5688143.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,retail_sb,Tiverton Casino,ggr,-53376.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,retail_sb,Tiverton Casino,handle,1592511.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,retail_sb,Twin River,ggr,125681.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,retail_sb,Twin River,handle,4095632.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,sb_total,TOTAL,ggr,2843476.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-03,sb_total,TOTAL,handle,37246407.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,igaming,TOTAL,ggr,6266337.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,igaming,TOTAL,handle,153848932.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,igaming,TOTAL,ngr,6266337.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,igaming_slots,TOTAL,ggr,5155110.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,igaming_slots,TOTAL,handle,107659614.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,igaming_slots,TOTAL,ngr,5155110.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,igaming_tables,TOTAL,ggr,1111227.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,igaming_tables,TOTAL,handle,46189318.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,igaming_tables,TOTAL,ngr,1111227.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-04,osb,TOTAL,ggr,3397073.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,osb,TOTAL,handle,28413453.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,retail_sb,TOTAL,ggr,434645.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,retail_sb,TOTAL,handle,4539793.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,retail_sb,Tiverton Casino,ggr,56132.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,retail_sb,Tiverton Casino,handle,1207236.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,retail_sb,Twin River,ggr,378513.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,retail_sb,Twin River,handle,3332557.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,sb_total,TOTAL,ggr,3831718.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-04,sb_total,TOTAL,handle,32953246.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,igaming,TOTAL,ggr,6567112.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,igaming,TOTAL,handle,155791174.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,igaming,TOTAL,ngr,6567112.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,igaming_slots,TOTAL,ggr,5460594.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,igaming_slots,TOTAL,handle,111515285.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,igaming_slots,TOTAL,ngr,5460594.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,igaming_tables,TOTAL,ggr,1106518.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,igaming_tables,TOTAL,handle,44275889.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,igaming_tables,TOTAL,ngr,1106518.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-05,osb,TOTAL,ggr,2141935.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,osb,TOTAL,handle,27039623.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,retail_sb,TOTAL,ggr,184475.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,retail_sb,TOTAL,handle,4605327.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,retail_sb,Tiverton Casino,ggr,37067.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,retail_sb,Tiverton Casino,handle,1238150.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,retail_sb,Twin River,ggr,147408.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,retail_sb,Twin River,handle,3367177.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,sb_total,TOTAL,ggr,2326410.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-05,sb_total,TOTAL,handle,31644950.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,igaming,TOTAL,ggr,5610314.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,igaming,TOTAL,handle,141557649.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,igaming,TOTAL,ngr,5610314.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,igaming_slots,TOTAL,ggr,4744102.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,igaming_slots,TOTAL,handle,98631428.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,igaming_slots,TOTAL,ngr,4744102.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,igaming_tables,TOTAL,ggr,866212.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,igaming_tables,TOTAL,handle,42926221.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,igaming_tables,TOTAL,ngr,866212.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2026.pdf
+RI,2026-06,osb,TOTAL,ggr,2259054.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,osb,TOTAL,handle,27575534.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,retail_sb,TOTAL,ggr,423824.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,retail_sb,TOTAL,handle,3898179.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,retail_sb,Tiverton Casino,ggr,93396.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,retail_sb,Tiverton Casino,handle,868958.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,retail_sb,Twin River,ggr,330428.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,retail_sb,Twin River,handle,3029221.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,sb_total,TOTAL,ggr,2682878.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-06,sb_total,TOTAL,handle,31473713.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2026.pdf
+RI,2026-07,igaming,TOTAL,ggr,6228599.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,igaming,TOTAL,handle,152634557.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,igaming,TOTAL,ngr,6228599.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,igaming_slots,TOTAL,ggr,5592175.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,igaming_slots,TOTAL,handle,106387460.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,igaming_slots,TOTAL,ngr,5592175.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,igaming_tables,TOTAL,ggr,636424.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,igaming_tables,TOTAL,handle,46247097.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,igaming_tables,TOTAL,ngr,636424.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-07,osb,TOTAL,ggr,2654411.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,osb,TOTAL,handle,21723164.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,retail_sb,TOTAL,ggr,323324.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,retail_sb,TOTAL,handle,3122363.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,retail_sb,Tiverton Casino,ggr,91587.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,retail_sb,Tiverton Casino,handle,772605.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,retail_sb,Twin River,ggr,231737.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,retail_sb,Twin River,handle,2349758.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,sb_total,TOTAL,ggr,2977735.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-07,sb_total,TOTAL,handle,24845527.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,igaming,TOTAL,ggr,6562641.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,igaming,TOTAL,handle,148440982.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,igaming,TOTAL,ngr,6562641.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,igaming_slots,TOTAL,ggr,5372395.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,igaming_slots,TOTAL,handle,109043302.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,igaming_slots,TOTAL,ngr,5372395.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,igaming_tables,TOTAL,ggr,1190246.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,igaming_tables,TOTAL,handle,39397680.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,igaming_tables,TOTAL,ngr,1190246.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-08,osb,TOTAL,ggr,1306656.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,osb,TOTAL,handle,22222579.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,retail_sb,TOTAL,ggr,126789.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,retail_sb,TOTAL,handle,3712008.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,retail_sb,Tiverton Casino,ggr,46874.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,retail_sb,Tiverton Casino,handle,949296.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,retail_sb,Twin River,ggr,79915.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,retail_sb,Twin River,handle,2762712.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,sb_total,TOTAL,ggr,1433445.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-08,sb_total,TOTAL,handle,25934587.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,igaming,TOTAL,ggr,5908198.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,igaming,TOTAL,handle,132916415.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,igaming,TOTAL,ngr,5908198.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,igaming_slots,TOTAL,ggr,5283206.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,igaming_slots,TOTAL,handle,100724273.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,igaming_slots,TOTAL,ngr,5283206.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,igaming_tables,TOTAL,ggr,624992.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,igaming_tables,TOTAL,handle,32192142.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,igaming_tables,TOTAL,ngr,624992.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-09,osb,TOTAL,ggr,2574813.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,osb,TOTAL,handle,29826633.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,retail_sb,TOTAL,ggr,527656.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,retail_sb,TOTAL,handle,6260503.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,retail_sb,Tiverton Casino,ggr,150356.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,retail_sb,Tiverton Casino,handle,1934259.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,retail_sb,Twin River,ggr,377300.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,retail_sb,Twin River,handle,4326244.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,sb_total,TOTAL,ggr,3102469.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-09,sb_total,TOTAL,handle,36087136.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,igaming,TOTAL,ggr,6084620.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,igaming,TOTAL,handle,149859244.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,igaming,TOTAL,ngr,6084620.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,igaming_slots,TOTAL,ggr,5161691.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,igaming_slots,TOTAL,handle,114659010.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,igaming_slots,TOTAL,ngr,5161691.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,igaming_tables,TOTAL,ggr,922929.0,Net Gaming Revenue (wagers - prizes),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,igaming_tables,TOTAL,handle,35200234.0,Wagers (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,igaming_tables,TOTAL,ngr,922929.0,"Net Gaming Revenue (wagers - prizes) (no promo deduction reported, so NGR = GGR)",https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/iGamingWebsiteDataFY2027.pdf
+RI,2026-10,osb,TOTAL,ggr,3336366.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,osb,TOTAL,handle,30274671.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,retail_sb,TOTAL,ggr,637672.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,retail_sb,TOTAL,handle,6994057.0,Twin River + Tiverton Casino,https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,retail_sb,Tiverton Casino,ggr,210994.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,retail_sb,Tiverton Casino,handle,2277598.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,retail_sb,Twin River,ggr,426678.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,retail_sb,Twin River,handle,4716459.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,sb_total,TOTAL,ggr,3974038.0,Book Revenue (write - payout),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
+RI,2026-10,sb_total,TOTAL,handle,37268728.0,Write (Accrual),https://www.rilot.com/content/dam/interactive/ilottery/pdfs/financial/SportsbookSummaryFY2027.pdf
