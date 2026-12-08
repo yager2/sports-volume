@@ -1,0 +1,1021 @@
+state,period,product,operator,metric,value,label,source_url
+IN,2024-01,osb,TOTAL,ggr,52151486.13,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,TOTAL,handle,465343294.51,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,BetWay.com,ggr,34073.59,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,BetWay.com,handle,466977.95,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,ESPNBet.com,ggr,1410989.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,ESPNBet.com,handle,30828179.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,HardRockSportsbook.com,ggr,535945.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,HardRockSportsbook.com,handle,5975448.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,IN.PointsBet.com,ggr,691835.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,IN.PointsBet.com,handle,7330903.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,IN.Unibet.com,ggr,17123.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,IN.Unibet.com,handle,1243801.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,IN.betrivers.com,ggr,897164.07,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,IN.betrivers.com,handle,10776600.04,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,Play.BallyBet.com,ggr,128366.66,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,Play.BallyBet.com,handle,2313377.7,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,Smarkets.com,ggr,27145.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,Smarkets.com,handle,318579.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,Sports.IN.BetMGM.com,ggr,4057129.84,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,Sports.IN.BetMGM.com,handle,35971698.67,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,Sportsbook.DraftKings.com,ggr,18743497.99,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,Sportsbook.DraftKings.com,handle,179778365.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,WilliamHill.com,ggr,2051117.03,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,WilliamHill.com,handle,29612569.86,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,WynnBet.com,ggr,0.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,WynnBet.com,handle,0.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,bet365.com,ggr,314833.95,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,bet365.com,handle,1131556.29,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,in.sportsbook.FanDuel.com,ggr,23242266.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,osb,in.sportsbook.FanDuel.com,handle,159595239.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,retail_sb,TOTAL,ggr,1355211.48,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,retail_sb,TOTAL,handle,15230063.35,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,sb_total,TOTAL,handle,480573357.96,Handle,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,sb_total,TOTAL,ngr,53469413.96,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-01,sb_total,TOTAL,tax,5079594.28,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-01-Revenue.xlsx
+IN,2024-02,osb,TOTAL,ggr,37240860.33,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,TOTAL,handle,397952497.17,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,BetWay.com,ggr,-15974.16,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,BetWay.com,handle,430719.42,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,ESPNBet.com,ggr,1120093.19,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,ESPNBet.com,handle,21568729.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,HardRockSportsbook.com,ggr,295712.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,HardRockSportsbook.com,handle,5936664.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,IN.Unibet.com,ggr,7959.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,IN.Unibet.com,handle,557048.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,IN.betrivers.com,ggr,626350.45,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,IN.betrivers.com,handle,9088462.11,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Play.BallyBet.com,ggr,87504.39,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Play.BallyBet.com,handle,1561549.75,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Smarkets.com,ggr,24835.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Smarkets.com,handle,253355.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Sports.IN.BetMGM.com,ggr,3222104.57,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Sports.IN.BetMGM.com,handle,30673600.25,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Sportsbook.DraftKings.com,ggr,13469949.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Sportsbook.DraftKings.com,handle,152260263.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Sportsbook.Fanatics.com,ggr,557109.22,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,Sportsbook.Fanatics.com,handle,6493792.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,WilliamHill.com,ggr,1330986.54,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,WilliamHill.com,handle,22040310.53,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,WynnBet.com,ggr,0.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,WynnBet.com,handle,0.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,bet365.com,ggr,2814673.73,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,bet365.com,handle,21090661.11,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,in.sportsbook.FanDuel.com,ggr,13699557.4,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,osb,in.sportsbook.FanDuel.com,handle,125997343.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,retail_sb,TOTAL,ggr,360210.93,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,retail_sb,TOTAL,handle,10723036.8,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,sb_total,TOTAL,handle,408675533.14,Handle,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,sb_total,TOTAL,ngr,37983487.93,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-02,sb_total,TOTAL,tax,3608431.37,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-02-Revenue.xlsx
+IN,2024-03,osb,TOTAL,ggr,36224229.6,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,TOTAL,handle,485426265.42,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,BetWay.com,ggr,61398.53,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,BetWay.com,handle,824956.42,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,ESPNBet.com,ggr,1126168.1,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,ESPNBet.com,handle,21161288.86,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,HardRockSportsbook.com,ggr,324005.66,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,HardRockSportsbook.com,handle,7905679.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,IN.Unibet.com,ggr,-30522.16,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,IN.Unibet.com,handle,437714.32,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,IN.betrivers.com,ggr,688524.12,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,IN.betrivers.com,handle,10254349.88,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Play.BallyBet.com,ggr,316533.49,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Play.BallyBet.com,handle,4741281.11,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Smarkets.com,ggr,23831.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Smarkets.com,handle,317549.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Sports.IN.BetMGM.com,ggr,2596979.36,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Sports.IN.BetMGM.com,handle,42325982.13,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Sportsbook.DraftKings.com,ggr,13638343.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Sportsbook.DraftKings.com,handle,184348316.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Sportsbook.Fanatics.com,ggr,759438.41,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,Sportsbook.Fanatics.com,handle,12458913.62,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,WilliamHill.com,ggr,1458368.94,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,WilliamHill.com,handle,27363114.38,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,WynnBet.com,ggr,0.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,WynnBet.com,handle,0.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,bet365.com,ggr,1350342.95,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,bet365.com,handle,20088650.38,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,in.sportsbook.FanDuel.com,ggr,13910818.2,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,osb,in.sportsbook.FanDuel.com,handle,153198470.32,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,retail_sb,TOTAL,ggr,1675240.97,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,retail_sb,TOTAL,handle,15330991.96,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,sb_total,TOTAL,handle,500757257.02,Handle,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,sb_total,TOTAL,ngr,39419739.45,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-03,sb_total,TOTAL,tax,3744875.27,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-03-Revenue.xlsx
+IN,2024-04,osb,TOTAL,ggr,38897364.9,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,TOTAL,handle,383490695.62,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,BetWay.com,ggr,3873.56,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,BetWay.com,handle,462749.59,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,ESPNBet.com,ggr,1336477.47,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,ESPNBet.com,handle,15297306.13,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,HardRockSportsbook.com,ggr,318503.14,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,HardRockSportsbook.com,handle,6118858.55,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,IN.Unibet.com,ggr,6516.48,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,IN.Unibet.com,handle,93318.22,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,IN.betrivers.com,ggr,416600.27,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,IN.betrivers.com,handle,7194249.75,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Play.BallyBet.com,ggr,603158.31,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Play.BallyBet.com,handle,6193819.95,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Smarkets.com,ggr,-567.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Smarkets.com,handle,304993.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Sports.IN.BetMGM.com,ggr,3594854.83,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Sports.IN.BetMGM.com,handle,31054374.45,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Sportsbook.DraftKings.com,ggr,13075021.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Sportsbook.DraftKings.com,handle,144172447.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Sportsbook.Fanatics.com,ggr,1045947.59,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,Sportsbook.Fanatics.com,handle,9052205.62,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,WilliamHill.com,ggr,1281509.91,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,WilliamHill.com,handle,18298092.38,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,WynnBet.com,ggr,0.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,WynnBet.com,handle,0.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,bet365.com,ggr,1378753.76,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,bet365.com,handle,16432594.68,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,in.sportsbook.FanDuel.com,ggr,15836715.58,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,osb,in.sportsbook.FanDuel.com,handle,128815686.3,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,retail_sb,TOTAL,ggr,180314.51,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,retail_sb,TOTAL,handle,10364621.12,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,sb_total,TOTAL,handle,393855317.1,Handle,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,sb_total,TOTAL,ngr,37081161.77,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-04,sb_total,TOTAL,tax,3522710.33,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-04-Revenue.xlsx
+IN,2024-05,osb,TOTAL,ggr,37551430.28,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,TOTAL,handle,351710445.79,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,BetWay.com,ggr,15177.66,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,BetWay.com,handle,452079.99,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,ESPNBet.com,ggr,1517336.21,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,ESPNBet.com,handle,14374714.57,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,HardRockSportsbook.com,ggr,489668.57,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,HardRockSportsbook.com,handle,5573705.4,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,IN.betrivers.com,ggr,522507.22,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,IN.betrivers.com,handle,5388426.35,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Play.BallyBet.com,ggr,531775.62,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Play.BallyBet.com,handle,5193514.98,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Smarkets.com,ggr,48089.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Smarkets.com,handle,310167.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Sports.IN.BetMGM.com,ggr,2460018.45,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Sports.IN.BetMGM.com,handle,31170317.29,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Sportsbook.DraftKings.com,ggr,12583405.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Sportsbook.DraftKings.com,handle,132717734.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Sportsbook.Fanatics.com,ggr,917643.05,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,Sportsbook.Fanatics.com,handle,8758714.86,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,WilliamHill.com,ggr,1254248.32,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,WilliamHill.com,handle,19149655.89,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,WynnBet.com,ggr,0.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,WynnBet.com,handle,0.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,bet365.com,ggr,1366084.83,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,bet365.com,handle,16524012.05,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,in.sportsbook.FanDuel.com,ggr,15845476.35,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,osb,in.sportsbook.FanDuel.com,handle,112097403.41,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,retail_sb,TOTAL,ggr,1143830.12,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,retail_sb,TOTAL,handle,9879702.65,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,sb_total,TOTAL,handle,361590149.1,Handle,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,sb_total,TOTAL,ngr,38985556.75,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-05,sb_total,TOTAL,tax,3703627.95,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-05-Revenue.xlsx
+IN,2024-06,osb,TOTAL,ggr,30008947.76,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,TOTAL,handle,290315550.55,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,BetWay.com,ggr,50452.48,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,BetWay.com,handle,404476.93,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,ESPNBet.com,ggr,1118150.24,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,ESPNBet.com,handle,9746192.6,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,HardRockSportsbook.com,ggr,451577.13,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,HardRockSportsbook.com,handle,9536167.54,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,IN.betrivers.com,ggr,355703.59,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,IN.betrivers.com,handle,4487047.31,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Play.BallyBet.com,ggr,101038.08,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Play.BallyBet.com,handle,1129597.14,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Smarkets.com,ggr,-3497.98,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Smarkets.com,handle,223374.37,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Sports.IN.BetMGM.com,ggr,3470936.53,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Sports.IN.BetMGM.com,handle,28171637.64,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Sportsbook.DraftKings.com,ggr,9933769.9,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Sportsbook.DraftKings.com,handle,113118098.49,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Sportsbook.Fanatics.com,ggr,757952.57,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,Sportsbook.Fanatics.com,handle,8008035.74,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,WilliamHill.com,ggr,768633.71,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,WilliamHill.com,handle,17436874.04,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,WynnBet.com,ggr,0.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,WynnBet.com,handle,0.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,bet365.com,ggr,1270002.39,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,bet365.com,handle,14414919.78,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,in.sportsbook.FanDuel.com,ggr,11734229.12,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,osb,in.sportsbook.FanDuel.com,handle,83639128.97,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,retail_sb,TOTAL,ggr,433340.93,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,retail_sb,TOTAL,handle,7850700.21,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,sb_total,TOTAL,handle,298166250.76,Handle,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,sb_total,TOTAL,ngr,30500913.89,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-06,sb_total,TOTAL,tax,2897586.85,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-06-Revenue.xlsx
+IN,2024-07,osb,TOTAL,ggr,28402433.97,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,TOTAL,handle,254882074.11,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,BetWay.com,ggr,1482.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,BetWay.com,handle,118069.63,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,ESPNBet.com,ggr,735920.7,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,ESPNBet.com,handle,6964902.9,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,HardRockSportsbook.com,ggr,227635.28,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,HardRockSportsbook.com,handle,4741954.09,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,IN.betrivers.com,ggr,278560.39,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,IN.betrivers.com,handle,4236772.03,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,Play.BallyBet.com,ggr,39029.06,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,Play.BallyBet.com,handle,1014979.18,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,Sports.IN.BetMGM.com,ggr,2493831.97,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,Sports.IN.BetMGM.com,handle,25408575.9,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,Sportsbook.DraftKings.com,ggr,10075749.99,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,Sportsbook.DraftKings.com,handle,94393609.72,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,Sportsbook.Fanatics.com,ggr,1162780.72,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,Sportsbook.Fanatics.com,handle,10676856.37,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,WilliamHill.com,ggr,1652980.45,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,WilliamHill.com,handle,16098439.99,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,bet365.com,ggr,1222892.35,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,bet365.com,handle,13098179.6,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,getsbk.com,ggr,18152.45,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,getsbk.com,handle,182189.69,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,in.sportsbook.FanDuel.com,ggr,10493418.61,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,osb,in.sportsbook.FanDuel.com,handle,77947545.01,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,retail_sb,TOTAL,ggr,1013467.64,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,retail_sb,TOTAL,handle,6189733.94,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,sb_total,TOTAL,handle,261071808.13,Handle,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,sb_total,TOTAL,ngr,29049092.22,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-07,sb_total,TOTAL,tax,2759663.7,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-07-Revenue.xlsx
+IN,2024-08,osb,TOTAL,ggr,27740268.65,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,TOTAL,handle,300042248.28,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,ESPNBet.com,ggr,812183.21,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,ESPNBet.com,handle,8205690.67,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,HardRockSportsbook.com,ggr,395304.57,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,HardRockSportsbook.com,handle,5043138.6,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,IN.betrivers.com,ggr,521021.32,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,IN.betrivers.com,handle,5108502.07,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,Play.BallyBet.com,ggr,169949.12,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,Play.BallyBet.com,handle,1849319.99,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,Sports.IN.BetMGM.com,ggr,3027964.22,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,Sports.IN.BetMGM.com,handle,30796242.95,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,Sportsbook.DraftKings.com,ggr,9861341.66,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,Sportsbook.DraftKings.com,handle,111467893.28,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,Sportsbook.Fanatics.com,ggr,1092434.98,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,Sportsbook.Fanatics.com,handle,12684501.12,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,WilliamHill.com,ggr,1435662.39,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,WilliamHill.com,handle,16818520.23,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,bet365.com,ggr,1161456.19,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,bet365.com,handle,14818059.47,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,getsbk.com,ggr,20600.11,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,getsbk.com,handle,174424.65,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,in.sportsbook.FanDuel.com,ggr,9242350.88,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,osb,in.sportsbook.FanDuel.com,handle,93075955.25,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,retail_sb,TOTAL,ggr,1677921.73,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,retail_sb,TOTAL,handle,7860632.92,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,sb_total,TOTAL,handle,307902881.22,Handle,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,sb_total,TOTAL,ngr,32079748.35,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-08,sb_total,TOTAL,tax,3047576.19,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-08-Revenue.xlsx
+IN,2024-09,osb,TOTAL,ggr,52402576.81,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,TOTAL,handle,469950583.34,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,ESPNBet.com,ggr,1210644.71,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,ESPNBet.com,handle,12526453.01,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,HardRockSportsbook.com,ggr,857953.28,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,HardRockSportsbook.com,handle,8810845.87,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,IN.betrivers.com,ggr,496038.43,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,IN.betrivers.com,handle,6274407.09,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,Play.BallyBet.com,ggr,302715.14,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,Play.BallyBet.com,handle,2291447.18,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,Sports.IN.BetMGM.com,ggr,5119730.66,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,Sports.IN.BetMGM.com,handle,36940349.87,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,Sportsbook.DraftKings.com,ggr,19683499.37,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,Sportsbook.DraftKings.com,handle,190304035.69,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,Sportsbook.Fanatics.com,ggr,1927982.13,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,Sportsbook.Fanatics.com,handle,20126163.77,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,WilliamHill.com,ggr,2067741.49,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,WilliamHill.com,handle,22922988.01,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,bet365.com,ggr,2490992.38,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,bet365.com,handle,21082491.83,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,getsbk.com,ggr,11201.96,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,getsbk.com,handle,294679.44,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,in.sportsbook.FanDuel.com,ggr,18234077.26,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,osb,in.sportsbook.FanDuel.com,handle,148376721.58,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,retail_sb,TOTAL,ggr,2851959.48,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,retail_sb,TOTAL,handle,13893071.92,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,sb_total,TOTAL,handle,483843655.07,Handle,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,sb_total,TOTAL,ngr,52997723.32,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-09,sb_total,TOTAL,tax,5034783.76,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-09-Revenue.xlsx
+IN,2024-10,osb,TOTAL,ggr,34530604.0,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,TOTAL,handle,523369102.65,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,ESPNBet.com,ggr,751483.59,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,ESPNBet.com,handle,15106838.03,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,HardRockSportsbook.com,ggr,281500.69,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,HardRockSportsbook.com,handle,12291246.95,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,IN.betrivers.com,ggr,265592.03,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,IN.betrivers.com,handle,7564156.41,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,Play.BallyBet.com,ggr,246576.58,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,Play.BallyBet.com,handle,2583922.03,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,Sports.IN.BetMGM.com,ggr,2892674.44,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,Sports.IN.BetMGM.com,handle,37964030.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,Sportsbook.DraftKings.com,ggr,11067941.95,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,Sportsbook.DraftKings.com,handle,193077024.91,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,Sportsbook.Fanatics.com,ggr,2085114.75,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,Sportsbook.Fanatics.com,handle,26813045.88,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,WilliamHill.com,ggr,1463601.37,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,WilliamHill.com,handle,24110460.78,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,bet365.com,ggr,1913614.11,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,bet365.com,handle,24409872.6,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,getsbk.com,ggr,2479.49,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,getsbk.com,handle,283072.06,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,in.sportsbook.FanDuel.com,ggr,13560025.0,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,osb,in.sportsbook.FanDuel.com,handle,179165433.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,retail_sb,TOTAL,ggr,551456.68,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,retail_sb,TOTAL,handle,14540332.48,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,sb_total,TOTAL,handle,537909434.91,Handle,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,sb_total,TOTAL,ngr,35153484.29,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-10,sb_total,TOTAL,tax,3339581.01,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-10-Revenue.xlsx
+IN,2024-11,osb,TOTAL,ggr,66479850.54,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,TOTAL,handle,597729858.62,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,ESPNBet.com,ggr,1326963.39,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,ESPNBet.com,handle,18185695.86,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,HardRockSportsbook.com,ggr,1147899.35,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,HardRockSportsbook.com,handle,13886702.76,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,IN.betrivers.com,ggr,687222.16,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,IN.betrivers.com,handle,9609063.91,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,Play.BallyBet.com,ggr,259239.47,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,Play.BallyBet.com,handle,3664711.81,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,Sports.IN.BetMGM.com,ggr,5595074.37,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,Sports.IN.BetMGM.com,handle,47606702.48,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,Sportsbook.DraftKings.com,ggr,25816034.46,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,Sportsbook.DraftKings.com,handle,205412018.46,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,Sportsbook.Fanatics.com,ggr,2654391.48,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,Sportsbook.Fanatics.com,handle,28932129.55,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,WilliamHill.com,ggr,2510009.95,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,WilliamHill.com,handle,28777489.72,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,bet365.com,ggr,2797349.9,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,bet365.com,handle,26912140.92,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,getsbk.com,ggr,12632.23,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,getsbk.com,handle,312415.64,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,in.sportsbook.FanDuel.com,ggr,23673033.78,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,osb,in.sportsbook.FanDuel.com,handle,214430787.51,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,retail_sb,TOTAL,ggr,2340904.46,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,retail_sb,TOTAL,handle,16632754.61,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,sb_total,TOTAL,handle,614362612.97,Handle,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,sb_total,TOTAL,ngr,68591522.96,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-11,sb_total,TOTAL,tax,6516194.08,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-11-Revenue.xlsx
+IN,2024-12,osb,TOTAL,ggr,29848778.79,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,TOTAL,handle,548638366.22,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,ESPNBet.com,ggr,951956.31,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,ESPNBet.com,handle,19376624.96,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,HardRockSportsbook.com,ggr,295509.29,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,HardRockSportsbook.com,handle,10042278.82,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,IN.betrivers.com,ggr,364671.49,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,IN.betrivers.com,handle,8632379.46,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,Play.BallyBet.com,ggr,144825.02,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,Play.BallyBet.com,handle,3229252.19,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,Sports.IN.BetMGM.com,ggr,2485858.26,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,Sports.IN.BetMGM.com,handle,39468902.66,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,Sportsbook.DraftKings.com,ggr,11879912.44,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,Sportsbook.DraftKings.com,handle,185666957.31,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,Sportsbook.Fanatics.com,ggr,1702487.39,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,Sportsbook.Fanatics.com,handle,26496440.35,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,WilliamHill.com,ggr,1436544.99,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,WilliamHill.com,handle,28118031.3,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,bet365.com,ggr,1673008.73,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,bet365.com,handle,28075447.9,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,getsbk.com,ggr,22915.14,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,getsbk.com,handle,298239.27,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,in.sportsbook.FanDuel.com,ggr,8891089.73,Gross Receipts,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,osb,in.sportsbook.FanDuel.com,handle,199233812.0,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,retail_sb,TOTAL,ggr,-90688.94,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,retail_sb,TOTAL,handle,14986039.78,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,sb_total,TOTAL,handle,563624406.26,Handle,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,sb_total,TOTAL,ngr,31479014.08,Taxable AGR,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2024-12,sb_total,TOTAL,tax,2990506.3,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2024/2024-12-Revenue.xlsx
+IN,2025-01,osb,TOTAL,ggr,56417682.5,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,TOTAL,handle,525599122.27,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,ESPNBet.com,ggr,1076484.21,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,ESPNBet.com,handle,16132488.0,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,HardRockSportsbook.com,ggr,598593.68,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,HardRockSportsbook.com,handle,10521214.61,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,IN.betrivers.com,ggr,782448.3,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,IN.betrivers.com,handle,9986523.63,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,Play.BallyBet.com,ggr,210777.98,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,Play.BallyBet.com,handle,2612903.34,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,Sports.IN.BetMGM.com,ggr,3930388.66,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,Sports.IN.BetMGM.com,handle,36447887.48,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,Sportsbook.DraftKings.com,ggr,20118089.22,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,Sportsbook.DraftKings.com,handle,184893149.89,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,Sportsbook.Fanatics.com,ggr,1925837.82,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,Sportsbook.Fanatics.com,handle,26318720.39,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,WilliamHill.com,ggr,1667837.85,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,WilliamHill.com,handle,28588284.82,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,bet365.com,ggr,2301069.12,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,bet365.com,handle,29096379.51,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,getsbk.com,ggr,9966.68,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,getsbk.com,handle,377276.09,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,in.sportsbook.FanDuel.com,ggr,23796188.98,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,osb,in.sportsbook.FanDuel.com,handle,180624294.51,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,retail_sb,TOTAL,ggr,611971.63,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,retail_sb,TOTAL,handle,13106327.9,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,sb_total,TOTAL,handle,538705451.21,Handle,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,sb_total,TOTAL,ngr,55066011.47,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-01,sb_total,TOTAL,tax,5231271.07,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-01-Revenue.xlsx
+IN,2025-02,osb,TOTAL,ggr,46890657.86,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,TOTAL,handle,423809234.96,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,ESPNBet.com,ggr,1221256.05,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,ESPNBet.com,handle,13258105.06,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,HardRockSportsbook.com,ggr,421703.87,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,HardRockSportsbook.com,handle,7542493.05,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,IN.betrivers.com,ggr,559056.52,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,IN.betrivers.com,handle,8171105.28,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,Play.BallyBet.com,ggr,60258.9,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,Play.BallyBet.com,handle,2027476.96,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,Sports.IN.BetMGM.com,ggr,2860529.07,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,Sports.IN.BetMGM.com,handle,29039752.94,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,Sportsbook.DraftKings.com,ggr,16874778.76,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,Sportsbook.DraftKings.com,handle,150486241.46,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,Sportsbook.Fanatics.com,ggr,1567521.05,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,Sportsbook.Fanatics.com,handle,25967664.0,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,WilliamHill.com,ggr,1960185.63,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,WilliamHill.com,handle,25212237.5,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,bet365.com,ggr,2165181.73,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,bet365.com,handle,28411109.77,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,getsbk.com,ggr,2366.55,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,getsbk.com,handle,225416.42,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,in.sportsbook.FanDuel.com,ggr,19197819.73,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,osb,in.sportsbook.FanDuel.com,handle,133467632.52,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,retail_sb,TOTAL,ggr,412064.38,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,retail_sb,TOTAL,handle,9080146.16,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,sb_total,TOTAL,handle,432889381.16,Handle,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,sb_total,TOTAL,ngr,47745086.22,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-02,sb_total,TOTAL,tax,4535784.0,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-02-Revenue.xlsx
+IN,2025-03,osb,TOTAL,ggr,33874449.88,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,TOTAL,handle,539974590.72,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,ESPNBet.com,ggr,793416.75,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,ESPNBet.com,handle,16128701.16,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,HardRockSportsbook.com,ggr,512374.8,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,HardRockSportsbook.com,handle,11480261.04,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,IN.betrivers.com,ggr,917543.16,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,IN.betrivers.com,handle,14417726.04,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,Play.BallyBet.com,ggr,96897.73,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,Play.BallyBet.com,handle,2651106.93,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,Sports.IN.BetMGM.com,ggr,2752525.92,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,Sports.IN.BetMGM.com,handle,37637262.15,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,Sportsbook.DraftKings.com,ggr,13371038.58,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,Sportsbook.DraftKings.com,handle,195690878.72,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,Sportsbook.Fanatics.com,ggr,962284.47,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,Sportsbook.Fanatics.com,handle,37746282.47,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,WilliamHill.com,ggr,685003.3,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,WilliamHill.com,handle,27476768.49,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,bet365.com,ggr,1185899.62,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,bet365.com,handle,30313816.87,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,getsbk.com,ggr,17071.52,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,getsbk.com,handle,504829.89,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,in.sportsbook.FanDuel.com,ggr,12580394.03,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,osb,in.sportsbook.FanDuel.com,handle,165926956.96,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,retail_sb,TOTAL,ggr,1121146.09,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,retail_sb,TOTAL,handle,13603862.23,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,sb_total,TOTAL,handle,553578452.95,Handle,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,sb_total,TOTAL,ngr,35789455.29,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-03,sb_total,TOTAL,tax,3399998.31,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-03-Revenue.xlsx
+IN,2025-04,osb,TOTAL,ggr,40732760.12,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,TOTAL,handle,427054760.0,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,ESPNBet.com,ggr,1539407.47,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,ESPNBet.com,handle,12863628.47,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,HardRockSportsbook.com,ggr,1097590.27,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,HardRockSportsbook.com,handle,11143289.47,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,IN.betrivers.com,ggr,603677.99,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,IN.betrivers.com,handle,7965565.08,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,Play.BallyBet.com,ggr,27260.83,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,Play.BallyBet.com,handle,2016282.52,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,Sports.IN.BetMGM.com,ggr,3394042.09,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,Sports.IN.BetMGM.com,handle,31044354.14,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,Sportsbook.DraftKings.com,ggr,14309367.4,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,Sportsbook.DraftKings.com,handle,156505607.87,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,Sportsbook.Fanatics.com,ggr,2229815.86,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,Sportsbook.Fanatics.com,handle,26184320.8,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,WilliamHill.com,ggr,996513.57,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,WilliamHill.com,handle,19517344.82,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,bet365.com,ggr,2516035.14,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,bet365.com,handle,27456186.93,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,getsbk.com,ggr,24832.45,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,getsbk.com,handle,244260.42,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,in.sportsbook.FanDuel.com,ggr,13994217.05,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,osb,in.sportsbook.FanDuel.com,handle,132113919.48,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,retail_sb,TOTAL,ggr,690266.32,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,retail_sb,TOTAL,handle,10045088.58,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,sb_total,TOTAL,handle,437099848.58,Handle,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,sb_total,TOTAL,ngr,40165025.94,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-04,sb_total,TOTAL,tax,3815677.53,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-04-Revenue.xlsx
+IN,2025-05,osb,TOTAL,ggr,41018569.67,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,TOTAL,handle,424442335.66,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,ESPNBet.com,ggr,1128675.24,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,ESPNBet.com,handle,12100682.85,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,HardRockSportsbook.com,ggr,439855.55,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,HardRockSportsbook.com,handle,11133542.0,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,IN.betrivers.com,ggr,390393.59,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,IN.betrivers.com,handle,6989579.55,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,Play.BallyBet.com,ggr,79080.44,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,Play.BallyBet.com,handle,2160396.67,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,Sports.IN.BetMGM.com,ggr,3180435.15,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,Sports.IN.BetMGM.com,handle,32850106.79,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,Sportsbook.DraftKings.com,ggr,14122711.04,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,Sportsbook.DraftKings.com,handle,158559579.55,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,Sportsbook.Fanatics.com,ggr,2594177.27,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,Sportsbook.Fanatics.com,handle,27529703.28,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,WilliamHill.com,ggr,1236413.0,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,WilliamHill.com,handle,20011838.72,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,bet365.com,ggr,2246473.55,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,bet365.com,handle,24816707.47,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,getsbk.com,ggr,20403.23,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,getsbk.com,handle,322009.37,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,in.sportsbook.FanDuel.com,ggr,15579951.61,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,osb,in.sportsbook.FanDuel.com,handle,127968189.41,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,retail_sb,TOTAL,ggr,1038753.38,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,retail_sb,TOTAL,handle,8829170.62,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,sb_total,TOTAL,handle,433271496.07,Handle,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,sb_total,TOTAL,ngr,43777882.79,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-05,sb_total,TOTAL,tax,4158898.84,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-05-Revenue.xlsx
+IN,2025-06,osb,TOTAL,ggr,46152663.14,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,TOTAL,handle,344256751.24,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,ESPNBet.com,ggr,1156254.23,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,ESPNBet.com,handle,8593051.05,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,HardRockSportsbook.com,ggr,1053954.81,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,HardRockSportsbook.com,handle,8860727.95,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,IN.betrivers.com,ggr,640532.12,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,IN.betrivers.com,handle,5475976.63,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,Play.BallyBet.com,ggr,174147.8,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,Play.BallyBet.com,handle,2001825.54,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,Sports.IN.BetMGM.com,ggr,3618814.63,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,Sports.IN.BetMGM.com,handle,28527450.7,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,Sportsbook.DraftKings.com,ggr,16801440.05,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,Sportsbook.DraftKings.com,handle,130857195.09,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,Sportsbook.Fanatics.com,ggr,2963443.58,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,Sportsbook.Fanatics.com,handle,24419613.03,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,WilliamHill.com,ggr,1916084.02,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,WilliamHill.com,handle,16094876.0,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,bet365.com,ggr,2249434.1,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,bet365.com,handle,19589397.17,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,getsbk.com,ggr,-2788.44,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,getsbk.com,handle,159556.4,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,in.sportsbook.FanDuel.com,ggr,15581346.24,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,osb,in.sportsbook.FanDuel.com,handle,99677081.68,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,retail_sb,TOTAL,ggr,803263.1,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,retail_sb,TOTAL,handle,7205661.02,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,sb_total,TOTAL,handle,351462411.93,Handle,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,sb_total,TOTAL,ngr,45341194.11,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-06,sb_total,TOTAL,tax,4307413.55,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-06-Revenue.xlsx
+IN,2025-07,osb,TOTAL,ggr,33661448.78,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,TOTAL,handle,280089368.92,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,ESPNBet.com,ggr,741520.79,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,ESPNBet.com,handle,6265340.82,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,HardRockSportsbook.com,ggr,694641.49,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,HardRockSportsbook.com,handle,6464375.0,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,IN.betrivers.com,ggr,495037.35,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,IN.betrivers.com,handle,4880184.48,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,Play.BallyBet.com,ggr,219554.47,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,Play.BallyBet.com,handle,1925088.98,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,Sports.IN.BetMGM.com,ggr,2904132.62,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,Sports.IN.BetMGM.com,handle,21315446.27,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,Sportsbook.DraftKings.com,ggr,12567712.83,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,Sportsbook.DraftKings.com,handle,104483592.44,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,Sportsbook.Fanatics.com,ggr,1966861.23,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,Sportsbook.Fanatics.com,handle,20087062.69,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,WilliamHill.com,ggr,1443205.4,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,WilliamHill.com,handle,15915382.0,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,bet365.com,ggr,1848497.12,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,bet365.com,handle,17183739.24,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,getsbk.com,ggr,-20599.63,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,getsbk.com,handle,133356.23,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,in.sportsbook.FanDuel.com,ggr,10800885.11,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,osb,in.sportsbook.FanDuel.com,handle,81435800.77,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,retail_sb,TOTAL,ggr,780631.35,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,retail_sb,TOTAL,handle,4806305.22,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,sb_total,TOTAL,handle,284895674.61,Handle,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,sb_total,TOTAL,ngr,34447022.52,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-07,sb_total,TOTAL,tax,3272737.25,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-07-Revenue.xlsx
+IN,2025-08,osb,TOTAL,ggr,44223964.47,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,TOTAL,handle,354505793.67,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,ESPNBet.com,ggr,1053045.22,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,ESPNBet.com,handle,9666447.13,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,HardRockSportsbook.com,ggr,1123256.29,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,HardRockSportsbook.com,handle,7673971.0,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,IN.betrivers.com,ggr,592883.05,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,IN.betrivers.com,handle,5682131.1,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,Play.BallyBet.com,ggr,140655.62,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,Play.BallyBet.com,handle,1822760.6,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,Sports.IN.BetMGM.com,ggr,3319420.85,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,Sports.IN.BetMGM.com,handle,25075127.64,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,Sportsbook.DraftKings.com,ggr,17302555.57,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,Sportsbook.DraftKings.com,handle,135189780.82,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,Sportsbook.Fanatics.com,ggr,2905963.71,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,Sportsbook.Fanatics.com,handle,26424714.9,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,WilliamHill.com,ggr,1610412.01,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,WilliamHill.com,handle,21838819.0,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,bet365.com,ggr,2287196.69,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,bet365.com,handle,20487658.39,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,getsbk.com,ggr,18495.24,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,getsbk.com,handle,307589.54,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,in.sportsbook.FanDuel.com,ggr,13870080.22,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,osb,in.sportsbook.FanDuel.com,handle,100336793.55,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,retail_sb,TOTAL,ggr,1337735.75,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,retail_sb,TOTAL,handle,6639592.56,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,sb_total,TOTAL,handle,361145386.23,Handle,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,sb_total,TOTAL,ngr,45512936.28,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-08,sb_total,TOTAL,tax,4323728.92,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-08-Revenue.xlsx
+IN,2025-09,osb,TOTAL,ggr,36934811.25,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,TOTAL,handle,516809675.59,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,ESPNBet.com,ggr,1164275.97,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,ESPNBet.com,handle,14215461.32,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,HardRockSportsbook.com,ggr,981313.14,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,HardRockSportsbook.com,handle,11868192.55,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,IN.betrivers.com,ggr,467082.92,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,IN.betrivers.com,handle,7179230.03,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,Play.BallyBet.com,ggr,126117.85,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,Play.BallyBet.com,handle,2533143.87,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,Sports.IN.BetMGM.com,ggr,2879478.74,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,Sports.IN.BetMGM.com,handle,34632950.26,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,Sportsbook.DraftKings.com,ggr,9942175.17,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,Sportsbook.DraftKings.com,handle,196324371.84,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,Sportsbook.Fanatics.com,ggr,2117768.24,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,Sportsbook.Fanatics.com,handle,32950119.62,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,WilliamHill.com,ggr,1744888.73,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,WilliamHill.com,handle,28252850.36,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,bet365.com,ggr,2757808.92,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,bet365.com,handle,28562594.01,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,getsbk.com,ggr,23197.76,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,getsbk.com,handle,258481.48,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,in.sportsbook.FanDuel.com,ggr,14730703.81,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,osb,in.sportsbook.FanDuel.com,handle,160032280.25,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,retail_sb,TOTAL,ggr,824250.57,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,retail_sb,TOTAL,handle,15028159.21,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,sb_total,TOTAL,handle,531837834.8,Handle,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,sb_total,TOTAL,ngr,42691071.25,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-09,sb_total,TOTAL,tax,4055651.76,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-09-Revenue.xlsx
+IN,2025-10,osb,TOTAL,ggr,47611910.79,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,TOTAL,handle,595392623.92,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,ESPNBet.com,ggr,1232170.31,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,ESPNBet.com,handle,17460055.15,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,HardRockSportsbook.com,ggr,1128616.67,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,HardRockSportsbook.com,handle,13247347.62,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,IN.betrivers.com,ggr,572049.67,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,IN.betrivers.com,handle,7593826.2,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,Play.BallyBet.com,ggr,239618.26,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,Play.BallyBet.com,handle,2941516.01,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,Sports.IN.BetMGM.com,ggr,3992394.69,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,Sports.IN.BetMGM.com,handle,38629477.71,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,Sportsbook.DraftKings.com,ggr,16776629.43,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,Sportsbook.DraftKings.com,handle,214726330.01,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,Sportsbook.Fanatics.com,ggr,2777377.19,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,Sportsbook.Fanatics.com,handle,39179186.62,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,WilliamHill.com,ggr,2113758.25,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,WilliamHill.com,handle,28454713.55,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,bet365.com,ggr,2842328.12,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,bet365.com,handle,35116784.23,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,getsbk.com,ggr,11186.37,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,getsbk.com,handle,140658.85,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,in.sportsbook.FanDuel.com,ggr,15925781.83,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,osb,in.sportsbook.FanDuel.com,handle,197902727.97,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,retail_sb,TOTAL,ggr,1223704.21,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,retail_sb,TOTAL,handle,16162306.26,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,sb_total,TOTAL,handle,611554929.97,Handle,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,sb_total,TOTAL,ngr,43885869.24,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-10,sb_total,TOTAL,tax,4169157.64,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-10-Revenue.xlsx
+IN,2025-11,osb,TOTAL,ggr,66775154.51,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,TOTAL,handle,620880508.15,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,ESPNBet.com,ggr,1722754.37,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,ESPNBet.com,handle,17561408.87,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,HardRockSportsbook.com,ggr,1317757.14,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,HardRockSportsbook.com,handle,14493229.33,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,IN.betrivers.com,ggr,843334.82,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,IN.betrivers.com,handle,9476832.62,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,Play.BallyBet.com,ggr,141800.6,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,Play.BallyBet.com,handle,4312059.61,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,Sports.IN.BetMGM.com,ggr,4847571.37,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,Sports.IN.BetMGM.com,handle,44499454.72,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,Sportsbook.DraftKings.com,ggr,22428639.77,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,Sportsbook.DraftKings.com,handle,217266878.54,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,Sportsbook.Fanatics.com,ggr,3001096.94,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,Sportsbook.Fanatics.com,handle,37521588.14,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,WilliamHill.com,ggr,1874766.2,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,WilliamHill.com,handle,29812567.2,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,bet365.com,ggr,3100028.75,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,bet365.com,handle,60550111.43,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,getsbk.com,ggr,5891.82,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,getsbk.com,handle,211660.67,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,in.sportsbook.FanDuel.com,ggr,27491512.73,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,osb,in.sportsbook.FanDuel.com,handle,185174717.02,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,retail_sb,TOTAL,ggr,1361689.21,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,retail_sb,TOTAL,handle,20111641.86,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,sb_total,TOTAL,handle,640992150.01,Handle,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,sb_total,TOTAL,ngr,69052680.79,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-11,sb_total,TOTAL,tax,6560004.74,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-11-Revenue.xlsx
+IN,2025-12,osb,TOTAL,ggr,64559940.44,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,TOTAL,handle,527159046.55,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,HardRockSportsbook.com,ggr,1631677.93,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,HardRockSportsbook.com,handle,10792528.54,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,IN.betrivers.com,ggr,550336.21,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,IN.betrivers.com,handle,7719505.43,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,Play.BallyBet.com,ggr,455678.47,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,Play.BallyBet.com,handle,3421308.72,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,Sports.IN.BetMGM.com,ggr,4296658.72,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,Sports.IN.BetMGM.com,handle,46633978.72,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,Sportsbook.DraftKings.com,ggr,23293572.33,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,Sportsbook.DraftKings.com,handle,191589997.83,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,Sportsbook.Fanatics.com,ggr,3602052.64,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,Sportsbook.Fanatics.com,handle,37483991.56,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,WilliamHill.com,ggr,2073511.26,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,WilliamHill.com,handle,26385250.91,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,bet365.com,ggr,4219773.1,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,bet365.com,handle,37900052.94,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,getsbk.com,ggr,8761.38,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,getsbk.com,handle,161248.53,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,in.sportsbook.FanDuel.com,ggr,23155794.76,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,in.sportsbook.FanDuel.com,handle,152822627.92,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,theScore.com,ggr,1272123.64,Gross Receipts,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,osb,theScore.com,handle,12248555.45,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,retail_sb,TOTAL,ggr,1394677.25,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,retail_sb,TOTAL,handle,17214477.82,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,sb_total,TOTAL,handle,544373524.36,Handle,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,sb_total,TOTAL,ngr,65018191.87,Taxable AGR,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2025-12,sb_total,TOTAL,tax,6176728.21,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2025/2025-12-Revenue.xlsx
+IN,2026-01,osb,TOTAL,ggr,48558107.82,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,TOTAL,handle,511758748.09,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,HardRockSportsbook.com,ggr,1303926.27,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,HardRockSportsbook.com,handle,13057242.82,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,IN.betrivers.com,ggr,301031.81,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,IN.betrivers.com,handle,6941670.24,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,Play.BallyBet.com,ggr,183929.18,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,Play.BallyBet.com,handle,2504652.62,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,Sports.IN.BetMGM.com,ggr,2418215.51,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,Sports.IN.BetMGM.com,handle,45557374.67,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,Sportsbook.DraftKings.com,ggr,15618520.75,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,Sportsbook.DraftKings.com,handle,186560445.13,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,Sportsbook.Fanatics.com,ggr,3151317.56,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,Sportsbook.Fanatics.com,handle,33637994.06,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,WilliamHill.com,ggr,1770548.17,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,WilliamHill.com,handle,26901012.24,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,bet365.com,ggr,4019601.77,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,bet365.com,handle,31401771.65,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,getsbk.com,ggr,-117.38,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,getsbk.com,handle,126165.02,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,in.sportsbook.FanDuel.com,ggr,18846261.44,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,in.sportsbook.FanDuel.com,handle,153416231.57,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,theScore.com,ggr,944872.74,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,osb,theScore.com,handle,11654188.07,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,retail_sb,TOTAL,ggr,519030.92,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,retail_sb,TOTAL,handle,11650959.91,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,sb_total,TOTAL,handle,523409708.38,Handle,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,sb_total,TOTAL,ngr,49284325.43,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-01,sb_total,TOTAL,tax,4682011.01,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-01-Revenue.xlsx
+IN,2026-02,osb,TOTAL,ggr,41231768.88,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,TOTAL,handle,422904686.42,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,HardRockSportsbook.com,ggr,915582.97,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,HardRockSportsbook.com,handle,10470635.39,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,IN.betrivers.com,ggr,519617.78,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,IN.betrivers.com,handle,5939572.64,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,Play.BallyBet.com,ggr,225511.91,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,Play.BallyBet.com,handle,2224241.28,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,Sports.IN.BetMGM.com,ggr,2997705.63,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,Sports.IN.BetMGM.com,handle,37850896.69,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,Sportsbook.DraftKings.com,ggr,15183796.7,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,Sportsbook.DraftKings.com,handle,155690097.38,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,Sportsbook.Fanatics.com,ggr,1881159.95,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,Sportsbook.Fanatics.com,handle,31005316.34,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,WilliamHill.com,ggr,1852660.64,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,WilliamHill.com,handle,21536526.92,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,bet365.com,ggr,2581943.1,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,bet365.com,handle,31697774.84,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,getsbk.com,ggr,1539.06,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,getsbk.com,handle,68445.58,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,in.sportsbook.FanDuel.com,ggr,14304182.26,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,in.sportsbook.FanDuel.com,handle,116092102.09,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,theScore.com,ggr,768068.88,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,osb,theScore.com,handle,10329077.27,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,retail_sb,TOTAL,ggr,249021.01,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,retail_sb,TOTAL,handle,7897946.19,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,sb_total,TOTAL,handle,430802632.61,Handle,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,sb_total,TOTAL,ngr,41562704.54,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-02,sb_total,TOTAL,tax,3948456.98,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-02-Revenue.xlsx
+IN,2026-03,osb,TOTAL,ggr,48007188.78,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,TOTAL,handle,506911751.35,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,HardRockSportsbook.com,ggr,1076350.12,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,HardRockSportsbook.com,handle,13171650.07,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,IN.betrivers.com,ggr,515666.06,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,IN.betrivers.com,handle,6943942.55,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,Play.BallyBet.com,ggr,173415.81,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,Play.BallyBet.com,handle,2181774.27,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,Sports.IN.BetMGM.com,ggr,3698001.48,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,Sports.IN.BetMGM.com,handle,39275725.78,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,Sportsbook.DraftKings.com,ggr,16889099.42,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,Sportsbook.DraftKings.com,handle,178905736.33,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,Sportsbook.Fanatics.com,ggr,3199579.1,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,Sportsbook.Fanatics.com,handle,44012218.11,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,WilliamHill.com,ggr,2322316.65,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,WilliamHill.com,handle,26572758.29,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,bet365.com,ggr,4016477.0,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,bet365.com,handle,42002895.69,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,getsbk.com,ggr,1100.54,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,getsbk.com,handle,91296.76,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,in.sportsbook.FanDuel.com,ggr,15159354.1,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,in.sportsbook.FanDuel.com,handle,142791440.03,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,theScore.com,ggr,955828.5,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,osb,theScore.com,handle,10962313.47,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,retail_sb,TOTAL,ggr,1127098.48,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,retail_sb,TOTAL,handle,10876129.63,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,sb_total,TOTAL,handle,517787880.98,Handle,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,sb_total,TOTAL,ngr,49053048.23,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-03,sb_total,TOTAL,tax,4660039.66,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-03-Revenue.xlsx
+IN,2026-04,osb,TOTAL,ggr,49032571.72,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,TOTAL,handle,482648181.46,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,HardRockSportsbook.com,ggr,1279267.78,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,HardRockSportsbook.com,handle,12819513.93,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,IN.betrivers.com,ggr,446845.19,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,IN.betrivers.com,handle,7863797.95,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,Play.BallyBet.com,ggr,117627.72,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,Play.BallyBet.com,handle,1799554.51,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,Sports.IN.BetMGM.com,ggr,3158318.51,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,Sports.IN.BetMGM.com,handle,34774854.9,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,Sportsbook.DraftKings.com,ggr,16114691.19,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,Sportsbook.DraftKings.com,handle,170744124.24,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,Sportsbook.Fanatics.com,ggr,4404465.02,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,Sportsbook.Fanatics.com,handle,52490398.16,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,WilliamHill.com,ggr,1808370.77,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,WilliamHill.com,handle,23078905.51,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,bet365.com,ggr,4315901.69,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,bet365.com,handle,39470453.9,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,getsbk.com,ggr,7408.17,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,getsbk.com,handle,73523.13,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,in.sportsbook.FanDuel.com,ggr,16568790.85,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,in.sportsbook.FanDuel.com,handle,129488314.58,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,theScore.com,ggr,810884.83,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,osb,theScore.com,handle,10044740.65,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,retail_sb,TOTAL,ggr,911092.64,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,retail_sb,TOTAL,handle,8726586.54,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,sb_total,TOTAL,handle,491374768.0,Handle,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,sb_total,TOTAL,ngr,49711539.32,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-04,sb_total,TOTAL,tax,4722596.23,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-04-Revenue.xlsx
+IN,2026-05,osb,TOTAL,ggr,49272805.15,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,TOTAL,handle,420539805.67,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,HardRockSportsbook.com,ggr,1347656.81,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,HardRockSportsbook.com,handle,9749056.59,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,IN.betrivers.com,ggr,376665.06,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,IN.betrivers.com,handle,7980229.33,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,Play.BallyBet.com,ggr,279497.87,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,Play.BallyBet.com,handle,2431115.37,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,Sports.IN.BetMGM.com,ggr,4095664.31,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,Sports.IN.BetMGM.com,handle,33255120.85,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,Sportsbook.DraftKings.com,ggr,14623926.03,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,Sportsbook.DraftKings.com,handle,155761575.63,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,Sportsbook.Fanatics.com,ggr,3577825.16,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,Sportsbook.Fanatics.com,handle,35137475.5,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,WilliamHill.com,ggr,2029573.8,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,WilliamHill.com,handle,20821905.69,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,bet365.com,ggr,4167394.63,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,bet365.com,handle,29269739.81,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,getsbk.com,ggr,-4167.26,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,getsbk.com,handle,143638.36,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,in.sportsbook.FanDuel.com,ggr,17901634.36,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,in.sportsbook.FanDuel.com,handle,118094174.62,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,theScore.com,ggr,877134.38,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,osb,theScore.com,handle,7895773.92,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,retail_sb,TOTAL,ggr,894472.17,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,retail_sb,TOTAL,handle,7657500.34,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,sb_total,TOTAL,handle,428197306.76,Handle,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,sb_total,TOTAL,ngr,50254086.67,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-05,sb_total,TOTAL,tax,4774138.29,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-05-Revenue.xlsx
+IN,2026-06,osb,TOTAL,ggr,34726368.68,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,TOTAL,handle,396535972.01,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,HardRockSportsbook.com,ggr,1176280.81,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,HardRockSportsbook.com,handle,10777852.62,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,IN.betrivers.com,ggr,430144.68,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,IN.betrivers.com,handle,9811537.36,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,Play.BallyBet.com,ggr,227664.95,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,Play.BallyBet.com,handle,2028218.54,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,Sports.IN.BetMGM.com,ggr,2509371.68,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,Sports.IN.BetMGM.com,handle,32711354.93,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,Sportsbook.DraftKings.com,ggr,10464710.06,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,Sportsbook.DraftKings.com,handle,147174009.0,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,Sportsbook.Fanatics.com,ggr,2432222.91,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,Sportsbook.Fanatics.com,handle,31461167.54,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,WilliamHill.com,ggr,1428984.03,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,WilliamHill.com,handle,16473150.66,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,bet365.com,ggr,3665362.21,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,bet365.com,handle,29955137.3,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,getsbk.com,ggr,-52135.2,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,getsbk.com,handle,90826.21,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,in.sportsbook.FanDuel.com,ggr,11875493.74,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,in.sportsbook.FanDuel.com,handle,108450998.09,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,theScore.com,ggr,568268.81,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,osb,theScore.com,handle,7601719.76,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,retail_sb,TOTAL,ggr,914834.49,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,retail_sb,TOTAL,handle,6860704.53,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,sb_total,TOTAL,handle,403396676.72,Handle,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,sb_total,TOTAL,ngr,36980185.35,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-06,sb_total,TOTAL,tax,3513117.62,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-06-Revenue.xlsx
+IN,2026-07,osb,TOTAL,ggr,40809430.9,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,TOTAL,handle,377607677.81,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,HardRockSportsbook.com,ggr,1393948.98,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,HardRockSportsbook.com,handle,11053522.42,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,IN.betrivers.com,ggr,569724.14,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,IN.betrivers.com,handle,7036201.08,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,Play.BallyBet.com,ggr,222013.48,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,Play.BallyBet.com,handle,1249303.93,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,Sports.IN.BetMGM.com,ggr,3807838.03,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,Sports.IN.BetMGM.com,handle,32074825.09,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,Sportsbook.DraftKings.com,ggr,14058728.33,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,Sportsbook.DraftKings.com,handle,137030149.87,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,Sportsbook.Fanatics.com,ggr,2599228.26,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,Sportsbook.Fanatics.com,handle,30790057.76,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,WilliamHill.com,ggr,1160340.07,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,WilliamHill.com,handle,15556855.69,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,bet365.com,ggr,3569627.71,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,bet365.com,handle,31478468.01,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,getsbk.com,ggr,15327.35,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,getsbk.com,handle,175233.8,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,in.sportsbook.FanDuel.com,ggr,12796866.88,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,in.sportsbook.FanDuel.com,handle,103373824.3,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,theScore.com,ggr,615787.67,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,osb,theScore.com,handle,7789235.86,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,retail_sb,TOTAL,ggr,558745.57,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,retail_sb,TOTAL,handle,6584928.59,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,sb_total,TOTAL,handle,384192606.4,Handle,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,sb_total,TOTAL,ngr,40081565.32,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-07,sb_total,TOTAL,tax,3807748.71,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-07-Revenue.xlsx
+IN,2026-08,osb,TOTAL,ggr,35115402.26,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,TOTAL,handle,360975607.28,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,HardRockSportsbook.com,ggr,1007508.52,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,HardRockSportsbook.com,handle,11188379.23,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,IN.betrivers.com,ggr,485986.9,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,IN.betrivers.com,handle,6085884.77,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,Play.BallyBet.com,ggr,190889.38,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,Play.BallyBet.com,handle,1292833.61,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,Sports.IN.BetMGM.com,ggr,2753217.41,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,Sports.IN.BetMGM.com,handle,26893667.57,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,Sportsbook.DraftKings.com,ggr,12404964.12,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,Sportsbook.DraftKings.com,handle,130404938.28,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,Sportsbook.Fanatics.com,ggr,2984988.88,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,Sportsbook.Fanatics.com,handle,30241826.86,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,WilliamHill.com,ggr,1365225.26,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,WilliamHill.com,handle,18952359.99,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,bet365.com,ggr,2641544.92,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,bet365.com,handle,28641780.91,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,getsbk.com,ggr,4995.55,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,getsbk.com,handle,26167.7,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,in.sportsbook.FanDuel.com,ggr,10292705.17,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,in.sportsbook.FanDuel.com,handle,99778180.08,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,theScore.com,ggr,983376.15,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,osb,theScore.com,handle,7469588.28,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,retail_sb,TOTAL,ggr,1025094.45,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,retail_sb,TOTAL,handle,6489365.9,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,sb_total,TOTAL,handle,367464973.18,Handle,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,sb_total,TOTAL,ngr,36649343.95,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-08,sb_total,TOTAL,tax,3481687.67,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.xlsx
+IN,2026-09,osb,TOTAL,ggr,47570848.74,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,TOTAL,handle,531149380.21,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,HardRockSportsbook.com,ggr,1733934.2,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,HardRockSportsbook.com,handle,14886065.61,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,IN.betrivers.com,ggr,373631.88,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,IN.betrivers.com,handle,7993213.5,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,Play.BallyBet.com,ggr,194174.0,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,Play.BallyBet.com,handle,1582618.97,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,Sports.IN.BetMGM.com,ggr,3984382.35,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,Sports.IN.BetMGM.com,handle,33335455.57,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,Sportsbook.DraftKings.com,ggr,16734090.25,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,Sportsbook.DraftKings.com,handle,193721111.39,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,Sportsbook.Fanatics.com,ggr,3189889.5,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,Sportsbook.Fanatics.com,handle,38669844.13,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,WilliamHill.com,ggr,1762255.28,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,WilliamHill.com,handle,25416611.61,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,bet365.com,ggr,4772044.46,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,bet365.com,handle,40410516.03,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,getsbk.com,ggr,8658.65,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,getsbk.com,handle,49352.7,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,in.sportsbook.FanDuel.com,ggr,14167961.41,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,in.sportsbook.FanDuel.com,handle,164598719.34,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,theScore.com,ggr,649826.76,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,osb,theScore.com,handle,10485871.36,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,retail_sb,TOTAL,ggr,1574661.31,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,retail_sb,TOTAL,handle,9322577.29,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,sb_total,TOTAL,handle,540471957.5,Handle,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,sb_total,TOTAL,ngr,49047340.78,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-09,sb_total,TOTAL,tax,4659497.37,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-09-Revenue.xlsx
+IN,2026-10,osb,TOTAL,ggr,62604191.83,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,TOTAL,handle,578143865.92,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,HardRockSportsbook.com,ggr,1892096.92,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,HardRockSportsbook.com,handle,15498735.07,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,IN.betrivers.com,ggr,505123.11,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,IN.betrivers.com,handle,7737709.69,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,Play.BallyBet.com,ggr,210902.98,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,Play.BallyBet.com,handle,1814949.08,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,Sports.IN.BetMGM.com,ggr,3438714.53,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,Sports.IN.BetMGM.com,handle,36678000.54,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,Sportsbook.DraftKings.com,ggr,21808805.66,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,Sportsbook.DraftKings.com,handle,204178665.17,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,Sportsbook.Fanatics.com,ggr,4328544.4,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,Sportsbook.Fanatics.com,handle,45401525.88,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,WilliamHill.com,ggr,2067864.88,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,WilliamHill.com,handle,26378180.63,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,bet365.com,ggr,5931091.58,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,bet365.com,handle,45474229.2,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,getsbk.com,ggr,12164.83,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,getsbk.com,handle,61034.87,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,in.sportsbook.FanDuel.com,ggr,21530003.2,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,in.sportsbook.FanDuel.com,handle,185977783.91,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,theScore.com,ggr,878879.74,Gross Receipts,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,osb,theScore.com,handle,8943051.88,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,retail_sb,TOTAL,ggr,1593384.18,Gross Receipts (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,retail_sb,TOTAL,handle,11616570.59,Handle (sum of SW Details rows),https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,sb_total,TOTAL,handle,589760436.41,Handle,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,sb_total,TOTAL,ngr,64110333.72,Taxable AGR,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
+IN,2026-10,sb_total,TOTAL,tax,6090481.69,Sports Wagering Tax,https://www.in.gov/igc/files/reports/2026/2026-10-Revenue.xlsx
