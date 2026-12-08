@@ -149,7 +149,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
   <div class="scroll"><table class="stack" id="cov"></table></div>
 </div></section>
 
-<footer class="band"><div class="wrap">Built from public regulator filings by the state-gaming-tracker scripts. Data file: <a href="data.json">data.json</a>. <span id="built"></span></div></footer>
+<footer class="band"><div class="wrap">Built from public regulator filings by the state-gaming-tracker scripts. Data: <a href="https://github.com/yager2/sports-volume/tree/main/state-gaming-tracker/data">CSV files on GitHub</a>. <span id="built"></span></div></footer>
 <div id="tip" role="tooltip"></div>
 
 <script>
@@ -348,7 +348,7 @@ $("rank").onkeydown=e=>{const r=e.target.closest(".row");if(r&&(e.key==="Enter"|
 const fromHash=()=>{const m=location.hash.match(/^#st-([a-z]{2})$/);const st=m?m[1].toUpperCase():null;if(D&&st!==S.st&&(!st||D.states[st])){S.st=st;render()}};
 addEventListener("hashchange",fromHash);
 const ro=new ResizeObserver(()=>{if(!D)return;map();trend.draw&&trend.draw();companies.draw&&companies.draw()});
-fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{D=d;
+(window.SGR_DATA?Promise.resolve(window.SGR_DATA):fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})).then(d=>{D=d;
   const n=D.months.length,cnt=k=>Object.keys(D.states).filter(st=>["osb","igaming"].some(v=>val(st,v,"ggr",k)!=null||val(st,v,"handle",k)!=null)).length;
   const full=cnt(n-1)>=cnt(n-2)-1?n-1:n-2;S.i=full;
   $("month").innerHTML=D.months.map((m,k)=>`<option value="${k}">${esc(mLab(m))}</option>`).reverse().join("");$("month").value=S.i;

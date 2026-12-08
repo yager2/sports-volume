@@ -110,8 +110,22 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         "rollup": [p for p in PARENT_ORDER if in_rollup(p)],
     }
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    blob = json.dumps(data, separators=(",", ":"))
     with open(out, "w", encoding="utf-8") as f:
-        json.dump(data, f, separators=(",", ":"))
+        f.write(blob)
+    page = open(os.path.join(HERE, "site", "index.html"), encoding="utf-8").read()
+    # Standalone copy: data inlined, so it opens straight from disk (no web server, no host).
+    inline = "<script>window.SGR_DATA=" + blob.replace("</", "<\\/") + "</script>\n<script>"
+    standalone = page.replace("<script>\n{", inline + "\n{", 1)
+    with open(os.path.join(HERE, "state_gaming_dashboard.html"), "w", encoding="utf-8") as f:
+        f.write(standalone)
+    # GitHub Pages copy at the repository root (Settings > Pages > folder /docs).
+    docs = os.path.join(os.path.dirname(HERE), "docs")
+    if os.path.isdir(docs):
+        with open(os.path.join(docs, "index.html"), "w", encoding="utf-8") as f:
+            f.write(page)
+        with open(os.path.join(docs, "data.json"), "w", encoding="utf-8") as f:
+            f.write(blob)
     return out
 
 

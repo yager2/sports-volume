@@ -32,8 +32,12 @@ the regulator document it came from.
 - Controls: vertical (online sports / online casino), metric (GGR, handle, hold, NGR, promos,
   tax) and month. Click a state, or link straight to one with `#st-mi`.
 - `run.py` rewrites `site/data.json` on every run (`python build_site.py` does it alone).
-- To view locally: `python -m http.server -d site`, then open http://localhost:8000.
-- To host it free: enable GitHub Pages on a public repo and point it at the `site` folder.
+- **No hosting needed:** `state_gaming_dashboard.html` is the same page with the data built in.
+  Download it and double-click; it opens in any browser, offline.
+- **Free website:** `docs/` at the repository root holds a copy for GitHub Pages. In the repo's
+  Settings > Pages choose "Deploy from a branch", pick the branch and the `/docs` folder; the site
+  appears at https://yager2.github.io/sports-volume/.
+- To view the `site` folder locally: `python -m http.server -d site`, then open http://localhost:8000.
 
 ## Coverage
 
