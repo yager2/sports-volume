@@ -81,6 +81,8 @@ def main(argv):
     if "--no-excel" not in argv:
         import build_workbook
         print("workbook:", build_workbook.build())
+        import build_site
+        print("dashboard data:", build_site.build())
 
 
 if __name__ == "__main__":

@@ -22,6 +22,19 @@ Open **`state_gaming_tracker.xlsx`**:
 
 Hold %, promo % and YoY are live Excel formulas.
 
+## Interactive dashboard
+
+`site/index.html` is a web dashboard over the same data: a tile map of the states coloured by
+the chosen metric, a ranking, the monthly trend, parent-company share, an operator table for
+any state you click, auto-written data notes and the full source list. Every figure links to
+the regulator document it came from.
+
+- Controls: vertical (online sports / online casino), metric (GGR, handle, hold, NGR, promos,
+  tax) and month. Click a state, or link straight to one with `#st-mi`.
+- `run.py` rewrites `site/data.json` on every run (`python build_site.py` does it alone).
+- To view locally: `python -m http.server -d site`, then open http://localhost:8000.
+- To host it free: enable GitHub Pages on a public repo and point it at the `site` folder.
+
 ## Coverage
 
 - **Automated (15)**: CT, DE, IA, IL, IN, LA, MI, NJ, OH, PA, RI, TN, VA, VT, WV
