@@ -35,7 +35,7 @@ the regulator document it came from.
 - **No hosting needed:** `state_gaming_dashboard.html` is the same page with the data built in.
   Download it and double-click; it opens in any browser, offline.
 - **Free website:** `docs/` at the repository root holds a copy for GitHub Pages. In the repo's
-  Settings > Pages choose "Deploy from a branch", pick the branch and the `/docs` folder; the site
+  Settings > Pages choose "Deploy from a branch", pick `main` and the `/docs` folder; the site
   appears at https://yager2.github.io/sports-volume/.
 - To view the `site` folder locally: `python -m http.server -d site`, then open http://localhost:8000.
 
@@ -94,8 +94,9 @@ Results: `data/states/<st>.csv` (one per state, merged so history is kept),
 `data/all_states_long.csv`, `data/run_log.txt`, `SOURCES.md`, `state_gaming_tracker.xlsx`.
 Downloads are cached in `.cache/`. `START_PERIOD` (default `2024-01`) sets the earliest month.
 
-`.github/workflows/update.yml` runs everything every three days on GitHub Actions and
-commits the new data and workbook.
+`.github/workflows/state_gaming.yml` (at the repository root, so GitHub runs it) does all of
+this every three days on GitHub Actions once it is on `main`, and commits the new data, workbook
+and dashboard, which refreshes the GitHub Pages site.
 
 ## Adding a state
 
