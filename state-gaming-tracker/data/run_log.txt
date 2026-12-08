@@ -1,0 +1,2 @@
+run 2026-12-08 14:53 UTC
+OK    NJ    1222 rows scraped,   1211 stored, latest 2026-10  (4s)
