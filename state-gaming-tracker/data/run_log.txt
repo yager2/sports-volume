@@ -1,2 +1,2 @@
-run 2026-12-08 14:57 UTC
-OK    IN_   1020 rows scraped,   1020 stored, latest 2026-10  (3s)
+run 2026-12-08 15:02 UTC
+OK    PA   10908 rows scraped,  10908 stored, latest 2026-10  (2s)

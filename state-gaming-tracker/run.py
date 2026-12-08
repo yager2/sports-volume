@@ -33,6 +33,20 @@ def combine() -> str:
     for p in sorted(glob.glob(os.path.join(STATE_DIR, "*.csv"))):
         with open(p, newline="", encoding="utf-8") as f:
             rows += list(csv.DictReader(f))
+    # hand-entered figures for states that can't be scraped (data/manual/<st>.csv,
+    # same columns). A scraped figure always wins over a manual one.
+    have = {(r["state"], r["period"], r["product"], r["operator"], r["metric"]) for r in rows}
+    for p in sorted(glob.glob(os.path.join(DATA_DIR, "manual", "*.csv"))):
+        with open(p, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if not r.get("value") or r["state"].startswith("#"):
+                    continue
+                r.setdefault("operator", "TOTAL")
+                r["operator"] = r["operator"] or "TOTAL"
+                k = (r["state"], r["period"], r["product"], r["operator"], r["metric"])
+                if k not in have:
+                    r["label"] = (r.get("label") or "") + " [manual entry]"
+                    rows.append({c: r.get(c, "") for c in COLUMNS})
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS)
         w.writeheader()

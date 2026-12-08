@@ -154,7 +154,7 @@ def _parse_ig(body: bytes, url: str) -> list[Row]:
         out.append(Row(STATE, p, "igaming", met, v, url, op, "sum of slots + tables + poker"))
         if met == "ggr":
             out.append(Row(STATE, p, "igaming", "ngr", v, url, op,
-                           "= Gross Revenue (PA allows no iGaming promo deduction)"))
+                           "Gross Revenue (PA allows no iGaming promo deduction, so NGR = GGR)"))
     return out
 
 
