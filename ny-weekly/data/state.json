@@ -26,10 +26,10 @@
    "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars.xlsx"
   },
   "DraftKings": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/weekly-mobile-sports-wagering-report-draftkings.xlsx|Thu, 03 Dec 2026 20:38:28 GMT",
-   "last_modified": "Thu, 03 Dec 2026 20:38:28 GMT",
-   "latest_week": "2026-11-29",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/weekly-mobile-sports-wagering-report-draftkings.xlsx"
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20DraftKings.xlsx|Wed, 09 Dec 2026 20:43:42 GMT",
+   "last_modified": "Wed, 09 Dec 2026 20:43:42 GMT",
+   "latest_week": "2026-12-06",
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20DraftKings.xlsx"
   },
   "FanDuel": {
    "key": "https://gaming.ny.gov/system/files/documents/2026/12/weekly-mobile-sports-wagering-report-fanduel.xlsx|Thu, 03 Dec 2026 20:46:47 GMT",
@@ -87,6 +87,10 @@
    "Caesars": {
     "file_modified": "Wed, 09 Dec 2026 20:42:23 GMT",
     "seen_utc": "2026-12-09T20:43:25Z"
+   },
+   "DraftKings": {
+    "file_modified": "Wed, 09 Dec 2026 20:43:42 GMT",
+    "seen_utc": "2026-12-09T20:44:24Z"
    }
   }
  }
