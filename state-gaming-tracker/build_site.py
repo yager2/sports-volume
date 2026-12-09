@@ -87,6 +87,18 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         if est.get((st, prod, met)):
             est_out[k] = {str(mi[p]): lab for p, lab in est[(st, prod, met)].items()}
 
+    # Online casino is tracked on GGR only. A state that publishes no iGaming GGR
+    # but does publish its taxable revenue (WV) shows that figure, flagged.
+    proxy = {}
+    for st in {k.split("|")[0] for k in totals if k.split("|")[1] == "igaming"}:
+        g, n = f"{st}|igaming|ggr", f"{st}|igaming|ngr"
+        if g not in totals and n in totals:
+            totals[g], src[g] = totals[n], src[n]
+            proxy[g] = (f"{st} publishes no online casino GGR; its reported taxable revenue "
+                        "(adjusted gross receipts) is shown instead")
+            for (st2, prod, met), by_name in list(ops.items()):
+                if st2 == st and prod == "igaming" and met == "ngr" and (st, prod, "ggr") not in ops:
+                    ops[(st, prod, "ggr")] = by_name
     op_out = {}
     for (st, prod, met), by_name in ops.items():
         if met not in ("handle", "ggr", "ngr"):
@@ -114,6 +126,7 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         "urls": urls,
         "combined": sorted(combined),
         "est": est_out,
+        "proxy": proxy,
         "ops": op_out,
         "parents": PARENT_ORDER + [NOT_REPORTED, STATE_RUN],
         "rollup": [p for p in PARENT_ORDER if in_rollup(p)],
