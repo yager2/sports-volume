@@ -1,2 +1,25 @@
-run 2026-12-09 15:40 UTC
-OK    OR_    136 rows scraped,    136 stored, latest 2026-10  (11s)
+run 2026-12-09 15:43 UTC
+OK    CT    2040 rows scraped,   2040 stored, latest 2026-10  (0s)
+OK    DC     894 rows scraped,    894 stored, latest 2026-10  (0s)
+OK    DE    2210 rows scraped,   2209 stored, latest 2026-11  (0s)
+OK    IA    1292 rows scraped,   1292 stored, latest 2026-10  (0s)
+OK    IL    4032 rows scraped,   4032 stored, latest 2026-09  (0s)
+OK    IN_   1020 rows scraped,   1020 stored, latest 2026-10  (1s)
+OK    LA     340 rows scraped,    340 stored, latest 2026-10  (0s)
+OK    MA    1604 rows scraped,   1604 stored, latest 2026-10  (2s)
+OK    MD    5110 rows scraped,   5110 stored, latest 2026-10  (1s)
+OK    MI    3858 rows scraped,   3858 stored, latest 2026-10  (1s)
+OK    MT     140 rows scraped,    140 stored, latest 2026-11  (0s)
+OK    NC     128 rows scraped,    128 stored, latest 2026-10  (1s)
+OK    NH     272 rows scraped,    272 stored, latest 2026-10  (0s)
+OK    NJ    1222 rows scraped,   1211 stored, latest 2026-10  (2s)
+OK    NY     972 rows scraped,    972 stored, latest 2026-10  (0s)
+FAIL  OH  FileNotFoundError: https://casinocontrol.ohio.gov/about/revenue-reports
+OK    OR_    136 rows scraped,    136 stored, latest 2026-10  (7s)
+OK    PA   10908 rows scraped,  10908 stored, latest 2026-10  (2s)
+OK    RI     628 rows scraped,    628 stored, latest 2026-10  (0s)
+FAIL  TN  RuntimeError: fetch failed: https://www.tn.gov/swac/reports.html: 403 Client Error: Forbidden for url: https://www.tn.gov/swac/reports.html
+OK    VA     170 rows scraped,    170 stored, latest 2026-10  (0s)
+OK    VT      92 rows scraped,     92 stored, latest 2026-10  (0s)
+OK    WV    2004 rows scraped,   2004 stored, latest 2026-11  (1s)
+OK    WY    1000 rows scraped,   1000 stored, latest 2026-10  (0s)
