@@ -50,9 +50,19 @@ Example row (format only - not a real figure):
 AZ,2026-10,osb,TOTAL,handle,750000000,Gross wagering (online),https://gaming.az.gov/resources/reports
 ```
 
-## Operator mapping overrides
+## Which app runs under each casino licensee (PA, IL, MD)
 
-`data/operator_map_overrides.csv` maps an operator name, exactly as the regulator reports it,
-to a brand and parent company. A row here wins over the rules in `tracker/operators.py`.
-Columns: `state, reported_name, brand, parent, basis`. Use a parent name from the By Company
-sheet (e.g. `DraftKings`, `Flutter (FanDuel)`) so it groups with the others.
+Pennsylvania, Illinois and Maryland report revenue by casino licensee, not by app, so
+they are left out of market share. `data/operator_map_overrides.csv` lists every licensee
+name they report (one row per state, name and product, with its last-12-month GGR so you
+can see which ones matter). To map them:
+
+1. On GitHub open `state-gaming-tracker/data/operator_map_overrides.csv` and click the pencil.
+2. In the `app` column type the app, e.g. `FanDuel`, `DraftKings`, `Fanatics`, `BetRivers`,
+   `BetMGM`, `Caesars`, `bet365`, `ESPN BET`, `Hard Rock`, `Bally Bet`. Short names are fine.
+   The company is worked out from it; put it in `parent` only to override that.
+   If one licensee runs several apps, type `mixed`.
+3. Optionally note your source in `basis`. Commit to `main`; the site rebuilds in a few minutes.
+
+A state joins market share only for months in which **every** row with revenue is mapped,
+so a half-filled state never skews the shares. Leave a row blank to keep it unmapped.

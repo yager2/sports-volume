@@ -48,14 +48,18 @@ def _hdr(ws, r, c, v, fill=HDR, font=FH):
 
 def _aggregate(ops, product, metric):
     """{(state, period, parent): value} over rows whose brand is known."""
-    agg = defaultdict(float)
+    agg, gap = defaultdict(float), set()
     for r in ops:
         if r["product"] != product or r["metric"] != metric:
             continue
         brand, parent, _ = classify(r["state"], r["operator"], r["product"])
         if in_rollup(parent):
             agg[(r["state"], r["period"], parent)] += r["value"]
-    return agg
+        elif r["value"]:
+            gap.add((r["state"], r["period"]))
+    # a state-month with any unmapped revenue is left out entirely (a partial split
+    # would overstate the apps that are mapped), unless it is all state-run/unmapped anyway
+    return defaultdict(float, {k: v for k, v in agg.items() if (k[0], k[1]) not in gap})
 
 
 def _parents(present):

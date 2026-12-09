@@ -297,11 +297,13 @@ function trend(){
   trend.draw=draw;draw();
 }
 function opsFor(st,v,m){return(D.ops[st+"|"+v+"|"+m]||[])}
+// brand split usable in month k only if no revenue that month is unmapped (licensee-only rows)
+const fullSplit=(st,v,m,k)=>{const o=opsFor(st,v,m);return o.some(r=>D.rollup.includes(r[2])&&r[3][k]!=null)&&!o.some(r=>!D.rollup.includes(r[2])&&r[3][k])};
 function shareData(){
   const v=S.v,m=["ggr","handle","ngr"].includes(S.m)?S.m:"ggr",n=D.months.length;
-  let set;if(S.st)set=opsFor(S.st,v,m).some(r=>D.rollup.includes(r[2]))?[S.st]:[];else set=Object.keys(D.states).filter(st=>{const o=opsFor(st,v,m).filter(r=>D.rollup.includes(r[2]));if(!o.length)return false;for(let k=n-13;k<n-1;k++)if(!o.some(r=>r[3][k]!=null))return false;return true});
+  let set;if(S.st)set=D.months.some((_,k)=>fullSplit(S.st,v,m,k))?[S.st]:[];else set=Object.keys(D.states).filter(st=>{for(let k=n-13;k<n-1;k++)if(!fullSplit(st,v,m,k))return false;return true});
   const by=D.months.map(()=>({}));
-  for(const st of set)for(const[,,p,vals]of opsFor(st,v,m)){if(!D.rollup.includes(p))continue;vals.forEach((x,k)=>{if(x!=null)by[k][p]=(by[k][p]||0)+x})}
+  for(const st of set)for(const[,,p,vals]of opsFor(st,v,m)){if(!D.rollup.includes(p))continue;vals.forEach((x,k)=>{if(x!=null&&fullSplit(st,v,m,k))by[k][p]=(by[k][p]||0)+x})}
   return{m,set,by};
 }
 const colorOf=p=>{const top=["Flutter (FanDuel)","DraftKings","BetMGM (MGM/Entain JV)","Fanatics","Caesars","bet365","PENN (theScore Bet / ESPN BET)","Hard Rock Digital"];const k=top.indexOf(p);return k>=0?`var(${COL[k]})`:"var(--c9)"};
@@ -314,13 +316,13 @@ function companies(){
   const{m,set,by}=shareData(),v=S.v,i=S.i,n=D.months.length,ml=m==="handle"?"handle":m.toUpperCase();
   $("co").hidden=false;
   // every state with a brand split in the selected month (table); 'set' (trend + cards) = states with 12 straight months
-  const brandStates=Object.keys(D.states).filter(st=>opsFor(st,v,m).some(r=>D.rollup.includes(r[2])&&r[3][i]!=null));
+  const brandStates=Object.keys(D.states).filter(st=>fullSplit(st,v,m,i));
   const noSplit=statesFor(v,m).filter(st=>val(st,v,m,i)!=null&&!brandStates.includes(st));
   $("coT").textContent=S.st?`${NAMES[S.st]}: ${VNAME[v]} market share`:`${VNAME[v][0].toUpperCase()+VNAME[v].slice(1)} market share: FanDuel, DraftKings, Fanatics, RSI`;
   if(!set.length){$("coN").textContent=`${NAMES[S.st]} does not report ${VNAME[v]} revenue by app, so no market share. `+(["PA","IL","MD"].includes(S.st)?"It names only the casino licensee, not the app.":["DE","RI"].includes(S.st)?"It is a state-run monopoly.":"It publishes statewide totals only.");["coK","share","coL","ms","msN"].forEach(k=>$(k).innerHTML="");return}
   const cur=focusShare(by[i]),prev=i>=12?focusShare(by[i-12]):null;
   const lo=Math.max(0,i-11),ltm={t:0};for(let k=lo;k<=i;k++){const f=focusShare(by[k]);for(const q in f)ltm[q]=(ltm[q]||0)+f[q]}
-  $("coN").innerHTML=`Share of ${esc(ml)} ${S.st?"in "+esc(NAMES[S.st]):"across the "+set.length+" states that name the app every month of the last year: "+esc(set.join(", "))}. ${S.m!==m?"Shown on GGR, as "+esc(MET[v].find(x=>x[0]===S.m)[1])+" is not split by app. ":""}${S.st?"":(()=>{const lic=noSplit.filter(x=>["PA","IL","MD"].includes(x)),sr=noSplit.filter(x=>["DE","RI"].includes(x)),rest=noSplit.filter(x=>!lic.includes(x)&&!sr.includes(x));return"Not included, as they don't report by app: "+[lic.length?esc(lic.join(", "))+" (casino licensee only)":"",sr.length?esc(sr.join(", "))+" (state-run)":"",rest.length?esc(rest.join(", "))+" (statewide totals only)":""].filter(Boolean).join("; ")+"."})()} RSI = Rush Street Interactive (BetRivers).`;
+  $("coN").innerHTML=`Share of ${esc(ml)} ${S.st?"in "+esc(NAMES[S.st]):"across the "+set.length+" states that name the app every month of the last year: "+esc(set.join(", "))}. ${S.m!==m?"Shown on GGR, as "+esc(MET[v].find(x=>x[0]===S.m)[1])+" is not split by app. ":""}${S.st?"":(()=>{const lic=noSplit.filter(x=>opsFor(x,v,m).some(r=>r[2]==="Brand not reported (licensee only)"&&r[3][i])),sr=noSplit.filter(x=>["DE","RI"].includes(x)),rest=noSplit.filter(x=>!lic.includes(x)&&!sr.includes(x));return"Not included, as they don't report by app: "+[lic.length?esc(lic.join(", "))+" (casino licensee only, map them in data/operator_map_overrides.csv)":"",sr.length?esc(sr.join(", "))+" (state-run)":"",rest.length?esc(rest.join(", "))+" (statewide totals only)":""].filter(Boolean).join("; ")+"."})()} RSI = Rush Street Interactive (BetRivers).`;
   const card=([p,nm,c])=>{const x=cur.t?(cur[p]||0)/cur.t:null,y=prev&&prev.t?(prev[p]||0)/prev.t:null,d=x!=null&&y!=null?x-y:null;
     return`<div class="kpi co" style="--cc:${c}"><div class="nm">${esc(nm)}</div><div class="v">${pct(x)}</div><div class="k">${esc(mLab(D.months[i]))} · ${esc(money(cur[p]||0))} ${esc(ml)}</div><div class="k">${d==null?"–":`<span class="${d>=0?"up":"down"}">${d>=0?"+":""}${(d*100).toFixed(1)} pts</span>`} vs a year earlier</div><div class="k">12-month share: ${pct(ltm.t?(ltm[p]||0)/ltm.t:null)}</div></div>`};
   const big=Object.keys(by[i]).filter(p=>!FOC.includes(p)&&p!=="Other / independent").sort((a,b)=>by[i][b]-by[i][a]).slice(0,2);

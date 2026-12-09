@@ -102,11 +102,27 @@ def _overrides():
     if os.path.exists(path):
         for r in csv.DictReader(open(path, newline="", encoding="utf-8")):
             if r.get("state") and r.get("reported_name"):
-                out[(r["state"].strip().upper(), _clean(r["reported_name"]).lower())] = r
+                prod = (r.get("product") or "").strip().lower()
+                prod = "osb" if "sport" in prod else "igaming" if "casino" in prod or "igaming" in prod else ""
+                out[(r["state"].strip().upper(), _clean(r["reported_name"]).lower(), prod)] = r
     return out
 
 
 _OVR = None
+
+# short names accepted in data/operator_map_overrides.csv -> parent company
+ALIASES = [(r"fan ?duel|flutter", FLUTTER), (r"draft ?kings|golden nugget", DK), (r"fanatics", FAN),
+           (r"rsi|rush street|betrivers|bet rivers|playsugarhouse|sugarhouse", RSI), (r"mgm|borgata", MGM),
+           (r"caesars|harrah|william hill|horseshoe", CZR), (r"bet ?365", B365),
+           (r"penn|espn|thescore|hollywood|barstool", PENN), (r"hard ?rock", HRD), (r"bally", BALLY),
+           (r"licensee only|unknown|mixed", NOT_REPORTED)]
+
+
+def _parent_alias(x):
+    for pat, parent in ALIASES:
+        if re.search(pat, x, re.I):
+            return parent
+    return x if x in PARENT_ORDER else OTHER
 
 
 def classify(state, name, product=""):
@@ -115,9 +131,12 @@ def classify(state, name, product=""):
     if _OVR is None:
         _OVR = _overrides()
     n = _clean(name)
-    o = _OVR.get((state, n.lower()))
-    if o:
-        return o.get("brand") or n, o.get("parent") or OTHER, "manual override: " + (o.get("basis") or "")
+    vert = "osb" if product == "osb" else "igaming" if product.startswith("igaming") else ""
+    o = _OVR.get((state, n.lower(), vert)) or _OVR.get((state, n.lower(), ""))
+    if o and (o.get("app") or o.get("parent") or "").strip():
+        parent = _parent_alias((o.get("parent") or o.get("app") or "").strip())
+        return ((o.get("app") or o.get("brand") or n).strip(), parent,
+                "your mapping: " + (o.get("basis") or "entered in data/operator_map_overrides.csv"))
     if state == "CT" and n.startswith("Mohegan Digital") and product.startswith("igaming"):
         return ("Mohegan Sun Casino", OTHER,
                 "CT licensee Mohegan Digital; online casino brand is Mohegan Sun Casino (tribal-owned)")
