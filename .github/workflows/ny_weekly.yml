@@ -1,0 +1,59 @@
+name: ny-weekly
+
+# Watches New York's weekly mobile sports wagering files around the clock and
+# republishes docs/ny/ (GitHub Pages) + sends the alert within about a minute of
+# a new file. NY usually posts Thu/Fri 6am-6pm CT, but holiday weeks move.
+#
+# GitHub caps a job at 6 hours, so this is a relay: each run watches for ~5h35m,
+# then starts the next run of itself (a workflow_dispatch made with the job's
+# own token is allowed to start a run). The hand-over gap is about a minute.
+# To switch it off: Actions > ny-weekly > "..." > Disable workflow.
+# The hourly schedule is only a safety net in case the relay ever breaks: while
+# a run is active, the scheduled one just waits in the queue.
+# Public repo: Actions minutes are free.
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write     # commit refreshed data
+  actions: write      # start the next run of the relay
+
+concurrency:
+  group: ny-weekly
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:   # alert channels; each is skipped if its secret is not set (see ny-weekly/README.md)
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_EMAIL_TO: ${{ secrets.NOTIFY_EMAIL_TO }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet openpyxl
+      - name: Git identity
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+      - name: Full re-download (picks up any revised past weeks)
+        run: python ny-weekly/ny_weekly.py build --push
+        continue-on-error: true
+      - name: Watch every minute
+        run: python -u ny-weekly/ny_weekly.py watch --minutes 335 --push
+      - name: Start the next run (it queues, then starts as soon as this one ends)
+        if: ${{ !cancelled() }}   # cancelling a run stops the relay; the hourly schedule restarts it
+        run: gh workflow run ny_weekly.yml --ref main --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
