@@ -26,6 +26,7 @@ from datetime import date
 
 from tracker.operators import NOT_REPORTED, PARENT_ORDER, STATE_RUN, classify, in_rollup
 from tracker.sources import as_dicts
+from tracker.weekly import basis
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 METRICS = ["handle", "ggr", "ngr", "promo", "tax"]
@@ -46,6 +47,7 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
 
     tot = defaultdict(dict)          # (st, product, metric) -> {period: (value, url)}
     est = defaultdict(dict)          # same key -> {period: label} for ESTIMATE rows
+    wk = defaultdict(dict)           # same key -> {period: "Weekly reports: N of M days"}
     ops = defaultdict(lambda: defaultdict(dict))
     for r in rows:
         if r["metric"] not in METRICS or not r["value"]:
@@ -56,6 +58,9 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
             tot[key][r["period"]] = (v, r["source_url"])
             if r["label"].startswith("ESTIMATE:"):
                 est[key][r["period"]] = r["label"]
+            b = basis(r["label"])
+            if b:
+                wk[key][r["period"]] = b
         elif r["product"] in ("osb", "igaming"):
             d = ops[key][r["operator"]]
             d[r["period"]] = d.get(r["period"], 0.0) + v
@@ -64,7 +69,7 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
     for st, prod, _ in tot:
         states_with[st].add(prod)
 
-    totals, src, combined, est_out = {}, {}, set(), {}
+    totals, src, combined, est_out, basis_out = {}, {}, set(), {}, {}
     for (st, prod, met), series in tot.items():
         if prod == "igaming":
             vert = "igaming"
@@ -82,6 +87,8 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
             vals[mi[p]] = round(v)
             us[mi[p]] = uidx(u)
         totals[k], src[k] = vals, us
+        for p, b in wk.get((st, prod, met), {}).items():
+            basis_out.setdefault(f"{st}|{vert}", {})[str(mi[p])] = b
         if est.get((st, prod, met)):
             est_out[k] = {str(mi[p]): lab for p, lab in est[(st, prod, met)].items()}
 
@@ -125,6 +132,7 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         "combined": sorted(combined),
         "est": est_out,
         "proxy": proxy,
+        "basis": basis_out,
         "ops": op_out,
         "parents": PARENT_ORDER + [NOT_REPORTED, STATE_RUN],
         "rollup": [p for p in PARENT_ORDER if in_rollup(p)],

@@ -1,8 +1,3 @@
-run 2026-12-09 13:51 UTC
-OK    MI    3858 rows scraped,   3858 stored, latest 2026-10  (3s)
-OK    TN      68 rows scraped,     68 stored, latest 2026-10  (1s)
-OK    NY     972 rows scraped,    972 stored, latest 2026-10  (1s)
-OK    MA    1604 rows scraped,   1604 stored, latest 2026-10  (4s)
-OK    MD    5110 rows scraped,   5110 stored, latest 2026-10  (1s)
-OK    NC     128 rows scraped,    128 stored, latest 2026-10  (1s)
-OK    MS      66 rows scraped,     66 stored, latest 2026-10  (0s)
+run 2026-12-09 14:20 UTC
+OK    WV    2004 rows scraped,   2004 stored, latest 2026-11  (2s)
+OK    MT     140 rows scraped,    140 stored, latest 2026-11  (0s)

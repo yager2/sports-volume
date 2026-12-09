@@ -27,6 +27,7 @@ from openpyxl.utils import get_column_letter
 from tracker.common import DATA_DIR, ROOT
 from tracker.operators import classify
 from tracker.sources import as_dicts
+from tracker.weekly import basis
 import build_companies
 
 OUT = os.path.join(ROOT, "state_gaming_tracker.xlsx")
@@ -260,9 +261,25 @@ def build(path=OUT):
             for m in mets:
                 layout.append((col, p, m))
                 col += 1
+        bcol = len(layout) + 2
         header(ws, 6, ["Month"] + [("Hold %" if m == "hold" else METRIC_NAMES[m]) for _, _, m in layout],
                [10] + [14] * len(layout))
         st_months = sorted({r["period"] for r in tot if r["state"] == st})
+        # "How this month was built": weekly-built months (WV's newest, MT) say how many
+        # days of weekly reports they cover; estimates are shaded.
+        notes = {}
+        for r in tot:
+            if r["state"] != st:
+                continue
+            b = basis(r["label"])
+            if r["label"].startswith("ESTIMATE:") and not b:
+                b = "Estimate: " + r["label"].split(":", 1)[1].strip().split(".")[0]
+            if b:
+                notes.setdefault(r["period"], set()).add(b)
+        if notes:
+            ws.cell(row=6, column=bcol, value="How this month was built").font = FB
+            ws.cell(row=6, column=bcol).fill = PatternFill("solid", fgColor="E8EEF5")
+            ws.column_dimensions[get_column_letter(bcol)].width = 60
         for i, pm in enumerate(st_months):
             rr = 7 + i
             ws.cell(row=rr, column=1, value=pm).font = F
@@ -279,6 +296,13 @@ def build(path=OUT):
                     cell = ws.cell(row=rr, column=c, value=v["value"])
                     cell.number_format = MONEY
                 cell.font = F
+            if notes:
+                txt = "; ".join(sorted(notes.get(pm, []))) or "Regulator's monthly report"
+                bc = ws.cell(row=rr, column=bcol, value=txt)
+                bc.font = F
+                if "scaled up" in txt or txt.startswith("Estimate"):
+                    for c in [1] + [c for c, _, _ in layout] + [bcol]:
+                        ws.cell(row=rr, column=c).fill = PatternFill("solid", fgColor="FFF4C2")
         # label row: what each column is called by the regulator (latest month)
         for c, p, m in layout:
             if m == "hold":
@@ -300,7 +324,7 @@ def build(path=OUT):
                 sser.tx = SeriesLabel(v=PRODUCT_NAMES[p])
             ch.set_categories(Reference(ws, min_col=1, min_row=7, max_row=6 + len(st_months)))
             ch.y_axis.number_format = '$#,##0,,"M"'
-            ws.add_chart(ch, f"{get_column_letter(len(layout) + 3)}6")
+            ws.add_chart(ch, f"{get_column_letter(len(layout) + (4 if notes else 3))}6")
 
     # ------------------------------------------------------------ operators
     wo = wb.create_sheet("Operators")
@@ -356,6 +380,8 @@ def build(path=OUT):
         ("Latest Month - one row per state with its most recent month, hold, promo share and year-over-year change.", F),
         ("OSB ... / iGaming ... sheets - month x state grids with a chart of the largest states. Hold % sheets are formulas.", F),
         ("<ST> sheets - everything one state publishes, by month. Hover a column header to see the regulator's own label.", F),
+        ("  Last column 'How this month was built': MT (weekly only) and WV's newest month come from weekly reports, split evenly by day into months. "
+         "It shows how many days of the month the weeks cover, e.g. 'Weekly reports: 28 of 30 days'; yellow rows have missing days and are scaled up to the full month (estimates).", F),
         ("By Company - GGR and handle by parent company (DraftKings, Flutter/FanDuel, BetMGM, ...) and their share of each state, latest month and last 12 months.", F),
         ("Company Trend - monthly GGR and share by parent company across the states that report by brand.", F),
         ("Operators - operator / licensee detail where the state publishes it, with brand and parent company (filter by state, month, operator).", F),

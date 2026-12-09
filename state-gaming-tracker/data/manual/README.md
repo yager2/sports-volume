@@ -9,7 +9,7 @@ Columns (same as `data/states/*.csv`):
 
 | column | allowed values |
 |---|---|
-| state | 2-letter code, e.g. `NY` |
+| state | 2-letter code, e.g. `AZ` |
 | period | `YYYY-MM` |
 | product | `osb`, `retail_sb`, `sb_total`, `igaming`, `igaming_slots`, `igaming_tables`, `igaming_poker` |
 | operator | `TOTAL` for the statewide figure, or an operator name |
@@ -21,7 +21,7 @@ Columns (same as `data/states/*.csv`):
 Example row (format only - not a real figure):
 
 ```
-NY,2026-10,osb,TOTAL,handle,2500000000,Handle (sum of weekly reports),https://gaming.ny.gov/revenue-reports
+AZ,2026-10,osb,TOTAL,handle,750000000,Gross wagering (online),https://gaming.az.gov/resources/reports
 ```
 
 ## Operator mapping overrides

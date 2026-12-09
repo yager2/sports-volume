@@ -49,6 +49,7 @@ label.l{font-size:13px;color:var(--mute);margin-right:6px}
 .kpi.hot{background:linear-gradient(135deg,#f0d283,var(--slab));color:var(--slabink);border-color:transparent}
 .kpi.hot .k{color:#3d3a1c}
 .kpi.hot .up{color:#0d5a2a}.kpi.hot .down{color:#8a1f12}
+.wk{display:inline-block;font-size:11px;font-weight:700;padding:0 6px;border-radius:99px;background:#1f4d3a;color:#bff3d2;white-space:nowrap}
 .up{color:var(--up)}.down{color:var(--down)}
 .grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}
 @media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
@@ -148,6 +149,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
       <li>Year-over-year changes compare only states that reported both months, so a newly launched or late-posting state never inflates growth.</li>
       <li>Company shares use states whose reports name the app or brand. Pennsylvania and Illinois report only the casino licensee; Delaware and Rhode Island are state-run monopolies. Those count in state totals, not company shares.</li>
       <li>A blank is deliberate: the regulator has not published that figure. The one exception is marked <b>~ est.</b> with a dashed yellow outline: Tennessee publishes only handle, so its GGR is estimated as its handle × that month's handle-weighted online hold of every other state reporting both (states that report online + retail combined are left out). Hover it to see the hold and states used.</li>
+      <li><b>Weekly-reporting states.</b> Montana publishes only weekly figures, and West Virginia's newest month comes from its weekly files before the monthly report is out. Those months are built by splitting each week evenly by day; the green <span class="wk">wk 28/30d</span> tag shows how many days of the month the weeks cover. A month with missing days is scaled up to the full month and marked as an estimate.</li>
     </ul></div>
 </div></section>
 
@@ -189,6 +191,8 @@ const hideTip=()=>tip.style.display="none";
 const raw=(st,v,m,i)=>{const s=D.totals[st+"|"+v+"|"+m];return s?s[i]:null};
 const val=(st,v,m,i)=>{if(m==="hold"){const g=raw(st,v,"ggr",i),h=raw(st,v,"handle",i);return g!=null&&h?g/h:null}return raw(st,v,m,i)};
 const estLab=(st,v,m,i)=>{const e=(D.est||{})[st+"|"+v+"|"+(m==="hold"?"ggr":m)];return e?e[i]||null:null};
+const wkLab=(st,v,i)=>{const b=(D.basis||{})[st+"|"+v];return b?b[i]||null:null};
+const wkShort=t=>{const m=(t||"").match(/(\d+) of (\d+) days/);return m?`wk ${m[1]}/${m[2]}d`:""};
 const srcUrl=(st,v,m,i)=>{const mm=m==="hold"?"ggr":m;const s=D.src[st+"|"+v+"|"+mm];return s&&s[i]!=null?D.urls[s[i]]:null};
 const statesFor=(v,m)=>Object.keys(D.states).filter(st=>D.totals[st+"|"+v+"|"+(m==="hold"?"ggr":m)]&&(m!=="hold"||D.totals[st+"|"+v+"|handle"]));
 const lastIdx=(st,v,m)=>{for(let i=D.months.length-1;i>=0;i--)if(val(st,v,m,i)!=null)return i;return-1};
@@ -257,14 +261,14 @@ function rank(){
   const mx=Math.max(...rows.map(r=>r.x));
   $("rankT").textContent=`${ml} ranking`;
   $("rankN").textContent=`Bars ${mLab(D.months[i])}; faded rows show the latest month a state has posted. Last column: change vs a year earlier.`;
-  $("rank").innerHTML=rows.map(r=>`<div class="row${r.stale?" stale":""}${S.st===r.st?" sel":""}" data-st="${r.st}" tabindex="0" title="${esc(NAMES[r.st])}${r.stale?" — latest: "+mLab(D.months[r.j]):""}${D.combined.includes(r.st)&&v==="osb"?" — online + retail combined":""}${r.e?" — "+esc(r.e):""}"><span class="st">${r.st}${D.combined.includes(r.st)&&v==="osb"?"*":""}${(D.proxy||{})[r.st+"|"+v+"|"+m]?"†":""}</span><span><div class="bar" style="width:${Math.max(0,r.x/mx*100)}%"></div></span><span class="n">${r.e?"~":""}${fmt(m,r.x)}${r.e?" <small>est.</small>":""}${r.stale?" <small>"+esc(mLab(D.months[r.j],true))+"</small>":""}</span><span class="n">${fmtChg(m,r.yoy)}</span></div>`).join("")+(v==="igaming"&&Object.keys(D.proxy||{}).length?`<p class="note">† ${Object.values(D.proxy).map(esc).join(". ")}.</p>`:"")+(v==="osb"?`<p class="note">* Online and retail sports combined: ${D.combined.map(esc).join(", ")} do not split them.</p>`+(rows.some(r=>r.e)?`<p class="note">~ est. = estimated, not reported. Tennessee publishes handle only; its GGR here is its handle × that month's handle-weighted online hold of the other states. Hover the row for the inputs.</p>`:""):"");
+  $("rank").innerHTML=rows.map(r=>`<div class="row${r.stale?" stale":""}${S.st===r.st?" sel":""}" data-st="${r.st}" tabindex="0" title="${esc(NAMES[r.st])}${r.stale?" — latest: "+mLab(D.months[r.j]):""}${D.combined.includes(r.st)&&v==="osb"?" — online + retail combined":""}${r.e?" — "+esc(r.e):""}"><span class="st">${r.st}${D.combined.includes(r.st)&&v==="osb"?"*":""}${(D.proxy||{})[r.st+"|"+v+"|"+m]?"†":""}</span><span><div class="bar" style="width:${Math.max(0,r.x/mx*100)}%"></div></span><span class="n">${r.e?"~":""}${fmt(m,r.x)}${r.e?" <small>est.</small>":""}${r.stale?" <small>"+esc(mLab(D.months[r.j],true))+"</small>":""}${r.j>=0&&wkLab(r.st,v,r.j)?` <small class="wk" title="${esc(wkLab(r.st,v,r.j))}">${esc(wkShort(wkLab(r.st,v,r.j)))}</small>`:""}</span><span class="n">${fmtChg(m,r.yoy)}</span></div>`).join("")+(rows.some(r=>r.j>=0&&wkLab(r.st,v,r.j))?`<p class="note"><span class="wk">wk 28/30d</span> = built from weekly reports (${esc([...new Set(rows.filter(r=>r.j>=0&&wkLab(r.st,v,r.j)).map(r=>r.st))].join(", "))}): the days of the month the weeks cover. Weeks that straddle two months are split evenly by day; a month with missing days is scaled up to the full month.</p>`:"")+(v==="igaming"&&Object.keys(D.proxy||{}).length?`<p class="note">† ${Object.values(D.proxy).map(esc).join(". ")}.</p>`:"")+(v==="osb"?`<p class="note">* Online and retail sports combined: ${D.combined.map(esc).join(", ")} do not split them.</p>`+(rows.some(r=>r.e)?`<p class="note">~ est. = estimated, not reported. Tennessee publishes handle only; its GGR here is its handle × that month's handle-weighted online hold of the other states. Hover the row for the inputs.</p>`:""):"");
 }
 function trend(){
   const s=$("trend"),v=S.v,m=S.m,ml=MET[v].find(x=>x[0]===m)[1],n=D.months.length;
   let set=S.st?[S.st]:statesFor(v,m).filter(st=>{for(let k=Math.max(0,S.i-23);k<=S.i;k++)if(val(st,v,m,k)==null)return false;return true});
   const pts=D.months.map((mo,k)=>{const a=agg(v,m,k,set);return a.n===set.length?a.v:null});
   $("trT").textContent=S.st?`${NAMES[S.st]}: monthly ${VNAME[v]} ${lc(ml)}`:`Monthly ${VNAME[v]} ${lc(ml)}, same states every month`;
-  $("trN").innerHTML=S.st?`Source for ${esc(mLab(D.months[S.i]))}: ${srcUrl(S.st,v,m,S.i)?`<a href="${esc(srcUrl(S.st,v,m,S.i))}">${esc(D.states[S.st].regulator)}</a>`:"not posted"}. Hover a bar for the figure and its change.`:`Sum of ${set.map(esc).join(", ")||"no states"}: the states with every month on file in the two years to the selected month, so the line is not bent by states joining. Click a state on the map to see it alone.`;
+  $("trN").innerHTML=S.st?`Source for ${esc(mLab(D.months[S.i]))}: ${srcUrl(S.st,v,m,S.i)?`<a href="${esc(srcUrl(S.st,v,m,S.i))}">${esc(D.states[S.st].regulator)}</a>`:"not posted"}. ${wkLab(S.st,v,S.i)?" "+esc(mLab(D.months[S.i]))+": "+esc(wkLab(S.st,v,S.i))+".":""}${D.basis&&D.basis[S.st+"|"+v]?" This state's figures are built (at least partly) from weekly reports; hover a bar to see how many days each month covers.":""} Hover a bar for the figure and its change.`:`Sum of ${set.map(esc).join(", ")||"no states"}: the states with every month on file in the two years to the selected month, so the line is not bent by states joining. Click a state on the map to see it alone.`;
   $("allBtn").hidden=!S.st;
   const draw=()=>{const W=s.clientWidth,H=s.clientHeight,L=W<520?44:58,R=8,T=12,B=26,pw=W-L-R,ph=H-T-B;
     const vals=pts.filter(x=>x!=null);if(!vals.length){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" style="fill:${css("--mute")}">No ${esc(ml.toLowerCase())} published for this selection</text>`;return}
@@ -276,7 +280,7 @@ function trend(){
     D.months.forEach((mo,k)=>{if(mo.endsWith("-01")||(W>=520&&mo.endsWith("-07")))out.push(`<text x="${L+k*bw+bw/2}" y="${H-8}" text-anchor="middle" font-size="12" style="fill:${css("--mute")}">${esc(mLab(mo,true))}</text>`)});
     s.innerHTML=out.join("");
     s.onmousemove=e=>{const r=s.getBoundingClientRect(),k=Math.floor((e.clientX-r.left-L)/bw);if(k<0||k>=n||pts[k]==null)return hideTip();const p=k>=12?pts[k-12]:null;
-      showTip(e,`<b>${esc(mLab(D.months[k]))}</b><br>${esc(ml)}: ${esc(fmt(m,pts[k]))}<br>vs year earlier: ${p!=null?(m==="hold"?((pts[k]-p)*100).toFixed(1)+" pts":((pts[k]/p-1)*100).toFixed(1)+"%"):"–"}${ests[k].length?"<br><b>Includes estimate</b> ("+esc(ests[k].join(", "))+")"+(S.st?": "+esc(estLab(S.st,v,m,k)):""):""}<br><small>Click to pick this month</small>`)};
+      showTip(e,`<b>${esc(mLab(D.months[k]))}</b><br>${esc(ml)}: ${esc(fmt(m,pts[k]))}<br>vs year earlier: ${p!=null?(m==="hold"?((pts[k]-p)*100).toFixed(1)+" pts":((pts[k]/p-1)*100).toFixed(1)+"%"):"–"}${ests[k].length?"<br><b>Includes estimate</b> ("+esc(ests[k].join(", "))+")"+(S.st?": "+esc(estLab(S.st,v,m,k)):""):""}${S.st&&wkLab(S.st,v,k)?"<br>"+esc(wkLab(S.st,v,k)):""}<br><small>Click to pick this month</small>`)};
     s.onmouseleave=hideTip;s.onclick=e=>{const r=s.getBoundingClientRect(),k=Math.floor((e.clientX-r.left-L)/bw);if(k>=0&&k<n&&pts[k]!=null){S.i=k;$("month").value=k;render()}};
   };
   trend.draw=draw;draw();
@@ -362,7 +366,7 @@ $("allBtn").onclick=()=>{S.st=null;render()};
 const tileHit=e=>{const g=e.target.closest("[data-st]");return g&&D.states[g.dataset.st]&&!g.classList.contains("off")?g.dataset.st:null};
 $("map").onclick=e=>{const st=tileHit(e);if(st)pick(st)};
 $("map").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){const st=tileHit(e);if(st){e.preventDefault();pick(st)}}};
-$("map").onmousemove=e=>{const g=e.target.closest("[data-st]");if(g&&g.classList.contains("off")&&D.states[g.dataset.st])return showTip(e,`<b>${esc(NAMES[g.dataset.st])}</b><br>${esc(VNAME[S.v][0].toUpperCase()+VNAME[S.v].slice(1))} is not live here`);const st=tileHit(e);if(!st)return hideTip();const c=D.states[st],x=val(st,S.v,S.m,S.i);showTip(e,`<b>${esc(NAMES[st])}</b><br>${x!=null?(estLab(st,S.v,S.m,S.i)?"~":"")+esc(fmt(S.m,x))+" in "+esc(mLab(D.months[S.i]))+(estLab(st,S.v,S.m,S.i)?"<br><b>Estimate:</b> "+esc(estLab(st,S.v,S.m,S.i).replace("ESTIMATE: ","")):""):c.status==="automated"?"Not in this view":"Status: "+esc(c.status)}<br><small>${esc(c.products)}</small>`)};
+$("map").onmousemove=e=>{const g=e.target.closest("[data-st]");if(g&&g.classList.contains("off")&&D.states[g.dataset.st])return showTip(e,`<b>${esc(NAMES[g.dataset.st])}</b><br>${esc(VNAME[S.v][0].toUpperCase()+VNAME[S.v].slice(1))} is not live here`);const st=tileHit(e);if(!st)return hideTip();const c=D.states[st],x=val(st,S.v,S.m,S.i);showTip(e,`<b>${esc(NAMES[st])}</b><br>${x!=null?(estLab(st,S.v,S.m,S.i)?"~":"")+esc(fmt(S.m,x))+" in "+esc(mLab(D.months[S.i]))+(estLab(st,S.v,S.m,S.i)?"<br><b>Estimate:</b> "+esc(estLab(st,S.v,S.m,S.i).replace("ESTIMATE: ","")):wkLab(st,S.v,S.i)?"<br>"+esc(wkLab(st,S.v,S.i)):""):c.status==="automated"?"Not in this view":"Status: "+esc(c.status)}<br><small>${esc(c.products)}</small>`)};
 $("map").onmouseleave=hideTip;
 $("rank").onclick=e=>{const r=e.target.closest(".row");if(r)pick(r.dataset.st)};
 $("rank").onkeydown=e=>{const r=e.target.closest(".row");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(r.dataset.st)}};

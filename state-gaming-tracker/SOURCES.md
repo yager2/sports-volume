@@ -3,7 +3,7 @@
 Generated from `tracker/sources.py`. Every number in the workbook carries the URL of the
 exact file it came from (Data sheet, `source_url` column).
 
-## Automated (scraped every run) (25)
+## Automated (scraped every run) (23)
 
 | State | Regulator | Products | Source | Format | Metrics | Notes |
 |---|---|---|---|---|---|---|
@@ -17,7 +17,6 @@ exact file it came from (Data sheet, `source_url` column).
 | MA | Gaming Commission (MGC) | OSB (Cat. 3), retail SB (Cat. 1) | <https://massgaming.com/regulations/revenue/> | Monthly PDF revenue report | Wagers settled, accrual win, taxable gaming revenue, tax | Promos are not deductible; 'NGR' = taxable revenue = win less the 0.25% federal excise tax. |
 | MD | Lottery and Gaming | OSB, retail SB | <https://www.mdgaming.com/maryland-sports-wagering/revenue-reports/> | Monthly Excel by licensee | Handle, prizes, promo play, taxable win, contribution to the state | GGR is DERIVED as handle - prizes. Several apps are listed only by partner licensee ('(M)' rows), so no company split. |
 | MI | Gaming Control Board (MGCB) | OSB, iGaming | <https://www.michigan.gov/mgcb/detroit-casinos/resources/revenues-and-wagering-tax-information> | Monthly, Excel per year by operator | OSB: handle, gross receipts, adjusted gross receipts, tax. iGaming: gross receipts, AGR, tax | Promo = DERIVED (gross - adjusted gross); MI deducts free play. |
-| MS | Gaming Commission | Retail SB (casinos; mobile only on-property) | <https://www.msgamingcommission.com/reports/monthly_reports> | Monthly Excel/PDF by region | Write (handle), taxable revenue | Statewide 'Overall for State' line. Oct 2024 file not posted. |
 | MT | Montana Lottery (Sports Bet Montana) | Lottery sportsbook (terminals + on-premises app) | <https://montanalottery.com/news/> | Weekly news post | Handle, payout, GGR | Weeks are split by day into calendar months; months with a missing week are scaled up and marked ESTIMATE. |
 | NC | State Lottery Commission | OSB | <https://ncgaming.gov/> | Fiscal-year PDF, re-posted monthly | Paid + promo wagers, winnings, gross wagering revenue, estimated tax | Statewide only (no operator split). Handle includes promo wagers. Launched 11 Mar 2024. |
 | NH | New Hampshire Lottery | OSB, retail SB (DraftKings monopoly) | <https://www.nhlottery.com/About-Us/Financial-Reports> | Monthly rows in one PDF per fiscal year | Handle, GGR, state revenue share (mobile / retail / combined) | State share of GGR under the DraftKings contract recorded as tax. |
@@ -26,7 +25,6 @@ exact file it came from (Data sheet, `source_url` column).
 | OH | Casino Control Commission (OCCC) | OSB, retail SB | <https://casinocontrol.ohio.gov/about/revenue-reports> | Monthly, Excel per year (sheet per month) by proprietor | Gross receipts (handle), winnings, voids, promotional, revenue, taxable revenue | Promos reported but NOT deductible. |
 | PA | Gaming Control Board (PGCB) | OSB, iGaming (slots/tables/poker), retail SB | <https://gamingcontrolboard.pa.gov/news-and-transparency/revenue> | Monthly, Excel per fiscal year by casino | OSB: handle, revenue, promo credits, taxable revenue, tax. iGaming: wagers, GGR, tax | No promo deduction for iGaming, so iGaming NGR = GGR. |
 | RI | Rhode Island Lottery | OSB, retail SB, iGaming | <https://www.rilot.com/en-us/about-us/financials.html> | Fiscal-year PDFs (Sportsbook Summary, iGaming Website Data) | Write/wagers, payouts/prizes, book revenue / NGR | No promo figures. |
-| SD | Dept. of Revenue (Commission on Gaming) | Retail SB (Deadwood casinos) | <https://dor.sd.gov/businesses/gaming/#statistics> | Monthly gaming statistics PDF (some scanned: OCR) | Handle, statistical win | Retail only. OCR'd months must match the printed payout % or they are dropped. |
 | TN | Sports Wagering Council (SWC) | OSB (online only) | <https://www.tn.gov/swac/reports.html> | Monthly PDF + CSV | Handle, privilege tax | Tax is 1.85% of HANDLE, so no GGR is published. |
 | VA | Virginia Lottery | OSB + retail SB (combined) | <https://rga.lis.virginia.gov/Published/2026/RD532> | Monthly PDF letter | Wagers, winnings, eligible promotions, voids, AGR, tax | No online/retail split. New letters found by probing RD numbers. |
 | VT | Dept. of Liquor and Lottery | OSB | <https://liquorandlottery.vermont.gov/monthly-reports> | Monthly PDF | Handle, payouts, promos+voids+tax (combined), AGR, state revenue share | Some months are not posted. |

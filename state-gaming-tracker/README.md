@@ -41,7 +41,7 @@ the regulator document it came from.
 
 ## Coverage
 
-- **Automated (25)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MS, MT, NC, NH, NJ, NY, OH, PA, RI, SD, TN, VA, VT, WV, WY
+- **Automated (23)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MT, NC, NH, NJ, NY, OH, PA, RI, TN, VA, VT, WV, WY
 - **Manual entry (7)**: AR, AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
   (a firewall / bot challenge), KY publishes only a Tableau dashboard with downloads switched off, and AR
   publishes only a combined casino + sports tax figure. Type figures into `data/manual/<st>.csv`.

@@ -39,11 +39,22 @@ def to_months(weeks, what, source):
         first, last = min(covered[p]), max(covered[p])
         scale = dim / n
         if n == dim:
-            label = (f"DERIVED: {what} summed from {source}; the weeks that straddle a month end "
-                     "are split evenly by day.")
+            label = (f"DERIVED: {what} summed from {source}; covers all {n} of {dim} days; the weeks "
+                     "that straddle a month end are split evenly by day.")
         else:
             label = (f"ESTIMATE: {what} from {source}, weeks split evenly by day; covers "
                      f"{first:%b %d}-{last:%b %d} ({n} of {dim} days), scaled to the full month at the "
                      f"same daily rate (x{scale:.3f}).")
         out[p] = ({m: round(v * scale, 2) for m, v in per[p].items()}, label, n != dim)
     return out
+
+
+def basis(label):
+    """Short note on how a month was built, from a row label; None for a regulator's
+    own monthly figure. 'Weekly reports: 28 of 30 days (scaled up)'."""
+    import re
+    m = re.search(r"(\d+) of (\d+) days", label or "")
+    if not m or "week" not in (label or "").lower():
+        return None
+    n, dim = int(m.group(1)), int(m.group(2))
+    return f"Weekly reports: {n} of {dim} days" + ("" if n == dim else " (scaled up to the full month)")
