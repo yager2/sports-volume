@@ -313,6 +313,10 @@ def notify(title, body):
         except Exception as e:
             print(f"::warning::ntfy failed: {e}", flush=True)
     user, pw = os.environ.get("GMAIL_USER", "").strip(), os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "")
+    if (user or pw or os.environ.get("NOTIFY_EMAIL_TO", "").strip()) and not (user and pw):
+        missing = [n for n, v in (("GMAIL_USER", user), ("GMAIL_APP_PASSWORD", pw)) if not v]
+        print(f"::warning::email skipped: repository secret(s) {', '.join(missing)} not set "
+              "(Settings > Secrets and variables > Actions > Secrets tab)", flush=True)
     if user and pw:
         try:
             msg = EmailMessage()
