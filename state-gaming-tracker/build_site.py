@@ -16,7 +16,7 @@ data.json layout
   rollup   : parents that count toward company totals (brand known)
 
 vertical is "osb" (online sports; falls back to the combined sb_total where a state
-publishes no online/retail split), "igaming", or "retail" (retail sportsbooks).
+publishes no online/retail split), "igaming" (retail-only sportsbook figures are not exported).
 """
 import csv
 import json
@@ -70,8 +70,6 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
             vert = "igaming"
         elif prod == "osb":
             vert = "osb"
-        elif prod == "retail_sb":
-            vert = "retail"
         elif prod == "sb_total" and "osb" not in states_with[st]:
             vert = "osb"
             combined.add(st)

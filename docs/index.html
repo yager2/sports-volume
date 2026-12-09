@@ -90,7 +90,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
     <h1 id="title">US online gaming revenue, state by state</h1>
   <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports. <span id="load">Loading data…</span></p>
   <div class="ctl">
-    <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button><button data-v="retail">Retail sports</button></div>
+    <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button></div>
     <div class="seg" id="met" role="group" aria-label="Metric"></div>
     <span><label class="l" for="month">Month</label><select id="month"></select></span>
   </div>
@@ -166,12 +166,10 @@ const $=id=>document.getElementById(id);
 const NAMES={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"District of Columbia",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
 const GRID="AK0,0 ME10,0 VT9,1 NH10,1 WA0,2 ID1,2 MT2,2 ND3,2 MN4,2 IL5,2 WI6,2 MI7,2 NY8,2 RI9,2 MA10,2 OR0,3 NV1,3 WY2,3 SD3,3 IA4,3 IN5,3 OH6,3 PA7,3 NJ8,3 CT9,3 CA0,4 UT1,4 CO2,4 NE3,4 MO4,4 KY5,4 WV6,4 VA7,4 MD8,4 DE9,4 AZ1,5 NM2,5 KS3,5 AR4,5 TN5,5 NC6,5 SC7,5 DC8,5 OK3,6 LA4,6 MS5,6 AL6,6 GA7,6 HI0,7 TX3,7 FL8,7".split(" ").map(s=>{const m=s.match(/^([A-Z]{2})(\d+),(\d+)$/);return[m[1],+m[2],+m[3]]});
 const MET={osb:[["ggr","GGR"],["handle","Handle"],["hold","Hold"],["ngr","NGR"],["promo","Promos"],["tax","Tax"]],igaming:[["ggr","GGR"]]};
-const VNAME={osb:"online sports",igaming:"online casino",retail:"retail sports"};
-MET.retail=MET.osb;
+const VNAME={osb:"online sports",igaming:"online casino"};
 // Where each vertical is actually live. Online casino: 7 states (Maine legalised it in 2026 but has not launched).
 const LIVE={igaming:new Set(["CT","DE","MI","NJ","PA","RI","WV"])};
 const liveIn=(st,v)=>{const c=D.states[st];if(!c)return false;if(LIVE[v])return LIVE[v].has(st);const p=c.products||"";
-  if(v==="retail")return /retail/i.test(p)||!!D.totals[st+"|retail|ggr"]||!!D.totals[st+"|retail|handle"];
   return /OSB|sports/i.test(p)&&c.status!=="none"||Object.keys(D.totals).some(k=>k.startsWith(st+"|osb|"))};
 const lum=h=>{const n=parseInt(h.slice(1),16),c=[n>>16&255,n>>8&255,n&255].map(x=>{x/=255;return x<=.03928?x/12.92:Math.pow((x+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]};
 const COL=["--c1","--c2","--c3","--c4","--c5","--c6","--c7","--c8"];
@@ -183,7 +181,7 @@ const chg=v=>v==null||!isFinite(v)?"<span>–</span>":`<span class="${v>=0?"up":
 const mLab=(m,short)=>{const[y,mo]=m.split("-");const d=new Date(+y,+mo-1,1);return d.toLocaleString("en-US",{month:short?"short":"long"})+(short?" ’"+y.slice(2):" "+y)};
 const css=v=>getComputedStyle(document.body).getPropertyValue(v).trim();
 let D,S={v:"osb",m:"ggr",i:0,st:null};
-try{const s=JSON.parse(localStorage.getItem("sgr")||"{}");if(s.v)S.v=s.v;if(s.m)S.m=s.m}catch(e){}
+try{const s=JSON.parse(localStorage.getItem("sgr")||"{}");if(s.v&&MET[s.v])S.v=s.v;if(s.m)S.m=s.m}catch(e){}
 const tip=$("tip");
 const showTip=(e,h)=>{tip.innerHTML=h;tip.style.display="block";const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=e.clientY+16+tip.offsetHeight>innerHeight?e.clientY-tip.offsetHeight-10:e.clientY+16;tip.style.left=x+"px";tip.style.top=y+"px"};
 const hideTip=()=>tip.style.display="none";
