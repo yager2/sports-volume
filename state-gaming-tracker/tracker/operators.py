@@ -70,6 +70,7 @@ RULES = [
     ("MT", r".", "Sports Bet Montana", STATE_RUN, "Montana Lottery runs sports betting"),
     ("PA", r".", None, NOT_REPORTED, "PGCB reports by casino licence holder; app-level split not published"),
     ("IL", r".", None, NOT_REPORTED, "IGB reports by licensee; app-level split not published"),
+    ("MD", r".", None, NOT_REPORTED, "MLGCA names several mobile apps only by partner licensee ('(M)' rows, e.g. Live! Casino), so the app split is incomplete"),
     # --- brand names (IN, MI, NJ, OH) ---
     ("*", r"fan ?duel|betfair", "FanDuel", FLUTTER, NAME),
     ("*", r"poker ?stars", "PokerStars", FLUTTER, NAME + "; PokerStars is owned by Flutter"),

@@ -1,0 +1,973 @@
+state,period,product,operator,metric,value,label,source_url
+NY,2024-01,osb,TOTAL,ggr,211504814.87,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-01,osb,TOTAL,handle,1955590363.96,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-01,osb,TOTAL,tax,107867455.59,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-01,osb,Bally Bet,ggr,425689.16,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-01,osb,Bally Bet,handle,9390869.51,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-01,osb,Bally Bet,tax,217101.47,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-01,osb,BetMGM,ggr,10012451.41,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-01,osb,BetMGM,handle,118847479.87,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-01,osb,BetMGM,tax,5106350.22,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-01,osb,BetRivers (Rush Street),ggr,3535080.03,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-01,osb,BetRivers (Rush Street),handle,50131180.37,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-01,osb,BetRivers (Rush Street),tax,1802890.82,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-01,osb,Caesars Sportsbook,ggr,13646162.36,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-01,osb,Caesars Sportsbook,handle,197998552.21,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-01,osb,Caesars Sportsbook,tax,6959542.8,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-01,osb,DraftKings,ggr,70966969.08,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-01,osb,DraftKings,handle,664793869.85,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-01,osb,DraftKings,tax,36193154.23,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-01,osb,FanDuel,ggr,109174169.33,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-01,osb,FanDuel,handle,867058410.28,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-01,osb,FanDuel,tax,55678826.36,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-01,osb,Fanatics,ggr,2633318.35,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-01,osb,Fanatics,handle,31701218.56,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-01,osb,Fanatics,tax,1342992.36,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-01,osb,Resorts World Bet,ggr,752478.36,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-01,osb,Resorts World Bet,handle,6917226.96,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-01,osb,Resorts World Bet,tax,383763.96,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-01,osb,WynnBET,ggr,358496.79,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-01,osb,WynnBET,handle,8751556.35,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-01,osb,WynnBET,tax,182833.36,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-02,osb,TOTAL,ggr,131427395.43,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-02,osb,TOTAL,handle,1773303031.78,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-02,osb,TOTAL,tax,67027971.67,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-02,osb,Bally Bet,ggr,724041.38,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-02,osb,Bally Bet,handle,9724364.91,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-02,osb,Bally Bet,tax,369261.1,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-02,osb,BetMGM,ggr,580224.17,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-02,osb,BetMGM,handle,129700094.23,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-02,osb,BetMGM,tax,295914.33,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-02,osb,BetRivers (Rush Street),ggr,2974186.2,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-02,osb,BetRivers (Rush Street),handle,46863302.45,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-02,osb,BetRivers (Rush Street),tax,1516834.96,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-02,osb,Caesars Sportsbook,ggr,6706489.96,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-02,osb,Caesars Sportsbook,handle,160728621.06,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-02,osb,Caesars Sportsbook,tax,3420309.88,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-02,osb,DraftKings,ggr,53378913.04,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-02,osb,DraftKings,handle,607929679.75,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-02,osb,DraftKings,tax,27223245.65,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-02,osb,FanDuel,ggr,63435644.44,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-02,osb,FanDuel,handle,720102195.03,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-02,osb,FanDuel,tax,32352178.66,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-02,osb,Fanatics,ggr,2920735.23,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-02,osb,Fanatics,handle,82854594.33,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-02,osb,Fanatics,tax,1489574.97,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-02,osb,Resorts World Bet,ggr,544361.23,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-02,osb,Resorts World Bet,handle,8274761.25,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-02,osb,Resorts World Bet,tax,277624.23,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-02,osb,WynnBET,ggr,162799.77,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-02,osb,WynnBET,handle,7125418.77,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-02,osb,WynnBET,tax,83027.88,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-03,osb,TOTAL,ggr,166971056.82,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-03,osb,TOTAL,handle,2098071843.67,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-03,osb,TOTAL,tax,85162238.98,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-03,osb,Bally Bet,ggr,402152.26,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-03,osb,Bally Bet,handle,10231973.12,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-03,osb,Bally Bet,tax,205097.65,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-03,osb,BetMGM,ggr,8344062.87,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-03,osb,BetMGM,handle,133184139.06,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-03,osb,BetMGM,tax,4255472.06,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-03,osb,BetRivers (Rush Street),ggr,3745302.92,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-03,osb,BetRivers (Rush Street),handle,70000548.16,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-03,osb,BetRivers (Rush Street),tax,1910104.49,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-03,osb,Caesars Sportsbook,ggr,13866629.12,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-03,osb,Caesars Sportsbook,handle,204352173.88,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-03,osb,Caesars Sportsbook,tax,7078980.85,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-03,osb,DraftKings,ggr,51884702.9,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-03,osb,DraftKings,handle,701694078.91,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-03,osb,DraftKings,tax,26461198.48,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-03,osb,FanDuel,ggr,82924200.43,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-03,osb,FanDuel,handle,899580593.79,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-03,osb,FanDuel,tax,42291342.22,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-03,osb,Fanatics,ggr,4829590.39,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-03,osb,Fanatics,handle,65544469.76,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-03,osb,Fanatics,tax,2463091.1,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-03,osb,Resorts World Bet,ggr,851905.68,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-03,osb,Resorts World Bet,handle,9756055.97,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-03,osb,Resorts World Bet,tax,434471.9,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-03,osb,WynnBET,ggr,122510.25,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-03,osb,WynnBET,handle,3727811.02,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-03,osb,WynnBET,tax,62480.23,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-04,osb,TOTAL,ggr,183791666.07,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-04,osb,TOTAL,handle,1964058932.34,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-04,osb,TOTAL,tax,93733749.7,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-04,osb,Bally Bet,ggr,580801.14,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-04,osb,Bally Bet,handle,7726634.06,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-04,osb,Bally Bet,tax,296208.58,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-04,osb,BetMGM,ggr,9104836.8,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-04,osb,BetMGM,handle,130198552.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-04,osb,BetMGM,tax,4643466.77,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-04,osb,BetRivers (Rush Street),ggr,3268466.25,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-04,osb,BetRivers (Rush Street),handle,67133666.09,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-04,osb,BetRivers (Rush Street),tax,1666917.79,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-04,osb,Caesars Sportsbook,ggr,10350484.5,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-04,osb,Caesars Sportsbook,handle,158849057.75,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-04,osb,Caesars Sportsbook,tax,5278747.1,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-04,osb,DraftKings,ggr,63195836.94,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-04,osb,DraftKings,handle,736982033.44,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-04,osb,DraftKings,tax,32229876.84,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-04,osb,FanDuel,ggr,91022575.76,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-04,osb,FanDuel,handle,780513925.03,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-04,osb,FanDuel,tax,46421513.64,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-04,osb,Fanatics,ggr,5566913.24,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-04,osb,Fanatics,handle,74132081.09,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-04,osb,Fanatics,tax,2839125.75,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-04,osb,Resorts World Bet,ggr,616681.28,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-04,osb,Resorts World Bet,handle,6635575.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-04,osb,Resorts World Bet,tax,314507.45,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-04,osb,WynnBET,ggr,85070.16,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-04,osb,WynnBET,handle,1887407.3,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-04,osb,WynnBET,tax,43385.78,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-05,osb,TOTAL,ggr,203347519.01,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-05,osb,TOTAL,handle,1972946780.06,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-05,osb,TOTAL,tax,103707234.7,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-05,osb,Bally Bet,ggr,536780.15,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-05,osb,Bally Bet,handle,8074184.26,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-05,osb,Bally Bet,tax,273757.88,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-05,osb,BetMGM,ggr,8158204.82,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-05,osb,BetMGM,handle,117321640.34,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-05,osb,BetMGM,tax,4160684.46,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-05,osb,BetRivers (Rush Street),ggr,3611601.25,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-05,osb,BetRivers (Rush Street),handle,45467207.43,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-05,osb,BetRivers (Rush Street),tax,1841916.64,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-05,osb,Caesars Sportsbook,ggr,11111416.83,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-05,osb,Caesars Sportsbook,handle,160076719.32,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-05,osb,Caesars Sportsbook,tax,5666822.58,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-05,osb,DraftKings,ggr,84190457.06,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-05,osb,DraftKings,handle,812320717.14,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-05,osb,DraftKings,tax,42937133.1,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-05,osb,FanDuel,ggr,88013044.48,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-05,osb,FanDuel,handle,747547095.36,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-05,osb,FanDuel,tax,44886652.68,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-05,osb,Fanatics,ggr,7020776.83,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-05,osb,Fanatics,handle,71723762.33,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-05,osb,Fanatics,tax,3580596.18,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-05,osb,Resorts World Bet,ggr,631309.9,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-05,osb,Resorts World Bet,handle,8491306.56,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-05,osb,Resorts World Bet,tax,321968.05,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-05,osb,WynnBET,ggr,73927.69,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-05,osb,WynnBET,handle,1924147.32,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-05,osb,WynnBET,tax,37703.12,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-06,osb,TOTAL,ggr,133931079.78,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-06,osb,TOTAL,handle,1473071481.24,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-06,osb,TOTAL,tax,68304850.69,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-06,osb,Bally Bet,ggr,658294.32,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-06,osb,Bally Bet,handle,6891883.2,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-06,osb,Bally Bet,tax,335730.1,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-06,osb,BetMGM,ggr,6844451.33,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-06,osb,BetMGM,handle,100619508.02,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-06,osb,BetMGM,tax,3490670.18,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-06,osb,BetRivers (Rush Street),ggr,2521269.97,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-06,osb,BetRivers (Rush Street),handle,68792087.99,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-06,osb,BetRivers (Rush Street),tax,1285847.68,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-06,osb,Caesars Sportsbook,ggr,8588452.92,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-06,osb,Caesars Sportsbook,handle,127748121.0,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-06,osb,Caesars Sportsbook,tax,4380110.99,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-06,osb,DraftKings,ggr,40903346.02,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-06,osb,DraftKings,handle,521592095.43,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-06,osb,DraftKings,tax,20860706.47,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-06,osb,FanDuel,ggr,67087563.08,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-06,osb,FanDuel,handle,571253449.02,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-06,osb,FanDuel,tax,34214657.17,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-06,osb,Fanatics,ggr,6688146.13,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-06,osb,Fanatics,handle,67260912.52,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-06,osb,Fanatics,tax,3410954.53,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-06,osb,Resorts World Bet,ggr,572890.9,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-06,osb,Resorts World Bet,handle,7395507.57,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-06,osb,Resorts World Bet,tax,292174.36,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-06,osb,WynnBET,ggr,66665.11,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-06,osb,WynnBET,handle,1517916.49,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-06,osb,WynnBET,tax,33999.21,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-07,osb,TOTAL,ggr,140328925.6,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-07,osb,TOTAL,handle,1261967679.12,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-07,osb,TOTAL,tax,71568039.63,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-07,osb,Bally Bet,ggr,493827.89,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-07,osb,Bally Bet,handle,6376658.39,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-07,osb,Bally Bet,tax,251852.22,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-07,osb,BetMGM,ggr,8829315.94,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-07,osb,BetMGM,handle,89171523.4,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-07,osb,BetMGM,tax,4502951.13,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-07,osb,BetRivers (Rush Street),ggr,3478747.81,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-07,osb,BetRivers (Rush Street),handle,35403059.53,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-07,osb,BetRivers (Rush Street),tax,1774161.38,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-07,osb,Caesars Sportsbook,ggr,10837754.93,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-07,osb,Caesars Sportsbook,handle,108559527.82,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-07,osb,Caesars Sportsbook,tax,5527255.01,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-07,osb,DraftKings,ggr,47963691.15,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-07,osb,DraftKings,handle,456788924.83,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-07,osb,DraftKings,tax,24461482.49,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-07,osb,FanDuel,ggr,59281047.21,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-07,osb,FanDuel,handle,482500619.8,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-07,osb,FanDuel,tax,30233621.65,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-07,osb,Fanatics,ggr,8934181.01,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-07,osb,Fanatics,handle,76139735.32,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-07,osb,Fanatics,tax,4556432.32,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-07,osb,Resorts World Bet,ggr,459138.07,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-07,osb,Resorts World Bet,handle,6090704.53,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-07,osb,Resorts World Bet,tax,234160.42,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-07,osb,WynnBET,ggr,51221.59,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-07,osb,WynnBET,handle,936925.5,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-07,osb,WynnBET,tax,26123.01,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-08,osb,TOTAL,ggr,124999775.59,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-08,osb,TOTAL,handle,1436142323.11,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-08,osb,TOTAL,tax,63750300.7,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-08,osb,Bally Bet,ggr,406241.2,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-08,osb,Bally Bet,handle,7638016.85,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-08,osb,Bally Bet,tax,207183.01,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-08,osb,BetMGM,ggr,7032890.43,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-08,osb,BetMGM,handle,127934338.76,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-08,osb,BetMGM,tax,3586774.12,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-08,osb,BetRivers (Rush Street),ggr,3183319.6,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-08,osb,BetRivers (Rush Street),handle,40704546.88,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-08,osb,BetRivers (Rush Street),tax,1623908.15,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-08,osb,Caesars Sportsbook,ggr,9435039.47,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-08,osb,Caesars Sportsbook,handle,119943451.61,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-08,osb,Caesars Sportsbook,tax,4811870.13,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-08,osb,DraftKings,ggr,43304282.02,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-08,osb,DraftKings,handle,526657397.2,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-08,osb,DraftKings,tax,22085183.83,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-08,osb,FanDuel,ggr,52606266.88,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-08,osb,FanDuel,handle,511621542.97,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-08,osb,FanDuel,tax,26829196.11,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-08,osb,Fanatics,ggr,8482865.96,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-08,osb,Fanatics,handle,93079204.77,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-08,osb,Fanatics,tax,4326261.64,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-08,osb,Resorts World Bet,ggr,548870.03,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-08,osb,Resorts World Bet,handle,8563824.07,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-08,osb,Resorts World Bet,tax,279923.72,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-08,osb,WynnBET,ggr,0.0,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-08,osb,WynnBET,handle,0.0,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-08,osb,WynnBET,tax,0.0,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-09,osb,TOTAL,ggr,204710934.41,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-09,osb,TOTAL,handle,2071515109.21,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-09,osb,TOTAL,tax,104439637.87,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-09,osb,Bally Bet,ggr,1065147.5,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-09,osb,Bally Bet,handle,10701561.31,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-09,osb,Bally Bet,tax,543225.22,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-09,osb,BetMGM,ggr,10271213.11,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-09,osb,BetMGM,handle,143893872.61,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-09,osb,BetMGM,tax,5238318.69,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-09,osb,BetRivers (Rush Street),ggr,3535474.09,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-09,osb,BetRivers (Rush Street),handle,43365858.31,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-09,osb,BetRivers (Rush Street),tax,1803176.79,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-09,osb,Caesars Sportsbook,ggr,13043864.14,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-09,osb,Caesars Sportsbook,handle,147202505.31,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-09,osb,Caesars Sportsbook,tax,6652370.71,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-09,osb,DraftKings,ggr,69705223.66,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-09,osb,DraftKings,handle,788314334.09,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-09,osb,DraftKings,tax,35549664.07,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-09,osb,FanDuel,ggr,97959723.66,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-09,osb,FanDuel,handle,784185462.68,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-09,osb,FanDuel,tax,49959459.07,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-09,osb,Fanatics,ggr,8420579.15,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-09,osb,Fanatics,handle,143196432.07,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-09,osb,Fanatics,tax,4294495.37,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-09,osb,Resorts World Bet,ggr,606435.92,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-09,osb,Resorts World Bet,handle,6638824.59,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-09,osb,Resorts World Bet,tax,309282.32,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-09,osb,WynnBET,ggr,0.0,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-09,osb,WynnBET,handle,0.0,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-09,osb,WynnBET,tax,36976.0,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-10,osb,TOTAL,ggr,176346918.85,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-10,osb,TOTAL,handle,2321095638.35,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-10,osb,TOTAL,tax,89936928.61,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-10,osb,Bally Bet,ggr,304513.08,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-10,osb,Bally Bet,handle,11061791.41,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-10,osb,Bally Bet,tax,155301.67,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-10,osb,BetMGM,ggr,9531861.06,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-10,osb,BetMGM,handle,161328190.68,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-10,osb,BetMGM,tax,4861249.14,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-10,osb,BetRivers (Rush Street),ggr,3532933.7,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-10,osb,BetRivers (Rush Street),handle,45751632.76,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-10,osb,BetRivers (Rush Street),tax,1801796.19,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-10,osb,Caesars Sportsbook,ggr,10908352.52,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-10,osb,Caesars Sportsbook,handle,155087834.22,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-10,osb,Caesars Sportsbook,tax,5563259.79,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-10,osb,DraftKings,ggr,58904088.35,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-10,osb,DraftKings,handle,813704016.23,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-10,osb,DraftKings,tax,30041085.06,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-10,osb,FanDuel,ggr,77281642.08,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-10,osb,FanDuel,handle,907596755.82,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-10,osb,FanDuel,tax,39413637.46,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-10,osb,Fanatics,ggr,12376682.53,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-10,osb,Fanatics,handle,178433128.11,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-10,osb,Fanatics,tax,6312108.09,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-10,osb,Resorts World Bet,ggr,274357.65,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-10,osb,Resorts World Bet,handle,7333330.54,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-10,osb,Resorts World Bet,tax,139922.4,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-10,osb,WynnBET,ggr,3232487.88,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-10,osb,WynnBET,handle,40798958.58,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-10,osb,WynnBET,tax,1648568.82,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-11,osb,TOTAL,ggr,231570118.12,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-11,osb,TOTAL,handle,2265089203.52,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-11,osb,TOTAL,tax,118100760.24,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-11,osb,Bally Bet,ggr,1168958.68,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-11,osb,Bally Bet,handle,10586606.53,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-11,osb,Bally Bet,tax,596168.93,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-11,osb,BetMGM,ggr,14426198.03,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-11,osb,BetMGM,handle,167682088.36,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-11,osb,BetMGM,tax,7357361.0,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-11,osb,BetRivers (Rush Street),ggr,4262247.88,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-11,osb,BetRivers (Rush Street),handle,47555414.3,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-11,osb,BetRivers (Rush Street),tax,2173746.42,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-11,osb,Caesars Sportsbook,ggr,14153732.59,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-11,osb,Caesars Sportsbook,handle,158131211.87,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-11,osb,Caesars Sportsbook,tax,7218403.62,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-11,osb,DraftKings,ggr,77051951.45,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-11,osb,DraftKings,handle,745400774.38,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-11,osb,DraftKings,tax,39296495.24,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-11,osb,FanDuel,ggr,102640365.75,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-11,osb,FanDuel,handle,921234379.83,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-11,osb,FanDuel,tax,52346586.53,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-11,osb,Fanatics,ggr,13836706.61,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-11,osb,Fanatics,handle,170167302.53,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-11,osb,Fanatics,tax,7056720.37,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-11,osb,Resorts World Bet,ggr,567119.22,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-11,osb,Resorts World Bet,handle,5362545.28,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-11,osb,Resorts World Bet,tax,289230.8,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-11,osb,WynnBET,ggr,3462837.91,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-11,osb,WynnBET,handle,38968880.44,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-11,osb,WynnBET,tax,1766047.33,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-12,osb,TOTAL,ggr,150367033.62,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-12,osb,TOTAL,handle,2280644346.84,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-12,osb,TOTAL,tax,76852730.91,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2024-12,osb,Bally Bet,ggr,550029.02,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-12,osb,Bally Bet,handle,13243488.83,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-12,osb,Bally Bet,tax,446058.56,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2024-12,osb,BetMGM,ggr,9563865.36,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-12,osb,BetMGM,handle,178146332.68,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-12,osb,BetMGM,tax,4877571.33,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2024-12,osb,BetRivers (Rush Street),ggr,2866862.12,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-12,osb,BetRivers (Rush Street),handle,46436242.08,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-12,osb,BetRivers (Rush Street),tax,1462099.68,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2024-12,osb,Caesars Sportsbook,ggr,8680100.27,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-12,osb,Caesars Sportsbook,handle,158279913.73,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-12,osb,Caesars Sportsbook,tax,4426851.14,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2024-12,osb,DraftKings,ggr,46495936.53,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-12,osb,DraftKings,handle,731850171.95,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-12,osb,DraftKings,tax,23712927.63,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2024-12,osb,FanDuel,ggr,70560889.31,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-12,osb,FanDuel,handle,925621630.0,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-12,osb,FanDuel,tax,35986053.55,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2024-12,osb,Fanatics,ggr,9840477.01,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-12,osb,Fanatics,handle,171605058.4,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-12,osb,Fanatics,tax,5018643.28,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2024-12,osb,Resorts World Bet,ggr,462644.28,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-12,osb,Resorts World Bet,handle,6804905.57,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-12,osb,Resorts World Bet,tax,235948.58,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2024-12,osb,WynnBET,ggr,1346229.72,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-12,osb,WynnBET,handle,48656603.6,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2024-12,osb,WynnBET,tax,686577.16,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-01,osb,TOTAL,ggr,247046628.91,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-01,osb,TOTAL,handle,2480723677.66,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-01,osb,TOTAL,tax,149022554.69,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-01,osb,Bally Bet,ggr,1043749.03,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-01,osb,Bally Bet,handle,10313530.12,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-01,osb,Bally Bet,tax,532312.01,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-01,osb,BetMGM,ggr,14801796.84,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-01,osb,BetMGM,handle,194813124.86,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-01,osb,BetMGM,tax,30660297.99,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-01,osb,BetRivers (Rush Street),ggr,3944784.55,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-01,osb,BetRivers (Rush Street),handle,48227740.5,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-01,osb,BetRivers (Rush Street),tax,2011840.12,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-01,osb,Caesars Sportsbook,ggr,15780784.33,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-01,osb,Caesars Sportsbook,handle,163188691.9,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-01,osb,Caesars Sportsbook,tax,7965592.36,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-01,osb,DraftKings,ggr,81976104.98,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-01,osb,DraftKings,handle,837860984.79,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-01,osb,DraftKings,tax,41807813.54,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-01,osb,FanDuel,ggr,111343944.01,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-01,osb,FanDuel,handle,965105687.17,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-01,osb,FanDuel,tax,56785411.45,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-01,osb,Fanatics,ggr,15078638.41,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-01,osb,Fanatics,handle,194103074.31,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-01,osb,Fanatics,tax,7690105.59,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-01,osb,Resorts World Bet,ggr,683617.89,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-01,osb,Resorts World Bet,handle,7892157.97,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-01,osb,Resorts World Bet,tax,348645.12,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-01,osb,WynnBET,ggr,2393208.87,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-01,osb,WynnBET,handle,59218686.04,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-01,osb,WynnBET,tax,1220536.52,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-02,osb,TOTAL,ggr,184812647.58,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-02,osb,TOTAL,handle,1975603981.6,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-02,osb,TOTAL,tax,94254450.27,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-02,osb,Bally Bet,ggr,484390.59,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-02,osb,Bally Bet,handle,7195619.03,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-02,osb,Bally Bet,tax,247039.2,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-02,osb,BetMGM,ggr,11839505.67,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-02,osb,BetMGM,handle,130227699.43,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-02,osb,BetMGM,tax,6038147.89,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-02,osb,BetRivers (Rush Street),ggr,2794165.92,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-02,osb,BetRivers (Rush Street),handle,42054093.71,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-02,osb,BetRivers (Rush Street),tax,1425024.62,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-02,osb,Caesars Sportsbook,ggr,10013286.08,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-02,osb,Caesars Sportsbook,handle,128589347.03,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-02,osb,Caesars Sportsbook,tax,5106775.9,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-02,osb,DraftKings,ggr,51614172.9,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-02,osb,DraftKings,handle,717402232.93,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-02,osb,DraftKings,tax,26323228.18,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-02,osb,FanDuel,ggr,92579964.2,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-02,osb,FanDuel,handle,738512763.19,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-02,osb,FanDuel,tax,47215781.74,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-02,osb,Fanatics,ggr,11044646.2,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-02,osb,Fanatics,handle,160473284.97,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-02,osb,Fanatics,tax,5632769.56,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-02,osb,Resorts World Bet,ggr,607969.79,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-02,osb,Resorts World Bet,handle,7886447.66,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-02,osb,Resorts World Bet,tax,310064.59,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-02,osb,WynnBET,ggr,3834546.23,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-02,osb,WynnBET,handle,43262493.65,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-02,osb,WynnBET,tax,1955618.58,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-03,osb,TOTAL,ggr,161828221.01,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-03,osb,TOTAL,handle,2439979634.31,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-03,osb,TOTAL,tax,82535828.89,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-03,osb,Bally Bet,ggr,261876.02,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-03,osb,Bally Bet,handle,10680034.9,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-03,osb,Bally Bet,tax,136992.94,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-03,osb,BetMGM,ggr,10982908.96,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-03,osb,BetMGM,handle,169238325.19,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-03,osb,BetMGM,tax,5601283.57,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-03,osb,BetRivers (Rush Street),ggr,2867164.82,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-03,osb,BetRivers (Rush Street),handle,51762257.69,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-03,osb,BetRivers (Rush Street),tax,1462254.06,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-03,osb,Caesars Sportsbook,ggr,8469863.59,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-03,osb,Caesars Sportsbook,handle,162132439.62,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-03,osb,Caesars Sportsbook,tax,4319630.43,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-03,osb,DraftKings,ggr,62582503.22,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-03,osb,DraftKings,handle,912142504.87,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-03,osb,DraftKings,tax,31917076.64,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-03,osb,FanDuel,ggr,59458614.23,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-03,osb,FanDuel,handle,862172054.32,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-03,osb,FanDuel,tax,30323893.26,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-03,osb,Fanatics,ggr,12870124.87,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-03,osb,Fanatics,handle,207454432.25,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-03,osb,Fanatics,tax,6563763.68,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-03,osb,Resorts World Bet,ggr,376409.56,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-03,osb,Resorts World Bet,handle,10540811.16,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-03,osb,Resorts World Bet,tax,191968.88,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-03,osb,WynnBET,ggr,3958755.74,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-03,osb,WynnBET,handle,53856774.31,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-03,osb,WynnBET,tax,2018965.43,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-04,osb,TOTAL,ggr,192705546.99,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-04,osb,TOTAL,handle,2153262045.1,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-04,osb,TOTAL,tax,98272763.97,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-04,osb,Bally Bet,ggr,489091.07,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-04,osb,Bally Bet,handle,11139938.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-04,osb,Bally Bet,tax,249436.45,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-04,osb,BetMGM,ggr,11192780.34,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-04,osb,BetMGM,handle,154111447.08,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-04,osb,BetMGM,tax,5708317.97,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-04,osb,BetRivers (Rush Street),ggr,3363840.55,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-04,osb,BetRivers (Rush Street),handle,43173315.99,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-04,osb,BetRivers (Rush Street),tax,1715558.68,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-04,osb,Caesars Sportsbook,ggr,9724710.08,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-04,osb,Caesars Sportsbook,handle,153425188.68,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-04,osb,Caesars Sportsbook,tax,4959602.14,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-04,osb,DraftKings,ggr,66844717.18,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-04,osb,DraftKings,handle,727349502.78,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-04,osb,DraftKings,tax,34090805.76,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-04,osb,FanDuel,ggr,84766092.34,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-04,osb,FanDuel,handle,822495938.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-04,osb,FanDuel,tax,43230707.09,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-04,osb,Fanatics,ggr,12537263.35,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-04,osb,Fanatics,handle,175657628.58,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-04,osb,Fanatics,tax,6394004.31,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-04,osb,Resorts World Bet,ggr,769844.56,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-04,osb,Resorts World Bet,handle,9861599.68,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-04,osb,Resorts World Bet,tax,392620.73,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-04,osb,WynnBET,ggr,3017207.52,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-04,osb,WynnBET,handle,56047485.73,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-04,osb,WynnBET,tax,1531710.85,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-05,osb,TOTAL,ggr,248906754.46,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-05,osb,TOTAL,handle,2211676704.54,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-05,osb,TOTAL,tax,126942444.78,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-05,osb,Bally Bet,ggr,631019.39,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-05,osb,Bally Bet,handle,12025182.55,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-05,osb,Bally Bet,tax,321819.89,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-05,osb,BetMGM,ggr,14675538.72,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-05,osb,BetMGM,handle,161216300.52,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-05,osb,BetMGM,tax,7484524.75,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-05,osb,BetRivers (Rush Street),ggr,4051083.09,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-05,osb,BetRivers (Rush Street),handle,50052900.4,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-05,osb,BetRivers (Rush Street),tax,2066052.38,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-05,osb,Caesars Sportsbook,ggr,13790497.65,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-05,osb,Caesars Sportsbook,handle,152297195.85,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-05,osb,Caesars Sportsbook,tax,7033153.8,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-05,osb,DraftKings,ggr,84166800.11,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-05,osb,DraftKings,handle,785030626.25,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-05,osb,DraftKings,tax,42925068.06,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-05,osb,FanDuel,ggr,108849534.39,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-05,osb,FanDuel,handle,803088415.05,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-05,osb,FanDuel,tax,55513262.54,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-05,osb,Fanatics,ggr,17967706.45,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-05,osb,Fanatics,handle,190598938.53,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-05,osb,Fanatics,tax,9163530.29,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-05,osb,Resorts World Bet,ggr,769446.42,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-05,osb,Resorts World Bet,handle,9145690.61,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-05,osb,Resorts World Bet,tax,392417.67,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-05,osb,WynnBET,ggr,4005128.24,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-05,osb,WynnBET,handle,48221454.78,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-05,osb,WynnBET,tax,2042615.4,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-06,osb,TOTAL,ggr,206510168.17,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-06,osb,TOTAL,handle,1649539165.78,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-06,osb,TOTAL,tax,105320185.77,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-06,osb,Bally Bet,ggr,791200.94,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-06,osb,Bally Bet,handle,9949186.45,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-06,osb,Bally Bet,tax,403512.48,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-06,osb,BetMGM,ggr,11887321.18,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-06,osb,BetMGM,handle,116569118.2,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-06,osb,BetMGM,tax,6062533.8,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-06,osb,BetRivers (Rush Street),ggr,3733204.15,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-06,osb,BetRivers (Rush Street),handle,40411033.68,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-06,osb,BetRivers (Rush Street),tax,1903934.12,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-06,osb,Caesars Sportsbook,ggr,12298994.33,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-06,osb,Caesars Sportsbook,handle,108341357.3,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-06,osb,Caesars Sportsbook,tax,6272487.11,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-06,osb,DraftKings,ggr,69845557.82,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-06,osb,DraftKings,handle,609995614.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-06,osb,DraftKings,tax,35621234.49,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-06,osb,FanDuel,ggr,86323419.7,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-06,osb,FanDuel,handle,563668903.76,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-06,osb,FanDuel,tax,44024944.05,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-06,osb,Fanatics,ggr,17304738.12,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-06,osb,Fanatics,handle,151741048.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-06,osb,Fanatics,tax,8825416.44,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-06,osb,Resorts World Bet,ggr,229357.26,Mobile Sports Wagering GGR,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-06,osb,Resorts World Bet,handle,2753070.42,Mobile Sports Wagering Handle,https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-06,osb,Resorts World Bet,tax,116972.2,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/resorts-world-bet-monthly-report-excel
+NY,2025-06,osb,WynnBET,ggr,4096374.67,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-06,osb,WynnBET,handle,46109833.39,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-06,osb,WynnBET,tax,2089151.08,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-07,osb,TOTAL,ggr,155560834.89,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-07,osb,TOTAL,handle,1401341092.14,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-07,osb,TOTAL,tax,79336025.8,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-07,osb,Bally Bet,ggr,865910.13,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-07,osb,Bally Bet,handle,9214439.15,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-07,osb,Bally Bet,tax,441614.17,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-07,osb,BetMGM,ggr,10004782.55,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-07,osb,BetMGM,handle,98135389.25,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-07,osb,BetMGM,tax,5102439.1,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-07,osb,BetRivers (Rush Street),ggr,3362586.51,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-07,osb,BetRivers (Rush Street),handle,35025274.16,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-07,osb,BetRivers (Rush Street),tax,1714919.12,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-07,osb,Caesars Sportsbook,ggr,9721073.9,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-07,osb,Caesars Sportsbook,handle,97893546.96,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-07,osb,Caesars Sportsbook,tax,4957747.69,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-07,osb,DraftKings,ggr,52499733.07,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-07,osb,DraftKings,handle,509352592.24,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-07,osb,DraftKings,tax,26774863.87,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-07,osb,FanDuel,ggr,61355439.09,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-07,osb,FanDuel,handle,476861595.6,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-07,osb,FanDuel,tax,31291273.94,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-07,osb,Fanatics,ggr,13891283.09,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-07,osb,Fanatics,handle,137723796.93,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-07,osb,Fanatics,tax,7084554.38,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-07,osb,WynnBET,ggr,3860026.55,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-07,osb,WynnBET,handle,37134457.85,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-07,osb,WynnBET,tax,1968613.54,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-08,osb,TOTAL,ggr,178210439.07,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-08,osb,TOTAL,handle,2044463753.5,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-08,osb,TOTAL,tax,90887323.93,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-08,osb,Bally Bet,ggr,839409.12,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-08,osb,Bally Bet,handle,11683959.39,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-08,osb,Bally Bet,tax,428098.65,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-08,osb,BetMGM,ggr,13839160.34,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-08,osb,BetMGM,handle,130353265.72,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-08,osb,BetMGM,tax,7057971.77,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-08,osb,BetRivers (Rush Street),ggr,3979348.31,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-08,osb,BetRivers (Rush Street),handle,40835301.4,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-08,osb,BetRivers (Rush Street),tax,2029467.64,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-08,osb,Caesars Sportsbook,ggr,10670089.23,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-08,osb,Caesars Sportsbook,handle,113465059.94,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-08,osb,Caesars Sportsbook,tax,5441745.51,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-08,osb,DraftKings,ggr,62296252.66,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-08,osb,DraftKings,handle,579576336.22,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-08,osb,DraftKings,tax,31771088.86,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-08,osb,FanDuel,ggr,66893366.53,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-08,osb,FanDuel,handle,561942650.96,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-08,osb,FanDuel,tax,34115616.93,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-08,osb,Fanatics,ggr,16072483.13,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-08,osb,Fanatics,handle,565830549.6,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-08,osb,Fanatics,tax,8196966.4,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-08,osb,WynnBET,ggr,3620329.75,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-08,osb,WynnBET,handle,40776630.27,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-08,osb,WynnBET,tax,1846368.17,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-09,osb,TOTAL,ggr,193756854.89,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-09,osb,TOTAL,handle,2287762266.38,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-09,osb,TOTAL,tax,98815995.99,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-09,osb,Bally Bet,ggr,788535.18,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-09,osb,Bally Bet,handle,12992145.85,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-09,osb,Bally Bet,tax,402152.94,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-09,osb,BetMGM,ggr,10907540.88,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-09,osb,BetMGM,handle,149801522.45,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-09,osb,BetMGM,tax,5562845.85,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-09,osb,BetRivers (Rush Street),ggr,3565771.82,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-09,osb,BetRivers (Rush Street),handle,45873649.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-09,osb,BetRivers (Rush Street),tax,1818543.63,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-09,osb,Caesars Sportsbook,ggr,10933027.41,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-09,osb,Caesars Sportsbook,handle,151984631.75,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-09,osb,Caesars Sportsbook,tax,5575843.98,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-09,osb,DraftKings,ggr,66686328.5,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-09,osb,DraftKings,handle,870562820.36,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-09,osb,DraftKings,tax,34010027.53,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-09,osb,FanDuel,ggr,77635365.35,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-09,osb,FanDuel,handle,790417140.19,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-09,osb,FanDuel,tax,39594036.33,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-09,osb,Fanatics,ggr,20453298.31,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-09,osb,Fanatics,handle,219032744.22,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-09,osb,Fanatics,tax,10431182.14,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-09,osb,WynnBET,ggr,2786987.44,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-09,osb,WynnBET,handle,47097612.27,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-09,osb,WynnBET,tax,1421363.59,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-10,osb,TOTAL,ggr,238745749.44,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-10,osb,TOTAL,handle,2642692499.01,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-10,osb,TOTAL,tax,121760332.21,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-10,osb,Bally Bet,ggr,1146471.67,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-10,osb,Bally Bet,handle,16581811.54,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-10,osb,Bally Bet,tax,584700.55,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-10,osb,BetMGM,ggr,14437539.38,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-10,osb,BetMGM,handle,187466194.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-10,osb,BetMGM,tax,7363145.08,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-10,osb,BetRivers (Rush Street),ggr,4383244.19,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-10,osb,BetRivers (Rush Street),handle,53006231.25,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-10,osb,BetRivers (Rush Street),tax,2235454.54,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-10,osb,Caesars Sportsbook,ggr,13231651.25,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-10,osb,Caesars Sportsbook,handle,175829192.38,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-10,osb,Caesars Sportsbook,tax,6748142.14,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-10,osb,DraftKings,ggr,82914779.79,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-10,osb,DraftKings,handle,937979974.25,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-10,osb,DraftKings,tax,42286537.69,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-10,osb,FanDuel,ggr,100560318.04,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-10,osb,FanDuel,handle,1005904249.69,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-10,osb,FanDuel,tax,51285762.2,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-10,osb,Fanatics,ggr,18667863.5,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-10,osb,Fanatics,handle,205652777.24,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-10,osb,Fanatics,tax,9520610.39,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-10,osb,WynnBET,ggr,3403881.62,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-10,osb,WynnBET,handle,60272068.37,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-10,osb,WynnBET,tax,1735979.63,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-11,osb,TOTAL,ggr,280556233.83,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-11,osb,TOTAL,handle,2606597963.0,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-11,osb,TOTAL,tax,143028720.2,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-11,osb,Bally Bet,ggr,1076104.77,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-11,osb,Bally Bet,handle,16826571.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-11,osb,Bally Bet,tax,548813.43,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-11,osb,BetMGM,ggr,13514602.28,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-11,osb,BetMGM,handle,171618838.82,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-11,osb,BetMGM,tax,6892447.16,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-11,osb,BetRivers (Rush Street),ggr,4087129.79,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-11,osb,BetRivers (Rush Street),handle,49901119.38,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-11,osb,BetRivers (Rush Street),tax,2084436.19,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-11,osb,Caesars Sportsbook,ggr,13970763.94,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-11,osb,Caesars Sportsbook,handle,186246381.85,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-11,osb,Caesars Sportsbook,tax,7125089.61,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-11,osb,DraftKings,ggr,89122251.95,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-11,osb,DraftKings,handle,916304103.37,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-11,osb,DraftKings,tax,45452348.49,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-11,osb,FanDuel,ggr,131906824.85,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-11,osb,FanDuel,handle,1000102089.88,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-11,osb,FanDuel,tax,67272480.67,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-11,osb,Fanatics,ggr,22952147.16,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-11,osb,Fanatics,handle,209123484.77,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-11,osb,Fanatics,tax,11641726.03,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-11,osb,WynnBET,ggr,3926409.09,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-11,osb,WynnBET,handle,56475373.64,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-11,osb,WynnBET,tax,2011378.61,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-12,osb,TOTAL,ggr,259678101.73,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-12,osb,TOTAL,handle,2381848510.31,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-12,osb,TOTAL,tax,132435831.88,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2025-12,osb,Bally Bet,ggr,1171791.29,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-12,osb,Bally Bet,handle,13245876.24,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-12,osb,Bally Bet,tax,597613.56,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2025-12,osb,BetMGM,ggr,13203450.18,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-12,osb,BetMGM,handle,259064032.45,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-12,osb,BetMGM,tax,6733759.59,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2025-12,osb,BetRivers (Rush Street),ggr,4101763.18,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-12,osb,BetRivers (Rush Street),handle,53417806.34,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-12,osb,BetRivers (Rush Street),tax,2091899.22,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2025-12,osb,Caesars Sportsbook,ggr,14657373.04,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-12,osb,Caesars Sportsbook,handle,152849096.15,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-12,osb,Caesars Sportsbook,tax,7475260.25,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2025-12,osb,DraftKings,ggr,84059007.38,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-12,osb,DraftKings,handle,801564477.01,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-12,osb,DraftKings,tax,42870093.76,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2025-12,osb,FanDuel,ggr,120138967.94,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-12,osb,FanDuel,handle,853606414.99,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-12,osb,FanDuel,tax,61270873.65,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2025-12,osb,Fanatics,ggr,18726413.23,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-12,osb,Fanatics,handle,205541967.84,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-12,osb,Fanatics,tax,9550470.75,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2025-12,osb,WynnBET,ggr,3619335.49,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-12,osb,WynnBET,handle,42558839.29,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2025-12,osb,WynnBET,tax,1845861.1,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-01,osb,TOTAL,ggr,250629698.1,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-01,osb,TOTAL,handle,2443670305.61,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-01,osb,TOTAL,tax,127821146.03,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-01,osb,Bally Bet,ggr,1729474.75,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-01,osb,Bally Bet,handle,17260559.06,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-01,osb,Bally Bet,tax,882032.12,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-01,osb,BetMGM,ggr,13350101.59,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-01,osb,BetMGM,handle,242411506.75,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-01,osb,BetMGM,tax,6808551.81,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-01,osb,BetRivers (Rush Street),ggr,4774789.41,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-01,osb,BetRivers (Rush Street),handle,52224412.22,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-01,osb,BetRivers (Rush Street),tax,2435142.6,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-01,osb,Caesars Sportsbook,ggr,11533369.78,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-01,osb,Caesars Sportsbook,handle,160699972.17,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-01,osb,Caesars Sportsbook,tax,5882018.59,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-01,osb,DraftKings,ggr,79676670.65,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-01,osb,DraftKings,handle,818310959.35,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-01,osb,DraftKings,tax,40635102.03,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-01,osb,FanDuel,ggr,113714850.11,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-01,osb,FanDuel,handle,875340713.23,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-01,osb,FanDuel,tax,57994573.56,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-01,osb,Fanatics,ggr,21511212.0,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-01,osb,Fanatics,handle,223339098.94,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-01,osb,Fanatics,tax,10970718.12,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-01,osb,WynnBET,ggr,4339229.81,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-01,osb,WynnBET,handle,54083083.89,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-01,osb,WynnBET,tax,2213007.2,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-02,osb,TOTAL,ggr,175828885.13,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-02,osb,TOTAL,handle,2007210673.04,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-02,osb,TOTAL,tax,89699716.92,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-02,osb,Bally Bet,ggr,1119143.8,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-02,osb,Bally Bet,handle,13536121.3,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-02,osb,Bally Bet,tax,570763.34,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-02,osb,BetMGM,ggr,4345181.18,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-02,osb,BetMGM,handle,170475789.79,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-02,osb,BetMGM,tax,2216042.4,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-02,osb,BetRivers (Rush Street),ggr,4198006.89,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-02,osb,BetRivers (Rush Street),handle,48118596.39,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-02,osb,BetRivers (Rush Street),tax,2140983.51,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-02,osb,Caesars Sportsbook,ggr,8837094.63,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-02,osb,Caesars Sportsbook,handle,131856005.75,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-02,osb,Caesars Sportsbook,tax,4506918.26,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-02,osb,DraftKings,ggr,61562093.57,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-02,osb,DraftKings,handle,676655078.75,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-02,osb,DraftKings,tax,31396696.28,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-02,osb,FanDuel,ggr,77854615.69,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-02,osb,FanDuel,handle,700310884.54,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-02,osb,FanDuel,tax,39732810.95,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-02,osb,Fanatics,ggr,14772306.84,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-02,osb,Fanatics,handle,219866021.68,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-02,osb,Fanatics,tax,7533876.49,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-02,osb,WynnBET,ggr,3140442.53,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-02,osb,WynnBET,handle,46392174.84,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-02,osb,WynnBET,tax,1601625.69,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-03,osb,TOTAL,ggr,217285589.46,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-03,osb,TOTAL,handle,2328304031.75,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-03,osb,TOTAL,tax,110815650.62,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-03,osb,Bally Bet,ggr,1712111.84,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-03,osb,Bally Bet,handle,14048216.17,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-03,osb,Bally Bet,tax,873177.04,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-03,osb,BetMGM,ggr,11708817.16,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-03,osb,BetMGM,handle,193279011.93,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-03,osb,BetMGM,tax,5971496.75,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-03,osb,BetRivers (Rush Street),ggr,4940719.48,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-03,osb,BetRivers (Rush Street),handle,52402324.15,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-03,osb,BetRivers (Rush Street),tax,2519766.93,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-03,osb,Caesars Sportsbook,ggr,14206702.49,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-03,osb,Caesars Sportsbook,handle,151978588.45,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-03,osb,Caesars Sportsbook,tax,7245418.27,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-03,osb,DraftKings,ggr,77479356.45,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-03,osb,DraftKings,handle,758394794.45,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-03,osb,DraftKings,tax,39514471.79,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-03,osb,FanDuel,ggr,87441355.48,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-03,osb,FanDuel,handle,811153820.63,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-03,osb,FanDuel,tax,44595091.29,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-03,osb,Fanatics,ggr,15685724.53,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-03,osb,Fanatics,handle,302772028.28,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-03,osb,Fanatics,tax,7999719.51,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-03,osb,WynnBET,ggr,4110802.03,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-03,osb,WynnBET,handle,44275247.69,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-03,osb,WynnBET,tax,2096509.04,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-04,osb,TOTAL,ggr,244127505.09,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-04,osb,TOTAL,handle,2165201726.95,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-04,osb,TOTAL,tax,124519031.23,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-04,osb,Bally Bet,ggr,1314365.58,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-04,osb,Bally Bet,handle,15608798.91,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-04,osb,Bally Bet,tax,670326.45,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-04,osb,BetMGM,ggr,15836024.78,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-04,osb,BetMGM,handle,157537790.67,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-04,osb,BetMGM,tax,8076372.64,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-04,osb,BetRivers (Rush Street),ggr,4802059.63,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-04,osb,BetRivers (Rush Street),handle,41801106.72,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-04,osb,BetRivers (Rush Street),tax,2449050.41,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-04,osb,Caesars Sportsbook,ggr,13718433.23,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-04,osb,Caesars Sportsbook,handle,139061974.44,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-04,osb,Caesars Sportsbook,tax,7009698.34,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-04,osb,DraftKings,ggr,80658995.72,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-04,osb,DraftKings,handle,732292889.09,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-04,osb,DraftKings,tax,41136087.82,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-04,osb,FanDuel,ggr,101241069.07,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-04,osb,FanDuel,handle,771642581.4,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-04,osb,FanDuel,tax,51633651.47,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-04,osb,Fanatics,ggr,23549914.68,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-04,osb,Fanatics,handle,261967673.52,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-04,osb,Fanatics,tax,12010456.49,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-04,osb,WynnBET,ggr,3006642.4,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-04,osb,WynnBET,handle,45288912.2,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-04,osb,WynnBET,tax,1533387.62,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-05,osb,TOTAL,ggr,204161820.84,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-05,osb,TOTAL,handle,2132772286.34,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-05,osb,TOTAL,tax,104122528.63,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-05,osb,Bally Bet,ggr,1119100.8,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-05,osb,Bally Bet,handle,14111250.73,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-05,osb,Bally Bet,tax,570741.41,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-05,osb,BetMGM,ggr,13396890.84,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-05,osb,BetMGM,handle,166214199.23,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-05,osb,BetMGM,tax,6832414.33,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-05,osb,BetRivers (Rush Street),ggr,3052089.76,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-05,osb,BetRivers (Rush Street),handle,44120567.03,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-05,osb,BetRivers (Rush Street),tax,1556565.78,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-05,osb,Caesars Sportsbook,ggr,9846998.68,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-05,osb,Caesars Sportsbook,handle,142448362.6,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-05,osb,Caesars Sportsbook,tax,5021969.33,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-05,osb,DraftKings,ggr,66473120.78,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-05,osb,DraftKings,handle,706459691.82,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-05,osb,DraftKings,tax,33901291.6,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-05,osb,FanDuel,ggr,88748061.71,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-05,osb,FanDuel,handle,767802004.24,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-05,osb,FanDuel,tax,45261511.47,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-05,osb,Fanatics,ggr,18282986.14,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-05,osb,Fanatics,handle,248986894.12,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-05,osb,Fanatics,tax,9324322.93,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-05,osb,WynnBET,ggr,3242572.13,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-05,osb,WynnBET,handle,42629316.57,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-05,osb,WynnBET,tax,1653711.79,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-06,osb,TOTAL,ggr,116764161.08,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-06,osb,TOTAL,handle,2253568544.69,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-06,osb,TOTAL,tax,59564366.23,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-06,osb,Bally Bet,ggr,1194109.27,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-06,osb,Bally Bet,handle,12933315.67,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-06,osb,Bally Bet,tax,608995.73,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-06,osb,BetMGM,ggr,10765689.73,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-06,osb,BetMGM,handle,161789451.67,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-06,osb,BetMGM,tax,5490501.76,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-06,osb,BetRivers (Rush Street),ggr,2868736.11,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-06,osb,BetRivers (Rush Street),handle,44495373.51,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-06,osb,BetRivers (Rush Street),tax,1463055.42,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-06,osb,Caesars Sportsbook,ggr,5892086.95,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-06,osb,Caesars Sportsbook,handle,146108241.18,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-06,osb,Caesars Sportsbook,tax,3004964.34,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-06,osb,DraftKings,ggr,41570567.89,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-06,osb,DraftKings,handle,785425170.6,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-06,osb,DraftKings,tax,21200989.62,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-06,osb,FanDuel,ggr,42705156.7,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-06,osb,FanDuel,handle,804145814.65,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-06,osb,FanDuel,tax,21794274.0,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-06,osb,Fanatics,ggr,9179296.97,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-06,osb,Fanatics,handle,263484719.5,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-06,osb,Fanatics,tax,4681441.45,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-06,osb,WynnBET,ggr,2588517.46,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-06,osb,WynnBET,handle,35186457.91,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-06,osb,WynnBET,tax,1320143.9,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-07,osb,TOTAL,ggr,214365816.78,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-07,osb,TOTAL,handle,1878017984.69,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-07,osb,TOTAL,tax,109326566.56,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-07,osb,Bally Bet,ggr,1177741.61,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-07,osb,Bally Bet,handle,11945292.83,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-07,osb,Bally Bet,tax,600648.22,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-07,osb,BetMGM,ggr,15593017.27,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-07,osb,BetMGM,handle,138328686.27,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-07,osb,BetMGM,tax,7952438.81,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-07,osb,BetRivers (Rush Street),ggr,3532204.49,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-07,osb,BetRivers (Rush Street),handle,39977501.5,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-07,osb,BetRivers (Rush Street),tax,1801424.29,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-07,osb,Caesars Sportsbook,ggr,11432448.01,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-07,osb,Caesars Sportsbook,handle,122634998.81,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-07,osb,Caesars Sportsbook,tax,5830548.49,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-07,osb,DraftKings,ggr,72949454.95,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-07,osb,DraftKings,handle,661478586.26,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-07,osb,DraftKings,tax,37204222.02,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-07,osb,FanDuel,ggr,86152874.9,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-07,osb,FanDuel,handle,651229610.38,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-07,osb,FanDuel,tax,43937966.2,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-07,osb,Fanatics,ggr,21073837.05,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-07,osb,Fanatics,handle,221619133.59,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-07,osb,Fanatics,tax,10747656.9,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-07,osb,WynnBET,ggr,2454238.5,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-07,osb,WynnBET,handle,30804175.05,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-07,osb,WynnBET,tax,1251661.64,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-08,osb,TOTAL,ggr,168476334.09,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-08,osb,TOTAL,handle,1731302502.83,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-08,osb,TOTAL,tax,85934232.27,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-08,osb,Bally Bet,ggr,984686.82,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-08,osb,Bally Bet,handle,10415546.7,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-08,osb,Bally Bet,tax,502190.28,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-08,osb,BetMGM,ggr,12631411.96,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-08,osb,BetMGM,handle,119914439.71,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-08,osb,BetMGM,tax,6442020.1,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-08,osb,BetRivers (Rush Street),ggr,3683158.58,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-08,osb,BetRivers (Rush Street),handle,37662643.34,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-08,osb,BetRivers (Rush Street),tax,1878410.88,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-08,osb,Caesars Sportsbook,ggr,10195105.68,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-08,osb,Caesars Sportsbook,handle,112352651.46,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-08,osb,Caesars Sportsbook,tax,5199503.9,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-08,osb,DraftKings,ggr,56259881.36,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-08,osb,DraftKings,handle,613981327.39,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-08,osb,DraftKings,tax,28692539.49,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-08,osb,FanDuel,ggr,63961232.74,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-08,osb,FanDuel,handle,599597602.42,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-08,osb,FanDuel,tax,32620228.7,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-08,osb,Fanatics,ggr,18787022.97,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-08,osb,Fanatics,handle,213205203.62,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-08,osb,Fanatics,tax,9592683.59,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-08,osb,WynnBET,ggr,1973833.98,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-08,osb,WynnBET,handle,24173088.19,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-08,osb,WynnBET,tax,1006655.33,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-09,osb,TOTAL,ggr,159403121.8,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-09,osb,TOTAL,handle,2401727529.54,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-09,osb,TOTAL,tax,81315246.76,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-09,osb,Bally Bet,ggr,1248993.95,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-09,osb,Bally Bet,handle,13445405.41,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-09,osb,Bally Bet,tax,636986.91,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-09,osb,BetMGM,ggr,9976557.23,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-09,osb,BetMGM,handle,148377958.18,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-09,osb,BetMGM,tax,5107698.83,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-09,osb,BetRivers (Rush Street),ggr,3389387.3,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-09,osb,BetRivers (Rush Street),handle,43926644.94,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-09,osb,BetRivers (Rush Street),tax,1728587.52,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-09,osb,Caesars Sportsbook,ggr,7935714.81,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-09,osb,Caesars Sportsbook,handle,152676413.75,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-09,osb,Caesars Sportsbook,tax,4047214.55,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-09,osb,DraftKings,ggr,56009109.31,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-09,osb,DraftKings,handle,840135368.89,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-09,osb,DraftKings,tax,28564645.75,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-09,osb,FanDuel,ggr,63650405.76,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-09,osb,FanDuel,handle,904725776.44,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-09,osb,FanDuel,tax,32461706.94,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-09,osb,Fanatics,ggr,14356413.9,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-09,osb,Fanatics,handle,266838472.88,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-09,osb,Fanatics,tax,7321771.09,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-09,osb,WynnBET,ggr,2836539.54,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-09,osb,WynnBET,handle,31601489.05,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-09,osb,WynnBET,tax,1446635.17,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-10,osb,TOTAL,ggr,258123127.56,Mobile Sports Wagering GGR,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-10,osb,TOTAL,handle,2787474077.57,Mobile Sports Wagering Handle,https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-10,osb,TOTAL,tax,131676346.14,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/statewide-sports-wagering-monthly-report-excel
+NY,2026-10,osb,Bally Bet,ggr,1460144.74,Mobile Sports Wagering GGR,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-10,osb,Bally Bet,handle,14536335.32,Mobile Sports Wagering Handle,https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-10,osb,Bally Bet,tax,744673.82,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/ballybet-monthly-report-excel
+NY,2026-10,osb,BetMGM,ggr,15574167.75,Mobile Sports Wagering GGR,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-10,osb,BetMGM,handle,218222095.25,Mobile Sports Wagering Handle,https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-10,osb,BetMGM,tax,7943251.57,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/betmgm-monthly-report-excel
+NY,2026-10,osb,BetRivers (Rush Street),ggr,4450088.08,Mobile Sports Wagering GGR,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-10,osb,BetRivers (Rush Street),handle,50483260.13,Mobile Sports Wagering Handle,https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-10,osb,BetRivers (Rush Street),tax,2269544.92,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/rush-street-interactive-monthly-report-excel
+NY,2026-10,osb,Caesars Sportsbook,ggr,13147362.92,Mobile Sports Wagering GGR,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-10,osb,Caesars Sportsbook,handle,175649153.1,Mobile Sports Wagering Handle,https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-10,osb,Caesars Sportsbook,tax,6738280.16,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/caesars-sport-book-monthly-report-excel
+NY,2026-10,osb,DraftKings,ggr,81917571.59,Mobile Sports Wagering GGR,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-10,osb,DraftKings,handle,948693718.78,Mobile Sports Wagering Handle,https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-10,osb,DraftKings,tax,41777961.51,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/draftkings-sport-book-monthly-report-excel
+NY,2026-10,osb,FanDuel,ggr,113936969.67,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-10,osb,FanDuel,handle,1022661641.35,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-10,osb,FanDuel,tax,58107854.53,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanduel-monthly-report-excel
+NY,2026-10,osb,Fanatics,ggr,24037902.77,Mobile Sports Wagering GGR,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-10,osb,Fanatics,handle,321352795.13,Mobile Sports Wagering Handle,https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-10,osb,Fanatics,tax,12259330.41,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/fanatics-monthly-report-excel
+NY,2026-10,osb,WynnBET,ggr,3598920.04,Mobile Sports Wagering GGR,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-10,osb,WynnBET,handle,35875078.51,Mobile Sports Wagering Handle,https://gaming.ny.gov/wynn-interactive-monthly-report-excel
+NY,2026-10,osb,WynnBET,tax,1835449.22,Net Revenue to Education (51% of GGR + adjustments),https://gaming.ny.gov/wynn-interactive-monthly-report-excel

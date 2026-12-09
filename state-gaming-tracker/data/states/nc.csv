@@ -1,0 +1,129 @@
+state,period,product,operator,metric,value,label,source_url
+NC,2024-03,osb,TOTAL,ggr,66496213.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-03,osb,TOTAL,handle,659308541.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-03,osb,TOTAL,promo,202605909.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-03,osb,TOTAL,tax,11969318.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-04,osb,TOTAL,ggr,105251672.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-04,osb,TOTAL,handle,648934226.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-04,osb,TOTAL,promo,79650621.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-04,osb,TOTAL,tax,18945301.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-05,osb,TOTAL,ggr,63080347.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-05,osb,TOTAL,handle,525548571.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-05,osb,TOTAL,promo,30946064.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-05,osb,TOTAL,tax,11354462.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-06,osb,TOTAL,ggr,40302263.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-06,osb,TOTAL,handle,398251464.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-06,osb,TOTAL,promo,16450309.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-06,osb,TOTAL,tax,7254407.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2024.pdf
+NC,2024-07,osb,TOTAL,ggr,42226041.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-07,osb,TOTAL,handle,340375354.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-07,osb,TOTAL,promo,12405039.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-07,osb,TOTAL,tax,7600687.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-08,osb,TOTAL,ggr,33747320.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-08,osb,TOTAL,handle,370484925.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-08,osb,TOTAL,promo,13152716.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-08,osb,TOTAL,tax,6074518.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-09,osb,TOTAL,ggr,70062945.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-09,osb,TOTAL,handle,575398078.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-09,osb,TOTAL,promo,37030390.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-09,osb,TOTAL,tax,12611330.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-10,osb,TOTAL,ggr,49450472.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-10,osb,TOTAL,handle,614657792.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-10,osb,TOTAL,promo,23037306.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-10,osb,TOTAL,tax,8901085.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-11,osb,TOTAL,ggr,78057335.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-11,osb,TOTAL,handle,658310883.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-11,osb,TOTAL,promo,19066460.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-11,osb,TOTAL,tax,14050320.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-12,osb,TOTAL,ggr,35717877.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-12,osb,TOTAL,handle,629520784.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-12,osb,TOTAL,promo,16371052.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2024-12,osb,TOTAL,tax,6429218.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-01,osb,TOTAL,ggr,74530133.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-01,osb,TOTAL,handle,646942020.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-01,osb,TOTAL,promo,23640406.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-01,osb,TOTAL,tax,13415424.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-02,osb,TOTAL,ggr,55658912.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-02,osb,TOTAL,handle,543402737.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-02,osb,TOTAL,promo,17431633.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-02,osb,TOTAL,tax,10018604.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-03,osb,TOTAL,ggr,38140361.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-03,osb,TOTAL,handle,685003031.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-03,osb,TOTAL,promo,17944458.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-03,osb,TOTAL,tax,6865265.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-04,osb,TOTAL,ggr,46803712.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-04,osb,TOTAL,handle,576209378.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-04,osb,TOTAL,promo,15542940.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-04,osb,TOTAL,tax,8424668.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-05,osb,TOTAL,ggr,65227119.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-05,osb,TOTAL,handle,562236652.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-05,osb,TOTAL,promo,14423796.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-05,osb,TOTAL,tax,11740881.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-06,osb,TOTAL,ggr,58071308.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-06,osb,TOTAL,handle,433184675.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-06,osb,TOTAL,promo,12453639.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-06,osb,TOTAL,tax,10452835.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/04/NCSLC-Sports-Betting-Revenue-Report-June-2025.pdf
+NC,2025-07,osb,TOTAL,ggr,22679993.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-07,osb,TOTAL,handle,370385588.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-07,osb,TOTAL,promo,8844097.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-07,osb,TOTAL,tax,4082399.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-08,osb,TOTAL,ggr,54214628.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-08,osb,TOTAL,handle,479525536.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-08,osb,TOTAL,promo,14842980.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-08,osb,TOTAL,tax,9758633.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-09,osb,TOTAL,ggr,66769483.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-09,osb,TOTAL,handle,686064471.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-09,osb,TOTAL,promo,31967623.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-09,osb,TOTAL,tax,12018507.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-10,osb,TOTAL,ggr,78145630.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-10,osb,TOTAL,handle,811436254.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-10,osb,TOTAL,promo,27129375.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-10,osb,TOTAL,tax,14066214.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-11,osb,TOTAL,ggr,92936199.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-11,osb,TOTAL,handle,813973743.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-11,osb,TOTAL,promo,22277927.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-11,osb,TOTAL,tax,16728516.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-12,osb,TOTAL,ggr,81514515.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-12,osb,TOTAL,handle,665908417.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-12,osb,TOTAL,promo,14782494.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2025-12,osb,TOTAL,tax,14672613.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-01,osb,TOTAL,ggr,80338762.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-01,osb,TOTAL,handle,686922931.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-01,osb,TOTAL,promo,20219631.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-01,osb,TOTAL,tax,14460977.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-02,osb,TOTAL,ggr,58058337.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-02,osb,TOTAL,handle,596137211.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-02,osb,TOTAL,promo,14450923.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-02,osb,TOTAL,tax,10450501.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-03,osb,TOTAL,ggr,75918638.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-03,osb,TOTAL,handle,726174802.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-03,osb,TOTAL,promo,20803141.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-03,osb,TOTAL,tax,13665355.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-04,osb,TOTAL,ggr,65715979.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-04,osb,TOTAL,handle,619186258.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-04,osb,TOTAL,promo,18198034.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-04,osb,TOTAL,tax,11828876.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-05,osb,TOTAL,ggr,64318908.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-05,osb,TOTAL,handle,578070325.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-05,osb,TOTAL,promo,16881481.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-05,osb,TOTAL,tax,11577403.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-06,osb,TOTAL,ggr,54140105.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-06,osb,TOTAL,handle,589604507.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-06,osb,TOTAL,promo,18771719.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-06,osb,TOTAL,tax,9745219.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/07/NCSLC-Monthly-Revenue-Report-June-2026.pdf
+NC,2026-07,osb,TOTAL,ggr,63215572.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-07,osb,TOTAL,handle,566349683.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-07,osb,TOTAL,promo,14746468.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-07,osb,TOTAL,tax,14038810.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-08,osb,TOTAL,ggr,48990555.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-08,osb,TOTAL,handle,520469336.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-08,osb,TOTAL,promo,12136712.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-08,osb,TOTAL,tax,11229280.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-09,osb,TOTAL,ggr,65164722.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-09,osb,TOTAL,handle,718178752.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-09,osb,TOTAL,promo,26858533.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-09,osb,TOTAL,tax,14987886.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-10,osb,TOTAL,ggr,81494078.0,Gross Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-10,osb,TOTAL,handle,858668932.0,Total Wagering Revenue (paid + promo wagers),https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-10,osb,TOTAL,promo,22324750.0,Promo Wagering Revenue,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf
+NC,2026-10,osb,TOTAL,tax,18743638.0,Estimated Tax Proceeds,https://ncgaming.gov/wp-content/uploads/2026/12/NCSLC-Sports-Betting-Revenue-Report-October-2026.pdf

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>State Gaming Revenue</title>
+<title>US Online Gambling Tracker</title>
 <meta name="claude:search" content="Interactive dashboard of US state online sports betting and online casino revenue, built from each regulator's monthly reports. Pick a month, vertical and metric to color a tile map of states, rank them, drill into one state's operators and parent companies, and follow every figure to its source document. Similar to a gaming revenue terminal or market-share tracker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -14,47 +14,54 @@
    COLOUR white / ink #101418, one warm-yellow slab behind the key figure, slate, blue sequential
    TYPE Manrope 800 for titles and figures, Manrope for text
    LAYOUT controls + KPI strip, then map | ranking, then trend | companies, then state drill, notes, coverage */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#e9edf2);--mute:light-dark(#5b6673,#9aa6b4);--line:light-dark(#e3e7ec,#262d36);--panel:light-dark(#f6f8fa,#161c23);--slab:#ffd84a;--slabink:#101418;--accent:light-dark(#257de0,#338ced);--up:light-dark(#0a7a2a,#3ecf6a);--down:light-dark(#c62828,#ff6b6b);--empty:light-dark(#eef1f4,#1d242c);
---c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--c4:light-dark(#f2a600,#d28e05);--c5:light-dark(#ee7fac,#e24d8b);--c6:light-dark(#008a17,#0aac23);--c7:light-dark(#6a4ce2,#9887ef);--c8:light-dark(#ec4647,#eb6263);--c9:light-dark(#a3acb6,#5d6670)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0b1d15;--bg2:#0f261c;--ink:#e6f2ea;--mute:#93b3a2;--line:#1f3f30;--panel:#112a1f;--card:#143326;--slab:#e9c46a;--slabink:#14210f;--accent:#5fd38d;--up:#6be29a;--down:#ff8a7a;--empty:#17352a;
+--c1:#4ea3ff;--c2:#f08a4b;--c3:#2fd1b0;--c4:#e9c46a;--c5:#f08cb8;--c6:#a3e05f;--c7:#a493f2;--c8:#ff6b6b;--c9:#6f8a7d}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,#16402d 0,transparent 60%),var(--bg);background-attachment:fixed;color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--accent)}
 .band{padding:clamp(18px,3vw,36px) max(4vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-header.band{border-bottom:3px solid var(--ink);padding-bottom:18px}
+header.band{border-bottom:1px solid var(--line);padding-bottom:22px;box-shadow:0 1px 0 rgba(95,211,141,.15)}
+.topbar{padding:14px max(4vw,16px);border-bottom:1px solid var(--line);background:rgba(6,20,13,.55);backdrop-filter:blur(6px);position:sticky;top:0;z-index:5}
+.topin{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{width:26px;height:26px;border-radius:7px;background:conic-gradient(from 210deg,var(--accent),#e9c46a,var(--accent));box-shadow:0 0 0 3px rgba(95,211,141,.18)}
+.brand{font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.01em}
+.tag{font-size:13px;color:var(--mute);margin-left:auto}
+@media(max-width:600px){.tag{display:none}}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0}
 h1{font-size:clamp(26px,3.6vw,40px);line-height:1.08;letter-spacing:-.02em;margin:4px 0 6px;font-weight:800;text-wrap:balance}
 h2{font-size:21px;letter-spacing:-.01em;margin:0 0 4px;font-weight:800;text-wrap:balance}
 .sub{color:var(--mute);margin:0;max-width:75ch}
 .ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:16px}
-.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:8px;overflow:hidden;flex-wrap:wrap}
-.seg button{font:inherit;font-weight:700;background:none;color:var(--ink);border:0;padding:0 14px;min-height:40px;cursor:pointer}
-.seg button+button{border-left:1.5px solid var(--ink)}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg{display:inline-flex;border:1px solid var(--line);background:var(--panel);border-radius:10px;overflow:hidden;flex-wrap:wrap;padding:3px;gap:3px}
+.seg button{font:inherit;font-weight:700;background:none;color:var(--mute);border:0;border-radius:7px;padding:0 14px;min-height:36px;cursor:pointer;transition:background .15s,color .15s}
+.seg button:hover{color:var(--ink);background:var(--card)}
+
+.seg button[aria-pressed=true]{background:var(--accent);color:#06140d}
 .seg button:focus-visible,select:focus-visible,.row:focus-visible,.tile:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-select{font:inherit;font-size:16px;font-weight:700;min-height:40px;padding:0 10px;border:1.5px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink)}
+select{font:inherit;font-size:16px;font-weight:700;min-height:40px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}
 label.l{font-size:13px;color:var(--mute);margin-right:6px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;margin-top:18px;border-top:1px solid var(--line)}
-.kpi{padding:12px 16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}
+.kpi{padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
 .kpi .v{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 .kpi .k{font-size:13px;color:var(--mute)}
-.kpi.hot{background:var(--slab);color:var(--slabink);padding-left:16px}
-.kpi.hot .k{color:#3a3a2a}
+.kpi.hot{background:linear-gradient(135deg,#f0d283,var(--slab));color:var(--slabink);border-color:transparent}
+.kpi.hot .k{color:#3d3a1c}
+.kpi.hot .up{color:#0d5a2a}.kpi.hot .down{color:#8a1f12}
 .up{color:var(--up)}.down{color:var(--down)}
 .grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px}
 @media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
 .fig{position:relative;min-height:340px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 svg text{font-family:Manrope,system-ui,sans-serif;fill:var(--ink)}
-.tile{cursor:pointer}
+.tile{cursor:pointer}.tile rect{transition:filter .15s}.tile:hover rect{filter:brightness(1.15)}.tile.off{cursor:default}.tile.off:hover rect{filter:none}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:8px}
 .sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
 .rank{max-height:480px;overflow:auto;border-top:1px solid var(--line)}
 .row{display:grid;grid-template-columns:3.2em minmax(0,1fr) 6.2em 4.6em;gap:8px;align-items:center;padding:6px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-size:14px}
 .row:hover,.row.sel{background:var(--panel)}
-.row .bar{height:14px;background:var(--accent);border-radius:0 4px 4px 0;min-width:2px}
+.row .bar{height:14px;background:linear-gradient(90deg,#2f7553,var(--accent));border-radius:0 5px 5px 0;min-width:2px}
 .row .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .row .st{font-weight:800}
 .row.stale .bar{opacity:.4}
@@ -66,10 +73,10 @@ th{font-size:13px;color:var(--mute);font-weight:700}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .scroll{overflow-x:auto}
 .chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;white-space:nowrap}
-.s-automated{background:#d9f2e1;color:#0a5a22}.s-manual{background:#fff1c2;color:#6b4e00}.s-todo{background:#e4ebf5;color:#1d3b66}.s-none{background:#eceff2;color:#4a5560}
+.s-automated{background:#1d5a3a;color:#bff3d2}.s-manual{background:#5a4a16;color:#ffe7a3}.s-todo{background:#1f3b5a;color:#cfe3ff}.s-none{background:#2a3a33;color:#b9c9c0}
 .notes li{margin:6px 0}
-.panel{background:var(--panel);border-radius:10px;padding:16px}
-#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:8px 10px;border-radius:6px;max-width:280px;z-index:9;display:none;line-height:1.4}
+.panel{background:var(--panel);border-radius:12px;padding:16px}
+#tip{position:fixed;pointer-events:none;background:#06140d;color:var(--ink);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.45);font-size:13px;padding:8px 10px;border-radius:6px;max-width:280px;z-index:9;display:none;line-height:1.4}
 .back{font:inherit;font-weight:700;background:none;border:0;color:var(--accent);cursor:pointer;padding:0;min-height:32px}
 footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
 #load{color:var(--mute)}
@@ -78,8 +85,9 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
+<div class="topbar"><div class="wrap topin"><span class="logo" aria-hidden="true"></span><span class="brand">US Online Gambling Tracker</span><span class="tag">State regulator data · online sports · online casino</span></div></div>
 <header class="band"><div class="wrap">
-  <h1 id="title">US online gaming revenue, state by state</h1>
+    <h1 id="title">US online gaming revenue, state by state</h1>
   <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports. <span id="load">Loading data…</span></p>
   <div class="ctl">
     <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button><button data-v="retail">Retail sports</button></div>
@@ -103,7 +111,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
   </div>
 </div></section>
 
-<section class="band" id="drill" style="background:var(--panel)"><div class="wrap">
+<section class="band" id="drill" style="background:var(--bg2)"><div class="wrap">
   <div style="display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between">
     <h2 id="trT">Trend</h2>
     <button class="back" id="allBtn" hidden>← Back to all states</button>
@@ -132,7 +140,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
   <div class="scroll"><table class="stack" id="ops"></table></div>
 </div></section>
 
-<section class="band" style="background:var(--panel)"><div class="wrap grid2">
+<section class="band" style="background:var(--bg2)"><div class="wrap grid2">
   <div><h2>Data notes</h2><ul class="notes" id="notes"></ul></div>
   <div><h2>How to read this</h2>
     <ul class="notes">
@@ -160,6 +168,12 @@ const GRID="AK0,0 ME10,0 VT9,1 NH10,1 WA0,2 ID1,2 MT2,2 ND3,2 MN4,2 IL5,2 WI6,2 
 const MET={osb:[["ggr","GGR"],["handle","Handle"],["hold","Hold"],["ngr","NGR"],["promo","Promos"],["tax","Tax"]],igaming:[["ggr","GGR"],["handle","Wagers"],["hold","Hold"],["ngr","NGR"],["promo","Promos"],["tax","Tax"]]};
 const VNAME={osb:"online sports",igaming:"online casino",retail:"retail sports"};
 MET.retail=MET.osb;
+// Where each vertical is actually live. Online casino: 7 states (Maine legalised it in 2026 but has not launched).
+const LIVE={igaming:new Set(["CT","DE","MI","NJ","PA","RI","WV"])};
+const liveIn=(st,v)=>{const c=D.states[st];if(!c)return false;if(LIVE[v])return LIVE[v].has(st);const p=c.products||"";
+  if(v==="retail")return /retail/i.test(p)||!!D.totals[st+"|retail|ggr"]||!!D.totals[st+"|retail|handle"];
+  return /OSB|sports/i.test(p)&&c.status!=="none"||Object.keys(D.totals).some(k=>k.startsWith(st+"|osb|"))};
+const lum=h=>{const n=parseInt(h.slice(1),16),c=[n>>16&255,n>>8&255,n&255].map(x=>{x/=255;return x<=.03928?x/12.92:Math.pow((x+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]};
 const COL=["--c1","--c2","--c3","--c4","--c5","--c6","--c7","--c8"];
 const SHORT={"Flutter (FanDuel)":"FanDuel (Flutter)","BetMGM (MGM/Entain JV)":"BetMGM","PENN (theScore Bet / ESPN BET)":"PENN","Rush Street (BetRivers)":"BetRivers (RSI)","Other / independent":"All others"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -217,19 +231,20 @@ function map(){
   $("mapT").textContent=`${ml} by state, ${mLab(D.months[i])}`;
   const vals={};for(const st of statesFor(v,m)){const x=val(st,v,m,i);if(x!=null)vals[st]=x}
   const mx=Math.max(...Object.values(vals),0),mn=m==="hold"?Math.min(...Object.values(vals)):0;
-  const ramp=["#cce3fd","#9dc8f7","#6aabf1","#338ced","#2370cd","#1757ac","#0e3d7e"];
+  const ramp=["#25583f","#2e7250","#3a8d5f","#4fa86f","#6fc282","#9cdb98","#d3f3b4"];
   const shade=x=>{const t=mx>mn?(m==="hold"?(x-mn)/(mx-mn):Math.sqrt(x/mx)):1;return ramp[Math.min(6,Math.floor(t*6.999))]};
   const W=f.clientWidth,cell=Math.min((W-4)/11,64),gap=Math.max(2,cell*.07),H=cell*8+4;f.style.minHeight=H+"px";
-  const out=[`<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="${css("--empty")}"/><line x1="0" y1="0" x2="0" y2="6" stroke="#f2a600" stroke-width="2"/></pattern></defs>`];
+  const out=[`<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="${css("--empty")}"/><line x1="0" y1="0" x2="0" y2="6" stroke="#e9c46a" stroke-width="2"/></pattern></defs>`];
   for(const[st,c,r]of GRID){const cat=D.states[st],x=c*cell+2,y=r*cell+2,w=cell-gap,has=vals[st]!=null;
-    const fill=has?shade(vals[st]):cat&&cat.status==="manual"?"url(#hatch)":css("--empty");
-    const dark=has&&ramp.indexOf(fill)>=3,sel=S.st===st;
+    const live=liveIn(st,v);
+    const fill=has?shade(vals[st]):live&&cat.status==="manual"?"url(#hatch)":live?css("--empty"):"#0f2419";
+    const txt=has?(lum(fill)>.28?"#06140d":"#ffffff"):live?css("--ink"):"#3f5d4e",sel=S.st===st;
     const isE=has&&!!estLab(st,v,m,i);const sub=has?(cell>44?(isE?"~":"")+fmt(m,vals[st]):""):"";
-    out.push(`<g class="tile" data-st="${st}" tabindex="${cat?0:-1}" role="button" aria-label="${NAMES[st]}"><rect x="${x}" y="${y}" width="${w}" height="${w}" rx="5" fill="${fill}" stroke="${sel?css("--ink"):isE?"#f2a600":cat&&!has?css("--line"):"none"}" stroke-width="${sel?3:isE?2.5:1}"${isE&&!sel?' stroke-dasharray="5 3"':""}/>`+
-      `<text x="${x+w/2}" y="${y+w/2+(sub?-2:4)}" text-anchor="middle" font-size="${Math.max(10,cell*.24)}" font-weight="800" style="fill:${dark?"#fff":cat?css("--ink"):css("--mute")}">${st}</text>`+
-      (sub?`<text x="${x+w/2}" y="${y+w/2+cell*.22}" text-anchor="middle" font-size="${Math.max(9,cell*.17)}" style="fill:${dark?"#fff":css("--ink")}">${esc(sub)}</text>`:"")+`</g>`)}
+    out.push(`<g class="tile${live||has?"":" off"}" data-st="${st}" tabindex="${live||has?0:-1}" role="button" aria-label="${NAMES[st]}"><rect x="${x}" y="${y}" width="${w}" height="${w}" rx="5" fill="${fill}" stroke="${sel?"#e9c46a":isE?"#e9c46a":live&&!has?css("--line"):"none"}" stroke-width="${sel?3:isE?2.5:1}"${isE&&!sel?' stroke-dasharray="5 3"':""}/>`+
+      `<text x="${x+w/2}" y="${y+w/2+(sub?-2:4)}" text-anchor="middle" font-size="${Math.max(10,cell*.24)}" font-weight="800" style="fill:${txt}">${st}</text>`+
+      (sub?`<text x="${x+w/2}" y="${y+w/2+cell*.22}" text-anchor="middle" font-size="${Math.max(9,cell*.17)}" style="fill:${txt};opacity:.9">${esc(sub)}</text>`:"")+`</g>`)}
   s.innerHTML=out.join("");
-  $("mapL").innerHTML=`<span><span class="sw" style="background:${ramp[1]}"></span>lower</span><span><span class="sw" style="background:${ramp[6]}"></span>higher ${esc(ml.toLowerCase())}</span><span><span class="sw" style="background:repeating-linear-gradient(45deg,#f2a600 0 2px,${css("--empty")} 2px 5px)"></span>publishes, enter by hand (site blocks downloads)</span><span><span class="sw" style="background:${css("--empty")};outline:1px solid ${css("--line")}"></span>legal, not in this view</span>`;
+  $("mapL").innerHTML=`<span><span class="sw" style="background:${ramp[1]}"></span>lower</span><span><span class="sw" style="background:${ramp[6]}"></span>higher ${esc(ml.toLowerCase())}</span><span><span class="sw" style="background:repeating-linear-gradient(45deg,#e9c46a 0 2px,${css("--empty")} 2px 5px)"></span>publishes, enter by hand (site blocks downloads)</span><span><span class="sw" style="background:${css("--empty")};outline:1px solid ${css("--line")}"></span>live, no figure this month</span><span><span class="sw" style="background:#0f2419;outline:1px solid ${css("--line")}"></span>not live${v==="igaming"?" (online casino is live in "+LIVE.igaming.size+" states)":""}</span>`;
 }
 function rank(){
   const v=S.v,m=S.m,i=S.i,ml=MET[v].find(x=>x[0]===m)[1];
@@ -254,7 +269,7 @@ function trend(){
     const y=x=>T+ph-(x-mn)/(mx-mn)*ph,bw=pw/n,out=[];
     for(let t=mn;t<=mx+1e-9;t+=nice)out.push(`<line x1="${L}" x2="${W-R}" y1="${y(t)}" y2="${y(t)}" stroke="${css("--line")}"/><text x="${L-6}" y="${y(t)+4}" text-anchor="end" font-size="12" style="fill:${css("--mute")}">${esc(fmt(m,t))}</text>`);
     const ests=D.months.map((mo,k)=>set.filter(st=>estLab(st,v,m,k)));
-    pts.forEach((x,k)=>{if(x==null)return;const sel=k===S.i;const eo=S.st&&ests[k].length?' opacity="0.55" stroke="#f2a600" stroke-dasharray="4 2"':"";out.push(`<rect class="tb" data-k="${k}" x="${L+k*bw+1}" y="${Math.min(y(x),y(0))}" width="${Math.max(1,bw-2)}" height="${Math.max(1,Math.abs(y(x)-y(0)))}" rx="2" fill="${sel?"#f2a600":css("--accent")}"${eo}/>`)});
+    pts.forEach((x,k)=>{if(x==null)return;const sel=k===S.i;const eo=S.st&&ests[k].length?' opacity="0.55" stroke="#e9c46a" stroke-dasharray="4 2"':"";out.push(`<rect class="tb" data-k="${k}" x="${L+k*bw+1}" y="${Math.min(y(x),y(0))}" width="${Math.max(1,bw-2)}" height="${Math.max(1,Math.abs(y(x)-y(0)))}" rx="2" fill="${sel?"#e9c46a":css("--accent")}"${eo}/>`)});
     D.months.forEach((mo,k)=>{if(mo.endsWith("-01")||(W>=520&&mo.endsWith("-07")))out.push(`<text x="${L+k*bw+bw/2}" y="${H-8}" text-anchor="middle" font-size="12" style="fill:${css("--mute")}">${esc(mLab(mo,true))}</text>`)});
     s.innerHTML=out.join("");
     s.onmousemove=e=>{const r=s.getBoundingClientRect(),k=Math.floor((e.clientX-r.left-L)/bw);if(k<0||k>=n||pts[k]==null)return hideTip();const p=k>=12?pts[k-12]:null;
@@ -341,10 +356,10 @@ $("vert").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.v=b.data
 $("met").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.m=b.dataset.m;render()};
 $("month").onchange=e=>{S.i=+e.target.value;render()};
 $("allBtn").onclick=()=>{S.st=null;render()};
-const tileHit=e=>{const g=e.target.closest("[data-st]");return g&&D.states[g.dataset.st]?g.dataset.st:null};
+const tileHit=e=>{const g=e.target.closest("[data-st]");return g&&D.states[g.dataset.st]&&!g.classList.contains("off")?g.dataset.st:null};
 $("map").onclick=e=>{const st=tileHit(e);if(st)pick(st)};
 $("map").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){const st=tileHit(e);if(st){e.preventDefault();pick(st)}}};
-$("map").onmousemove=e=>{const st=tileHit(e);if(!st)return hideTip();const c=D.states[st],x=val(st,S.v,S.m,S.i);showTip(e,`<b>${esc(NAMES[st])}</b><br>${x!=null?(estLab(st,S.v,S.m,S.i)?"~":"")+esc(fmt(S.m,x))+" in "+esc(mLab(D.months[S.i]))+(estLab(st,S.v,S.m,S.i)?"<br><b>Estimate:</b> "+esc(estLab(st,S.v,S.m,S.i).replace("ESTIMATE: ","")):""):c.status==="automated"?"Not in this view":"Status: "+esc(c.status)}<br><small>${esc(c.products)}</small>`)};
+$("map").onmousemove=e=>{const g=e.target.closest("[data-st]");if(g&&g.classList.contains("off")&&D.states[g.dataset.st])return showTip(e,`<b>${esc(NAMES[g.dataset.st])}</b><br>${esc(VNAME[S.v][0].toUpperCase()+VNAME[S.v].slice(1))} is not live here`);const st=tileHit(e);if(!st)return hideTip();const c=D.states[st],x=val(st,S.v,S.m,S.i);showTip(e,`<b>${esc(NAMES[st])}</b><br>${x!=null?(estLab(st,S.v,S.m,S.i)?"~":"")+esc(fmt(S.m,x))+" in "+esc(mLab(D.months[S.i]))+(estLab(st,S.v,S.m,S.i)?"<br><b>Estimate:</b> "+esc(estLab(st,S.v,S.m,S.i).replace("ESTIMATE: ","")):""):c.status==="automated"?"Not in this view":"Status: "+esc(c.status)}<br><small>${esc(c.products)}</small>`)};
 $("map").onmouseleave=hideTip;
 $("rank").onclick=e=>{const r=e.target.closest(".row");if(r)pick(r.dataset.st)};
 $("rank").onkeydown=e=>{const r=e.target.closest(".row");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(r.dataset.st)}};

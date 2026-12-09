@@ -65,8 +65,9 @@ METRICS = ("handle", "ggr", "promo", "ngr", "tax")
 
 COLUMNS = ["state", "period", "product", "operator", "metric", "value", "label", "source_url"]
 
-UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-      "Chrome/124.0 Safari/537.36")
+# An honest client name. Several regulator sites (behind Cloudflare and
+# similar) reject requests that claim to be a browser but are not one.
+UA = "state-gaming-tracker/1.0"
 
 MONTHS = {m.lower(): i for i, m in enumerate(
     ["January", "February", "March", "April", "May", "June", "July",

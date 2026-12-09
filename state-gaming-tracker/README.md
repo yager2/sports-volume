@@ -41,12 +41,15 @@ the regulator document it came from.
 
 ## Coverage
 
-- **Automated (20)**: CT, DC, DE, IA, IL, IN, LA, MI, MT, NH, NJ, OH, PA, RI, SD, TN, VA, VT, WV, WY
-- **Manual entry (12)**: AR, AZ, CO, KS, KY, MA, MD, ME, MO, MS, NC, NY. These states publish data, but their sites block
-  automated downloads (Cloudflare and other bot challenges, a firewall, or a Tableau-only dashboard). Type the
-  figures into `data/manual/<st>.csv` and they flow into the workbook and dashboard. See `data/manual/README.md`.
+- **Automated (25)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MS, MT, NC, NH, NJ, NY, OH, PA, RI, SD, TN, VA, VT, WV, WY
+- **Manual entry (7)**: AR, AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
+  (a firewall / bot challenge), KY publishes only a Tableau dashboard with downloads switched off, and AR
+  publishes only a combined casino + sports tax figure. Type figures into `data/manual/<st>.csv`.
 - **Source found, not automated yet (2)**: NV, OR.
 - **No usable public data (6)**: FL, ND, NE, NM, WA, WI
+
+The scrapers identify themselves honestly (`User-Agent: state-gaming-tracker/1.0`) and do not try to
+get past bot protection.
 
 Weekly-only states (MT, and WV's newest month) are turned into calendar months by splitting each
 week evenly over its days (`tracker/weekly.py`); a month with missing days is scaled up and marked
