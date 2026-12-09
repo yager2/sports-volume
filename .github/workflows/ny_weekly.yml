@@ -33,6 +33,7 @@ concurrency:
 jobs:
   leg1:
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ inputs.week || '' }}
       rebuild: true
@@ -40,65 +41,76 @@ jobs:
     needs: leg1
     if: ${{ !cancelled() && needs.leg1.outputs.done != 'true' && needs.leg1.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg1.outputs.week }}
   leg3:
     needs: leg2
     if: ${{ !cancelled() && needs.leg2.outputs.done != 'true' && needs.leg2.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg2.outputs.week }}
   leg4:
     needs: leg3
     if: ${{ !cancelled() && needs.leg3.outputs.done != 'true' && needs.leg3.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg3.outputs.week }}
   leg5:
     needs: leg4
     if: ${{ !cancelled() && needs.leg4.outputs.done != 'true' && needs.leg4.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg4.outputs.week }}
   leg6:
     needs: leg5
     if: ${{ !cancelled() && needs.leg5.outputs.done != 'true' && needs.leg5.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg5.outputs.week }}
   leg7:
     needs: leg6
     if: ${{ !cancelled() && needs.leg6.outputs.done != 'true' && needs.leg6.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg6.outputs.week }}
   leg8:
     needs: leg7
     if: ${{ !cancelled() && needs.leg7.outputs.done != 'true' && needs.leg7.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg7.outputs.week }}
   leg9:
     needs: leg8
     if: ${{ !cancelled() && needs.leg8.outputs.done != 'true' && needs.leg8.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg8.outputs.week }}
   leg10:
     needs: leg9
     if: ${{ !cancelled() && needs.leg9.outputs.done != 'true' && needs.leg9.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg9.outputs.week }}
   leg11:
     needs: leg10
     if: ${{ !cancelled() && needs.leg10.outputs.done != 'true' && needs.leg10.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg10.outputs.week }}
   leg12:
     needs: leg11
     if: ${{ !cancelled() && needs.leg11.outputs.done != 'true' && needs.leg11.outputs.over != 'true' }}
     uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
     with:
       week: ${{ needs.leg11.outputs.week }}

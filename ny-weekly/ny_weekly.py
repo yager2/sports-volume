@@ -32,6 +32,9 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import smtplib
+from email.message import EmailMessage
+
 import openpyxl
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -259,6 +262,87 @@ def git_push(msg):
     print("::error::push failed", flush=True)
 
 
+# ---------------------------------------------------------------- alerts
+PAGE_URL = os.environ.get("NY_PAGE_URL", "https://yager2.github.io/sports-volume/ny/")
+
+
+def summary(rows, week):
+    """Headline + plain-text body for a finished week."""
+    wk, lw = week.isoformat(), (week - timedelta(days=364)).isoformat()
+    g = lambda op, w: rows.get((op, w))
+    def yoy(a, b):
+        return f"{(a / b - 1) * 100:+.1f}%" if a is not None and b else "n/a"
+    def m(v):
+        return f"${v / 1e6:,.1f}M"
+    s, l = g("Statewide", wk), g("Statewide", lw)
+    hold, lhold = s[1] / s[0], (l[1] / l[0] if l and l[0] else None)
+    title = f"NY week ending {week:%b} {week.day}: handle {m(s[0])} ({yoy(s[0], l and l[0])} y/y), hold {hold * 100:.1f}%"
+    lines = [
+        f"NY mobile sports betting, week ending {week:%a %b} {week.day}, {week.year}",
+        "",
+        f"Handle  {m(s[0]):>10}  {yoy(s[0], l and l[0])} vs same week LY ({m(l[0]) if l else 'n/a'})",
+        f"GGR     {m(s[1]):>10}  {yoy(s[1], l and l[1])} vs same week LY ({m(l[1]) if l else 'n/a'})",
+        f"Hold    {hold * 100:>9.1f}%  LY {lhold * 100:.1f}%" if lhold is not None else f"Hold    {hold * 100:>9.1f}%",
+        "",
+        f"{'Operator':<14} {'Handle':>8} {'y/y':>7} {'Share':>7} {'GGR':>8} {'Hold':>6}",
+    ]
+    ops = sorted((op for op in FILES if op != "Statewide" and g(op, wk) and g(op, wk)[0] > 0),
+                 key=lambda op: -g(op, wk)[0])
+    for op in ops:
+        h, gg = g(op, wk)
+        lh = g(op, lw)
+        lines.append(f"{op:<14} {m(h):>8} {yoy(h, lh and lh[0]):>7} {h / s[0] * 100:6.1f}% {m(gg):>8} {gg / h * 100:5.1f}%")
+    lines += ["", f"Dashboard: {PAGE_URL}", f"Source: {PAGE}"]
+    return title, "\n".join(lines)
+
+
+def notify(title, body):
+    """Phone push via ntfy (NTFY_TOPIC) and email via Gmail SMTP
+    (GMAIL_USER + GMAIL_APP_PASSWORD, to NOTIFY_EMAIL_TO or GMAIL_USER).
+    Each channel is skipped quietly if its secrets aren't set."""
+    sent = []
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if topic:
+        try:
+            req = urllib.request.Request(
+                f"https://ntfy.sh/{topic}", data=body.encode(), method="POST",
+                headers={"Title": title.encode("ascii", "replace").decode(), "Click": PAGE_URL,
+                         "Tags": "chart_with_upwards_trend", "Priority": "high"})
+            urllib.request.urlopen(req, timeout=30).read()
+            sent.append("ntfy")
+        except Exception as e:
+            print(f"::warning::ntfy failed: {e}", flush=True)
+    user, pw = os.environ.get("GMAIL_USER", "").strip(), os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "")
+    if user and pw:
+        try:
+            msg = EmailMessage()
+            msg["Subject"], msg["From"] = title, user
+            msg["To"] = os.environ.get("NOTIFY_EMAIL_TO", "").strip() or user
+            msg.set_content(body)
+            msg.add_alternative(f"<pre style='font:13px Menlo,Consolas,monospace'>{body}</pre>", subtype="html")
+            with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
+                smtp.login(user, pw)
+                smtp.send_message(msg)
+            sent.append("email")
+        except Exception as e:
+            print(f"::warning::email failed: {e}", flush=True)
+    print(f"alert sent via: {', '.join(sent) or 'nothing (no secrets set)'}", flush=True)
+    return sent
+
+
+def maybe_alert(rows, st, week):
+    """One alert per week, as soon as the statewide figure is in."""
+    rel = st["releases"].setdefault(week.isoformat(), {})
+    if rel.get("alerted") or not have(rows, "Statewide", week):
+        return False
+    title, body = summary(rows, week)
+    print(body, flush=True)
+    if notify(title, body):
+        rel["alerted"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        return True
+    return False
+
+
 # ---------------------------------------------------------------- commands
 def build(push=False):
     st, rows = load_state(), {}
@@ -320,6 +404,10 @@ def watch(minutes, push, week=None):
             if push:
                 got = [op for op in changed if have(rows, op, week)]
                 git_push(f"NY weekly: week ending {week} - {', '.join(got or changed)}")
+                if maybe_alert(rows, st, week):   # after the push, so the link shows the new week
+                    save_state(st)
+                    write_page_data(rows, st)
+                    git_push(f"NY weekly: alert sent for week ending {week}")
             continue
         wait = 60 if in_window(now) else 900
         if time.time() + wait > stop:
@@ -338,13 +426,20 @@ def watch(minutes, push, week=None):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["build", "watch", "page"])
+    ap.add_argument("cmd", choices=["build", "watch", "page", "test-alert"])
     ap.add_argument("--minutes", type=float, default=340)
     ap.add_argument("--push", action="store_true")
     ap.add_argument("--week", help="week-ending date to wait for (default: last Sunday)")
     a = ap.parse_args()
     if a.cmd == "build":
         build(a.push)
+    elif a.cmd == "test-alert":
+        rows = load_rows()
+        week = date.fromisoformat(a.week) if a.week else max(date.fromisoformat(w) for (op, w) in rows if op == "Statewide")
+        title, body = summary(rows, week)
+        print(title + "\n\n" + body)
+        if not notify("[TEST] " + title, body):
+            return 1
     elif a.cmd == "page":
         write_page_data(load_rows(), load_state())
     else:

@@ -27,6 +27,11 @@ jobs:
   watch:
     runs-on: ubuntu-latest
     timeout-minutes: 355
+    env:   # alert channels; each is skipped if its secret is not set (see ny-weekly/README.md)
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_EMAIL_TO: ${{ secrets.NOTIFY_EMAIL_TO }}
     outputs:
       done: ${{ steps.w.outputs.done }}
       over: ${{ steps.w.outputs.over }}
