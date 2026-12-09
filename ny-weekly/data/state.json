@@ -1,10 +1,11 @@
 {
+ "alert_baseline": "2026-12-09T18:07:20Z",
  "files": {
   "Bally Bet": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/weekly-mobile-sports-wagering-report-ballybet.xlsx|Thu, 03 Dec 2026 20:35:28 GMT",
-   "last_modified": "Thu, 03 Dec 2026 20:35:28 GMT",
-   "latest_week": "2026-11-29",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/weekly-mobile-sports-wagering-report-ballybet.xlsx"
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet.xlsx|Wed, 09 Dec 2026 20:39:08 GMT",
+   "last_modified": "Wed, 09 Dec 2026 20:39:08 GMT",
+   "latest_week": "2026-12-06",
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet.xlsx"
   },
   "BetMGM": {
    "key": "https://gaming.ny.gov/system/files/documents/2026/12/weekly-mobile-sports-wagering-report-betmgm.xlsx|Thu, 03 Dec 2026 20:36:24 GMT",
@@ -61,5 +62,24 @@
    "url": "https://gaming.ny.gov/system/files/documents/2026/12/weekly-mobile-sports-wagering-report-thescore-bet.xlsx"
   }
  },
- "releases": {}
+ "releases": {
+  "2026-11-08": {
+   "alerted": "baseline"
+  },
+  "2026-11-15": {
+   "alerted": "baseline"
+  },
+  "2026-11-22": {
+   "alerted": "baseline"
+  },
+  "2026-11-29": {
+   "alerted": "baseline"
+  },
+  "2026-12-06": {
+   "Bally Bet": {
+    "file_modified": "Wed, 09 Dec 2026 20:39:08 GMT",
+    "seen_utc": "2026-12-09T20:39:26Z"
+   }
+  }
+ }
 }
