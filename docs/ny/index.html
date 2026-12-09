@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NY Mobile Sports Betting - Weekly</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f6f6f4; --surface-1: #ffffff; --border: #e3e3e0; --grid: #ececea;
+  --text-primary: #191919; --text-secondary: #666666; --text-tertiary: #8a8a8a;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  --ly: #a3a3a3; --other: #b4b4b4;
+  --good: #0a7d2c; --bad: #c62a2a; --live: #0a7d2c; --wait: #b26b00;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e; --grid: #262626;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --text-tertiary: #7a7a7a;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+    --ly: #6b6b6b; --other: #5e5e5e;
+    --good: #3fbf62; --bad: #f06a6a; --live: #3fbf62; --wait: #e0a03a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); }
+.viz-root { font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text-primary); background: var(--surface-0); min-height: 100vh; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 20px 20px 40px; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 6px; }
+h1 { font-size: 20px; margin: 0; font-weight: 650; }
+.sub { color: var(--text-secondary); font-size: 13px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 10px 0 14px; }
+.controls label { font-size: 12px; color: var(--text-secondary); display: flex; gap: 6px; align-items: center; }
+select { font: inherit; color: var(--text-primary); background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px; }
+.status { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; padding: 5px 10px; border-radius: 999px; background: var(--surface-1); border: 1px solid var(--border); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--live); }
+.dot.wait { background: var(--wait); animation: pulse 1.6s infinite; }
+@keyframes pulse { 50% { opacity: .3; } }
+.flash { animation: flash 2.5s; }
+@keyframes flash { 0%,40% { background: #fff3b0; } }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 14px; }
+.tile, .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; }
+.tile { padding: 12px 14px; }
+.tile .k { font-size: 12px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .04em; }
+.tile .v { font-size: 28px; font-weight: 650; margin: 2px 0 4px; font-variant-numeric: tabular-nums; }
+.tile .d { font-size: 12.5px; color: var(--text-secondary); display: grid; grid-template-columns: auto 1fr; gap: 1px 8px; font-variant-numeric: tabular-nums; }
+.up { color: var(--good); } .down { color: var(--bad); }
+.up::before { content: "\25B2 "; font-size: 9px; } .down::before { content: "\25BC "; font-size: 9px; }
+.card { padding: 12px 14px; margin-bottom: 14px; }
+.card h2 { font-size: 14px; margin: 0 0 2px; font-weight: 650; }
+.card .note { font-size: 12px; color: var(--text-secondary); margin-bottom: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid2 .card { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 13px; }
+th, td { padding: 6px 8px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th { font-size: 11.5px; color: var(--text-secondary); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
+th:first-child, td:first-child { text-align: left; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: var(--surface-0); }
+tbody tr.sel { background: var(--surface-0); box-shadow: inset 3px 0 0 var(--s1); }
+tfoot td { font-weight: 650; border-bottom: none; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 7px; vertical-align: -1px; }
+.bar { display: inline-block; height: 8px; border-radius: 0 3px 3px 0; background: var(--text-tertiary); opacity: .45; vertical-align: middle; margin-left: 6px; }
+.th-group { border-bottom: none; text-align: center !important; color: var(--text-tertiary); }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--text-secondary); margin: 2px 0 4px; }
+.legend i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 5px; vertical-align: 3px; }
+.legend i.dash { border-top-style: dashed; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; float: right; }
+.seg button { font: inherit; font-size: 12px; border: 0; background: var(--surface-1); color: var(--text-secondary); padding: 3px 9px; cursor: pointer; }
+.seg button.on { background: var(--text-primary); color: var(--surface-1); }
+svg { display: block; width: 100%; overflow: visible; }
+svg text { fill: var(--text-secondary); font-size: 11px; }
+.tip { position: fixed; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.12); z-index: 10; display: none; min-width: 150px; font-variant-numeric: tabular-nums; }
+.tip b { display: block; margin-bottom: 3px; }
+.tip div { display: flex; justify-content: space-between; gap: 12px; }
+footer { font-size: 12px; color: var(--text-secondary); margin-top: 16px; line-height: 1.6; }
+footer a, .sub a { color: inherit; }
+@media (max-width: 860px) { .tiles { grid-template-columns: 1fr 1fr; } .grid2 { grid-template-columns: 1fr; } .tablewrap { overflow-x: auto; } }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <header>
+    <h1>New York mobile sports betting: weekly</h1>
+    <span class="sub">Handle and GGR as reported by the <a id="srcLink" href="https://gaming.ny.gov/revenue-reports" target="_blank" rel="noopener">NY State Gaming Commission</a>. Weeks end on Sunday.</span>
+  </header>
+  <div class="controls">
+    <span class="status" id="status"><span class="dot" id="dot"></span><span id="statusText">Loading…</span></span>
+    <label>Week ending <select id="weekSel"></select></label>
+    <label>View <select id="opSel"></select></label>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="card">
+    <h2>Operators: week ending <span id="tblWeek"></span></h2>
+    <div class="note">Click a row to focus the tiles and trend charts on that operator. "LY" is the same week a year earlier (week ending 364 days before). Hold = GGR ÷ handle. pp = percentage points.</div>
+    <div class="tablewrap"><table id="tbl"></table></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h2 id="t1">Handle: this year vs last year</h2><div class="note">Weekly, last 26 weeks; dashed is the same week a year earlier</div><div id="c1"></div></div>
+    <div class="card"><h2 id="t2">GGR: this year vs last year</h2><div class="note">Weekly, last 26 weeks; dashed is the same week a year earlier</div><div id="c2"></div></div>
+    <div class="card"><h2 id="t3">Hold %</h2><div class="note">GGR ÷ handle, weekly; dashed is the same week a year earlier</div><div id="c3"></div></div>
+    <div class="card"><h2 id="t4">Indexed to last year's week (LY = 100)</h2>
+      <div class="note"><span class="seg" id="idxSeg"><button data-v="1" class="on">Weekly</button><button data-v="4">4-wk rolling</button></span>100 = same as the same week a year earlier; 120 = up 20%</div><div id="c4"></div></div>
+  </div>
+  <div class="card" style="margin-top:14px"><h2>Market share by operator <span class="seg" id="shareSeg"><button data-v="handle" class="on">Handle</button><button data-v="ggr">GGR</button></span></h2>
+    <div class="note">Weekly share of the statewide total, last 52 weeks. "Other" is every operator outside the top six.</div><div id="c5"></div></div>
+
+  <footer id="foot"></footer>
+</div>
+<div class="tip" id="tip"></div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const DAY = 864e5;
+const COLORS = { "FanDuel": "--s1", "DraftKings": "--s2", "Fanatics": "--s3", "BetMGM": "--s4", "Caesars": "--s5", "BetRivers": "--s6" };
+const css = v => getComputedStyle($(".viz-root")).getPropertyValue(v).trim();
+const colorOf = op => css(COLORS[op] || "--other");
+let D = null, idx = {}, state = { week: null, op: "Statewide", idxN: 1, share: "handle", follow: true };
+
+// ---------- formatting
+const money = v => { if (v == null) return "–"; if (v === 0) return "$0"; const a = Math.abs(v), sg = v < 0 ? "-" : "";
+  return sg + (a >= 1e9 ? "$" + (a / 1e9).toFixed(2) + "B" : a >= 1e6 ? "$" + (a / 1e6).toFixed(1) + "M" : "$" + (a / 1e3).toFixed(0) + "K"); };
+const pct = (v, d = 1) => v == null || !isFinite(v) ? "–" : (v * 100).toFixed(d) + "%";
+const chg = v => v == null || !isFinite(v) ? "–" : (v >= 0 ? "+" : "") + (v * 100).toFixed(1) + "%";
+const pp = v => v == null || !isFinite(v) ? "–" : (v >= 0 ? "+" : "") + (v * 100).toFixed(1) + " pp";
+const cls = v => v == null || !isFinite(v) || Math.abs(v) < 5e-4 ? "" : v > 0 ? "up" : "down";
+const span = (v, f) => `<span class="${cls(v)}">${f(v)}</span>`;
+const dfmt = (s, y = true) => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: y ? "numeric" : undefined, timeZone: "UTC" });
+const shift = (s, days) => new Date(Date.parse(s + "T12:00:00Z") + days * DAY).toISOString().slice(0, 10);
+
+// ---------- data access
+function val(op, m, wk) { const i = idx[wk]; if (i == null || !D.series[op]) return null; return D.series[op][m][i]; }
+function hold(op, wk) { const h = val(op, "handle", wk), g = val(op, "ggr", wk); return h ? g / h : null; }
+function sumN(op, m, wk, n) { let s = 0; for (let k = 0; k < n; k++) { const v = val(op, m, shift(wk, -7 * k)); if (v == null) return null; s += v; } return s; }
+const ly = wk => shift(wk, -364);
+const ratio = (a, b) => a == null || !b ? null : a / b - 1;
+
+// ---------- status / live refresh
+function ctNow() { return new Date(new Date().toLocaleString("en-US", { timeZone: "America/Chicago" })); }
+function inWindow() { const n = ctNow(), d = n.getDay(), m = n.getHours() * 60 + n.getMinutes(); return (d === 4 || d === 5) && m >= 345 && m <= 1110; }
+function expectedWeek() { const n = ctNow(); const back = ((n.getDay() + 7) % 7) || 7; const t = new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate() - back)); return t.toISOString().slice(0, 10); }
+function ctTime(s) { return new Date(s).toLocaleString("en-US", { timeZone: "America/Chicago", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " CT"; }
+function renderStatus() {
+  const latest = D.weeks[D.weeks.length - 1], exp = expectedWeek();
+  const rel = D.releases[latest] || {}, sw = rel.Statewide;
+  const files = D.files || {};
+  const posted = sw ? Date.parse(sw.file_modified) : (files.Statewide ? Date.parse(files.Statewide) : null);
+  let txt, wait = false;
+  if (latest >= exp) {
+    txt = `Up to date: week ending ${dfmt(latest)}` + (posted ? `, posted ${ctTime(posted)}` : "");
+    if (sw && sw.seen_utc) txt += `, picked up ${Math.max(0, Math.round((Date.parse(sw.seen_utc) - posted) / 60000))} min later`;
+  } else {
+    wait = true;
+    txt = `Waiting for week ending ${dfmt(exp)}. ` + (inWindow() ? "NY is checked every minute; this page reloads its data every minute." : "Expected Thu or Fri, 6am–6pm CT.") +
+      (posted ? ` Latest: week ending ${dfmt(latest, false)}, posted ${ctTime(posted)}` : "");
+  }
+  $("#statusText").textContent = txt;
+  $("#dot").className = "dot" + (wait ? " wait" : "");
+}
+async function load(first) {
+  const r = await fetch("data.json?cb=" + Date.now(), { cache: "no-store" });
+  const nd = await r.json();
+  const isNew = D && nd.weeks.length !== D.weeks.length || (D && JSON.stringify(nd.releases) !== JSON.stringify(D.releases));
+  if (!first && !isNew) { renderStatus(); return; }
+  D = nd; idx = {}; D.weeks.forEach((w, i) => idx[w] = i);
+  if (first || state.follow) state.week = D.weeks[D.weeks.length - 1];
+  fillSelectors(); render();
+  if (!first) { $("#tiles").classList.remove("flash"); void $("#tiles").offsetWidth; $("#tiles").classList.add("flash"); }
+}
+function schedule() { setTimeout(async () => { try { await load(false); } catch (e) {} schedule(); }, inWindow() ? 60e3 : 600e3); }
+
+// ---------- controls
+function fillSelectors() {
+  $("#weekSel").innerHTML = D.weeks.slice().reverse().map(w => `<option value="${w}">${dfmt(w)}</option>`).join("");
+  $("#weekSel").value = state.week;
+  const ops = D.operators.filter(o => o === "Statewide" || val(o, "handle", state.week));
+  if (!ops.includes(state.op)) state.op = "Statewide";
+  $("#opSel").innerHTML = ops.map(o => `<option>${o}</option>`).join("");
+  $("#opSel").value = state.op;
+}
+$("#weekSel").onchange = e => { state.week = e.target.value; state.follow = state.week === D.weeks[D.weeks.length - 1]; fillSelectors(); render(); };
+$("#opSel").onchange = e => { state.op = e.target.value; render(); };
+for (const [id, key] of [["#idxSeg", "idxN"], ["#shareSeg", "share"]]) {
+  $(id).onclick = e => { const b = e.target.closest("button"); if (!b) return; $(id).querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); state[key] = key === "idxN" ? +b.dataset.v : b.dataset.v; render(); };
+}
+
+// ---------- render
+function render() {
+  renderStatus();
+  const wk = state.week, op = state.op, lw = ly(wk), pw = shift(wk, -7);
+  const name = op === "Statewide" ? "Statewide" : op;
+  // tiles
+  const h = val(op, "handle", wk), g = val(op, "ggr", wk), hl = val(op, "handle", lw), gl = val(op, "ggr", lw);
+  const hd = hold(op, wk), hdl = hold(op, lw);
+  const h4 = sumN(op, "handle", wk, 4), h4l = sumN(op, "handle", lw, 4), g4 = sumN(op, "ggr", wk, 4), g4l = sumN(op, "ggr", lw, 4);
+  let avg52 = null; { const a = sumN(op, "handle", wk, 52), b = sumN(op, "ggr", wk, 52); if (a) avg52 = b / a; }
+  const share = op === "Statewide" ? null : h / val("Statewide", "handle", wk), shareL = op === "Statewide" ? null : hl / val("Statewide", "handle", lw);
+  const tile = (k, v, rows) => `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${rows.map(([a, b]) => `<span>${a}</span><span>${b}</span>`).join("")}</div></div>`;
+  $("#tiles").innerHTML =
+    tile(`${name} handle`, money(h), [["vs LY", `${span(ratio(h, hl), chg)} (LY ${money(hl)})`], ["vs prior wk", span(ratio(h, val(op, "handle", pw)), chg)], ["Last 4 wks vs LY", span(ratio(h4, h4l), chg)]]) +
+    tile(`${name} GGR`, money(g), [["vs LY", `${span(ratio(g, gl), chg)} (LY ${money(gl)})`], ["vs prior wk", span(ratio(g, val(op, "ggr", pw)), chg)], ["Last 4 wks vs LY", span(ratio(g4, g4l), chg)]]) +
+    tile(`${name} hold`, pct(hd), [["LY same week", `${pct(hdl)} (${span(hd - hdl, pp)})`], ["Last 4 wks", `${pct(g4 / h4)} vs LY ${pct(g4l / h4l)}`], ["52-wk average", pct(avg52)]]) +
+    (op === "Statewide"
+      ? tile("Indexed to LY week", (h && hl ? Math.round(100 * h / hl) : "–") + `<span style="font-size:15px;color:var(--text-secondary);font-weight:500"> handle</span>`, [["GGR index", g != null && gl ? Math.round(100 * g / gl) : "–"], ["Handle, 4-wk", h4l ? Math.round(100 * h4 / h4l) : "–"], ["GGR, 4-wk", g4l ? Math.round(100 * g4 / g4l) : "–"]])
+      : tile(`${name} handle share`, pct(share), [["LY same week", `${pct(shareL)} (${span(share - shareL, pp)})`], ["GGR share", pct(g / val("Statewide", "ggr", wk))], ["Indexed to LY (handle)", h && hl ? Math.round(100 * h / hl) : "–"]]));
+  renderTable(wk, lw);
+  renderCharts(wk);
+  $("#t1").textContent = `${name} handle: this year vs last year`;
+  $("#t2").textContent = `${name} GGR: this year vs last year`;
+  $("#t3").textContent = `${name} hold %`;
+  $("#t4").textContent = `${name}: indexed to last year's week (LY = 100)`;
+  const files = D.files || {};
+  $("#foot").innerHTML = `Source: NY State Gaming Commission, <a href="${D.source_page}" target="_blank" rel="noopener">Revenue Reports</a> → "Mobile Sports Wagering Weekly Reports" (one Excel file per operator plus a statewide file). Files used: ` +
+    D.operators.filter(o => D.links[o]).map(o => `<a href="${D.links[o]}" target="_blank" rel="noopener">${o}</a>`).join(" · ") +
+    `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
+    `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute in that window and republishes this page within a few minutes of a new file.`;
+}
+
+function renderTable(wk, lw) {
+  $("#tblWeek").textContent = dfmt(wk);
+  const tot = { h: val("Statewide", "handle", wk), g: val("Statewide", "ggr", wk), hl: val("Statewide", "handle", lw), gl: val("Statewide", "ggr", lw) };
+  const ops = D.operators.filter(o => o !== "Statewide" && (val(o, "handle", wk) || val(o, "handle", lw)))
+    .sort((a, b) => (val(b, "handle", wk) || 0) - (val(a, "handle", wk) || 0));
+  const maxShare = Math.max(...ops.map(o => (val(o, "handle", wk) || 0) / tot.h));
+  const row = (o, h, g, hl, gl, isTot) => {
+    const sh = h / tot.h, shl = hl / tot.hl, gs = g / tot.g;
+    return `<tr data-op="${o}" class="${state.op === o ? "sel" : ""}"><td>${isTot ? "" : `<span class="sw" style="background:${colorOf(o)}"></span>`}${o}</td>
+      <td>${money(h)}</td><td>${span(ratio(h, hl), chg)}</td>
+      <td>${isTot ? "" : pct(sh)}${isTot ? "" : `<span class="bar" style="width:${Math.max(1, 60 * sh / maxShare)}px"></span>`}</td><td>${isTot ? "" : span(sh - shl, pp)}</td>
+      <td>${money(g)}</td><td>${span(ratio(g, gl), chg)}</td><td>${isTot ? "" : pct(gs)}</td>
+      <td>${pct(h ? g / h : null)}</td><td>${pct(hl ? gl / hl : null)}</td></tr>`;
+  };
+  $("#tbl").innerHTML = `<thead><tr><th></th><th colspan="4" class="th-group">Handle</th><th colspan="3" class="th-group">GGR</th><th colspan="2" class="th-group">Hold</th></tr>
+    <tr><th>Operator</th><th>Week</th><th>vs LY</th><th>Share</th><th>Share vs LY</th><th>Week</th><th>vs LY</th><th>Share</th><th>Week</th><th>LY week</th></tr></thead>
+    <tbody>${ops.map(o => row(o, val(o, "handle", wk), val(o, "ggr", wk), val(o, "handle", lw), val(o, "ggr", lw))).join("")}</tbody>
+    <tfoot>${row("Statewide", tot.h, tot.g, tot.hl, tot.gl, true).replace("<tr", '<tr style="cursor:pointer"')}</tfoot>`;
+  $("#tbl").querySelectorAll("tr[data-op]").forEach(tr => tr.onclick = () => { state.op = tr.dataset.op; $("#opSel").value = state.op; render(); });
+}
+
+function weeksBack(wk, n) { const out = []; for (let k = n - 1; k >= 0; k--) { const w = shift(wk, -7 * k); if (idx[w] != null) out.push(w); } return out; }
+
+function renderCharts(wk) {
+  const op = state.op, ws = weeksBack(wk, 26);
+  const TY = css("--s1"), LYC = css("--ly"), C2 = css("--s2");
+  line("#c1", ws, [{ name: "This year", color: TY, v: ws.map(w => val(op, "handle", w)) }, { name: "Last year (same week)", color: LYC, dash: true, v: ws.map(w => val(op, "handle", ly(w))) }], money);
+  line("#c2", ws, [{ name: "This year", color: TY, v: ws.map(w => val(op, "ggr", w)) }, { name: "Last year (same week)", color: LYC, dash: true, v: ws.map(w => val(op, "ggr", ly(w))) }], money, { zero: true });
+  line("#c3", ws, [{ name: "This year", color: TY, v: ws.map(w => hold(op, w)) }, { name: "Last year (same week)", color: LYC, dash: true, v: ws.map(w => hold(op, ly(w))) }], v => pct(v), { zero: true });
+  const n = state.idxN, I = m => ws.map(w => { const a = sumN(op, m, w, n), b = sumN(op, m, ly(w), n); return a == null || !b || b < 0 ? null : 100 * a / b; });
+  line("#c4", ws, [{ name: "Handle", color: TY, v: I("handle") }, { name: "GGR", color: C2, v: I("ggr") }], v => v == null ? "–" : Math.round(v), { base: 100, clamp: [0, 300] });
+  // share
+  const m = state.share, w52 = weeksBack(wk, 52), top = ["FanDuel", "DraftKings", "Fanatics", "BetMGM", "Caesars", "BetRivers"];
+  const ser = top.filter(o => D.series[o]).map(o => ({ name: o, color: colorOf(o), v: w52.map(w => { const t = val("Statewide", m, w), x = val(o, m, w); return t && x != null ? x / t : null; }) }));
+  ser.push({ name: "Other", color: css("--other"), v: w52.map(w => { const t = val("Statewide", m, w); if (!t) return null; let s = t; top.forEach(o => s -= val(o, m, w) || 0); return s / t; }) });
+  line("#c5", w52, ser, v => pct(v), { h: 280, zero: m === "handle", endLabels: true });
+}
+
+// ---------- tiny SVG line chart with crosshair + tooltip
+function line(sel, xs, series, fmt, o = {}) {
+  const el = $(sel), W = el.clientWidth || 520, H = o.h || 210, m = { l: 52, r: o.endLabels ? 86 : 10, t: 8, b: 24 };
+  const pw = W - m.l - m.r, ph = H - m.t - m.b;
+  let vals = series.flatMap(s => s.v).filter(v => v != null && isFinite(v));
+  if (o.clamp) vals = vals.map(v => Math.max(o.clamp[0], Math.min(o.clamp[1], v)));
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  if (o.zero) lo = Math.min(lo, 0);
+  if (o.base != null) { lo = Math.min(lo, o.base); hi = Math.max(hi, o.base); }
+  const pad = (hi - lo) * 0.08 || 1; hi += pad; if (!(o.zero && lo === 0)) lo -= pad;
+  const ticks = niceTicks(lo, hi, 5); lo = Math.min(lo, ticks[0]); hi = Math.max(hi, ticks[ticks.length - 1]);
+  const X = i => m.l + (xs.length < 2 ? pw / 2 : i * pw / (xs.length - 1)), Y = v => m.t + ph - (v - lo) / (hi - lo) * ph;
+  const cv = v => o.clamp ? Math.max(o.clamp[0], Math.min(o.clamp[1], v)) : v;
+  let s = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img">`;
+  for (const t of ticks) s += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="${css(t === 0 || t === o.base ? "--text-tertiary" : "--grid")}" stroke-width="1"/><text x="${m.l - 6}" y="${Y(t) + 4}" text-anchor="end">${fmt(t)}</text>`;
+  const step = Math.ceil(xs.length / 6);
+  xs.forEach((x, i) => { if ((xs.length - 1 - i) % step === 0) s += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${dfmt(x, false)}</text>`; });
+  for (const se of series) {
+    let d = "", pen = false;
+    se.v.forEach((v, i) => { if (v == null || !isFinite(v)) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + "," + Y(cv(v)).toFixed(1); pen = true; });
+    s += `<path d="${d}" fill="none" stroke="${se.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" ${se.dash ? 'stroke-dasharray="5 4"' : ""}/>`;
+    const li = se.v.length - 1; if (se.v[li] != null) s += `<circle cx="${X(li)}" cy="${Y(cv(se.v[li]))}" r="3.5" fill="${se.color}" stroke="${css("--surface-1")}" stroke-width="2"/>`;
+  }
+  if (o.endLabels) {   // direct labels at the right edge, nudged apart
+    const lab = series.map(se => ({ n: se.name, c: se.color, y: Y(cv(se.v[se.v.length - 1] ?? lo)), v: se.v[se.v.length - 1] })).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < lab.length; i++) if (lab[i].y - lab[i - 1].y < 13) lab[i].y = lab[i - 1].y + 13;
+    for (const l of lab) s += `<text x="${W - m.r + 8}" y="${l.y + 4}" style="fill:${css("--text-primary")}">${l.n} ${fmt(l.v)}</text>`;
+  }
+  s += `<line class="xh" x1="0" x2="0" y1="${m.t}" y2="${m.t + ph}" stroke="${css("--text-tertiary")}" stroke-width="1" style="display:none"/><rect x="${m.l}" y="${m.t}" width="${pw}" height="${ph}" fill="transparent"/></svg>`;
+  const legend = o.endLabels ? "" : `<div class="legend">${series.map(se => `<span><i class="${se.dash ? "dash" : ""}" style="border-color:${se.color}"></i>${se.name}</span>`).join("")}${o.clamp ? `<span>(axis capped at ${o.clamp[1]})</span>` : ""}</div>`;
+  el.innerHTML = legend + s;
+  const svg = el.querySelector("svg"), xh = svg.querySelector(".xh"), tip = $("#tip");
+  svg.onmousemove = e => {
+    const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * W / r.width;
+    const i = Math.max(0, Math.min(xs.length - 1, Math.round((x - m.l) / pw * (xs.length - 1))));
+    xh.setAttribute("x1", X(i)); xh.setAttribute("x2", X(i)); xh.style.display = "";
+    tip.innerHTML = `<b>Week ending ${dfmt(xs[i])}</b>` + series.map(se => `<div><span><span class="sw" style="background:${se.color}"></span>${se.name}${se.dash ? ` (${dfmt(ly(xs[i]), false)}, ${ly(xs[i]).slice(0, 4)})` : ""}</span><span>${fmt(se.v[i])}</span></div>`).join("");
+    tip.style.display = "block";
+    const tx = e.clientX + 14 + tip.offsetWidth > innerWidth ? e.clientX - 14 - tip.offsetWidth : e.clientX + 14;
+    tip.style.left = tx + "px"; tip.style.top = (e.clientY + 12) + "px";
+  };
+  svg.onmouseleave = () => { xh.style.display = "none"; tip.style.display = "none"; };
+}
+function niceTicks(lo, hi, n) {
+  const raw = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), st = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => raw <= k);
+  const out = []; for (let v = Math.ceil(lo / st) * st; v <= hi + 1e-9; v += st) out.push(+v.toFixed(10)); return out;
+}
+
+load(true).then(schedule).catch(e => { $("#statusText").textContent = "Could not load data.json: " + e; });
+addEventListener("resize", () => { clearTimeout(window._rz); window._rz = setTimeout(() => D && render(), 150); });
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => D && render());
+</script>
+</body>
+</html>

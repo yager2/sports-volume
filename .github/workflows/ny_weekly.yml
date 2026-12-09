@@ -1,0 +1,116 @@
+name: ny-weekly
+
+# New York posts last week's mobile sports wagering figures (week ending Sunday)
+# on Thursday or Friday, any time 6am-6pm CT. This run starts on Wednesday,
+# because GitHub has started this repo's scheduled runs hours late, and then
+# watches until the week is in or Friday night: once a minute in the Thu/Fri
+# window, every 15 minutes outside it. The moment a file changes it commits
+# docs/ny/data.json, and GitHub Pages republishes the page about a minute later.
+#
+# A job can run 6 hours at most, so the watch is a relay of jobs; each starts
+# only if the one before did not finish the week. Public repo: minutes are free.
+
+on:
+  schedule:
+    - cron: "17 17 * * 3"     # Wed 11:17am CST / 12:17pm CDT
+    - cron: "47 6 * * 4"      # backup: Thu 12:47am CST
+    - cron: "43 13 * * 4"     # backup: Thu  7:43am CST
+    - cron: "43 13 * * 5"     # backup: Fri  7:43am CST
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Week-ending Sunday to wait for (YYYY-MM-DD); blank = last Sunday"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ny-weekly            # backups wait behind a running watch, then exit at once if it is done
+  cancel-in-progress: false
+
+jobs:
+  leg1:
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ inputs.week || '' }}
+      rebuild: true
+  leg2:
+    needs: leg1
+    if: ${{ !cancelled() && needs.leg1.outputs.done != 'true' && needs.leg1.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg1.outputs.week }}
+  leg3:
+    needs: leg2
+    if: ${{ !cancelled() && needs.leg2.outputs.done != 'true' && needs.leg2.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg2.outputs.week }}
+  leg4:
+    needs: leg3
+    if: ${{ !cancelled() && needs.leg3.outputs.done != 'true' && needs.leg3.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg3.outputs.week }}
+  leg5:
+    needs: leg4
+    if: ${{ !cancelled() && needs.leg4.outputs.done != 'true' && needs.leg4.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg4.outputs.week }}
+  leg6:
+    needs: leg5
+    if: ${{ !cancelled() && needs.leg5.outputs.done != 'true' && needs.leg5.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg5.outputs.week }}
+  leg7:
+    needs: leg6
+    if: ${{ !cancelled() && needs.leg6.outputs.done != 'true' && needs.leg6.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg6.outputs.week }}
+  leg8:
+    needs: leg7
+    if: ${{ !cancelled() && needs.leg7.outputs.done != 'true' && needs.leg7.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg7.outputs.week }}
+  leg9:
+    needs: leg8
+    if: ${{ !cancelled() && needs.leg8.outputs.done != 'true' && needs.leg8.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg8.outputs.week }}
+  leg10:
+    needs: leg9
+    if: ${{ !cancelled() && needs.leg9.outputs.done != 'true' && needs.leg9.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg9.outputs.week }}
+  leg11:
+    needs: leg10
+    if: ${{ !cancelled() && needs.leg10.outputs.done != 'true' && needs.leg10.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg10.outputs.week }}
+  leg12:
+    needs: leg11
+    if: ${{ !cancelled() && needs.leg11.outputs.done != 'true' && needs.leg11.outputs.over != 'true' }}
+    uses: ./.github/workflows/ny_weekly_leg.yml
+    secrets: inherit
+    with:
+      week: ${{ needs.leg11.outputs.week }}

@@ -1,0 +1,57 @@
+name: ny-weekly-leg
+
+# One ~5h40m stretch of the NY weekly watcher (GitHub caps a job at 6h).
+# Called repeatedly by ny_weekly.yml; see that file.
+
+on:
+  workflow_call:
+    inputs:
+      week:
+        type: string
+        default: ""
+      rebuild:
+        type: boolean
+        default: false
+    outputs:
+      done:
+        value: ${{ jobs.watch.outputs.done }}
+      over:
+        value: ${{ jobs.watch.outputs.over }}
+      week:
+        value: ${{ jobs.watch.outputs.week }}
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:   # alert channels; each is skipped if its secret is not set (see ny-weekly/README.md)
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NOTIFY_EMAIL_TO: ${{ secrets.NOTIFY_EMAIL_TO }}
+    outputs:
+      done: ${{ steps.w.outputs.done }}
+      over: ${{ steps.w.outputs.over }}
+      week: ${{ steps.w.outputs.week }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main            # latest data, not the commit the run started on
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet openpyxl
+      - name: Git identity
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+      - name: Full re-download (picks up any revised past weeks)
+        if: ${{ inputs.rebuild }}
+        run: python ny-weekly/ny_weekly.py build --push
+      - name: Watch for the new week
+        id: w
+        run: python -u ny-weekly/ny_weekly.py watch --minutes 335 --push ${{ inputs.week && format('--week {0}', inputs.week) || '' }}
