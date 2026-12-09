@@ -41,10 +41,20 @@ the regulator document it came from.
 
 ## Coverage
 
-- **Automated (24)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MT, NC, NH, NJ, NY, OH, OR, PA, RI, TN, VA, VT, WV, WY
-- **Manual entry (6)**: AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
-  (a firewall / bot challenge) and KY publishes only a Tableau dashboard with downloads switched off.
-  Each has a pre-filled monthly file in `data/manual/`; see `data/manual/README.md`.
+Every state has an update mode (shown as a chip on the dashboard's coverage table, a dot on the
+map, and the Status column of the workbook's Sources sheet):
+
+- **Automatic (22)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MT, NC, NH, NJ, NY, OR, PA, RI, VA, VT, WV, WY.
+  Read from the regulator's own files every three days.
+- **Automatic, may be delayed (2)**: OH (the Casino Control Commission's site returns "not found" for
+  every page), TN (its site blocks GitHub's servers). The scrapers retry every run and stored months are kept.
+- **Secondary source (6)**: AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
+  (a firewall / bot challenge) and KY publishes only a Tableau dashboard with downloads switched off, so
+  monthly handle and gross revenue come from Covers.com's betting revenue tracker
+  (<https://www.covers.com/betting/betting-revenue-tracker>), which compiles the regulators' reports.
+  These are online + retail combined (marked `*`), labelled `SECONDARY:` in the data, and were typically
+  within 1-5% of official figures in a cross-check of 17 states downloaded directly. Official online
+  figures typed into `data/manual/<st>.csv` take over once they cover as many months; see `data/manual/README.md`.
 - **Source found, not automated yet (1)**: NV.
 - **No usable public data (7)**: AR (combined casino + sports tax only), FL, ND, NE, NM, WA, WI
 

@@ -68,12 +68,20 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
     states_with = defaultdict(set)
     for st, prod, _ in tot:
         states_with[st].add(prod)
+    # Secondary-source states (combined online + retail from Covers.com): hand-entered
+    # official online figures take over only once they cover as many months, so a few
+    # typed-in months never wipe out the history.
+    for st in list(states_with):
+        if {"osb", "sb_total"} <= states_with[st]:
+            n = lambda prod: len(tot.get((st, prod, "ggr"), {}) or tot.get((st, prod, "handle"), {}))
+            if n("osb") < n("sb_total"):
+                states_with[st].discard("osb")
 
     totals, src, combined, est_out, basis_out = {}, {}, set(), {}, {}
     for (st, prod, met), series in tot.items():
         if prod == "igaming":
             vert = "igaming"
-        elif prod == "osb":
+        elif prod == "osb" and "osb" in states_with[st]:
             vert = "osb"
         elif prod == "sb_total" and "osb" not in states_with[st]:
             vert = "osb"

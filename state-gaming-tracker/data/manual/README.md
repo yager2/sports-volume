@@ -1,6 +1,11 @@
 # Hand-entered figures
 
 States whose websites block automated downloads: **AZ, CO, KS, KY, ME, MO**.
+These already update automatically from a secondary source (Covers.com, online + retail
+combined). Filling these files is optional: it replaces the secondary figures with the
+regulator's own online-only numbers once you have entered as many months as the secondary
+series has (back to January 2024; Missouri from December 2025). Until then the workbook shows
+both and the dashboard keeps the combined series.
 Each has a file here (`az.csv`, `co.csv`, ...) with one row per month for online
 sports **handle** and **GGR**. Only the `value` column needs filling in.
 

@@ -74,7 +74,7 @@ th{font-size:13px;color:var(--mute);font-weight:700}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .scroll{overflow-x:auto}
 .chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;white-space:nowrap}
-.s-automated{background:#1d5a3a;color:#bff3d2}.s-manual{background:#5a4a16;color:#ffe7a3}.s-todo{background:#1f3b5a;color:#cfe3ff}.s-none{background:#2a3a33;color:#b9c9c0}
+.s-automated{background:#1d5a3a;color:#bff3d2}.s-delayed{background:#5a4a16;color:#ffe7a3}.s-secondary{background:#5e2f1c;color:#ffc9ad}.modes{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}.modes .chip{font-size:13px;padding:4px 10px}.s-manual{background:#5a4a16;color:#ffe7a3}.s-todo{background:#1f3b5a;color:#cfe3ff}.s-none{background:#2a3a33;color:#b9c9c0}
 .notes li{margin:6px 0}
 .panel{background:var(--panel);border-radius:12px;padding:16px}
 #tip{position:fixed;pointer-events:none;background:#06140d;color:var(--ink);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.45);font-size:13px;padding:8px 10px;border-radius:6px;max-width:280px;z-index:9;display:none;line-height:1.4}
@@ -89,7 +89,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
 <div class="topbar"><div class="wrap topin"><span class="logo" aria-hidden="true"></span><span class="brand">US Online Gambling Tracker</span><span class="tag">State regulator data · online sports · online casino</span></div></div>
 <header class="band"><div class="wrap">
     <h1 id="title">US online gaming revenue, state by state</h1>
-  <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports. <span id="load">Loading data…</span></p>
+  <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports (six states that block downloads via a secondary source, marked ●). <span id="load">Loading data…</span></p>
   <div class="ctl">
     <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button></div>
     <div class="seg" id="met" role="group" aria-label="Metric"></div>
@@ -150,12 +150,14 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
       <li>Company shares use states whose reports name the app or brand. Pennsylvania and Illinois report only the casino licensee; Delaware and Rhode Island are state-run monopolies. Those count in state totals, not company shares.</li>
       <li>A blank is deliberate: the regulator has not published that figure. The one exception is marked <b>~ est.</b> with a dashed yellow outline: Tennessee publishes only handle, so its GGR is estimated as its handle × that month's handle-weighted online hold of every other state reporting both (states that report online + retail combined are left out). Hover it to see the hold and states used.</li>
       <li><b>Weekly-reporting states.</b> Montana publishes only weekly figures, and West Virginia's newest month comes from its weekly files before the monthly report is out. Those months are built by splitting each week evenly by day; the green <span class="wk">wk 28/30d</span> tag shows how many days of the month the weeks cover. A month with missing days is scaled up to the full month and marked as an estimate.</li>
+      <li><b>How each state updates.</b> A dot on a map tile or ranking row marks a state that does not come straight from the regulator on schedule. <span style="color:#f08a5d">●</span> <b>Secondary source</b> (Arizona, Colorado, Kansas, Kentucky, Maine, Missouri): the regulator's site refuses automated downloads, so figures come from <a href="https://www.covers.com/betting/betting-revenue-tracker">Covers.com's revenue tracker</a>, which compiles the regulators' reports. They are online + retail combined (marked *), can trail the regulator by a few weeks, and in our cross-check against 17 states we download directly they were typically within 1–5% of the official figures. <span style="color:#e9c46a">●</span> <b>May be delayed</b> (Ohio, Tennessee): downloaded automatically, but the regulator's site currently fails or blocks the scheduled run, so the newest month can be missing. Every other state is read from the regulator's own files every three days.</li>
     </ul></div>
 </div></section>
 
 <section class="band"><div class="wrap">
   <h2>Coverage and sources</h2>
-  <p class="note">Every legal online sports or online casino state, with what it publishes and where. Automated states refresh every three days.</p>
+  <p class="note">Every legal online sports or online casino state, with what it publishes and where. Automated states refresh every three days. Hover a chip for what it means.</p>
+  <div class="modes" id="modes"></div>
   <div class="scroll"><table class="stack" id="cov"></table></div>
 </div></section>
 
@@ -192,6 +194,8 @@ const raw=(st,v,m,i)=>{const s=D.totals[st+"|"+v+"|"+m];return s?s[i]:null};
 const val=(st,v,m,i)=>{if(m==="hold"){const g=raw(st,v,"ggr",i),h=raw(st,v,"handle",i);return g!=null&&h?g/h:null}return raw(st,v,m,i)};
 const estLab=(st,v,m,i)=>{const e=(D.est||{})[st+"|"+v+"|"+(m==="hold"?"ggr":m)];return e?e[i]||null:null};
 const wkLab=(st,v,i)=>{const b=(D.basis||{})[st+"|"+v];return b?b[i]||null:null};
+const MODE={automated:"Automatic",delayed:"Automatic, may be delayed",secondary:"Secondary source",manual:"Hand entry",todo:"Source found",none:"No public data"},MODEC={delayed:"#e9c46a",secondary:"#f08a5d"};
+const modeNote=c=>c.status==="delayed"?(c.notes.split("DELAYED: ")[1]||""):c.status==="secondary"?"Covers.com figures (compiled from the regulator's reports), online + retail combined; the regulator's site refuses automated downloads.":"";
 const wkShort=t=>{const m=(t||"").match(/(\d+) of (\d+) days/);return m?`wk ${m[1]}/${m[2]}d`:""};
 const srcUrl=(st,v,m,i)=>{const mm=m==="hold"?"ggr":m;const s=D.src[st+"|"+v+"|"+mm];return s&&s[i]!=null?D.urls[s[i]]:null};
 const statesFor=(v,m)=>Object.keys(D.states).filter(st=>D.totals[st+"|"+v+"|"+(m==="hold"?"ggr":m)]&&(m!=="hold"||D.totals[st+"|"+v+"|handle"]));
@@ -249,9 +253,9 @@ function map(){
     const isE=has&&!!estLab(st,v,m,i);const sub=has?(cell>44?(isE?"~":"")+fmt(m,vals[st]):""):"";
     out.push(`<g class="tile${live||has?"":" off"}" data-st="${st}" tabindex="${live||has?0:-1}" role="button" aria-label="${NAMES[st]}"><rect x="${x}" y="${y}" width="${w}" height="${w}" rx="5" fill="${fill}" stroke="${sel?"#e9c46a":isE?"#e9c46a":live&&!has?css("--line"):"none"}" stroke-width="${sel?3:isE?2.5:1}"${isE&&!sel?' stroke-dasharray="5 3"':""}/>`+
       `<text x="${x+w/2}" y="${y+w/2+(sub?-2:4)}" text-anchor="middle" font-size="${Math.max(10,cell*.24)}" font-weight="800" style="fill:${txt}">${st}</text>`+
-      (sub?`<text x="${x+w/2}" y="${y+w/2+cell*.22}" text-anchor="middle" font-size="${Math.max(9,cell*.17)}" style="fill:${txt};opacity:.9">${esc(sub)}</text>`:"")+`</g>`)}
+      (sub?`<text x="${x+w/2}" y="${y+w/2+cell*.22}" text-anchor="middle" font-size="${Math.max(9,cell*.17)}" style="fill:${txt};opacity:.9">${esc(sub)}</text>`:"")+((live||has)&&MODEC[cat.status]?`<circle cx="${x+w-cell*.12}" cy="${y+cell*.12}" r="${Math.max(3,cell*.065)}" fill="${MODEC[cat.status]}" stroke="#0b1d15" stroke-width="1.5"/>`:"")+`</g>`)}
   s.innerHTML=out.join("");
-  $("mapL").innerHTML=`<span><span class="sw" style="background:${ramp[1]}"></span>lower</span><span><span class="sw" style="background:${ramp[6]}"></span>higher ${esc(ml.toLowerCase())}</span><span><span class="sw" style="background:repeating-linear-gradient(45deg,#e9c46a 0 2px,${css("--empty")} 2px 5px)"></span>publishes, enter by hand (site blocks downloads)</span><span><span class="sw" style="background:${css("--empty")};outline:1px solid ${css("--line")}"></span>live, no figure this month</span><span><span class="sw" style="background:#0f2419;outline:1px solid ${css("--line")}"></span>not live${v==="igaming"?" (online casino is live in "+LIVE.igaming.size+" states)":""}</span>`;
+  $("mapL").innerHTML=`<span><span class="sw" style="background:${ramp[1]}"></span>lower</span><span><span class="sw" style="background:${ramp[6]}"></span>higher ${esc(ml.toLowerCase())}</span><span><span class="sw" style="background:${MODEC.secondary};border-radius:50%"></span>secondary source (Covers.com)</span><span><span class="sw" style="background:${MODEC.delayed};border-radius:50%"></span>automatic, may be delayed</span><span><span class="sw" style="background:${css("--empty")};outline:1px solid ${css("--line")}"></span>live, no figure this month</span><span><span class="sw" style="background:#0f2419;outline:1px solid ${css("--line")}"></span>not live${v==="igaming"?" (online casino is live in "+LIVE.igaming.size+" states)":""}</span>`;
 }
 function rank(){
   const v=S.v,m=S.m,i=S.i,ml=MET[v].find(x=>x[0]===m)[1];
@@ -261,7 +265,7 @@ function rank(){
   const mx=Math.max(...rows.map(r=>r.x));
   $("rankT").textContent=`${ml} ranking`;
   $("rankN").textContent=`Bars ${mLab(D.months[i])}; faded rows show the latest month a state has posted. Last column: change vs a year earlier.`;
-  $("rank").innerHTML=rows.map(r=>`<div class="row${r.stale?" stale":""}${S.st===r.st?" sel":""}" data-st="${r.st}" tabindex="0" title="${esc(NAMES[r.st])}${r.stale?" — latest: "+mLab(D.months[r.j]):""}${D.combined.includes(r.st)&&v==="osb"?" — online + retail combined":""}${r.e?" — "+esc(r.e):""}"><span class="st">${r.st}${D.combined.includes(r.st)&&v==="osb"?"*":""}${(D.proxy||{})[r.st+"|"+v+"|"+m]?"†":""}</span><span><div class="bar" style="width:${Math.max(0,r.x/mx*100)}%"></div></span><span class="n">${r.e?"~":""}${fmt(m,r.x)}${r.e?" <small>est.</small>":""}${r.stale?" <small>"+esc(mLab(D.months[r.j],true))+"</small>":""}${r.j>=0&&wkLab(r.st,v,r.j)?` <small class="wk" title="${esc(wkLab(r.st,v,r.j))}">${esc(wkShort(wkLab(r.st,v,r.j)))}</small>`:""}</span><span class="n">${fmtChg(m,r.yoy)}</span></div>`).join("")+(rows.some(r=>r.j>=0&&wkLab(r.st,v,r.j))?`<p class="note"><span class="wk">wk 28/30d</span> = built from weekly reports (${esc([...new Set(rows.filter(r=>r.j>=0&&wkLab(r.st,v,r.j)).map(r=>r.st))].join(", "))}): the days of the month the weeks cover. Weeks that straddle two months are split evenly by day; a month with missing days is scaled up to the full month.</p>`:"")+(v==="igaming"&&Object.keys(D.proxy||{}).length?`<p class="note">† ${Object.values(D.proxy).map(esc).join(". ")}.</p>`:"")+(v==="osb"?`<p class="note">* Online and retail sports combined: ${D.combined.map(esc).join(", ")} do not split them.</p>`+(rows.some(r=>r.e)?`<p class="note">~ est. = estimated, not reported. Tennessee publishes handle only; its GGR here is its handle × that month's handle-weighted online hold of the other states. Hover the row for the inputs.</p>`:""):"");
+  $("rank").innerHTML=rows.map(r=>`<div class="row${r.stale?" stale":""}${S.st===r.st?" sel":""}" data-st="${r.st}" tabindex="0" title="${esc(NAMES[r.st])}${r.stale?" — latest: "+mLab(D.months[r.j]):""}${D.combined.includes(r.st)&&v==="osb"?" — online + retail combined":""}${r.e?" — "+esc(r.e):""}"><span class="st">${r.st}${D.combined.includes(r.st)&&v==="osb"?"*":""}${(D.proxy||{})[r.st+"|"+v+"|"+m]?"†":""}${MODEC[D.states[r.st].status]?`<i title="${esc(MODE[D.states[r.st].status])}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-left:3px;vertical-align:middle;background:${MODEC[D.states[r.st].status]}"></i>`:""}</span><span><div class="bar" style="width:${Math.max(0,r.x/mx*100)}%"></div></span><span class="n">${r.e?"~":""}${fmt(m,r.x)}${r.e?" <small>est.</small>":""}${r.stale?" <small>"+esc(mLab(D.months[r.j],true))+"</small>":""}${r.j>=0&&wkLab(r.st,v,r.j)?` <small class="wk" title="${esc(wkLab(r.st,v,r.j))}">${esc(wkShort(wkLab(r.st,v,r.j)))}</small>`:""}</span><span class="n">${fmtChg(m,r.yoy)}</span></div>`).join("")+(rows.some(r=>r.j>=0&&wkLab(r.st,v,r.j))?`<p class="note"><span class="wk">wk 28/30d</span> = built from weekly reports (${esc([...new Set(rows.filter(r=>r.j>=0&&wkLab(r.st,v,r.j)).map(r=>r.st))].join(", "))}): the days of the month the weeks cover. Weeks that straddle two months are split evenly by day; a month with missing days is scaled up to the full month.</p>`:"")+(v==="igaming"&&Object.keys(D.proxy||{}).length?`<p class="note">† ${Object.values(D.proxy).map(esc).join(". ")}.</p>`:"")+(v==="osb"?`<p class="note">* Online and retail sports combined: ${D.combined.map(esc).join(", ")} do not split them.</p>`+(rows.some(r=>r.e)?`<p class="note">~ est. = estimated, not reported. Tennessee publishes handle only; its GGR here is its handle × that month's handle-weighted online hold of the other states. Hover the row for the inputs.</p>`:""):"");
 }
 function trend(){
   const s=$("trend"),v=S.v,m=S.m,ml=MET[v].find(x=>x[0]===m)[1],n=D.months.length;
@@ -351,11 +355,13 @@ function notes(){
   $("notes").innerHTML=out.map(t=>`<li>${esc(t)}</li>`).join("");
 }
 function coverage(){
-  const order={automated:0,manual:1,todo:2,none:3},lab={automated:"Automated",manual:"Hand entry",todo:"Source found",none:"No public data"};
+  const order={automated:0,delayed:1,secondary:2,manual:3,todo:4,none:5},lab=MODE;
+  const cnt={};for(const c of Object.values(D.states))cnt[c.status]=(cnt[c.status]||0)+1;
+  $("modes").innerHTML=Object.keys(order).filter(k=>cnt[k]).map(k=>`<span class="chip s-${k}" title="${esc({automated:"Downloaded from the regulator's own files every 3 days",delayed:"Downloaded automatically, but the regulator's site currently blocks or fails the scheduled run; stored months are kept",secondary:"Regulator blocks downloads, so figures come from Covers.com (compiled from the regulator's reports), online + retail combined",manual:"Typed in by hand",todo:"Official source found, not automated yet",none:"Legal, but no public monthly figures"}[k])}">${esc(lab[k])}: ${cnt[k]} (${Object.keys(D.states).filter(st=>D.states[st].status===k).sort().join(", ")})</span>`).join("");
   const rows=Object.entries(D.states).sort((a,b)=>order[a[1].status]-order[b[1].status]||a[0].localeCompare(b[0]));
   const last=st=>{let b=-1;for(const v of["osb","igaming"])for(const m of["ggr","handle","ngr"]){const k=lastIdx(st,v,m);if(k>b&&D.totals[st+"|"+v+"|"+m])b=k}return b};
-  $("cov").innerHTML=`<thead><tr><th>State</th><th>Status</th><th>Products</th><th>Latest month</th><th>Regulator and source</th><th>Notes</th></tr></thead><tbody>`+
-    rows.map(([st,c])=>{const k=last(st),url=(c.url.match(/https?:\/\/\S+/)||[""])[0];return`<tr><td data-l="State"><b>${esc(NAMES[st]||st)}</b></td><td data-l="Status"><span class="chip s-${esc(c.status)}">${esc(lab[c.status]||c.status)}</span></td><td data-l="Products">${esc(c.products)}</td><td data-l="Latest month" style="white-space:nowrap">${k>=0?esc(mLab(D.months[k],true)):"–"}</td><td data-l="Source">${url?`<a href="${esc(url)}">${esc(c.regulator)}</a>`:esc(c.regulator)}</td><td data-l="Notes">${esc(c.notes)}</td></tr>`}).join("")+"</tbody>";
+  $("cov").innerHTML=`<thead><tr><th>State</th><th>Updates</th><th>Products</th><th>Latest month</th><th>Regulator and source</th><th>Notes</th></tr></thead><tbody>`+
+    rows.map(([st,c])=>{const k=last(st),url=(c.url.match(/https?:\/\/\S+/)||[""])[0];return`<tr><td data-l="State"><b>${esc(NAMES[st]||st)}</b></td><td data-l="Updates"><span class="chip s-${esc(c.status)}">${esc(lab[c.status]||c.status)}</span></td><td data-l="Products">${esc(c.products)}</td><td data-l="Latest month" style="white-space:nowrap">${k>=0?esc(mLab(D.months[k],true)):"–"}</td><td data-l="Source">${url?`<a href="${esc(url)}">${esc(c.regulator)}</a>`:esc(c.regulator)}</td><td data-l="Notes">${esc(c.notes)}</td></tr>`}).join("")+"</tbody>";
 }
 function render(){if(!MET[S.v].some(x=>x[0]===S.m))S.m="ggr";controls();kpis();map();rank();trend();companies();opsTable();notes();setHash();save()}
 function pick(st){S.st=st&&S.st!==st?st:null;if(S.st){const has=v=>Object.keys(D.totals).some(k=>k.startsWith(S.st+'|'+v+'|'));if(!has(S.v)&&has(S.v==='osb'?'igaming':'osb'))S.v=S.v==='osb'?'igaming':'osb';if(!statesFor(S.v,S.m).includes(S.st)){const f=['ggr','handle','ngr'].find(m=>statesFor(S.v,m).includes(S.st));if(f)S.m=f}}render();if(S.st)$("drill").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
@@ -366,7 +372,7 @@ $("allBtn").onclick=()=>{S.st=null;render()};
 const tileHit=e=>{const g=e.target.closest("[data-st]");return g&&D.states[g.dataset.st]&&!g.classList.contains("off")?g.dataset.st:null};
 $("map").onclick=e=>{const st=tileHit(e);if(st)pick(st)};
 $("map").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){const st=tileHit(e);if(st){e.preventDefault();pick(st)}}};
-$("map").onmousemove=e=>{const g=e.target.closest("[data-st]");if(g&&g.classList.contains("off")&&D.states[g.dataset.st])return showTip(e,`<b>${esc(NAMES[g.dataset.st])}</b><br>${esc(VNAME[S.v][0].toUpperCase()+VNAME[S.v].slice(1))} is not live here`);const st=tileHit(e);if(!st)return hideTip();const c=D.states[st],x=val(st,S.v,S.m,S.i);showTip(e,`<b>${esc(NAMES[st])}</b><br>${x!=null?(estLab(st,S.v,S.m,S.i)?"~":"")+esc(fmt(S.m,x))+" in "+esc(mLab(D.months[S.i]))+(estLab(st,S.v,S.m,S.i)?"<br><b>Estimate:</b> "+esc(estLab(st,S.v,S.m,S.i).replace("ESTIMATE: ","")):wkLab(st,S.v,S.i)?"<br>"+esc(wkLab(st,S.v,S.i)):""):c.status==="automated"?"Not in this view":"Status: "+esc(c.status)}<br><small>${esc(c.products)}</small>`)};
+$("map").onmousemove=e=>{const g=e.target.closest("[data-st]");if(g&&g.classList.contains("off")&&D.states[g.dataset.st])return showTip(e,`<b>${esc(NAMES[g.dataset.st])}</b><br>${esc(VNAME[S.v][0].toUpperCase()+VNAME[S.v].slice(1))} is not live here`);const st=tileHit(e);if(!st)return hideTip();const c=D.states[st],x=val(st,S.v,S.m,S.i);showTip(e,`<b>${esc(NAMES[st])}</b><br>${x!=null?(estLab(st,S.v,S.m,S.i)?"~":"")+esc(fmt(S.m,x))+" in "+esc(mLab(D.months[S.i]))+(estLab(st,S.v,S.m,S.i)?"<br><b>Estimate:</b> "+esc(estLab(st,S.v,S.m,S.i).replace("ESTIMATE: ","")):wkLab(st,S.v,S.i)?"<br>"+esc(wkLab(st,S.v,S.i)):""):"No figure for this month"}<br><b>Updates:</b> ${esc(MODE[c.status]||c.status)}${modeNote(c)?"<br><small>"+esc(modeNote(c))+"</small>":""}<br><small>${esc(c.products)}</small>`)};
 $("map").onmouseleave=hideTip;
 $("rank").onclick=e=>{const r=e.target.closest(".row");if(r)pick(r.dataset.st)};
 $("rank").onkeydown=e=>{const r=e.target.closest(".row");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(r.dataset.st)}};
@@ -377,7 +383,7 @@ const ro=new ResizeObserver(()=>{if(!D)return;map();trend.draw&&trend.draw();com
   const n=D.months.length,cnt=k=>Object.keys(D.states).filter(st=>["osb","igaming"].some(v=>val(st,v,"ggr",k)!=null||val(st,v,"handle",k)!=null)).length;
   const full=cnt(n-1)>=cnt(n-2)-1?n-1:n-2;S.i=full;
   $("month").innerHTML=D.months.map((m,k)=>`<option value="${k}">${esc(mLab(m))}</option>`).reverse().join("");$("month").value=S.i;
-  $("load").textContent=`${Object.values(D.states).filter(c=>c.status==="automated").length} states automated, ${mLab(D.months[0])} to ${mLab(D.months[n-1])}.`;
+  $("load").textContent=`${Object.values(D.states).filter(c=>c.status==="automated").length} states update automatically, ${Object.values(D.states).filter(c=>c.status==="delayed").length} may be delayed, ${Object.values(D.states).filter(c=>c.status==="secondary").length} from a secondary source; ${mLab(D.months[0])} to ${mLab(D.months[n-1])}.`;
   $("built").textContent="Data built "+D.built+".";
   const m=location.hash.match(/^#st-([a-z]{2})$/);if(m&&D.states[m[1].toUpperCase()])S.st=m[1].toUpperCase();
   if(!MET[S.v].some(x=>x[0]===S.m))S.m="ggr";

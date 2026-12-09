@@ -272,6 +272,8 @@ def build(path=OUT):
             if r["state"] != st:
                 continue
             b = basis(r["label"])
+            if r["label"].startswith("SECONDARY:"):
+                b = "Secondary source: Covers.com (online + retail combined)"
             if r["label"].startswith("ESTIMATE:") and not b:
                 b = "Estimate: " + r["label"].split(":", 1)[1].strip().split(".")[0]
             if b:
@@ -300,9 +302,11 @@ def build(path=OUT):
                 txt = "; ".join(sorted(notes.get(pm, []))) or "Regulator's monthly report"
                 bc = ws.cell(row=rr, column=bcol, value=txt)
                 bc.font = F
-                if "scaled up" in txt or txt.startswith("Estimate"):
+                tint = "FFF4C2" if ("scaled up" in txt or txt.startswith("Estimate")) else \
+                    "FBE3D6" if txt.startswith("Secondary") else None
+                if tint:
                     for c in [1] + [c for c, _, _ in layout] + [bcol]:
-                        ws.cell(row=rr, column=c).fill = PatternFill("solid", fgColor="FFF4C2")
+                        ws.cell(row=rr, column=c).fill = PatternFill("solid", fgColor=tint)
         # label row: what each column is called by the regulator (latest month)
         for c, p, m in layout:
             if m == "hold":
@@ -358,7 +362,8 @@ def build(path=OUT):
     header(wsrc, 1, ["State", "Status", "Months in workbook", "Regulator", "Products", "Source link",
                      "Cadence / format", "Metrics published", "Notes"],
            [7, 11, 18, 34, 26, 60, 30, 45, 55])
-    order = {"automated": 0, "manual": 1, "todo": 2, "none": 3}
+    order = {"automated": 0, "delayed": 1, "secondary": 2, "manual": 3, "todo": 4, "none": 5}
+    tints = {"automated": "DFF2E3", "delayed": "FFF4C2", "secondary": "FBE3D6", "manual": "E8EEF5"}
     for i, s in enumerate(sorted(as_dicts(), key=lambda s: (order[s["status"]], s["state"])), 2):
         ms = sorted({r["period"] for r in tot if r["state"] == s["state"]})
         cov = f"{ms[0]} to {ms[-1]}" if ms else ""
@@ -367,6 +372,8 @@ def build(path=OUT):
             cell = wsrc.cell(row=i, column=c, value=v)
             cell.font = FL if c == 6 and str(v).startswith("http") else F
             cell.alignment = Alignment(wrap_text=True, vertical="top")
+        if s["status"] in tints:
+            wsrc.cell(row=i, column=2).fill = PatternFill("solid", fgColor=tints[s["status"]])
         if s["url"].startswith("http"):
             wsrc.cell(row=i, column=6).hyperlink = s["url"].split()[0]
     wsrc.freeze_panes = "B2"
@@ -381,13 +388,15 @@ def build(path=OUT):
         ("OSB ... / iGaming ... sheets - month x state grids with a chart of the largest states. Hold % sheets are formulas.", F),
         ("<ST> sheets - everything one state publishes, by month. Hover a column header to see the regulator's own label.", F),
         ("  Last column 'How this month was built': MT (weekly only) and WV's newest month come from weekly reports, split evenly by day into months. "
-         "It shows how many days of the month the weeks cover, e.g. 'Weekly reports: 28 of 30 days'; yellow rows have missing days and are scaled up to the full month (estimates).", F),
+         "It shows how many days of the month the weeks cover, e.g. 'Weekly reports: 28 of 30 days'; yellow rows have missing days and are scaled up to the full month (estimates). "
+         "Orange rows (AZ, CO, KS, KY, ME, MO) come from a secondary source, Covers.com, because those regulators' sites refuse automated downloads; they are online + retail combined.", F),
         ("By Company - GGR and handle by parent company (DraftKings, Flutter/FanDuel, BetMGM, ...) and their share of each state, latest month and last 12 months.", F),
         ("Company Trend - monthly GGR and share by parent company across the states that report by brand.", F),
         ("Operators - operator / licensee detail where the state publishes it, with brand and parent company (filter by state, month, operator).", F),
         ("Operator Map - every name a regulator reports, the brand and parent it maps to, and why. PA and IL report casino licensees only, so they are not in company totals; map them by hand in data/operator_map_overrides.csv if you know the split.", F),
         ("Data - every statewide number with the regulator's wording and the exact source file.", F),
-        ("Sources - all states, their regulator, link, cadence and whether they are automated yet.", F),
+        ("Sources - all states, their regulator, link, cadence and update mode: automated (green), delayed (yellow: scraped automatically but the "
+         "regulator's site currently blocks or fails the scheduled run - OH, TN), secondary (orange: Covers.com figures), not covered.", F),
         ("", F),
         ("METRIC DEFINITIONS (normalised - states use different words; see each number's label)", FB),
         ("Handle - amount wagered. For iGaming this is total wagers, which recycle winnings (much larger than deposits).", F),
