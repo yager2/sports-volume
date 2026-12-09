@@ -1,3 +1,24 @@
+# Hand-entered figures
+
+States whose websites block automated downloads: **AZ, CO, KS, KY, ME, MO**.
+Each has a file here (`az.csv`, `co.csv`, ...) with one row per month for online
+sports **handle** and **GGR**. Only the `value` column needs filling in.
+
+## How to update (about 2 minutes a month, all in the browser)
+
+1. Open the state's monthly report (the link is in the `source_url` column).
+2. On GitHub, open `state-gaming-tracker/data/manual/<state>.csv` and click the pencil (Edit).
+3. Find the month's two rows and type the number between the two commas after `ggr` / `handle`, e.g.
+   `CO,2026-10,osb,TOTAL,ggr,48213345,Online gross gaming revenue,https://...`
+   Plain digits are best; `$48,213,345` also works if you wrap it in quotes: `"$48,213,345"`.
+4. Click **Commit changes** (straight to `main`).
+
+The site rebuilds automatically within a few minutes of the save. New months are added
+to each file automatically, so there is always a blank row waiting. A figure the
+scrapers download always wins over a hand-entered one.
+
+---
+
 # Manual entries
 
 For states whose reports can't be downloaded automatically (New York: the

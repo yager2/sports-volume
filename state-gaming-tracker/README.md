@@ -42,11 +42,11 @@ the regulator document it came from.
 ## Coverage
 
 - **Automated (23)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MT, NC, NH, NJ, NY, OH, PA, RI, TN, VA, VT, WV, WY
-- **Manual entry (7)**: AR, AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
-  (a firewall / bot challenge), KY publishes only a Tableau dashboard with downloads switched off, and AR
-  publishes only a combined casino + sports tax figure. Type figures into `data/manual/<st>.csv`.
+- **Manual entry (6)**: AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
+  (a firewall / bot challenge) and KY publishes only a Tableau dashboard with downloads switched off.
+  Each has a pre-filled monthly file in `data/manual/`; see `data/manual/README.md`.
 - **Source found, not automated yet (2)**: NV, OR.
-- **No usable public data (6)**: FL, ND, NE, NM, WA, WI
+- **No usable public data (7)**: AR (combined casino + sports tax only), FL, ND, NE, NM, WA, WI
 
 The scrapers identify themselves honestly (`User-Agent: state-gaming-tracker/1.0`) and do not try to
 get past bot protection.

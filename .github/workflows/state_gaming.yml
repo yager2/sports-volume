@@ -9,6 +9,9 @@ on:
   schedule:
     - cron: "37 13 */3 * *"   # every 3rd day, 13:37 UTC (odd minute dodges GitHub's queue)
   workflow_dispatch: {}        # "Run workflow" button for manual / first runs
+  push:                        # rebuild as soon as someone saves a hand-entered figure
+    branches: [main]
+    paths: ["state-gaming-tracker/data/manual/**"]
 
 permissions:
   contents: write

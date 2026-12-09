@@ -31,11 +31,10 @@ exact file it came from (Data sheet, `source_url` column).
 | WV | West Virginia Lottery | OSB, retail SB, iGaming (by app and casino) | <https://business.wvlottery.com/resourcesPayments> | Monthly Excel by skin + casino; weekly Excel summaries | Handle (tickets sold) and taxable revenue by skin; weekly written/voids/cashed/taxable | Sports taxable revenue = written - voids - cashed (no promo deduction) = GGR. iGaming taxable revenue = AGR (ngr). Newest month not yet in the monthly file is built from weekly summaries (split by day, marked ESTIMATE). Tax derived at 10% / 15%. |
 | WY | Gaming Commission | OSB | <https://gaming.wyo.gov/revenue-reports/financial-reports/combined-wagering-activity-reports> | Monthly Combined Wagering Activity PDF on Google Drive, by operator | Wagers, cash + non-cash payouts, GGR, taxable GGR, tax | Promo = DERIVED (GGR - taxable GGR). |
 
-## Manual entry (official data exists but blocks automated download) (7)
+## Manual entry (official data exists but blocks automated download) (6)
 
 | State | Regulator | Products | Source | Format | Metrics | Notes |
 |---|---|---|---|---|---|---|
-| AR | DFA / Racing Commission | OSB, retail SB | <https://www.dfa.arkansas.gov/office/excise-tax-administration/miscellaneous-tax/casino-gaming-and-sports-wagering/> | Monthly PDF (tax only) | Casino gaming + sports wagering tax, combined | DFA publishes only one monthly tax figure for casino gaming and sports wagering together; no sports handle or revenue. Enter figures in data/manual/ar.csv if found elsewhere. |
 | AZ | Department of Gaming | OSB, retail SB | <https://gaming.az.gov/resources/reports> | Monthly PDF (EW Website Revenue Report) | Gross wagers, payouts, free-bet deduction, adjusted gross receipts, privilege fee | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/az.csv. |
 | CO | Division of Gaming | OSB, retail SB | <https://sbg.colorado.gov/sports-betting-proceeds> | Monthly PDF summary | Wagers, GGR, free bets, net sports betting proceeds, tax | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/co.csv. |
 | KS | Kansas Lottery | OSB, retail SB | <https://www.kslottery.gov/> | Monthly PDF (summary + detail) | Settled wagers, promo deductions, net revenue, state share | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/ks.csv. |
@@ -50,10 +49,11 @@ exact file it came from (Data sheet, `source_url` column).
 | NV | Gaming Control Board | OSB (mobile), retail SB | <https://www.gaming.nv.gov/about-us/gaming-revenue-information-gri/> | Monthly PDF | Mobile sports win (no handle) |  |
 | OR | Oregon Lottery (DraftKings) | OSB | <https://www.oregonlottery.org/> | Monthly | Handle, revenue | Excludes tribal sports betting. |
 
-## No usable public data (6)
+## No usable public data (7)
 
 | State | Regulator | Products | Source | Format | Metrics | Notes |
 |---|---|---|---|---|---|---|
+| AR | DFA / Racing Commission | OSB, retail SB | <https://www.dfa.arkansas.gov/office/excise-tax-administration/miscellaneous-tax/casino-gaming-and-sports-wagering/> | Monthly PDF (tax only) | Casino gaming + sports wagering tax, combined | Left out: the state publishes only one monthly tax figure for casino gaming and sports wagering together, with no sports-only handle or revenue. |
 | FL | Seminole Tribe (Hard Rock Bet) | OSB | - | - | - | Tribal compact; no public monthly figures. |
 | ND | Tribal casinos | Retail SB | - | - | - | No public figures. |
 | NE | Racing and Gaming Commission | Retail SB | <https://nrgc.nebraska.gov/> | Annual/limited | - | Retail only, limited reporting. |

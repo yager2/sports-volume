@@ -1,3 +1,2 @@
-run 2026-12-09 14:20 UTC
-OK    WV    2004 rows scraped,   2004 stored, latest 2026-11  (2s)
-OK    MT     140 rows scraped,    140 stored, latest 2026-11  (0s)
+run 2026-12-09 14:25 UTC
+OK    TN      68 rows scraped,     68 stored, latest 2026-10  (0s)

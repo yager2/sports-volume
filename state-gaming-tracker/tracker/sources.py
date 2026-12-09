@@ -108,7 +108,7 @@ SOURCES = [
      "Monthly Combined Wagering Activity PDF on Google Drive, by operator",
      "Wagers, cash + non-cash payouts, GGR, taxable GGR, tax", "Promo = DERIVED (GGR - taxable GGR).", "automated"),
     ("AR", "DFA / Racing Commission", "OSB, retail SB", "https://www.dfa.arkansas.gov/office/excise-tax-administration/miscellaneous-tax/casino-gaming-and-sports-wagering/", "Monthly PDF (tax only)", "Casino gaming + sports wagering tax, combined",
-     "DFA publishes only one monthly tax figure for casino gaming and sports wagering together; no sports handle or revenue. Enter figures in data/manual/ar.csv if found elsewhere.", "manual"),
+     "Left out: the state publishes only one monthly tax figure for casino gaming and sports wagering together, with no sports-only handle or revenue.", "none"),
     ("OR", "Oregon Lottery (DraftKings)", "OSB", "https://www.oregonlottery.org/", "Monthly", "Handle, revenue",
      "Excludes tribal sports betting.", "todo"),
     ("NV", "Gaming Control Board", "OSB (mobile), retail SB",
