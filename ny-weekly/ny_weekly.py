@@ -167,6 +167,36 @@ def have(rows, op, week):
     return (op, week.isoformat()) in rows
 
 
+# Kalshi taker hold by NY week (Sunday-ending), from the repo's Kalshi hold tracker
+# (sports_hold_report.py -> all_sports_hold_weekly.csv; method in NFL_HOLD_METHODOLOGY.md).
+KALSHI_CSV = os.path.join(ROOT, "all_sports_hold_weekly.csv")
+KALSHI_COLS = {   # key in data.json -> CSV column
+    "incl_parlays": "all_with_parlays_hold",
+    "straight": "all_hold",
+    "parlays": "parlay_hold",
+    "nfl": "nfl_hold",
+}
+
+
+def load_kalshi():
+    """{week_end: {key: hold}} for finished weeks only."""
+    if not os.path.exists(KALSHI_CSV):
+        return {}
+    last = target_week().isoformat()
+    out = {}
+    with open(KALSHI_CSV) as f:
+        for r in csv.DictReader(f):
+            wk = r.get("week_ending", "")
+            if not wk or wk > last:
+                continue
+            v = {k: float(r[c]) for k, c in KALSHI_COLS.items() if r.get(c) not in (None, "")}
+            if r.get("all_taker_dollars"):
+                v["dollars"] = round(float(r["all_taker_dollars"]) + float(r.get("parlay_stakes") or 0))
+            if v:
+                out[wk] = v
+    return out
+
+
 def write_page_data(rows, st):
     ops = [op for op in FILES]
     weeks = sorted({wk for (_, wk) in rows})
@@ -189,6 +219,7 @@ def write_page_data(rows, st):
         "releases": st.get("releases", {}),
         "series": series,
         "schedule": "usually Thursdays or Fridays, 6am-6pm CT",
+        "kalshi": load_kalshi(),
     }
     os.makedirs(DOCS, exist_ok=True)
     with open(os.path.join(DOCS, "data.json"), "w") as f:
@@ -280,6 +311,11 @@ def summary(rows, week):
         f"Handle  {m(s[0]):>10}  {yoy(s[0], l and l[0])} vs same week LY ({m(l[0]) if l else 'n/a'})",
         f"GGR     {m(s[1]):>10}  {yoy(s[1], l and l[1])} vs same week LY ({m(l[1]) if l else 'n/a'})",
         f"Hold    {hold * 100:>9.1f}%  LY {lhold * 100:.1f}%" if lhold is not None else f"Hold    {hold * 100:>9.1f}%",
+    ]
+    k = load_kalshi().get(wk, {})
+    if "incl_parlays" in k:
+        lines.append(f"Kalshi  {k['incl_parlays'] * 100:>9.1f}%  taker hold, same week, all sports incl. parlays")
+    lines += [
         "",
         f"{'Operator':<14} {'Handle':>8} {'y/y':>7} {'Share':>7} {'GGR':>8} {'Hold':>6}",
     ]
