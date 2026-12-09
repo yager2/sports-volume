@@ -1,0 +1,895 @@
+state,period,product,operator,metric,value,label,source_url
+DC,2024-01,retail_sb,TOTAL,ggr,1243397.25,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,TOTAL,handle,8802893.53,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,TOTAL,tax,124339.72,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,"American Wagering, Inc. dba Caesars",ggr,579142.11,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,"American Wagering, Inc. dba Caesars",handle,4458586.6,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,"American Wagering, Inc. dba Caesars",tax,57914.21,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,BetMGM,ggr,461442.85,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,BetMGM,handle,3321119.45,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,BetMGM,tax,46144.28,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,Cloakbook,ggr,3306.31,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,Cloakbook,handle,25133.0,Handle (Class B licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,Cloakbook,tax,330.63,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,FanDuel,ggr,150411.31,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,FanDuel,handle,671275.75,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,FanDuel,tax,15041.13,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,Grand Central,ggr,49094.67,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,Grand Central,handle,326778.73,Handle (Class B licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,retail_sb,Grand Central,tax,4909.47,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,sb_total,TOTAL,ggr,1243397.25,GGR (sum of all licensees),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,sb_total,TOTAL,handle,8802893.53,Handle (sum of all licensees),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-01,sb_total,TOTAL,tax,124339.72,Tax (sum of all licensees),https://dclottery.com/olg/financials/january-2024-unaudited
+DC,2024-02,retail_sb,TOTAL,ggr,815634.81,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,TOTAL,handle,6655315.9,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,TOTAL,tax,81563.48,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,"American Wagering, Inc. dba Caesars",ggr,409385.5,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,"American Wagering, Inc. dba Caesars",handle,3271943.12,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,"American Wagering, Inc. dba Caesars",tax,40938.55,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,BetMGM,ggr,294650.83,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,BetMGM,handle,2568113.12,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,BetMGM,tax,29465.08,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,Cloakbook,ggr,1432.36,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,Cloakbook,handle,15050.0,Handle (Class B licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,Cloakbook,tax,143.24,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,FanDuel,ggr,84219.69,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,FanDuel,handle,565594.75,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,FanDuel,tax,8421.97,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,Grand Central,ggr,25946.43,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,Grand Central,handle,234614.91,Handle (Class B licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,retail_sb,Grand Central,tax,2594.64,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,sb_total,TOTAL,ggr,815634.81,GGR (sum of all licensees),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,sb_total,TOTAL,handle,6655315.9,Handle (sum of all licensees),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-02,sb_total,TOTAL,tax,81563.48,Tax (sum of all licensees),https://dclottery.com/olg/financials/february-2024-unaudited
+DC,2024-03,retail_sb,TOTAL,ggr,972291.9,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,TOTAL,handle,8876885.88,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,TOTAL,tax,97229.21,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,"American Wagering, Inc. dba Caesars",ggr,655301.58,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,"American Wagering, Inc. dba Caesars",handle,4695900.59,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,"American Wagering, Inc. dba Caesars",tax,65530.16,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,BetMGM,ggr,223498.81,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,BetMGM,handle,3365742.7,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,BetMGM,tax,22349.88,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Cloakbook,ggr,359.06,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Cloakbook,handle,38055.0,Handle (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Cloakbook,tax,35.91,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,FanDuel,ggr,42385.25,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,FanDuel,handle,471335.25,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,FanDuel,tax,4238.53,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Grand Central,ggr,29723.17,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Grand Central,handle,222511.26,Handle (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Grand Central,tax,2972.32,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Grand Central H Street,ggr,12153.78,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Grand Central H Street,handle,53186.33,Handle (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Grand Central H Street,tax,1215.38,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Sports & Social,ggr,8870.25,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Sports & Social,handle,30154.75,Handle (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,retail_sb,Sports & Social,tax,887.03,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,sb_total,TOTAL,ggr,972291.9,GGR (sum of all licensees),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,sb_total,TOTAL,handle,8876885.88,Handle (sum of all licensees),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-03,sb_total,TOTAL,tax,97229.21,Tax (sum of all licensees),https://dclottery.com/olg/financials/march-2024-unaudited-0
+DC,2024-04,retail_sb,TOTAL,ggr,493154.48,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,TOTAL,handle,4045791.63,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,TOTAL,tax,49315.45,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,BetMGM,ggr,226879.66,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,BetMGM,handle,3080675.03,Handle (Class A licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,BetMGM,tax,22687.97,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Cloakbook,ggr,2799.69,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Cloakbook,handle,18090.0,Handle (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Cloakbook,tax,279.97,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,FanDuel,ggr,194235.75,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,FanDuel,handle,550750.75,Handle (Class A licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,FanDuel,tax,19423.58,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Grand Central,ggr,55614.17,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Grand Central,handle,317769.6,Handle (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Grand Central,tax,5561.41,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Grand Central H Street,ggr,2554.21,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Grand Central H Street,handle,30965.5,Handle (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Grand Central H Street,tax,255.42,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Sports & Social,ggr,11071.0,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Sports & Social,handle,47540.75,Handle (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,retail_sb,Sports & Social,tax,1107.1,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,sb_total,TOTAL,ggr,493154.48,GGR (sum of all licensees),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,sb_total,TOTAL,handle,4045791.63,Handle (sum of all licensees),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-04,sb_total,TOTAL,tax,49315.45,Tax (sum of all licensees),https://dclottery.com/olg/financials/april-2024-unaudited
+DC,2024-05,retail_sb,TOTAL,ggr,396626.93,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,TOTAL,handle,4618883.22,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,TOTAL,tax,39662.69,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,"American Wagering, Inc. dba Caesars",ggr,145783.74,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,"American Wagering, Inc. dba Caesars",handle,2726935.39,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,"American Wagering, Inc. dba Caesars",tax,14578.37,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,BetMGM,ggr,217376.86,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,BetMGM,handle,1566053.58,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,BetMGM,tax,21737.69,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,Cloakbook,ggr,2579.33,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,Cloakbook,handle,9847.0,Handle (Class B licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,Cloakbook,tax,257.93,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,FanDuel,ggr,15142.0,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,FanDuel,handle,284020.0,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,FanDuel,tax,1514.2,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,Sports & Social,ggr,15745.0,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,Sports & Social,handle,32027.25,Handle (Class B licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,retail_sb,Sports & Social,tax,1574.5,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,sb_total,TOTAL,ggr,396626.93,GGR (sum of all licensees),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,sb_total,TOTAL,handle,4618883.22,Handle (sum of all licensees),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-05,sb_total,TOTAL,tax,39662.69,Tax (sum of all licensees),https://dclottery.com/olg/financials/may-2024-unaudited
+DC,2024-06,retail_sb,TOTAL,ggr,266051.6,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,TOTAL,handle,5520413.81,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,TOTAL,tax,26605.16,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,"American Wagering, Inc. dba Caesars",ggr,166184.4,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,"American Wagering, Inc. dba Caesars",handle,1994199.77,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,"American Wagering, Inc. dba Caesars",tax,16618.44,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,BetMGM,ggr,81917.45,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,BetMGM,handle,2962980.54,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,BetMGM,tax,8191.74,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,FanDuel,ggr,12957.0,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,FanDuel,handle,518871.5,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,FanDuel,tax,1295.7,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,Sports & Social,ggr,4992.75,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,Sports & Social,handle,44362.0,Handle (Class B licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,retail_sb,Sports & Social,tax,499.28,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,sb_total,TOTAL,ggr,266051.6,GGR (sum of all licensees),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,sb_total,TOTAL,handle,5520413.81,Handle (sum of all licensees),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-06,sb_total,TOTAL,tax,26605.16,Tax (sum of all licensees),https://dclottery.com/olg/financials/june-2024-unaudited
+DC,2024-07,osb,TOTAL,ggr,113292.87,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,osb,TOTAL,handle,1190765.41,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,osb,TOTAL,tax,11329.29,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,osb,DraftKings Inc.,ggr,113292.87,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,osb,DraftKings Inc.,handle,1190765.41,Handle (Class C licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,osb,DraftKings Inc.,tax,11329.29,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,TOTAL,ggr,1962264.55,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,TOTAL,handle,15360728.44,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,TOTAL,tax,196226.35,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,"American Wagering, Inc. dba Caesars",ggr,210171.71,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,"American Wagering, Inc. dba Caesars",handle,1892424.6,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,"American Wagering, Inc. dba Caesars",tax,21017.17,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,BetMGM,ggr,282660.54,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,BetMGM,handle,3288256.37,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,BetMGM,tax,28266.05,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,Cloakbook,ggr,1288.89,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,Cloakbook,handle,3838.0,Handle (Class B licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,Cloakbook,tax,128.89,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,FanDuel,ggr,1464015.41,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,FanDuel,handle,10162094.22,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,FanDuel,tax,146401.44,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,Sports & Social,ggr,4128.0,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,Sports & Social,handle,14115.25,Handle (Class B licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,retail_sb,Sports & Social,tax,412.8,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,sb_total,TOTAL,ggr,2075557.42,GGR (sum of all licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,sb_total,TOTAL,handle,16551493.85,Handle (sum of all licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-07,sb_total,TOTAL,tax,207555.64,Tax (sum of all licensees),https://dclottery.com/olg/financials/july-2024-unaudited
+DC,2024-08,osb,TOTAL,ggr,875168.95,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,osb,TOTAL,handle,7405304.69,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,osb,TOTAL,tax,262550.69,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,osb,DraftKings Inc.,ggr,875168.95,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,osb,DraftKings Inc.,handle,7405304.69,Handle (Class C licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,osb,DraftKings Inc.,tax,262550.69,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,TOTAL,ggr,3532044.71,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,TOTAL,handle,32250933.32,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,TOTAL,tax,705626.54,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,"American Wagering, Inc. dba Caesars",ggr,321877.6,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,"American Wagering, Inc. dba Caesars",handle,5396299.36,Handle (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,"American Wagering, Inc. dba Caesars",tax,64375.52,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,BetMGM,ggr,450588.15,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,BetMGM,handle,5162492.9,Handle (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,BetMGM,tax,90117.63,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,FanDuel,ggr,2751754.96,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,FanDuel,handle,21669798.31,Handle (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,FanDuel,tax,550350.99,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,Sports & Social,ggr,7824.0,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,Sports & Social,handle,22342.75,Handle (Class B licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,retail_sb,Sports & Social,tax,782.4,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,sb_total,TOTAL,ggr,4407213.66,GGR (sum of all licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,sb_total,TOTAL,handle,39656238.01,Handle (sum of all licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-08,sb_total,TOTAL,tax,968177.23,Tax (sum of all licensees),https://dclottery.com/olg/financials/august-2024-unaudited
+DC,2024-09,osb,TOTAL,ggr,2225765.66,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,osb,TOTAL,handle,15640214.22,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,osb,TOTAL,tax,667729.7,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,osb,DraftKings Inc.,ggr,2106624.16,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,osb,DraftKings Inc.,handle,14911675.64,Handle (Class C licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,osb,DraftKings Inc.,tax,631987.25,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,osb,Fanatics,ggr,119141.5,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,osb,Fanatics,handle,728538.58,Handle (Class C licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,osb,Fanatics,tax,35742.45,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,TOTAL,ggr,5782321.89,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,TOTAL,handle,42338034.55,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,TOTAL,tax,1155094.18,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,"American Wagering, Inc. dba Caesars",ggr,1036461.99,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,"American Wagering, Inc. dba Caesars",handle,5801739.83,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,"American Wagering, Inc. dba Caesars",tax,207292.4,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,BetMGM,ggr,352731.31,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,BetMGM,handle,5969237.87,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,BetMGM,tax,70546.26,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,FanDuel,ggr,4379426.59,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,FanDuel,handle,30503363.6,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,FanDuel,tax,875885.32,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,Sports & Social,ggr,13702.0,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,Sports & Social,handle,63693.25,Handle (Class B licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,retail_sb,Sports & Social,tax,1370.2,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,sb_total,TOTAL,ggr,8008087.55,GGR (sum of all licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,sb_total,TOTAL,handle,57978248.77,Handle (sum of all licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-09,sb_total,TOTAL,tax,1822823.88,Tax (sum of all licensees),https://dclottery.com/olg/financials/september-2024-unaudited
+DC,2024-10,osb,TOTAL,ggr,1553045.3,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,osb,TOTAL,handle,18172385.54,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,osb,TOTAL,tax,465913.59,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,osb,DraftKings Inc.,ggr,1398441.83,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,osb,DraftKings Inc.,handle,16012993.21,Handle (Class C licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,osb,DraftKings Inc.,tax,419532.55,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,osb,Fanatics,ggr,154603.47,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,osb,Fanatics,handle,2159392.33,Handle (Class C licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,osb,Fanatics,tax,46381.04,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,TOTAL,ggr,5013108.22,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,TOTAL,handle,47661805.99,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,TOTAL,tax,1000418.69,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,"American Wagering, Inc. dba Caesars",ggr,117849.22,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,"American Wagering, Inc. dba Caesars",handle,5010697.43,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,"American Wagering, Inc. dba Caesars",tax,23569.84,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,BetMGM,ggr,649535.25,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,BetMGM,handle,5916234.42,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,BetMGM,tax,129907.05,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,FanDuel,ggr,4223694.25,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,FanDuel,handle,36685113.39,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,FanDuel,tax,844738.85,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,Sports & Social,ggr,22029.5,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,Sports & Social,handle,49760.75,Handle (Class B licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,retail_sb,Sports & Social,tax,2202.95,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,sb_total,TOTAL,ggr,6566153.52,GGR (sum of all licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,sb_total,TOTAL,handle,65834191.53,Handle (sum of all licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-10,sb_total,TOTAL,tax,1466332.28,Tax (sum of all licensees),https://dclottery.com/olg/financials/october-2024-unaudited
+DC,2024-11,osb,TOTAL,ggr,2532413.38,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,osb,TOTAL,handle,19667438.6,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,osb,TOTAL,tax,759724.02,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,osb,DraftKings Inc.,ggr,2231424.49,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,osb,DraftKings Inc.,handle,16870613.5,Handle (Class C licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,osb,DraftKings Inc.,tax,669427.35,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,osb,Fanatics,ggr,300988.89,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,osb,Fanatics,handle,2796825.1,Handle (Class C licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,osb,Fanatics,tax,90296.67,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,TOTAL,ggr,6496605.65,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,TOTAL,handle,48605372.78,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,TOTAL,tax,1296933.28,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,"American Wagering, Inc. dba Caesars",ggr,817102.7,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,"American Wagering, Inc. dba Caesars",handle,6699381.82,Handle (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,"American Wagering, Inc. dba Caesars",tax,163420.54,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,BetMGM,ggr,127599.13,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,BetMGM,handle,6331435.37,Handle (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,BetMGM,tax,25519.83,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,FanDuel,ggr,5528025.32,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,FanDuel,handle,35530920.34,Handle (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,FanDuel,tax,1105605.06,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,Sports & Social,ggr,23878.5,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,Sports & Social,handle,43635.25,Handle (Class B licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,retail_sb,Sports & Social,tax,2387.85,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,sb_total,TOTAL,ggr,9029019.03,GGR (sum of all licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,sb_total,TOTAL,handle,68272811.38,Handle (sum of all licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-11,sb_total,TOTAL,tax,2056657.3,Tax (sum of all licensees),https://dclottery.com/olg/financials/november-2024-unaudited
+DC,2024-12,osb,TOTAL,ggr,916009.83,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,osb,TOTAL,handle,18841636.37,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,osb,TOTAL,tax,274802.95,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,osb,DraftKings Inc.,ggr,685002.87,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,osb,DraftKings Inc.,handle,15519278.71,Handle (Class C licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,osb,DraftKings Inc.,tax,205500.86,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,osb,Fanatics,ggr,231006.96,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,osb,Fanatics,handle,3322357.66,Handle (Class C licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,osb,Fanatics,tax,69302.09,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,TOTAL,ggr,3124684.53,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,TOTAL,handle,46464905.59,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,TOTAL,tax,624936.91,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,"American Wagering, Inc. dba Caesars",ggr,122076.66,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,"American Wagering, Inc. dba Caesars",handle,6474429.89,Handle (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,"American Wagering, Inc. dba Caesars",tax,24415.33,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,BetMGM,ggr,145907.43,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,BetMGM,handle,5955581.98,Handle (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,BetMGM,tax,29181.49,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,FanDuel,ggr,2856700.44,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,FanDuel,handle,34034893.72,Handle (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,retail_sb,FanDuel,tax,571340.09,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,sb_total,TOTAL,ggr,4040694.36,GGR (sum of all licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,sb_total,TOTAL,handle,65306541.96,Handle (sum of all licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2024-12,sb_total,TOTAL,tax,899739.86,Tax (sum of all licensees),https://dclottery.com/olg/financials/december-2024-unaudited
+DC,2025-01,osb,TOTAL,ggr,2297522.5,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,TOTAL,handle,22353347.61,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,TOTAL,tax,689256.75,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,DraftKings Inc.,ggr,1972469.56,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,DraftKings Inc.,handle,17640681.0,Handle (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,DraftKings Inc.,tax,591740.87,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,Fanatics,ggr,284497.16,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,Fanatics,handle,4473271.69,Handle (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,Fanatics,tax,85349.15,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,PENN Sports Interactive,ggr,40555.78,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,PENN Sports Interactive,handle,239394.92,Handle (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,osb,PENN Sports Interactive,tax,12166.73,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,TOTAL,ggr,7004267.72,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,TOTAL,handle,50697962.41,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,TOTAL,tax,1400847.33,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,"American Wagering, Inc. dba Caesars",ggr,513590.56,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,"American Wagering, Inc. dba Caesars",handle,7108996.0,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,"American Wagering, Inc. dba Caesars",tax,102718.11,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,BetMGM,ggr,474405.05,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,BetMGM,handle,6209331.02,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,BetMGM,tax,94881.01,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,Cloakbook,ggr,62.18,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,Cloakbook,handle,180.0,Handle (Class B licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,Cloakbook,tax,6.22,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,FanDuel,ggr,6016209.93,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,FanDuel,handle,37379455.39,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,retail_sb,FanDuel,tax,1203241.99,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,sb_total,TOTAL,ggr,9301790.22,GGR (sum of all licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,sb_total,TOTAL,handle,73051310.02,Handle (sum of all licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-01,sb_total,TOTAL,tax,2090104.08,Tax (sum of all licensees),https://dclottery.com/olg/financials/january-2025-unaudited
+DC,2025-02,osb,TOTAL,ggr,2155522.49,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,TOTAL,handle,21416897.17,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,TOTAL,tax,646656.74,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,DraftKings Inc.,ggr,1936033.24,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,DraftKings Inc.,handle,13895223.29,Handle (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,DraftKings Inc.,tax,580809.97,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,Fanatics,ggr,177815.51,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,Fanatics,handle,4836042.39,Handle (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,Fanatics,tax,53344.65,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,PENN Sports Interactive,ggr,41673.74,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,PENN Sports Interactive,handle,2685631.49,Handle (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,osb,PENN Sports Interactive,tax,12502.12,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,TOTAL,ggr,5194549.68,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,TOTAL,handle,38089928.85,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,TOTAL,tax,1037482.38,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,"American Wagering, Inc. dba Caesars",ggr,788313.86,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,"American Wagering, Inc. dba Caesars",handle,5437949.04,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,"American Wagering, Inc. dba Caesars",tax,157662.77,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,BetMGM,ggr,17926.82,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,BetMGM,handle,5006427.9,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,BetMGM,tax,3585.36,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,FanDuel,ggr,4374033.5,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,FanDuel,handle,27593945.16,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,FanDuel,tax,874806.7,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,Sports & Social,ggr,14275.5,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,Sports & Social,handle,51606.75,Handle (Class B licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,retail_sb,Sports & Social,tax,1427.55,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,sb_total,TOTAL,ggr,7350072.17,GGR (sum of all licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,sb_total,TOTAL,handle,59506826.02,Handle (sum of all licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-02,sb_total,TOTAL,tax,1684139.12,Tax (sum of all licensees),https://dclottery.com/olg/financials/february-2025-unaudited
+DC,2025-03,osb,TOTAL,ggr,2516196.39,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,TOTAL,handle,25737601.93,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,TOTAL,tax,754858.91,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,DraftKings Inc.,ggr,1730259.04,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,DraftKings Inc.,handle,17884138.63,Handle (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,DraftKings Inc.,tax,519077.71,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,Fanatics,ggr,564002.44,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,Fanatics,handle,6057695.45,Handle (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,Fanatics,tax,169200.73,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,PENN Sports Interactive,ggr,221934.91,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,PENN Sports Interactive,handle,1795767.85,Handle (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,osb,PENN Sports Interactive,tax,66580.47,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,TOTAL,ggr,3706926.95,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,TOTAL,handle,60195705.98,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,TOTAL,tax,741385.39,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,"American Wagering, Inc. dba Caesars",ggr,151461.05,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,"American Wagering, Inc. dba Caesars",handle,10658040.84,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,"American Wagering, Inc. dba Caesars",tax,30292.21,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,BetMGM,ggr,256260.58,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,BetMGM,handle,6965693.94,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,BetMGM,tax,51252.12,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,FanDuel,ggr,3299205.32,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,FanDuel,handle,42571971.2,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,retail_sb,FanDuel,tax,659841.06,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,sb_total,TOTAL,ggr,6223123.34,GGR (sum of all licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,sb_total,TOTAL,handle,85933307.91,Handle (sum of all licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-03,sb_total,TOTAL,tax,1496244.3,Tax (sum of all licensees),https://dclottery.com/olg/financials/march-2025-unaudited
+DC,2025-04,osb,TOTAL,ggr,2567765.75,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,TOTAL,handle,22929152.64,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,TOTAL,tax,770329.73,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,DraftKings Inc.,ggr,1813420.86,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,DraftKings Inc.,handle,16702492.49,Handle (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,DraftKings Inc.,tax,544026.26,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,Fanatics,ggr,511724.74,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,Fanatics,handle,4594167.56,Handle (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,Fanatics,tax,153517.42,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,PENN Sports Interactive,ggr,242620.15,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,PENN Sports Interactive,handle,1632492.59,Handle (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,osb,PENN Sports Interactive,tax,72786.05,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,TOTAL,ggr,5735188.06,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,TOTAL,handle,48594664.92,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,TOTAL,tax,1147037.61,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,"American Wagering, Inc. dba Caesars",ggr,804122.77,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,"American Wagering, Inc. dba Caesars",handle,6184644.28,Handle (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,"American Wagering, Inc. dba Caesars",tax,160824.55,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,BetMGM,ggr,335438.14,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,BetMGM,handle,8411562.92,Handle (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,BetMGM,tax,67087.63,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,FanDuel,ggr,4595627.15,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,FanDuel,handle,33998457.72,Handle (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,retail_sb,FanDuel,tax,919125.43,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,sb_total,TOTAL,ggr,8302953.81,GGR (sum of all licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,sb_total,TOTAL,handle,71523817.56,Handle (sum of all licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-04,sb_total,TOTAL,tax,1917367.34,Tax (sum of all licensees),https://dclottery.com/olg/financials/april-2025-unaudited
+DC,2025-05,osb,TOTAL,ggr,2729815.69,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,TOTAL,handle,25861483.1,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,TOTAL,tax,818944.7,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,DraftKings Inc.,ggr,2288466.38,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,DraftKings Inc.,handle,17965642.4,Handle (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,DraftKings Inc.,tax,686539.91,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,Fanatics,ggr,431916.83,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,Fanatics,handle,4883591.66,Handle (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,Fanatics,tax,129575.05,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,PENN Sports Interactive,ggr,9432.48,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,PENN Sports Interactive,handle,3012249.04,Handle (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,osb,PENN Sports Interactive,tax,2829.74,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,TOTAL,ggr,5243682.96,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,TOTAL,handle,48555574.23,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,TOTAL,tax,1048736.59,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,"American Wagering, Inc. dba Caesars",ggr,178551.0,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,"American Wagering, Inc. dba Caesars",handle,4768638.59,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,"American Wagering, Inc. dba Caesars",tax,35710.2,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,BetMGM,ggr,87675.96,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,BetMGM,handle,12187272.99,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,BetMGM,tax,17535.19,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,FanDuel,ggr,4977456.0,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,FanDuel,handle,31599662.65,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,retail_sb,FanDuel,tax,995491.2,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,sb_total,TOTAL,ggr,7973498.65,GGR (sum of all licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,sb_total,TOTAL,handle,74417057.33,Handle (sum of all licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-05,sb_total,TOTAL,tax,1867681.29,Tax (sum of all licensees),https://dclottery.com/olg/financials/may-2025-unaudited
+DC,2025-06,osb,TOTAL,ggr,2173918.33,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,TOTAL,handle,17620535.38,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,TOTAL,tax,652175.5,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,DraftKings Inc.,ggr,1518325.29,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,DraftKings Inc.,handle,12200934.61,Handle (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,DraftKings Inc.,tax,455497.59,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,Fanatics,ggr,516468.78,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,Fanatics,handle,3245097.38,Handle (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,Fanatics,tax,154940.63,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,PENN Sports Interactive,ggr,139124.26,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,PENN Sports Interactive,handle,2174503.39,Handle (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,osb,PENN Sports Interactive,tax,41737.28,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,TOTAL,ggr,4600316.97,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,TOTAL,handle,33111417.1,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,TOTAL,tax,919505.06,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,"American Wagering, Inc. dba Caesars",ggr,201415.15,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,"American Wagering, Inc. dba Caesars",handle,4107981.23,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,"American Wagering, Inc. dba Caesars",tax,40283.03,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,BetMGM,ggr,494825.0,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,BetMGM,handle,4198405.52,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,BetMGM,tax,98965.17,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,FanDuel,ggr,3898491.82,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,FanDuel,handle,24793712.35,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,FanDuel,tax,779698.36,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,Sports & Social,ggr,5585.0,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,Sports & Social,handle,11318.0,Handle (Class B licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,retail_sb,Sports & Social,tax,558.5,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,sb_total,TOTAL,ggr,6774235.3,GGR (sum of all licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,sb_total,TOTAL,handle,50731952.48,Handle (sum of all licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-06,sb_total,TOTAL,tax,1571680.56,Tax (sum of all licensees),https://dclottery.com/olg/financials/june-2025-unaudited
+DC,2025-07,osb,TOTAL,ggr,1564256.93,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,osb,TOTAL,handle,16828542.45,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,osb,TOTAL,tax,469277.08,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,osb,DraftKings Inc.,ggr,1231922.1,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,osb,DraftKings Inc.,handle,12222746.11,Handle (Class C licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,osb,DraftKings Inc.,tax,369576.63,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,osb,Fanatics,ggr,332334.83,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,osb,Fanatics,handle,4605796.34,Handle (Class C licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,osb,Fanatics,tax,99700.45,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,TOTAL,ggr,3989483.93,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,TOTAL,handle,36816812.64,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,TOTAL,tax,797387.91,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,"American Wagering, Inc. dba Caesars",ggr,583583.06,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,"American Wagering, Inc. dba Caesars",handle,5278893.75,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,"American Wagering, Inc. dba Caesars",tax,116716.61,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,BetMGM,ggr,358728.46,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,BetMGM,handle,4423910.37,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,BetMGM,tax,71745.69,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,FanDuel,ggr,3042083.66,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,FanDuel,handle,27095452.27,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,FanDuel,tax,608416.73,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,Sports & Social,ggr,5088.75,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,Sports & Social,handle,18556.25,Handle (Class B licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,retail_sb,Sports & Social,tax,508.88,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,sb_total,TOTAL,ggr,5553740.86,GGR (sum of all licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,sb_total,TOTAL,handle,53645355.09,Handle (sum of all licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-07,sb_total,TOTAL,tax,1266664.99,Tax (sum of all licensees),https://dclottery.com/olg/financials/july-2025-unaudited
+DC,2025-08,osb,TOTAL,ggr,2022480.38,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,TOTAL,handle,17334104.07,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,TOTAL,tax,606744.12,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,DraftKings Inc.,ggr,1554879.52,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,DraftKings Inc.,handle,13270103.58,Handle (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,DraftKings Inc.,tax,466463.86,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,Fanatics,ggr,296428.36,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,Fanatics,handle,3276726.69,Handle (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,Fanatics,tax,88928.51,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,PENN Sports Interactive,ggr,171172.5,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,PENN Sports Interactive,handle,787273.8,Handle (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,osb,PENN Sports Interactive,tax,51351.75,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,retail_sb,TOTAL,ggr,19696.0,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,retail_sb,TOTAL,handle,49980.25,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,retail_sb,TOTAL,tax,1969.6,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,retail_sb,Sports & Social,ggr,19696.0,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,retail_sb,Sports & Social,handle,49980.25,Handle (Class B licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,retail_sb,Sports & Social,tax,1969.6,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,sb_total,TOTAL,ggr,2042176.38,GGR (sum of all licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,sb_total,TOTAL,handle,17384084.32,Handle (sum of all licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-08,sb_total,TOTAL,tax,608713.72,Tax (sum of all licensees),https://dclottery.com/olg/financials/august-2025-unaudited-corrected-0
+DC,2025-09,osb,TOTAL,ggr,2213134.56,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,TOTAL,handle,28745775.32,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,TOTAL,tax,663940.37,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,DraftKings Inc.,ggr,1408010.03,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,DraftKings Inc.,handle,19894547.47,Handle (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,DraftKings Inc.,tax,422403.01,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,Fanatics,ggr,565954.75,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,Fanatics,handle,7100623.84,Handle (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,Fanatics,tax,169786.43,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,PENN Sports Interactive,ggr,239169.78,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,PENN Sports Interactive,handle,1750604.01,Handle (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,osb,PENN Sports Interactive,tax,71750.93,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,TOTAL,ggr,5198350.11,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,TOTAL,handle,48378054.51,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,TOTAL,tax,1039670.02,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,"American Wagering, Inc. dba Caesars",ggr,409266.27,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,"American Wagering, Inc. dba Caesars",handle,6059804.74,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,"American Wagering, Inc. dba Caesars",tax,81853.25,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,BetMGM,ggr,357028.35,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,BetMGM,handle,5792657.72,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,BetMGM,tax,71405.67,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,FanDuel,ggr,4432055.49,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,FanDuel,handle,36525592.05,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,retail_sb,FanDuel,tax,886411.1,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,sb_total,TOTAL,ggr,7411484.67,GGR (sum of all licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,sb_total,TOTAL,handle,77123829.83,Handle (sum of all licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-09,sb_total,TOTAL,tax,1703610.39,Tax (sum of all licensees),https://dclottery.com/olg/financials/september-2025-unaudited-corrected
+DC,2025-10,osb,TOTAL,ggr,2991036.47,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,TOTAL,handle,36381244.28,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,TOTAL,tax,897310.94,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,DraftKings Inc.,ggr,2200757.87,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,DraftKings Inc.,handle,25811614.69,Handle (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,DraftKings Inc.,tax,660227.36,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,Fanatics,ggr,551108.82,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,Fanatics,handle,8819025.58,Handle (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,Fanatics,tax,165332.65,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,PENN Sports Interactive,ggr,239169.78,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,PENN Sports Interactive,handle,1750604.01,Handle (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,osb,PENN Sports Interactive,tax,71750.93,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,TOTAL,ggr,5370187.18,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,TOTAL,handle,58512552.6,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,TOTAL,tax,1072039.47,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,"American Wagering, Inc. dba Caesars",ggr,903468.53,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,"American Wagering, Inc. dba Caesars",handle,8115053.45,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,"American Wagering, Inc. dba Caesars",tax,180693.71,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,BetMGM,ggr,453657.63,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,BetMGM,handle,5178905.59,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,BetMGM,tax,90731.53,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,FanDuel,ggr,3993081.27,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,FanDuel,handle,45152439.56,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,FanDuel,tax,798616.25,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,Sports & Social,ggr,19979.75,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,Sports & Social,handle,66154.0,Handle (Class B licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,retail_sb,Sports & Social,tax,1997.98,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,sb_total,TOTAL,ggr,8361223.65,GGR (sum of all licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,sb_total,TOTAL,handle,94893796.88,Handle (sum of all licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-10,sb_total,TOTAL,tax,1969350.41,Tax (sum of all licensees),https://dclottery.com/olg/financials/october-2025-unaudited-corrected
+DC,2025-11,osb,TOTAL,ggr,4672681.9,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,TOTAL,handle,33464892.24,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,TOTAL,tax,1401804.57,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,DraftKings Inc.,ggr,3103520.41,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,DraftKings Inc.,handle,23867576.85,Handle (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,DraftKings Inc.,tax,931056.12,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,Fanatics,ggr,1283149.32,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,Fanatics,handle,7907481.89,Handle (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,Fanatics,tax,384944.8,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,PENN Sports Interactive,ggr,286012.17,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,PENN Sports Interactive,handle,1689833.5,Handle (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,osb,PENN Sports Interactive,tax,85803.65,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,TOTAL,ggr,7041439.28,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,TOTAL,handle,55545319.32,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,TOTAL,tax,1406806.46,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,"American Wagering, Inc. dba Caesars",ggr,602211.58,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,"American Wagering, Inc. dba Caesars",handle,7707226.59,Handle (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,"American Wagering, Inc. dba Caesars",tax,120442.32,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,BetMGM,ggr,157019.25,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,BetMGM,handle,7527466.07,Handle (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,BetMGM,tax,31403.85,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,FanDuel,ggr,6267400.2,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,FanDuel,handle,40251408.91,Handle (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,FanDuel,tax,1253480.04,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,Sports & Social,ggr,14808.25,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,Sports & Social,handle,59217.75,Handle (Class B licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,retail_sb,Sports & Social,tax,1480.25,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,sb_total,TOTAL,ggr,11714121.18,GGR (sum of all licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,sb_total,TOTAL,handle,89010211.56,Handle (sum of all licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-11,sb_total,TOTAL,tax,2808611.03,Tax (sum of all licensees),https://dclottery.com/olg/financials/november-2025-unaudited-corrected
+DC,2025-12,osb,TOTAL,ggr,3710836.24,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,TOTAL,handle,23657147.77,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,TOTAL,tax,1113250.88,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,DraftKings Inc.,ggr,2391459.13,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,DraftKings Inc.,handle,16905652.42,Handle (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,DraftKings Inc.,tax,717437.74,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,Fanatics,ggr,1195605.26,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,Fanatics,handle,5789008.17,Handle (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,Fanatics,tax,358681.58,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,PENN Sports Interactive,ggr,123771.85,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,PENN Sports Interactive,handle,962487.18,Handle (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,osb,PENN Sports Interactive,tax,37131.56,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,TOTAL,ggr,6019818.56,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,TOTAL,handle,45596547.81,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,TOTAL,tax,1201183.96,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,"American Wagering, Inc. dba Caesars",ggr,419066.25,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,"American Wagering, Inc. dba Caesars",handle,5963122.64,Handle (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,"American Wagering, Inc. dba Caesars",tax,83813.25,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,BetMGM,ggr,396002.42,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,BetMGM,handle,5004290.16,Handle (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,BetMGM,tax,79200.48,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,FanDuel,ggr,5176952.39,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,FanDuel,handle,34557591.76,Handle (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,FanDuel,tax,1035390.48,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,Sports & Social,ggr,27797.5,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,Sports & Social,handle,71543.25,Handle (Class B licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,retail_sb,Sports & Social,tax,2779.75,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,sb_total,TOTAL,ggr,9730654.8,GGR (sum of all licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,sb_total,TOTAL,handle,69253695.58,Handle (sum of all licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2025-12,sb_total,TOTAL,tax,2314434.84,Tax (sum of all licensees),https://dclottery.com/olg/financials/december-2025-unaudited-corrected
+DC,2026-01,osb,TOTAL,ggr,3181164.7,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,TOTAL,handle,31884872.62,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,TOTAL,tax,954349.85,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,DraftKings Inc.,ggr,2049217.58,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,DraftKings Inc.,handle,20547787.03,Handle (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,DraftKings Inc.,tax,614765.72,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,Fanatics,ggr,899407.21,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,Fanatics,handle,9806404.49,Handle (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,Fanatics,tax,269822.16,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,PENN Sports Interactive,ggr,232539.91,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,PENN Sports Interactive,handle,1530681.1,Handle (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,osb,PENN Sports Interactive,tax,69761.97,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,TOTAL,ggr,5636845.03,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,TOTAL,handle,44262949.71,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,TOTAL,tax,1125873.09,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,"American Wagering, Inc. dba Caesars",ggr,494988.63,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,"American Wagering, Inc. dba Caesars",handle,7699512.98,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,"American Wagering, Inc. dba Caesars",tax,98997.73,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,BetMGM,ggr,484310.88,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,BetMGM,handle,4496986.73,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,BetMGM,tax,96862.18,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,FanDuel,ggr,4642586.27,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,FanDuel,handle,31992159.0,Handle (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,FanDuel,tax,928517.25,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,Sports & Social,ggr,14959.25,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,Sports & Social,handle,74291.0,Handle (Class B licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,retail_sb,Sports & Social,tax,1495.93,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,sb_total,TOTAL,ggr,8818009.73,GGR (sum of all licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,sb_total,TOTAL,handle,76147822.33,Handle (sum of all licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-01,sb_total,TOTAL,tax,2080222.94,Tax (sum of all licensees),https://dclottery.com/olg/financials/january-2026-unaudited
+DC,2026-02,osb,TOTAL,ggr,1875691.15,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,osb,TOTAL,handle,20195117.29,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,osb,TOTAL,tax,562707.34,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,osb,DraftKings Inc.,ggr,1873844.77,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,osb,DraftKings Inc.,handle,19524895.8,Handle (Class C licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,osb,DraftKings Inc.,tax,562153.43,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,osb,PENN Sports Interactive,ggr,1846.38,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,osb,PENN Sports Interactive,handle,670221.49,Handle (Class C licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,osb,PENN Sports Interactive,tax,553.91,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,TOTAL,ggr,3945698.22,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,TOTAL,handle,39611293.2,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,TOTAL,tax,787785.48,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,"American Wagering, Inc. dba Caesars",ggr,147496.44,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,"American Wagering, Inc. dba Caesars",handle,5945984.71,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,"American Wagering, Inc. dba Caesars",tax,29499.29,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,BetMGM,ggr,334581.94,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,BetMGM,handle,4817649.62,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,BetMGM,tax,66916.39,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,FanDuel,ggr,3450078.09,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,FanDuel,handle,28789887.12,Handle (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,FanDuel,tax,690015.62,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,Sports & Social,ggr,13541.75,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,Sports & Social,handle,57771.75,Handle (Class B licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,retail_sb,Sports & Social,tax,1354.18,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,sb_total,TOTAL,ggr,5821389.37,GGR (sum of all licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,sb_total,TOTAL,handle,59806410.49,Handle (sum of all licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-02,sb_total,TOTAL,tax,1350492.82,Tax (sum of all licensees),https://dclottery.com/olg/financials/february-2026-unaudited
+DC,2026-03,osb,TOTAL,ggr,2928590.31,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,osb,TOTAL,handle,29907253.42,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,osb,TOTAL,tax,878577.09,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,osb,DraftKings Inc.,ggr,2221712.97,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,osb,DraftKings Inc.,handle,22355736.45,Handle (Class C licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,osb,DraftKings Inc.,tax,666513.89,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,osb,Fanatics,ggr,706877.34,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,osb,Fanatics,handle,7551516.97,Handle (Class C licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,osb,Fanatics,tax,212063.2,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,TOTAL,ggr,4971636.65,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,TOTAL,handle,45595865.46,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,TOTAL,tax,993751.73,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,"American Wagering, Inc. dba Caesars",ggr,522855.21,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,"American Wagering, Inc. dba Caesars",handle,5517874.29,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,"American Wagering, Inc. dba Caesars",tax,104571.04,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,BetMGM,ggr,461200.3,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,BetMGM,handle,6246777.97,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,BetMGM,tax,92240.06,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,FanDuel,ggr,3981825.14,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,FanDuel,handle,33748836.7,Handle (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,FanDuel,tax,796365.03,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,Sports & Social,ggr,5756.0,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,Sports & Social,handle,82376.5,Handle (Class B licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,retail_sb,Sports & Social,tax,575.6,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,sb_total,TOTAL,ggr,7900226.96,GGR (sum of all licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,sb_total,TOTAL,handle,75503118.88,Handle (sum of all licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-03,sb_total,TOTAL,tax,1872328.82,Tax (sum of all licensees),https://dclottery.com/olg/financials/march-2026-unaudited
+DC,2026-04,osb,TOTAL,ggr,3738442.8,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,osb,TOTAL,handle,31594458.77,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,osb,TOTAL,tax,1121532.84,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,osb,DraftKings Inc.,ggr,2803786.2,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,osb,DraftKings Inc.,handle,22156020.65,Handle (Class C licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,osb,DraftKings Inc.,tax,841135.86,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,osb,Fanatics,ggr,934656.6,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,osb,Fanatics,handle,9438438.12,Handle (Class C licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,osb,Fanatics,tax,280396.98,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,TOTAL,ggr,5181661.25,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,TOTAL,handle,42349732.99,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,TOTAL,tax,1036332.25,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,"American Wagering, Inc. dba Caesars",ggr,82862.08,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,"American Wagering, Inc. dba Caesars",handle,6054852.51,Handle (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,"American Wagering, Inc. dba Caesars",tax,16572.42,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,BetMGM,ggr,616364.92,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,BetMGM,handle,6562069.32,Handle (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,BetMGM,tax,123272.98,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,FanDuel,ggr,4482434.25,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,FanDuel,handle,29732811.16,Handle (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,retail_sb,FanDuel,tax,896486.85,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,sb_total,TOTAL,ggr,8920104.05,GGR (sum of all licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,sb_total,TOTAL,handle,73944191.76,Handle (sum of all licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-04,sb_total,TOTAL,tax,2157865.09,Tax (sum of all licensees),https://dclottery.com/olg/financials/april-2026-unaudited
+DC,2026-05,osb,TOTAL,ggr,2452250.5,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,osb,TOTAL,handle,28042186.24,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,osb,TOTAL,tax,735675.15,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,osb,DraftKings Inc.,ggr,2198378.36,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,osb,DraftKings Inc.,handle,20516678.96,Handle (Class C licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,osb,DraftKings Inc.,tax,659513.51,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,osb,Fanatics,ggr,253872.14,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,osb,Fanatics,handle,7525507.28,Handle (Class C licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,osb,Fanatics,tax,76161.64,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,TOTAL,ggr,5220687.82,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,TOTAL,handle,39139861.35,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,TOTAL,tax,1043260.05,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,"American Wagering, Inc. dba Caesars",ggr,288668.31,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,"American Wagering, Inc. dba Caesars",handle,6261508.09,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,"American Wagering, Inc. dba Caesars",tax,57733.66,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,BetMGM,ggr,434462.53,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,BetMGM,handle,5644000.71,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,BetMGM,tax,86982.51,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,FanDuel,ggr,4487881.73,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,FanDuel,handle,27158313.05,Handle (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,FanDuel,tax,897576.35,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,Sports & Social,ggr,9675.25,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,Sports & Social,handle,76039.5,Handle (Class B licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,retail_sb,Sports & Social,tax,967.53,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,sb_total,TOTAL,ggr,7672938.32,GGR (sum of all licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,sb_total,TOTAL,handle,67182047.59,Handle (sum of all licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-05,sb_total,TOTAL,tax,1778935.2,Tax (sum of all licensees),https://dclottery.com/olg/financials/may-2026-unaudited
+DC,2026-06,osb,TOTAL,ggr,2464689.26,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,osb,TOTAL,handle,28747669.89,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,osb,TOTAL,tax,739406.78,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,osb,DraftKings Inc.,ggr,1859812.84,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,osb,DraftKings Inc.,handle,21329829.04,Handle (Class C licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,osb,DraftKings Inc.,tax,557943.85,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,osb,Fanatics,ggr,604876.42,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,osb,Fanatics,handle,7417840.85,Handle (Class C licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,osb,Fanatics,tax,181462.93,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,TOTAL,ggr,4962578.18,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,TOTAL,handle,40866910.67,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,TOTAL,tax,992352.86,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,"American Wagering, Inc. dba Caesars",ggr,523604.25,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,"American Wagering, Inc. dba Caesars",handle,4731269.82,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,"American Wagering, Inc. dba Caesars",tax,104720.85,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,BetMGM,ggr,750234.87,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,BetMGM,handle,7530057.78,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,BetMGM,tax,150046.97,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,FanDuel,ggr,3687111.31,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,FanDuel,handle,28554093.07,Handle (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,FanDuel,tax,737422.26,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,Sports & Social,ggr,1627.75,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,Sports & Social,handle,51490.0,Handle (Class B licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,retail_sb,Sports & Social,tax,162.78,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,sb_total,TOTAL,ggr,7427267.44,GGR (sum of all licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,sb_total,TOTAL,handle,69614580.56,Handle (sum of all licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-06,sb_total,TOTAL,tax,1731759.64,Tax (sum of all licensees),https://dclottery.com/olg/financials/june-2026-unaudited
+DC,2026-07,osb,TOTAL,ggr,2314579.43,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,osb,TOTAL,handle,24120104.45,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,osb,TOTAL,tax,694373.83,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,osb,DraftKings Inc.,ggr,1761139.72,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,osb,DraftKings Inc.,handle,19823762.46,Handle (Class C licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,osb,DraftKings Inc.,tax,528341.92,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,osb,Fanatics,ggr,553439.71,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,osb,Fanatics,handle,4296341.99,Handle (Class C licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,osb,Fanatics,tax,166031.91,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,TOTAL,ggr,3818348.23,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,TOTAL,handle,40049024.27,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,TOTAL,tax,763344.12,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,"American Wagering, Inc. dba Caesars",ggr,262910.27,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,"American Wagering, Inc. dba Caesars",handle,6164436.87,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,"American Wagering, Inc. dba Caesars",tax,52582.05,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,BetMGM,ggr,428473.47,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,BetMGM,handle,9312980.13,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,BetMGM,tax,85694.69,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,FanDuel,ggr,3123709.24,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,FanDuel,handle,24530986.27,Handle (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,FanDuel,tax,624741.85,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,Sports & Social,ggr,3255.25,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,Sports & Social,handle,40621.0,Handle (Class B licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,retail_sb,Sports & Social,tax,325.53,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,sb_total,TOTAL,ggr,6132927.66,GGR (sum of all licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,sb_total,TOTAL,handle,64169128.72,Handle (sum of all licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-07,sb_total,TOTAL,tax,1457717.95,Tax (sum of all licensees),https://dclottery.com/olg/financials/july-2026-unaudited
+DC,2026-08,osb,TOTAL,ggr,2001541.39,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,osb,TOTAL,handle,23368545.76,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,osb,TOTAL,tax,600462.42,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,osb,DraftKings Inc.,ggr,1278505.67,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,osb,DraftKings Inc.,handle,18225561.57,Handle (Class C licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,osb,DraftKings Inc.,tax,383551.7,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,osb,Fanatics,ggr,723035.72,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,osb,Fanatics,handle,5142984.19,Handle (Class C licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,osb,Fanatics,tax,216910.72,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,TOTAL,ggr,2918662.27,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,TOTAL,handle,25116662.37,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,TOTAL,tax,582772.73,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,BetMGM,ggr,340546.55,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,BetMGM,handle,3688965.01,Handle (Class A licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,BetMGM,tax,68109.31,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,FanDuel,ggr,2568518.47,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,FanDuel,handle,21386132.61,Handle (Class A licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,FanDuel,tax,513703.69,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,Sports & Social,ggr,9597.25,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,Sports & Social,handle,41564.75,Handle (Class B licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,retail_sb,Sports & Social,tax,959.73,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,sb_total,TOTAL,ggr,4920203.66,GGR (sum of all licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,sb_total,TOTAL,handle,48485208.13,Handle (sum of all licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-08,sb_total,TOTAL,tax,1183235.15,Tax (sum of all licensees),https://dclottery.com/olg/financials/august-2026-unaudited
+DC,2026-09,osb,TOTAL,ggr,1380811.87,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,osb,TOTAL,handle,25631557.07,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,osb,TOTAL,tax,414243.56,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,osb,DraftKings Inc.,ggr,1318946.74,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,osb,DraftKings Inc.,handle,24960043.82,Handle (Class C licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,osb,DraftKings Inc.,tax,395684.02,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,osb,Hillside LLC d/b/a bet365,ggr,61865.13,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,osb,Hillside LLC d/b/a bet365,handle,671513.25,Handle (Class C licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,osb,Hillside LLC d/b/a bet365,tax,18559.54,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,TOTAL,ggr,4239736.97,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,TOTAL,handle,47314847.95,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,TOTAL,tax,847563.57,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,"American Wagering, Inc. dba Caesars",ggr,368822.29,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,"American Wagering, Inc. dba Caesars",handle,7152870.53,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,"American Wagering, Inc. dba Caesars",tax,73764.46,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,BetMGM,ggr,404063.61,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,BetMGM,handle,5965415.58,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,BetMGM,tax,80812.72,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,FanDuel,ggr,3463012.82,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,FanDuel,handle,34171625.84,Handle (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,FanDuel,tax,692602.56,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,Sports & Social,ggr,3838.25,Gross Gaming Revenue (GGR) (Class B licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,Sports & Social,handle,24936.0,Handle (Class B licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,retail_sb,Sports & Social,tax,383.83,Tax Revenue (Class B licensee),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,sb_total,TOTAL,ggr,5620548.84,GGR (sum of all licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,sb_total,TOTAL,handle,72946405.02,Handle (sum of all licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-09,sb_total,TOTAL,tax,1261807.13,Tax (sum of all licensees),https://dclottery.com/olg/financials/september-2026-unaudited
+DC,2026-10,osb,TOTAL,ggr,2452000.18,GGR (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,TOTAL,handle,37067662.36,Handle (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,TOTAL,tax,735600.05,Tax (sum of Class C mobile licensees),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,DraftKings Inc.,ggr,1662245.48,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,DraftKings Inc.,handle,26551882.74,Handle (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,DraftKings Inc.,tax,498673.64,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,Fanatics,ggr,606308.21,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,Fanatics,handle,8928586.39,Handle (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,Fanatics,tax,181892.46,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,Hillside LLC d/b/a bet365,ggr,183446.49,Gross Gaming Revenue (GGR) (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,Hillside LLC d/b/a bet365,handle,1587193.23,Handle (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,osb,Hillside LLC d/b/a bet365,tax,55033.95,Tax Revenue (Class C licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,TOTAL,ggr,6005373.39,GGR (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,TOTAL,handle,58689946.81,Handle (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,TOTAL,tax,1200911.05,Tax (sum of Class A/B venue licensees),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,"American Wagering, Inc. dba Caesars",ggr,396152.27,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,"American Wagering, Inc. dba Caesars",handle,9815711.65,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,"American Wagering, Inc. dba Caesars",tax,79230.45,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,BetMGM,ggr,575563.21,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,BetMGM,handle,5906623.62,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,BetMGM,tax,115112.64,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,FanDuel,ggr,5032021.66,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,FanDuel,handle,42946090.54,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,FanDuel,tax,1006404.33,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,Sports & Social,ggr,1636.25,Gross Gaming Revenue (GGR) (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,Sports & Social,handle,21521.0,Handle (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,retail_sb,Sports & Social,tax,163.63,Tax Revenue (Class A licensee),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,sb_total,TOTAL,ggr,8457373.57,GGR (sum of all licensees),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,sb_total,TOTAL,handle,95757609.17,Handle (sum of all licensees),https://dclottery.com/olg/financials/october-2026-unaudited
+DC,2026-10,sb_total,TOTAL,tax,1936511.1,Tax (sum of all licensees),https://dclottery.com/olg/financials/october-2026-unaudited

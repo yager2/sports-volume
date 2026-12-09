@@ -1,0 +1,1001 @@
+state,period,product,operator,metric,value,label,source_url
+WY,2024-01,osb,TOTAL,ggr,2662549.56,Gross Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,TOTAL,handle,20272552.04,Monthly Wagers,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,TOTAL,ngr,1758240.64,Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,TOTAL,promo,904308.92,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,TOTAL,tax,177183.12,Tax Due (10%),https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,BetMGM,ggr,548111.73,Gross Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,BetMGM,handle,3101234.03,Monthly Wagers,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,BetMGM,ngr,335582.59,Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,BetMGM,promo,212529.14,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,BetMGM,tax,33558.26,Tax Due (10%),https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,Caesars,ggr,11169.08,Gross Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,Caesars,handle,415933.97,Monthly Wagers,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,Caesars,ngr,-13590.53,Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,Caesars,promo,24759.61,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,Caesars,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,DraftKings,ggr,1427029.66,Gross Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,DraftKings,handle,11391203.67,Monthly Wagers,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,DraftKings,ngr,1026899.55,Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,DraftKings,promo,400130.11,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,DraftKings,tax,102689.95,Tax Due (10%),https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,FanDuel,ggr,676239.09,Gross Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,FanDuel,handle,5364180.37,Monthly Wagers,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,FanDuel,ngr,409349.03,Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,FanDuel,promo,266890.06,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-01,osb,FanDuel,tax,40934.9,Tax Due (10%),https://drive.google.com/file/d/19-UqaM1BVZ2YkW2ys9bI85aIdiPQthhK/view
+WY,2024-02,osb,TOTAL,ggr,1946593.94,Gross Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,TOTAL,handle,15511285.75,Monthly Wagers,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,TOTAL,ngr,1167224.83,Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,TOTAL,promo,779369.11,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,TOTAL,tax,116722.48,Tax Due (10%),https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,BetMGM,ggr,396425.92,Gross Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,BetMGM,handle,2652544.73,Monthly Wagers,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,BetMGM,ngr,222081.36,Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,BetMGM,promo,174344.56,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,BetMGM,tax,22208.14,Tax Due (10%),https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,Caesars,ggr,69853.37,Gross Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,Caesars,handle,711421.51,Monthly Wagers,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,Caesars,ngr,54309.53,Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,Caesars,promo,15543.84,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,Caesars,tax,5430.95,Tax Due (10%),https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,DraftKings,ggr,1061628.85,Gross Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,DraftKings,handle,8926992.01,Monthly Wagers,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,DraftKings,ngr,629529.75,Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,DraftKings,promo,432099.1,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,DraftKings,tax,62952.98,Tax Due (10%),https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,FanDuel,ggr,418685.8,Gross Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,FanDuel,handle,3220327.5,Monthly Wagers,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,FanDuel,ngr,261304.19,Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,FanDuel,promo,157381.61,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-02,osb,FanDuel,tax,26130.42,Tax Due (10%),https://drive.google.com/file/d/1LpO8X5SUUY38OO60bNF_WxJnGm-cvFYy/view
+WY,2024-03,osb,TOTAL,ggr,1718721.11,Gross Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,TOTAL,handle,17690740.91,Monthly Wagers,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,TOTAL,ngr,1123063.4,Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,TOTAL,promo,595657.71,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,TOTAL,tax,112306.34,Tax Due (10%),https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,BetMGM,ggr,447844.49,Gross Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,BetMGM,handle,2667026.6,Monthly Wagers,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,BetMGM,ngr,310550.26,Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,BetMGM,promo,137294.23,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,BetMGM,tax,31055.03,Tax Due (10%),https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,Caesars,ggr,54115.85,Gross Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,Caesars,handle,755814.72,Monthly Wagers,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,Caesars,ngr,37574.34,Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,Caesars,promo,16541.51,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,Caesars,tax,3757.43,Tax Due (10%),https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,DraftKings,ggr,865829.63,Gross Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,DraftKings,handle,10301688.99,Monthly Wagers,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,DraftKings,ngr,597230.48,Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,DraftKings,promo,268599.15,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,DraftKings,tax,59723.05,Tax Due (10%),https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,FanDuel,ggr,350931.14,Gross Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,FanDuel,handle,3966210.6,Monthly Wagers,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,FanDuel,ngr,177708.32,Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,FanDuel,promo,173222.82,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-03,osb,FanDuel,tax,17770.83,Tax Due (10%),https://drive.google.com/file/d/1ESUYsf_Wv_RCT3ug3hIQUjl6S8HTqW5Y/view
+WY,2024-04,osb,TOTAL,ggr,1499242.19,Gross Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,TOTAL,handle,15428621.15,Monthly Wagers,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,TOTAL,ngr,906101.31,Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,TOTAL,promo,593140.88,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,TOTAL,tax,94165.44,Tax Due (10%),https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,BetMGM,ggr,242587.59,Gross Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,BetMGM,handle,2218848.45,Monthly Wagers,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,BetMGM,ngr,85652.84,Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,BetMGM,promo,156934.75,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,BetMGM,tax,8565.28,Tax Due (10%),https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,Caesars,ggr,-25420.55,Gross Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,Caesars,handle,649696.18,Monthly Wagers,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,Caesars,ngr,-35553.09,Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,Caesars,promo,10132.54,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,Caesars,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,DraftKings,ggr,867177.81,Gross Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,DraftKings,handle,8645439.73,Monthly Wagers,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,DraftKings,ngr,586883.61,Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,DraftKings,promo,280294.2,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,DraftKings,tax,58688.36,Tax Due (10%),https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,FanDuel,ggr,414897.34,Gross Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,FanDuel,handle,3914636.79,Monthly Wagers,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,FanDuel,ngr,269117.95,Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,FanDuel,promo,145779.39,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-04,osb,FanDuel,tax,26911.8,Tax Due (10%),https://drive.google.com/file/d/1EgEU2y4tiCyThY8l2CyuZNNHf8ysYYqM/view
+WY,2024-05,osb,TOTAL,ggr,1664699.33,Gross Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,TOTAL,handle,12506783.5,Monthly Wagers,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,TOTAL,ngr,1156022.53,Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,TOTAL,promo,508676.8,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,TOTAL,tax,115659.0,Tax Due (10%),https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,BetMGM,ggr,123435.61,Gross Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,BetMGM,handle,1917430.45,Monthly Wagers,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,BetMGM,ngr,53754.2,Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,BetMGM,promo,69681.41,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,BetMGM,tax,5375.42,Tax Due (10%),https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Caesars,ggr,71710.03,Gross Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Caesars,handle,287233.37,Monthly Wagers,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Caesars,ngr,26955.96,Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Caesars,promo,44754.07,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Caesars,tax,2695.6,Tax Due (10%),https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,DraftKings,ggr,1052024.89,Gross Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,DraftKings,handle,7442145.57,Monthly Wagers,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,DraftKings,ngr,776732.96,Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,DraftKings,promo,275291.93,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,DraftKings,tax,77673.3,Tax Due (10%),https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,FanDuel,ggr,417423.89,Gross Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,FanDuel,handle,2856628.25,Monthly Wagers,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,FanDuel,ngr,299146.83,Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,FanDuel,promo,118277.06,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,FanDuel,tax,29914.68,Tax Due (10%),https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Fanatics,ggr,104.91,Gross Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Fanatics,handle,3345.86,Monthly Wagers,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Fanatics,ngr,-567.42,Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Fanatics,promo,672.33,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-05,osb,Fanatics,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/18vh9k9P6dMBlmrMLi74gex8rO8PZ8dNE/view
+WY,2024-06,osb,TOTAL,ggr,1080627.6,Gross Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,TOTAL,handle,10886389.28,Monthly Wagers,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,TOTAL,ngr,606625.81,Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,TOTAL,promo,474001.79,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,TOTAL,tax,61645.61,Tax Due (10%),https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,BetMGM,ggr,252628.25,Gross Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,BetMGM,handle,1876945.45,Monthly Wagers,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,BetMGM,ngr,191288.75,Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,BetMGM,promo,61339.5,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,BetMGM,tax,19128.88,Tax Due (10%),https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Caesars,ggr,68996.87,Gross Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Caesars,handle,540891.24,Monthly Wagers,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Caesars,ngr,15192.97,Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Caesars,promo,53803.9,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Caesars,tax,1519.3,Tax Due (10%),https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,DraftKings,ggr,539545.69,Gross Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,DraftKings,handle,5957654.5,Monthly Wagers,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,DraftKings,ngr,302685.27,Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,DraftKings,promo,236860.42,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,DraftKings,tax,30268.53,Tax Due (10%),https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,FanDuel,ggr,206442.96,Gross Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,FanDuel,handle,2382518.45,Monthly Wagers,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,FanDuel,ngr,107289.16,Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,FanDuel,promo,99153.8,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,FanDuel,tax,10728.92,Tax Due (10%),https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Fanatics,ggr,13013.83,Gross Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Fanatics,handle,128379.64,Monthly Wagers,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Fanatics,ngr,-9830.34,Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Fanatics,promo,22844.17,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-06,osb,Fanatics,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1qLaGBsE1de-a4ma4vo42_EgxQg_og9xj/view
+WY,2024-07,osb,TOTAL,ggr,1503414.2,Gross Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,TOTAL,handle,9721357.01,Monthly Wagers,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,TOTAL,ngr,1040567.63,Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,TOTAL,promo,462846.57,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,TOTAL,tax,104056.76,Tax Due (10%),https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,BetMGM,ggr,194792.45,Gross Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,BetMGM,handle,1321080.17,Monthly Wagers,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,BetMGM,ngr,100820.78,Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,BetMGM,promo,93971.67,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,BetMGM,tax,10082.08,Tax Due (10%),https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Caesars,ggr,38646.82,Gross Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Caesars,handle,413998.21,Monthly Wagers,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Caesars,ngr,23650.17,Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Caesars,promo,14996.65,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Caesars,tax,2365.02,Tax Due (10%),https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,DraftKings,ggr,865345.07,Gross Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,DraftKings,handle,5223638.46,Monthly Wagers,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,DraftKings,ngr,654583.48,Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,DraftKings,promo,210761.59,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,DraftKings,tax,65458.35,Tax Due (10%),https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,FanDuel,ggr,373351.95,Gross Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,FanDuel,handle,2543880.62,Monthly Wagers,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,FanDuel,ngr,258793.5,Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,FanDuel,promo,114558.45,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,FanDuel,tax,25879.35,Tax Due (10%),https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Fanatics,ggr,31277.91,Gross Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Fanatics,handle,218759.55,Monthly Wagers,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Fanatics,ngr,2719.69,Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Fanatics,promo,28558.22,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-07,osb,Fanatics,tax,271.97,Tax Due (10%),https://drive.google.com/file/d/18y7rumFFCKv1KyX5kmskIPIhRpk5bFnA/view
+WY,2024-08,osb,TOTAL,ggr,1593257.47,Gross Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,TOTAL,handle,12202468.08,Monthly Wagers,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,TOTAL,ngr,1092913.08,Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,TOTAL,promo,500344.39,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,TOTAL,tax,116181.39,Tax Due (10%),https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,BetMGM,ggr,255732.71,Gross Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,BetMGM,handle,1773234.65,Monthly Wagers,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,BetMGM,ngr,185895.84,Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,BetMGM,promo,69836.87,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,BetMGM,tax,18589.58,Tax Due (10%),https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Caesars,ggr,-5233.17,Gross Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Caesars,handle,240851.54,Monthly Wagers,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Caesars,ngr,-11727.81,Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Caesars,promo,6494.64,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Caesars,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,DraftKings,ggr,863635.45,Gross Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,DraftKings,handle,6570899.08,Monthly Wagers,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,DraftKings,ngr,578921.14,Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,DraftKings,promo,284714.31,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,DraftKings,tax,57892.11,Tax Due (10%),https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,FanDuel,ggr,505307.46,Gross Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,FanDuel,handle,3156719.78,Monthly Wagers,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,FanDuel,ngr,396996.97,Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,FanDuel,promo,108310.49,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,FanDuel,tax,39699.7,Tax Due (10%),https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Fanatics,ggr,-26184.98,Gross Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Fanatics,handle,460763.03,Monthly Wagers,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Fanatics,ngr,-57173.05,Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Fanatics,promo,30988.07,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-08,osb,Fanatics,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/18f5vXzlt-MQti_iDMcVNwGn0Ca2FktZ5/view
+WY,2024-09,osb,TOTAL,ggr,2953221.97,Gross Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,TOTAL,handle,22875228.35,Monthly Wagers,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,TOTAL,ngr,1419937.91,Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,TOTAL,promo,1533284.06,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,TOTAL,tax,144961.62,Tax Due (10%),https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,BetMGM,ggr,359104.63,Gross Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,BetMGM,handle,3441334.63,Monthly Wagers,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,BetMGM,ngr,185698.04,Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,BetMGM,promo,173406.59,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,BetMGM,tax,18569.8,Tax Due (10%),https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Caesars,ggr,154122.28,Gross Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Caesars,handle,663981.75,Monthly Wagers,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Caesars,ngr,115797.39,Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Caesars,promo,38324.89,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Caesars,tax,11579.74,Tax Due (10%),https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,DraftKings,ggr,1705774.61,Gross Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,DraftKings,handle,13787997.22,Monthly Wagers,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,DraftKings,ngr,796006.52,Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,DraftKings,promo,909768.09,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,DraftKings,tax,79600.65,Tax Due (10%),https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,FanDuel,ggr,638017.95,Gross Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,FanDuel,handle,4011091.3,Monthly Wagers,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,FanDuel,ngr,352114.25,Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,FanDuel,promo,285903.7,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,FanDuel,tax,35211.42,Tax Due (10%),https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Fanatics,ggr,96202.5,Gross Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Fanatics,handle,970823.45,Monthly Wagers,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Fanatics,ngr,-29678.3,Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Fanatics,promo,125880.8,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-09,osb,Fanatics,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1YiotOz63MBGyTxRq0jkeYrsuJvpuofvs/view
+WY,2024-10,osb,TOTAL,ggr,1927421.7,Gross Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,TOTAL,handle,24450135.77,Monthly Wagers,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,TOTAL,ngr,878122.77,Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,TOTAL,promo,1049298.93,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,TOTAL,tax,95612.74,Tax Due (10%),https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,BetMGM,ggr,108658.69,Gross Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,BetMGM,handle,4949432.3,Monthly Wagers,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,BetMGM,ngr,-78004.62,Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,BetMGM,promo,186663.31,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,BetMGM,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Caesars,ggr,52516.87,Gross Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Caesars,handle,688787.87,Monthly Wagers,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Caesars,ngr,40266.03,Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Caesars,promo,12250.84,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Caesars,tax,4026.6,Tax Due (10%),https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,DraftKings,ggr,1033816.59,Gross Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,DraftKings,handle,13258260.01,Monthly Wagers,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,DraftKings,ngr,466963.99,Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,DraftKings,promo,566852.6,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,DraftKings,tax,46696.4,Tax Due (10%),https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,FanDuel,ggr,653816.49,Gross Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,FanDuel,handle,4662119.08,Monthly Wagers,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,FanDuel,ngr,442911.07,Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,FanDuel,promo,210905.42,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,FanDuel,tax,44291.11,Tax Due (10%),https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Fanatics,ggr,78613.06,Gross Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Fanatics,handle,891536.51,Monthly Wagers,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Fanatics,ngr,5986.3,Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Fanatics,promo,72626.76,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-10,osb,Fanatics,tax,598.63,Tax Due (10%),https://drive.google.com/file/d/19YTtXNtg6sCZ62QQOoZrn7JQeHiGQcrV/view
+WY,2024-11,osb,TOTAL,ggr,3422167.42,Gross Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,TOTAL,handle,22824032.36,Monthly Wagers,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,TOTAL,ngr,2410710.88,Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,TOTAL,promo,1011456.54,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,TOTAL,tax,241071.09,Tax Due (10%),https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,BetMGM,ggr,558322.98,Gross Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,BetMGM,handle,4085417.05,Monthly Wagers,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,BetMGM,ngr,307852.32,Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,BetMGM,promo,250470.66,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,BetMGM,tax,30785.23,Tax Due (10%),https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Caesars,ggr,33597.2,Gross Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Caesars,handle,524474.86,Monthly Wagers,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Caesars,ngr,26534.62,Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Caesars,promo,7062.58,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Caesars,tax,2653.46,Tax Due (10%),https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,DraftKings,ggr,2030051.35,Gross Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,DraftKings,handle,12513854.44,Monthly Wagers,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,DraftKings,ngr,1467164.48,Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,DraftKings,promo,562886.87,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,DraftKings,tax,146716.45,Tax Due (10%),https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,FanDuel,ggr,675523.47,Gross Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,FanDuel,handle,4690762.55,Monthly Wagers,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,FanDuel,ngr,531661.75,Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,FanDuel,promo,143861.72,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,FanDuel,tax,53166.17,Tax Due (10%),https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Fanatics,ggr,124672.42,Gross Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Fanatics,handle,1009523.46,Monthly Wagers,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Fanatics,ngr,77497.71,Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Fanatics,promo,47174.71,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-11,osb,Fanatics,tax,7749.77,Tax Due (10%),https://drive.google.com/file/d/1fsAyRDoIuS9VVGYeh8fI5bz5XkmilOj-/view
+WY,2024-12,osb,TOTAL,ggr,838735.69,Gross Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,TOTAL,handle,25236214.44,Monthly Wagers,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,TOTAL,ngr,56407.14,Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,TOTAL,promo,782328.55,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,TOTAL,tax,28493.95,Tax Due (10%),https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,BetMGM,ggr,-74420.91,Gross Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,BetMGM,handle,5776169.52,Monthly Wagers,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,BetMGM,ngr,-224600.6,Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,BetMGM,promo,150179.69,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,BetMGM,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Caesars,ggr,70350.28,Gross Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Caesars,handle,609019.48,Monthly Wagers,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Caesars,ngr,62995.38,Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Caesars,promo,7354.9,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Caesars,tax,6299.54,Tax Due (10%),https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,DraftKings,ggr,568164.37,Gross Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,DraftKings,handle,12318941.42,Monthly Wagers,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,DraftKings,ngr,131129.25,Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,DraftKings,promo,437035.12,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,DraftKings,tax,13112.92,Tax Due (10%),https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,FanDuel,ggr,230288.81,Gross Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,FanDuel,handle,5618282.31,Monthly Wagers,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,FanDuel,ngr,90814.86,Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,FanDuel,promo,139473.95,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,FanDuel,tax,9081.49,Tax Due (10%),https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Fanatics,ggr,44353.14,Gross Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Fanatics,handle,913801.71,Monthly Wagers,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Fanatics,ngr,-3931.75,Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Fanatics,promo,48284.89,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2024-12,osb,Fanatics,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1x-nIAzbAahHAWMgaRcTkN7JS43DnE-ve/view
+WY,2025-01,osb,TOTAL,ggr,2896369.12,Gross Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,TOTAL,handle,25274561.29,Monthly Wagers,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,TOTAL,ngr,1708448.0,Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,TOTAL,promo,1187921.12,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,TOTAL,tax,171278.44,Tax Due (10%),https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,BetMGM,ggr,445230.0,Gross Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,BetMGM,handle,4977342.38,Monthly Wagers,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,BetMGM,ngr,94337.01,Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,BetMGM,promo,350892.99,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,BetMGM,tax,9433.7,Tax Due (10%),https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Caesars,ggr,8756.73,Gross Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Caesars,handle,867821.23,Monthly Wagers,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Caesars,ngr,-4336.46,Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Caesars,promo,13093.19,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Caesars,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,DraftKings,ggr,1499212.89,Gross Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,DraftKings,handle,13828617.68,Monthly Wagers,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,DraftKings,ngr,999166.45,Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,DraftKings,promo,500046.44,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,DraftKings,tax,99916.64,Tax Due (10%),https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,FanDuel,ggr,840929.73,Gross Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,FanDuel,handle,4476675.68,Monthly Wagers,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,FanDuel,ngr,563955.49,Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,FanDuel,promo,276974.24,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,FanDuel,tax,56395.55,Tax Due (10%),https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Fanatics,ggr,102239.77,Gross Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Fanatics,handle,1124104.32,Monthly Wagers,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Fanatics,ngr,55325.51,Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Fanatics,promo,46914.26,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-01,osb,Fanatics,tax,5532.55,Tax Due (10%),https://drive.google.com/file/d/1rufOzhbrynb1nYoH8sCRCyFPIaVKIT5R/view
+WY,2025-02,osb,TOTAL,ggr,2106645.16,Gross Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,TOTAL,handle,16831677.79,Monthly Wagers,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,TOTAL,ngr,1395517.59,Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,TOTAL,promo,711127.57,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,TOTAL,tax,139551.76,Tax Due (10%),https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,BetMGM,ggr,380716.44,Gross Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,BetMGM,handle,3768186.9,Monthly Wagers,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,BetMGM,ngr,270644.1,Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,BetMGM,promo,110072.34,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,BetMGM,tax,27064.41,Tax Due (10%),https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Caesars,ggr,57390.6,Gross Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Caesars,handle,508101.86,Monthly Wagers,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Caesars,ngr,44264.95,Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Caesars,promo,13125.65,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Caesars,tax,4426.5,Tax Due (10%),https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,DraftKings,ggr,988647.74,Gross Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,DraftKings,handle,8742531.11,Monthly Wagers,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,DraftKings,ngr,576078.64,Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,DraftKings,promo,412569.1,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,DraftKings,tax,57607.86,Tax Due (10%),https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,FanDuel,ggr,609547.03,Gross Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,FanDuel,handle,2952203.63,Monthly Wagers,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,FanDuel,ngr,471080.14,Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,FanDuel,promo,138466.89,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,FanDuel,tax,47108.01,Tax Due (10%),https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Fanatics,ggr,70343.35,Gross Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Fanatics,handle,860654.29,Monthly Wagers,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Fanatics,ngr,33449.76,Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Fanatics,promo,36893.59,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-02,osb,Fanatics,tax,3344.98,Tax Due (10%),https://drive.google.com/file/d/1gkTXT9czb7_9K5CggwB1mqS3-1YQEcGZ/view
+WY,2025-03,osb,TOTAL,ggr,1140417.32,Gross Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,TOTAL,handle,20936441.38,Monthly Wagers,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,TOTAL,ngr,459000.94,Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,TOTAL,promo,681416.38,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,TOTAL,tax,50881.24,Tax Due (10%),https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,BetMGM,ggr,115248.19,Gross Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,BetMGM,handle,4429854.89,Monthly Wagers,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,BetMGM,ngr,-5430.09,Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,BetMGM,promo,120678.28,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,BetMGM,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Caesars,ggr,35440.94,Gross Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Caesars,handle,572171.91,Monthly Wagers,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Caesars,ngr,23207.92,Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Caesars,promo,12233.02,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Caesars,tax,2320.79,Tax Due (10%),https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,DraftKings,ggr,695691.49,Gross Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,DraftKings,handle,11463340.27,Monthly Wagers,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,DraftKings,ngr,333844.02,Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,DraftKings,promo,361847.47,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,DraftKings,tax,33384.4,Tax Due (10%),https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,FanDuel,ggr,290503.43,Gross Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,FanDuel,handle,3576154.33,Monthly Wagers,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,FanDuel,ngr,151760.49,Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,FanDuel,promo,138742.94,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,FanDuel,tax,15176.05,Tax Due (10%),https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Fanatics,ggr,3533.27,Gross Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Fanatics,handle,894919.98,Monthly Wagers,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Fanatics,ngr,-44381.4,Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Fanatics,promo,47914.67,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-03,osb,Fanatics,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/12ccBe_vrYgAzoroCnIsHhnWS2f1wb_ss/view
+WY,2025-04,osb,TOTAL,ggr,1795453.48,Gross Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,TOTAL,handle,15842968.98,Monthly Wagers,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,TOTAL,ngr,1175186.96,Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,TOTAL,promo,620266.52,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,TOTAL,tax,117518.7,Tax Due (10%),https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,BetMGM,ggr,376469.31,Gross Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,BetMGM,handle,2710560.95,Monthly Wagers,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,BetMGM,ngr,297622.73,Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,BetMGM,promo,78846.58,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,BetMGM,tax,29762.27,Tax Due (10%),https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Caesars,ggr,63316.98,Gross Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Caesars,handle,572316.63,Monthly Wagers,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Caesars,ngr,47874.82,Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Caesars,promo,15442.16,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Caesars,tax,4787.48,Tax Due (10%),https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,DraftKings,ggr,842540.7,Gross Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,DraftKings,handle,8203569.88,Monthly Wagers,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,DraftKings,ngr,483685.36,Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,DraftKings,promo,358855.34,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,DraftKings,tax,48368.54,Tax Due (10%),https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,FanDuel,ggr,422381.43,Gross Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,FanDuel,handle,3510661.27,Monthly Wagers,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,FanDuel,ngr,292538.21,Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,FanDuel,promo,129843.22,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,FanDuel,tax,29253.82,Tax Due (10%),https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Fanatics,ggr,90745.06,Gross Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Fanatics,handle,845860.25,Monthly Wagers,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Fanatics,ngr,53465.85,Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Fanatics,promo,37279.21,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-04,osb,Fanatics,tax,5346.58,Tax Due (10%),https://drive.google.com/file/d/1tceQoqzW8vU9I4ylOKF_RUKP5K3B_jXO/view
+WY,2025-05,osb,TOTAL,ggr,2070033.0,Gross Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,TOTAL,handle,14993382.3,Monthly Wagers,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,TOTAL,ngr,1511080.44,Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,TOTAL,promo,558952.56,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,TOTAL,tax,151108.04,Tax Due (10%),https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,BetMGM,ggr,255929.12,Gross Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,BetMGM,handle,2626897.91,Monthly Wagers,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,BetMGM,ngr,155432.3,Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,BetMGM,promo,100496.82,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,BetMGM,tax,15543.23,Tax Due (10%),https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Caesars,ggr,66338.48,Gross Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Caesars,handle,706729.97,Monthly Wagers,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Caesars,ngr,54237.17,Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Caesars,promo,12101.31,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Caesars,tax,5423.72,Tax Due (10%),https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,DraftKings,ggr,1064060.42,Gross Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,DraftKings,handle,7814622.05,Monthly Wagers,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,DraftKings,ngr,780245.63,Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,DraftKings,promo,283814.79,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,DraftKings,tax,78024.56,Tax Due (10%),https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,FanDuel,ggr,580976.13,Gross Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,FanDuel,handle,3154582.15,Monthly Wagers,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,FanDuel,ngr,457867.5,Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,FanDuel,promo,123108.63,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,FanDuel,tax,45786.75,Tax Due (10%),https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Fanatics,ggr,102728.85,Gross Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Fanatics,handle,690550.22,Monthly Wagers,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Fanatics,ngr,63297.84,Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Fanatics,promo,39431.01,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-05,osb,Fanatics,tax,6329.78,Tax Due (10%),https://drive.google.com/file/d/1vMMdLVG-o5tkognTz5n9p0EgI7dwmIIY/view
+WY,2025-06,osb,TOTAL,ggr,2022372.81,Gross Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,TOTAL,handle,14312005.39,Monthly Wagers,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,TOTAL,ngr,1539102.71,Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,TOTAL,promo,483270.1,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,TOTAL,tax,153910.27,Tax Due (10%),https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,BetMGM,ggr,446306.93,Gross Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,BetMGM,handle,2490318.24,Monthly Wagers,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,BetMGM,ngr,333453.21,Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,BetMGM,promo,112853.72,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,BetMGM,tax,33345.32,Tax Due (10%),https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Caesars,ggr,116059.14,Gross Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Caesars,handle,620369.21,Monthly Wagers,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Caesars,ngr,104884.1,Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Caesars,promo,11175.04,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Caesars,tax,10488.41,Tax Due (10%),https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,DraftKings,ggr,869496.88,Gross Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,DraftKings,handle,6531586.47,Monthly Wagers,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,DraftKings,ngr,680397.38,Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,DraftKings,promo,189099.5,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,DraftKings,tax,68039.74,Tax Due (10%),https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,FanDuel,ggr,441296.29,Gross Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,FanDuel,handle,3345532.94,Monthly Wagers,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,FanDuel,ngr,313720.9,Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,FanDuel,promo,127575.39,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,FanDuel,tax,31372.09,Tax Due (10%),https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Fanatics,ggr,149213.57,Gross Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Fanatics,handle,1324198.53,Monthly Wagers,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Fanatics,ngr,106647.11,Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Fanatics,promo,42566.46,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-06,osb,Fanatics,tax,10664.71,Tax Due (10%),https://drive.google.com/file/d/1NbimtaI7CgHamUgCnVEz2hbuF8756IaY/view
+WY,2025-07,osb,TOTAL,ggr,1372017.91,Gross Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,TOTAL,handle,11643231.74,Monthly Wagers,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,TOTAL,ngr,960320.33,Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,TOTAL,promo,411697.58,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,TOTAL,tax,96032.03,Tax Due (10%),https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,BetMGM,ggr,362253.55,Gross Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,BetMGM,handle,1612994.53,Monthly Wagers,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,BetMGM,ngr,277031.74,Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,BetMGM,promo,85221.81,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,BetMGM,tax,27703.17,Tax Due (10%),https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Caesars,ggr,101573.26,Gross Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Caesars,handle,511574.56,Monthly Wagers,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Caesars,ngr,87229.86,Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Caesars,promo,14343.4,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Caesars,tax,8722.99,Tax Due (10%),https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,DraftKings,ggr,500840.61,Gross Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,DraftKings,handle,6545617.14,Monthly Wagers,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,DraftKings,ngr,320458.16,Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,DraftKings,promo,180382.45,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,DraftKings,tax,32045.82,Tax Due (10%),https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,FanDuel,ggr,327326.64,Gross Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,FanDuel,handle,2468889.6,Monthly Wagers,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,FanDuel,ngr,225964.45,Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,FanDuel,promo,101362.19,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,FanDuel,tax,22596.45,Tax Due (10%),https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Fanatics,ggr,80023.85,Gross Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Fanatics,handle,504155.91,Monthly Wagers,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Fanatics,ngr,49636.11,Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Fanatics,promo,30387.74,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-07,osb,Fanatics,tax,4963.61,Tax Due (10%),https://drive.google.com/file/d/18l7SpYLoXULEYR4q4I9VnZMRP0ec5Ph5/view
+WY,2025-08,osb,TOTAL,ggr,2549129.77,Gross Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,TOTAL,handle,15517909.19,Monthly Wagers,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,TOTAL,ngr,1803074.13,Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,TOTAL,promo,746055.64,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,TOTAL,tax,180307.41,Tax Due (10%),https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,BetMGM,ggr,350840.99,Gross Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,BetMGM,handle,1925619.12,Monthly Wagers,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,BetMGM,ngr,244457.1,Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,BetMGM,promo,106383.89,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,BetMGM,tax,24445.71,Tax Due (10%),https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Caesars,ggr,79062.33,Gross Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Caesars,handle,801861.0,Monthly Wagers,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Caesars,ngr,65079.16,Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Caesars,promo,13983.17,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Caesars,tax,6507.92,Tax Due (10%),https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,DraftKings,ggr,1387266.06,Gross Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,DraftKings,handle,8869448.17,Monthly Wagers,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,DraftKings,ngr,946782.51,Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,DraftKings,promo,440483.55,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,DraftKings,tax,94678.25,Tax Due (10%),https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,FanDuel,ggr,629706.9,Gross Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,FanDuel,handle,3230167.18,Monthly Wagers,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,FanDuel,ngr,485389.7,Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,FanDuel,promo,144317.2,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,FanDuel,tax,48538.97,Tax Due (10%),https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Fanatics,ggr,102253.49,Gross Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Fanatics,handle,690813.72,Monthly Wagers,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Fanatics,ngr,61365.66,Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Fanatics,promo,40887.83,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-08,osb,Fanatics,tax,6136.57,Tax Due (10%),https://drive.google.com/file/d/1kkMaTXCvMfkQgjmw5NrqVEbG5h_KhUUz/view
+WY,2025-09,osb,TOTAL,ggr,2324125.36,Gross Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,TOTAL,handle,27303547.64,Monthly Wagers,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,TOTAL,ngr,1046085.66,Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,TOTAL,promo,1278039.7,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,TOTAL,tax,104608.57,Tax Due (10%),https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,BetMGM,ggr,286624.19,Gross Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,BetMGM,handle,3216610.91,Monthly Wagers,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,BetMGM,ngr,142923.32,Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,BetMGM,promo,143700.87,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,BetMGM,tax,14292.33,Tax Due (10%),https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Caesars,ggr,55353.55,Gross Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Caesars,handle,635358.95,Monthly Wagers,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Caesars,ngr,42475.26,Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Caesars,promo,12878.29,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Caesars,tax,4247.53,Tax Due (10%),https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,DraftKings,ggr,1309987.65,Gross Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,DraftKings,handle,15775382.27,Monthly Wagers,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,DraftKings,ngr,694092.24,Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,DraftKings,promo,615895.41,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,DraftKings,tax,69409.22,Tax Due (10%),https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,FanDuel,ggr,564239.08,Gross Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,FanDuel,handle,6063885.29,Monthly Wagers,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,FanDuel,ngr,154654.58,Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,FanDuel,promo,409584.5,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,FanDuel,tax,15465.46,Tax Due (10%),https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Fanatics,ggr,107920.89,Gross Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Fanatics,handle,1612310.22,Monthly Wagers,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Fanatics,ngr,11940.26,Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Fanatics,promo,95980.63,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-09,osb,Fanatics,tax,1194.03,Tax Due (10%),https://drive.google.com/file/d/1BJV4vlsrxM-bjoc3btuYGRU9XHtZwa99/view
+WY,2025-10,osb,TOTAL,ggr,2840773.85,Gross Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,TOTAL,handle,24410614.47,Monthly Wagers,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,TOTAL,ngr,1953738.29,Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,TOTAL,promo,887035.56,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,TOTAL,tax,195373.83,Tax Due (10%),https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,BetMGM,ggr,359650.23,Gross Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,BetMGM,handle,3652892.9,Monthly Wagers,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,BetMGM,ngr,234066.86,Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,BetMGM,promo,125583.37,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,BetMGM,tax,23406.69,Tax Due (10%),https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Caesars,ggr,114319.8,Gross Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Caesars,handle,1040791.04,Monthly Wagers,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Caesars,ngr,95739.79,Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Caesars,promo,18580.01,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Caesars,tax,9573.98,Tax Due (10%),https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,DraftKings,ggr,1503508.14,Gross Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,DraftKings,handle,11815502.2,Monthly Wagers,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,DraftKings,ngr,1191506.74,Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,DraftKings,promo,312001.4,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,DraftKings,tax,119150.67,Tax Due (10%),https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,FanDuel,ggr,728960.75,Gross Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,FanDuel,handle,6436259.27,Monthly Wagers,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,FanDuel,ngr,356525.39,Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,FanDuel,promo,372435.36,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,FanDuel,tax,35652.54,Tax Due (10%),https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Fanatics,ggr,134334.93,Gross Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Fanatics,handle,1465169.06,Monthly Wagers,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Fanatics,ngr,75899.52,Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Fanatics,promo,58435.41,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-10,osb,Fanatics,tax,7589.95,Tax Due (10%),https://drive.google.com/file/d/1LBZFgFa_ugDEZr56wgtaXKo-gXuSPcW1/view
+WY,2025-11,osb,TOTAL,ggr,2909520.25,Gross Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,TOTAL,handle,25000100.83,Monthly Wagers,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,TOTAL,ngr,2214519.86,Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,TOTAL,promo,695000.39,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,TOTAL,tax,221451.99,Tax Due (10%),https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,BetMGM,ggr,319600.46,Gross Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,BetMGM,handle,4855611.67,Monthly Wagers,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,BetMGM,ngr,168642.16,Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,BetMGM,promo,150958.3,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,BetMGM,tax,16864.22,Tax Due (10%),https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Caesars,ggr,109018.16,Gross Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Caesars,handle,856204.11,Monthly Wagers,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Caesars,ngr,98763.24,Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Caesars,promo,10254.92,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Caesars,tax,9876.32,Tax Due (10%),https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,DraftKings,ggr,1565251.62,Gross Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,DraftKings,handle,12343662.64,Monthly Wagers,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,DraftKings,ngr,1336904.75,Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,DraftKings,promo,228346.87,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,DraftKings,tax,133690.47,Tax Due (10%),https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,FanDuel,ggr,765659.0,Gross Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,FanDuel,handle,5597033.1,Monthly Wagers,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,FanDuel,ngr,536091.25,Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,FanDuel,promo,229567.75,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,FanDuel,tax,53609.12,Tax Due (10%),https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Fanatics,ggr,149991.01,Gross Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Fanatics,handle,1347589.31,Monthly Wagers,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Fanatics,ngr,74118.46,Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Fanatics,promo,75872.55,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-11,osb,Fanatics,tax,7411.85,Tax Due (10%),https://drive.google.com/file/d/1z3_MY9p0IS6esOTL_6SugIJz01T_z_nV/view
+WY,2025-12,osb,TOTAL,ggr,3325440.7,Gross Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,TOTAL,handle,22414137.5,Monthly Wagers,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,TOTAL,ngr,2708328.89,Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,TOTAL,promo,617111.81,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,TOTAL,tax,270832.89,Tax Due (10%),https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,BetMGM,ggr,664740.08,Gross Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,BetMGM,handle,4256883.5,Monthly Wagers,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,BetMGM,ngr,517478.82,Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,BetMGM,promo,147261.26,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,BetMGM,tax,51747.88,Tax Due (10%),https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Caesars,ggr,100546.16,Gross Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Caesars,handle,745766.73,Monthly Wagers,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Caesars,ngr,88264.01,Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Caesars,promo,12282.15,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Caesars,tax,8826.4,Tax Due (10%),https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,DraftKings,ggr,1528704.29,Gross Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,DraftKings,handle,10872740.02,Monthly Wagers,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,DraftKings,ngr,1283708.77,Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,DraftKings,promo,244995.52,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,DraftKings,tax,128370.88,Tax Due (10%),https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,FanDuel,ggr,826505.67,Gross Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,FanDuel,handle,5068778.15,Monthly Wagers,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,FanDuel,ngr,644846.32,Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,FanDuel,promo,181659.35,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,FanDuel,tax,64484.63,Tax Due (10%),https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Fanatics,ggr,204944.5,Gross Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Fanatics,handle,1469969.1,Monthly Wagers,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Fanatics,ngr,174030.97,Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Fanatics,promo,30913.53,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2025-12,osb,Fanatics,tax,17403.1,Tax Due (10%),https://drive.google.com/file/d/1LTcsFu0C6KXlvhchVJbfJeDqbC_Q7y_8/view
+WY,2026-01,osb,TOTAL,ggr,2844266.7,Gross Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,TOTAL,handle,23345036.52,Monthly Wagers,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,TOTAL,ngr,2112886.19,Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,TOTAL,promo,731380.51,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,TOTAL,tax,211288.62,Tax Due (10%),https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,BetMGM,ggr,494449.3,Gross Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,BetMGM,handle,3110519.26,Monthly Wagers,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,BetMGM,ngr,372939.84,Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,BetMGM,promo,121509.46,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,BetMGM,tax,37293.98,Tax Due (10%),https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Caesars,ggr,101807.46,Gross Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Caesars,handle,958340.94,Monthly Wagers,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Caesars,ngr,84669.3,Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Caesars,promo,17138.16,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Caesars,tax,8466.93,Tax Due (10%),https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,DraftKings,ggr,1476188.77,Gross Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,DraftKings,handle,12174567.33,Monthly Wagers,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,DraftKings,ngr,1185599.83,Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,DraftKings,promo,290588.94,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,DraftKings,tax,118559.98,Tax Due (10%),https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,FanDuel,ggr,659746.89,Gross Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,FanDuel,handle,5768321.19,Monthly Wagers,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,FanDuel,ngr,394664.29,Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,FanDuel,promo,265082.6,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,FanDuel,tax,39466.43,Tax Due (10%),https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Fanatics,ggr,112074.28,Gross Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Fanatics,handle,1333287.8,Monthly Wagers,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Fanatics,ngr,75012.93,Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Fanatics,promo,37061.35,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-01,osb,Fanatics,tax,7501.29,Tax Due (10%),https://drive.google.com/file/d/1CIfIlByVVSsi7wDizu7Qzai3sKxNArd9/view
+WY,2026-02,osb,TOTAL,ggr,1668685.05,Gross Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,TOTAL,handle,18534353.7,Monthly Wagers,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,TOTAL,ngr,1102509.63,Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,TOTAL,promo,566175.42,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,TOTAL,tax,121979.38,Tax Due (10%),https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,BetMGM,ggr,-26975.53,Gross Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,BetMGM,handle,2708293.27,Monthly Wagers,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,BetMGM,ngr,-117284.2,Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,BetMGM,promo,90308.67,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,BetMGM,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Caesars,ggr,76041.53,Gross Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Caesars,handle,818769.11,Monthly Wagers,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Caesars,ngr,63372.92,Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Caesars,promo,12668.61,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Caesars,tax,6337.29,Tax Due (10%),https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,DraftKings,ggr,1017861.59,Gross Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,DraftKings,handle,9103816.54,Monthly Wagers,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,DraftKings,ngr,733909.41,Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,DraftKings,promo,283952.18,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,DraftKings,tax,73390.94,Tax Due (10%),https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,FanDuel,ggr,483341.21,Gross Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,FanDuel,handle,4687488.12,Monthly Wagers,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,FanDuel,ngr,337452.92,Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,FanDuel,promo,145888.29,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,FanDuel,tax,33745.29,Tax Due (10%),https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Fanatics,ggr,118416.25,Gross Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Fanatics,handle,1215986.66,Monthly Wagers,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Fanatics,ngr,85058.57,Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Fanatics,promo,33357.68,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-02,osb,Fanatics,tax,8505.86,Tax Due (10%),https://drive.google.com/file/d/1HjDlmWtYpDD_8Wzbg-i1flqe8NEk67WO/view
+WY,2026-03,osb,TOTAL,ggr,1944149.68,Gross Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,TOTAL,handle,28474116.25,Monthly Wagers,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,TOTAL,ngr,1573700.26,Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,TOTAL,promo,370449.42,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,TOTAL,tax,157370.03,Tax Due (10%),https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,BetMGM,ggr,307285.33,Gross Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,BetMGM,handle,2031423.11,Monthly Wagers,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,BetMGM,ngr,110317.52,Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,BetMGM,promo,196967.81,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,BetMGM,tax,11031.75,Tax Due (10%),https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Caesars,ggr,165147.04,Gross Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Caesars,handle,1241446.4,Monthly Wagers,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Caesars,ngr,147376.69,Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Caesars,promo,17770.35,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Caesars,tax,14737.67,Tax Due (10%),https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,DraftKings,ggr,734764.29,Gross Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,DraftKings,handle,18951370.12,Monthly Wagers,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,DraftKings,ngr,806241.14,Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,DraftKings,promo,-71476.85,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,DraftKings,tax,80624.11,Tax Due (10%),https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,FanDuel,ggr,615589.47,Gross Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,FanDuel,handle,4883471.51,Monthly Wagers,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,FanDuel,ngr,434170.56,Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,FanDuel,promo,181418.91,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,FanDuel,tax,43417.06,Tax Due (10%),https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Fanatics,ggr,121363.55,Gross Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Fanatics,handle,1366405.11,Monthly Wagers,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Fanatics,ngr,75594.35,Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Fanatics,promo,45769.2,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-03,osb,Fanatics,tax,7559.44,Tax Due (10%),https://drive.google.com/file/d/1aVpSaGexKsJiHEPS82s8mojcgBkptSM8/view
+WY,2026-04,osb,TOTAL,ggr,1852078.23,Gross Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,TOTAL,handle,17132359.41,Monthly Wagers,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,TOTAL,ngr,1337393.71,Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,TOTAL,promo,514684.52,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,TOTAL,tax,133739.37,Tax Due (10%),https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,BetMGM,ggr,210091.9,Gross Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,BetMGM,handle,1869377.26,Monthly Wagers,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,BetMGM,ngr,133157.16,Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,BetMGM,promo,76934.74,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,BetMGM,tax,13315.72,Tax Due (10%),https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Caesars,ggr,48743.3,Gross Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Caesars,handle,656269.35,Monthly Wagers,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Caesars,ngr,33884.22,Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Caesars,promo,14859.08,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Caesars,tax,3388.42,Tax Due (10%),https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,DraftKings,ggr,936121.02,Gross Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,DraftKings,handle,8991068.79,Monthly Wagers,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,DraftKings,ngr,711882.77,Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,DraftKings,promo,224238.25,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,DraftKings,tax,71188.28,Tax Due (10%),https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,FanDuel,ggr,503878.86,Gross Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,FanDuel,handle,4293813.89,Monthly Wagers,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,FanDuel,ngr,348977.49,Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,FanDuel,promo,154901.37,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,FanDuel,tax,34897.75,Tax Due (10%),https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Fanatics,ggr,153243.15,Gross Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Fanatics,handle,1321830.12,Monthly Wagers,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Fanatics,ngr,109492.07,Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Fanatics,promo,43751.08,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-04,osb,Fanatics,tax,10949.21,Tax Due (10%),https://drive.google.com/file/d/1vrfweePietnOtdhtnv23pOgTGkKTriMN/view
+WY,2026-05,osb,TOTAL,ggr,1977424.41,Gross Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,TOTAL,handle,16886244.07,Monthly Wagers,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,TOTAL,ngr,1455654.44,Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,TOTAL,promo,521769.97,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,TOTAL,tax,145565.44,Tax Due (10%),https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,BetMGM,ggr,326832.25,Gross Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,BetMGM,handle,2631746.95,Monthly Wagers,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,BetMGM,ngr,245921.96,Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,BetMGM,promo,80910.29,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,BetMGM,tax,24592.2,Tax Due (10%),https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Caesars,ggr,43014.71,Gross Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Caesars,handle,970155.61,Monthly Wagers,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Caesars,ngr,30408.15,Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Caesars,promo,12606.56,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Caesars,tax,3040.81,Tax Due (10%),https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,DraftKings,ggr,972282.21,Gross Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,DraftKings,handle,7923189.31,Monthly Wagers,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,DraftKings,ngr,751056.71,Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,DraftKings,promo,221225.5,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,DraftKings,tax,75105.67,Tax Due (10%),https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,FanDuel,ggr,575127.54,Gross Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,FanDuel,handle,4391436.98,Monthly Wagers,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,FanDuel,ngr,407931.89,Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,FanDuel,promo,167195.65,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,FanDuel,tax,40793.19,Tax Due (10%),https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Fanatics,ggr,60167.7,Gross Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Fanatics,handle,969715.22,Monthly Wagers,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Fanatics,ngr,20335.74,Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Fanatics,promo,39831.96,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-05,osb,Fanatics,tax,2033.57,Tax Due (10%),https://drive.google.com/file/d/1eHRprSb99OLXCoqL5Q55K4qU6tzi4wKe/view
+WY,2026-06,osb,TOTAL,ggr,1409388.03,Gross Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,TOTAL,handle,16910874.69,Monthly Wagers,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,TOTAL,ngr,783574.73,Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,TOTAL,promo,625813.3,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,TOTAL,tax,81347.74,Tax Due (10%),https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,BetMGM,ggr,197342.91,Gross Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,BetMGM,handle,2169539.2,Monthly Wagers,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,BetMGM,ngr,110474.05,Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,BetMGM,promo,86868.86,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,BetMGM,tax,11047.41,Tax Due (10%),https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Caesars,ggr,-16131.52,Gross Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Caesars,handle,847366.77,Monthly Wagers,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Caesars,ngr,-29902.7,Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Caesars,promo,13771.18,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Caesars,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,DraftKings,ggr,664505.7,Gross Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,DraftKings,handle,8348877.29,Monthly Wagers,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,DraftKings,ngr,368496.86,Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,DraftKings,promo,296008.84,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,DraftKings,tax,36849.69,Tax Due (10%),https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,FanDuel,ggr,443506.11,Gross Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,FanDuel,handle,4212115.01,Monthly Wagers,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,FanDuel,ngr,269956.75,Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,FanDuel,promo,173549.36,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,FanDuel,tax,26995.67,Tax Due (10%),https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Fanatics,ggr,120164.83,Gross Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Fanatics,handle,1332976.42,Monthly Wagers,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Fanatics,ngr,64549.77,Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Fanatics,promo,55615.06,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-06,osb,Fanatics,tax,6454.98,Tax Due (10%),https://drive.google.com/file/d/1NYYvb3dTOlOtfnFX3m4IQeo14k1XftUB/view
+WY,2026-07,osb,TOTAL,ggr,2429096.43,Gross Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,TOTAL,handle,16944821.96,Monthly Wagers,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,TOTAL,ngr,1840868.4,Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,TOTAL,promo,588228.03,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,TOTAL,tax,184086.84,Tax Due (10%),https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,BetMGM,ggr,440023.6,Gross Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,BetMGM,handle,2455002.7,Monthly Wagers,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,BetMGM,ngr,344233.31,Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,BetMGM,promo,95790.29,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,BetMGM,tax,34423.33,Tax Due (10%),https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Caesars,ggr,45086.16,Gross Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Caesars,handle,863646.15,Monthly Wagers,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Caesars,ngr,9001.6,Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Caesars,promo,36084.56,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Caesars,tax,900.16,Tax Due (10%),https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,DraftKings,ggr,1325296.25,Gross Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,DraftKings,handle,8800813.01,Monthly Wagers,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,DraftKings,ngr,1024910.77,Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,DraftKings,promo,300385.48,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,DraftKings,tax,102491.08,Tax Due (10%),https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,FanDuel,ggr,506320.87,Gross Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,FanDuel,handle,3845288.4,Monthly Wagers,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,FanDuel,ngr,379167.64,Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,FanDuel,promo,127153.23,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,FanDuel,tax,37916.76,Tax Due (10%),https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Fanatics,ggr,112369.55,Gross Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Fanatics,handle,980071.7,Monthly Wagers,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Fanatics,ngr,83555.08,Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Fanatics,promo,28814.47,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-07,osb,Fanatics,tax,8355.51,Tax Due (10%),https://drive.google.com/file/d/1XAHpwXYOGDbBh43zeHKRrZ5XcdqVcqbV/view
+WY,2026-08,osb,TOTAL,ggr,1798602.95,Gross Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,TOTAL,handle,15709165.49,Monthly Wagers,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,TOTAL,ngr,1367263.24,Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,TOTAL,promo,431339.71,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,TOTAL,tax,136726.32,Tax Due (10%),https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,BetMGM,ggr,178239.75,Gross Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,BetMGM,handle,1796280.89,Monthly Wagers,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,BetMGM,ngr,115525.33,Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,BetMGM,promo,62714.42,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,BetMGM,tax,11552.53,Tax Due (10%),https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Caesars,ggr,16458.12,Gross Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Caesars,handle,831191.94,Monthly Wagers,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Caesars,ngr,6565.08,Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Caesars,promo,9893.04,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Caesars,tax,656.51,Tax Due (10%),https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,DraftKings,ggr,1020567.6,Gross Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,DraftKings,handle,7846625.67,Monthly Wagers,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,DraftKings,ngr,797489.52,Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,DraftKings,promo,223078.08,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,DraftKings,tax,79748.95,Tax Due (10%),https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,FanDuel,ggr,515269.32,Gross Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,FanDuel,handle,4294423.42,Monthly Wagers,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,FanDuel,ngr,409537.42,Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,FanDuel,promo,105731.9,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,FanDuel,tax,40953.74,Tax Due (10%),https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Fanatics,ggr,68068.16,Gross Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Fanatics,handle,940643.57,Monthly Wagers,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Fanatics,ngr,38145.9,Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Fanatics,promo,29922.26,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-08,osb,Fanatics,tax,3814.59,Tax Due (10%),https://drive.google.com/file/d/1Jot-d7k89nw0-fvV2KWdqXqNmyGpdz26/view
+WY,2026-09,osb,TOTAL,ggr,2454909.43,Gross Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,TOTAL,handle,23417556.28,Monthly Wagers,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,TOTAL,ngr,1466873.69,Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,TOTAL,promo,988035.74,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,TOTAL,tax,146687.37,Tax Due (10%),https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,BetMGM,ggr,279217.71,Gross Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,BetMGM,handle,3065549.81,Monthly Wagers,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,BetMGM,ngr,156164.82,Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,BetMGM,promo,123052.89,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,BetMGM,tax,15616.48,Tax Due (10%),https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Caesars,ggr,150043.43,Gross Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Caesars,handle,903344.44,Monthly Wagers,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Caesars,ngr,112770.92,Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Caesars,promo,37272.51,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Caesars,tax,11277.09,Tax Due (10%),https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,DraftKings,ggr,1318441.97,Gross Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,DraftKings,handle,11081661.92,Monthly Wagers,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,DraftKings,ngr,893348.03,Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,DraftKings,promo,425093.94,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,DraftKings,tax,89334.8,Tax Due (10%),https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,FanDuel,ggr,630981.16,Gross Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,FanDuel,handle,6543758.65,Monthly Wagers,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,FanDuel,ngr,301804.01,Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,FanDuel,promo,329177.15,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,FanDuel,tax,30180.4,Tax Due (10%),https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Fanatics,ggr,76225.16,Gross Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Fanatics,handle,1823241.46,Monthly Wagers,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Fanatics,ngr,2785.92,Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Fanatics,promo,73439.24,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-09,osb,Fanatics,tax,278.59,Tax Due (10%),https://drive.google.com/file/d/1cOVvCQtKsz0ERpxwM1hpW7uDC6_pMYPX/view
+WY,2026-10,osb,TOTAL,ggr,2471162.8,Gross Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,TOTAL,handle,22629216.53,Monthly Wagers,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,TOTAL,ngr,1671442.99,Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,TOTAL,promo,799719.81,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,TOTAL,tax,177882.03,Tax Due (10%),https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,BetMGM,ggr,18817.68,Gross Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,BetMGM,handle,2735591.8,Monthly Wagers,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,BetMGM,ngr,-107377.26,Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,BetMGM,promo,126194.94,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,BetMGM,tax,0.0,Tax Due (10%),https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Caesars,ggr,103742.74,Gross Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Caesars,handle,703638.98,Monthly Wagers,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Caesars,ngr,75179.81,Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Caesars,promo,28562.93,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Caesars,tax,7517.98,Tax Due (10%),https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,DraftKings,ggr,1395216.98,Gross Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,DraftKings,handle,11688314.78,Monthly Wagers,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,DraftKings,ngr,1027530.41,Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,DraftKings,promo,367686.57,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,DraftKings,tax,102753.04,Tax Due (10%),https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,FanDuel,ggr,819010.39,Gross Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,FanDuel,handle,6105217.7,Monthly Wagers,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,FanDuel,ngr,598064.3,Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,FanDuel,promo,220946.09,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,FanDuel,tax,59806.43,Tax Due (10%),https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Fanatics,ggr,134375.01,Gross Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Fanatics,handle,1396453.27,Monthly Wagers,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Fanatics,ngr,78045.73,Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Fanatics,promo,56329.28,DERIVED: Gross Gaming Revenue - Taxable Gaming Revenue,https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view
+WY,2026-10,osb,Fanatics,tax,7804.57,Tax Due (10%),https://drive.google.com/file/d/1bTRHTxArA5z8lgRiK0sAL8Rd6CPx9OzB/view

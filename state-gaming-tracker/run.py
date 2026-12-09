@@ -47,6 +47,9 @@ def combine() -> str:
                 if k not in have:
                     r["label"] = (r.get("label") or "") + " [manual entry]"
                     rows.append({c: r.get(c, "") for c in COLUMNS})
+    # labelled estimates for figures a state does not publish (see tracker/estimates.py)
+    from tracker.estimates import tennessee_ggr
+    rows += [{c: r.get(c, "") for c in COLUMNS} for r in tennessee_ggr(rows)]
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS)
         w.writeheader()

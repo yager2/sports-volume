@@ -1,0 +1,273 @@
+state,period,product,operator,metric,value,label,source_url
+NH,2024-01,osb,TOTAL,ggr,8869554.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-01,osb,TOTAL,handle,62716731.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-01,osb,TOTAL,tax,4024055.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-01,osb,DraftKings,ggr,8869554.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-01,osb,DraftKings,handle,62716731.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-01,retail_sb,TOTAL,ggr,951079.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-01,retail_sb,TOTAL,handle,10584828.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-01,retail_sb,TOTAL,tax,427987.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-02,osb,TOTAL,ggr,5974762.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-02,osb,TOTAL,handle,55852659.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-02,osb,TOTAL,tax,2590059.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-02,osb,DraftKings,ggr,5974762.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-02,osb,DraftKings,handle,55852659.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-02,retail_sb,TOTAL,ggr,610535.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-02,retail_sb,TOTAL,handle,6422072.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-02,retail_sb,TOTAL,tax,274741.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-03,osb,TOTAL,ggr,4984164.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-03,osb,TOTAL,handle,65018943.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-03,osb,TOTAL,tax,2160635.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-03,osb,DraftKings,ggr,4984164.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-03,osb,DraftKings,handle,65018943.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-03,retail_sb,TOTAL,ggr,600903.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-03,retail_sb,TOTAL,handle,7578116.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-03,retail_sb,TOTAL,tax,270406.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-04,osb,TOTAL,ggr,5308590.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-04,osb,TOTAL,handle,53517274.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-04,osb,TOTAL,tax,2304428.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-04,osb,DraftKings,ggr,5308590.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-04,osb,DraftKings,handle,53517274.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-04,retail_sb,TOTAL,ggr,23173.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-04,retail_sb,TOTAL,handle,6337008.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-04,retail_sb,TOTAL,tax,2037.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-05,osb,TOTAL,ggr,5864577.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-05,osb,TOTAL,handle,51697952.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-05,osb,TOTAL,tax,2542294.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-05,osb,DraftKings,ggr,5864577.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-05,osb,DraftKings,handle,51697952.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-05,retail_sb,TOTAL,ggr,652270.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-05,retail_sb,TOTAL,handle,6332410.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-05,retail_sb,TOTAL,tax,293521.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-06,osb,TOTAL,ggr,4877822.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-06,osb,TOTAL,handle,44555937.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-06,osb,TOTAL,tax,2114536.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-06,osb,DraftKings,ggr,4877822.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-06,osb,DraftKings,handle,44555937.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-06,retail_sb,TOTAL,ggr,399265.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-06,retail_sb,TOTAL,handle,4834907.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-06,retail_sb,TOTAL,tax,179669.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/7wQ60pHRDlq6DaYzawKAh0/0ecbc197a7af63e181976854007c687e/Sports-Betting-Summary-FY24.pdf
+NH,2024-07,osb,TOTAL,ggr,3260739.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-07,osb,TOTAL,handle,45397482.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-07,osb,TOTAL,tax,1413530.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-07,osb,DraftKings,ggr,3260739.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-07,osb,DraftKings,handle,45397482.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-07,retail_sb,TOTAL,ggr,269499.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-07,retail_sb,TOTAL,handle,2926322.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-07,retail_sb,TOTAL,tax,120088.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-08,osb,TOTAL,ggr,3072100.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-08,osb,TOTAL,handle,45777247.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-08,osb,TOTAL,tax,1566771.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-08,osb,DraftKings,ggr,3072100.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-08,osb,DraftKings,handle,45777247.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-08,retail_sb,TOTAL,ggr,310440.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-08,retail_sb,TOTAL,handle,3597297.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-08,retail_sb,TOTAL,tax,139011.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-09,osb,TOTAL,ggr,9187117.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-09,osb,TOTAL,handle,64325088.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-09,osb,TOTAL,tax,3982615.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-09,osb,DraftKings,ggr,9187117.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-09,osb,DraftKings,handle,64325088.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-09,retail_sb,TOTAL,ggr,72024.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-09,retail_sb,TOTAL,handle,8438235.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-09,retail_sb,TOTAL,tax,15453.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-10,osb,TOTAL,ggr,5492169.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-10,osb,TOTAL,handle,69544157.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-10,osb,TOTAL,tax,2380855.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-10,osb,DraftKings,ggr,5492169.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-10,osb,DraftKings,handle,69544157.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-10,retail_sb,TOTAL,ggr,374917.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-10,retail_sb,TOTAL,handle,9806770.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-10,retail_sb,TOTAL,tax,169163.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-11,osb,TOTAL,ggr,10182264.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-11,osb,TOTAL,handle,75079014.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-11,osb,TOTAL,tax,4501426.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-11,osb,DraftKings,ggr,10182264.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-11,osb,DraftKings,handle,75079014.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-11,retail_sb,TOTAL,ggr,294839.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-11,retail_sb,TOTAL,handle,12181877.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-11,retail_sb,TOTAL,tax,132073.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-12,osb,TOTAL,ggr,5803808.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-12,osb,TOTAL,handle,71614850.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-12,osb,TOTAL,tax,2515951.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-12,osb,DraftKings,ggr,5803808.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-12,osb,DraftKings,handle,71614850.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-12,retail_sb,TOTAL,ggr,1631716.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-12,retail_sb,TOTAL,handle,9245513.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2024-12,retail_sb,TOTAL,tax,734272.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-01,osb,TOTAL,ggr,10667323.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-01,osb,TOTAL,handle,71750567.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-01,osb,TOTAL,tax,4732326.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-01,osb,DraftKings,ggr,10667323.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-01,osb,DraftKings,handle,71750567.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-01,retail_sb,TOTAL,ggr,472408.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-01,retail_sb,TOTAL,handle,7194745.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-01,retail_sb,TOTAL,tax,212584.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-02,osb,TOTAL,ggr,7592691.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-02,osb,TOTAL,handle,58872159.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-02,osb,TOTAL,tax,3291432.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-02,osb,DraftKings,ggr,7592691.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-02,osb,DraftKings,handle,58872159.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-02,retail_sb,TOTAL,ggr,407502.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-02,retail_sb,TOTAL,handle,4388717.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-02,retail_sb,TOTAL,tax,196309.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-03,osb,TOTAL,ggr,5716635.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-03,osb,TOTAL,handle,70323366.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-03,osb,TOTAL,tax,2478161.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-03,osb,DraftKings,ggr,5716635.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-03,osb,DraftKings,handle,70323366.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-03,retail_sb,TOTAL,ggr,1075445.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-03,retail_sb,TOTAL,handle,7144392.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-03,retail_sb,TOTAL,tax,483950.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-04,osb,TOTAL,ggr,7105407.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-04,osb,TOTAL,handle,63309368.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-04,osb,TOTAL,tax,3080194.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-04,osb,DraftKings,ggr,7105407.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-04,osb,DraftKings,handle,63309368.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-04,retail_sb,TOTAL,ggr,547225.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-04,retail_sb,TOTAL,handle,5454110.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-04,retail_sb,TOTAL,tax,246251.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-05,osb,TOTAL,ggr,7437177.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-05,osb,TOTAL,handle,56401060.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-05,osb,TOTAL,tax,3314440.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-05,osb,DraftKings,ggr,7437177.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-05,osb,DraftKings,handle,56401060.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-05,retail_sb,TOTAL,ggr,626936.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-05,retail_sb,TOTAL,handle,5064798.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-05,retail_sb,TOTAL,tax,282121.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-06,osb,TOTAL,ggr,6474181.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-06,osb,TOTAL,handle,47202145.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-06,osb,TOTAL,tax,2742078.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-06,osb,DraftKings,ggr,6474181.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-06,osb,DraftKings,handle,47202145.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-06,retail_sb,TOTAL,ggr,416351.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-06,retail_sb,TOTAL,handle,3352855.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-06,retail_sb,TOTAL,tax,187358.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/2f9Mcj3tVzWgO5e44KMPcr/ed84b9da2c17f5d97f2a34b6ff86864b/Sports_Betting_Summary_FY25.pdf
+NH,2025-07,osb,TOTAL,ggr,4880547.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-07,osb,TOTAL,handle,44191929.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-07,osb,TOTAL,tax,2115717.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-07,osb,DraftKings,ggr,4880547.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-07,osb,DraftKings,handle,44191929.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-07,retail_sb,TOTAL,ggr,434825.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-07,retail_sb,TOTAL,handle,3201185.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-07,retail_sb,TOTAL,tax,195671.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-08,osb,TOTAL,ggr,6102869.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-08,osb,TOTAL,handle,64883144.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-08,osb,TOTAL,tax,2645594.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-08,osb,DraftKings,ggr,6102869.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-08,osb,DraftKings,handle,64883144.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-08,retail_sb,TOTAL,ggr,363801.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-08,retail_sb,TOTAL,handle,3349684.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-08,retail_sb,TOTAL,tax,163711.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-09,osb,TOTAL,ggr,7441301.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-09,osb,TOTAL,handle,75346773.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-09,osb,TOTAL,tax,3325804.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-09,osb,DraftKings,ggr,7441301.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-09,osb,DraftKings,handle,75346773.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-09,retail_sb,TOTAL,ggr,471603.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-09,retail_sb,TOTAL,handle,6778661.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-09,retail_sb,TOTAL,tax,212221.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-10,osb,TOTAL,ggr,8870136.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-10,osb,TOTAL,handle,81588579.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-10,osb,TOTAL,tax,3845204.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-10,osb,DraftKings,ggr,8870136.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-10,osb,DraftKings,handle,81588579.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-10,retail_sb,TOTAL,ggr,576569.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-10,retail_sb,TOTAL,handle,9308002.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-10,retail_sb,TOTAL,tax,259456.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-11,osb,TOTAL,ggr,12516300.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-11,osb,TOTAL,handle,86591288.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-11,osb,TOTAL,tax,5564682.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-11,osb,DraftKings,ggr,12516300.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-11,osb,DraftKings,handle,86591288.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-11,retail_sb,TOTAL,ggr,1411474.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-11,retail_sb,TOTAL,handle,9382519.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-11,retail_sb,TOTAL,tax,635161.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-12,osb,TOTAL,ggr,10512834.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-12,osb,TOTAL,handle,85483184.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-12,osb,TOTAL,tax,4592809.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-12,osb,DraftKings,ggr,10512834.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-12,osb,DraftKings,handle,85483184.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-12,retail_sb,TOTAL,ggr,1430877.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-12,retail_sb,TOTAL,handle,10085923.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2025-12,retail_sb,TOTAL,tax,643895.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-01,osb,TOTAL,ggr,10015905.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-01,osb,TOTAL,handle,82125911.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-01,osb,TOTAL,tax,4341461.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-01,osb,DraftKings,ggr,10015905.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-01,osb,DraftKings,handle,82125911.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-01,retail_sb,TOTAL,ggr,616848.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-01,retail_sb,TOTAL,handle,8793119.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-01,retail_sb,TOTAL,tax,277581.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-02,osb,TOTAL,ggr,9235767.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-02,osb,TOTAL,handle,65324170.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-02,osb,TOTAL,tax,4105469.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-02,osb,DraftKings,ggr,9235767.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-02,osb,DraftKings,handle,65324170.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-02,retail_sb,TOTAL,ggr,1240187.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-02,retail_sb,TOTAL,handle,5077500.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-02,retail_sb,TOTAL,tax,499082.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-03,osb,TOTAL,ggr,7484975.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-03,osb,TOTAL,handle,76710052.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-03,osb,TOTAL,tax,3244737.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-03,osb,DraftKings,ggr,7484975.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-03,osb,DraftKings,handle,76710052.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-03,retail_sb,TOTAL,ggr,253584.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-03,retail_sb,TOTAL,handle,4604478.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-03,retail_sb,TOTAL,tax,76075.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-04,osb,TOTAL,ggr,8655764.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-04,osb,TOTAL,handle,68445094.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-04,osb,TOTAL,tax,3752274.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-04,osb,DraftKings,ggr,8655764.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-04,osb,DraftKings,handle,68445094.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-04,retail_sb,TOTAL,ggr,626053.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-04,retail_sb,TOTAL,handle,4191980.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-04,retail_sb,TOTAL,tax,187816.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-05,osb,TOTAL,ggr,7398951.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-05,osb,TOTAL,handle,56950120.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-05,osb,TOTAL,tax,3207445.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-05,osb,DraftKings,ggr,7398951.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-05,osb,DraftKings,handle,56950120.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-05,retail_sb,TOTAL,ggr,587298.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-05,retail_sb,TOTAL,handle,3969148.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-05,retail_sb,TOTAL,tax,176189.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-06,osb,TOTAL,ggr,6545873.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-06,osb,TOTAL,handle,67236407.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-06,osb,TOTAL,tax,2837636.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-06,osb,DraftKings,ggr,6545873.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-06,osb,DraftKings,handle,67236407.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-06,retail_sb,TOTAL,ggr,416436.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-06,retail_sb,TOTAL,handle,3827373.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-06,retail_sb,TOTAL,tax,124931.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/1tODn2euuKv7tiVSVv8CWo/8805f007c35c226a3e8bdea2a854615b/Sports_Betting_Summary_FY26.pdf
+NH,2026-07,osb,TOTAL,ggr,7313470.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-07,osb,TOTAL,handle,64609513.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-07,osb,TOTAL,tax,3170389.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-07,osb,DraftKings,ggr,7313470.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-07,osb,DraftKings,handle,64609513.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-07,retail_sb,TOTAL,ggr,150556.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-07,retail_sb,TOTAL,handle,4257674.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-07,retail_sb,TOTAL,tax,45167.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-08,osb,TOTAL,ggr,6005902.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-08,osb,TOTAL,handle,62051621.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-08,osb,TOTAL,tax,2603559.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-08,osb,DraftKings,ggr,6005902.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-08,osb,DraftKings,handle,62051621.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-08,retail_sb,TOTAL,ggr,439927.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-08,retail_sb,TOTAL,handle,4232556.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-08,retail_sb,TOTAL,tax,131978.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-09,osb,TOTAL,ggr,10726440.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-09,osb,TOTAL,handle,78590719.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-09,osb,TOTAL,tax,4649912.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-09,osb,DraftKings,ggr,10726440.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-09,osb,DraftKings,handle,78590719.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-09,retail_sb,TOTAL,ggr,201129.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-09,retail_sb,TOTAL,handle,8083823.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-09,retail_sb,TOTAL,tax,60339.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-10,osb,TOTAL,ggr,10328808.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-10,osb,TOTAL,handle,84146046.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-10,osb,TOTAL,tax,4477538.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-10,osb,DraftKings,ggr,10328808.0,GGR (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-10,osb,DraftKings,handle,84146046.0,Handle (DraftKings is NH's only mobile operator),https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-10,retail_sb,TOTAL,ggr,584602.0,GGR,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-10,retail_sb,TOTAL,handle,9340709.0,Handle,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
+NH,2026-10,retail_sb,TOTAL,tax,175381.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf

@@ -7,6 +7,7 @@ data.json layout
   months   : ["2024-01", ...]                      every month on file, ascending
   states   : {ST: {name, status, regulator, url, notes, products}}  all 40 catalogued states
   totals   : {"ST|vertical|metric": [value or null per month]}
+  est      : {"ST|vertical|metric": {month index: label}}  estimated (not reported) values
   combined : ["ST", ...]  states whose "online sports" series is online + retail combined
   src      : {"ST|vertical|metric": [url per month or null]}  (url index into urls)
   urls     : [url, ...]
@@ -15,7 +16,7 @@ data.json layout
   rollup   : parents that count toward company totals (brand known)
 
 vertical is "osb" (online sports; falls back to the combined sb_total where a state
-publishes no online/retail split) or "igaming".
+publishes no online/retail split), "igaming", or "retail" (retail sportsbooks).
 """
 import csv
 import json
@@ -44,6 +45,7 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         return ui[u]
 
     tot = defaultdict(dict)          # (st, product, metric) -> {period: (value, url)}
+    est = defaultdict(dict)          # same key -> {period: label} for ESTIMATE rows
     ops = defaultdict(lambda: defaultdict(dict))
     for r in rows:
         if r["metric"] not in METRICS or not r["value"]:
@@ -52,6 +54,8 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         key = (r["state"], r["product"], r["metric"])
         if r["operator"] == "TOTAL":
             tot[key][r["period"]] = (v, r["source_url"])
+            if r["label"].startswith("ESTIMATE:"):
+                est[key][r["period"]] = r["label"]
         elif r["product"] in ("osb", "igaming"):
             d = ops[key][r["operator"]]
             d[r["period"]] = d.get(r["period"], 0.0) + v
@@ -60,12 +64,14 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
     for st, prod, _ in tot:
         states_with[st].add(prod)
 
-    totals, src, combined = {}, {}, set()
+    totals, src, combined, est_out = {}, {}, set(), {}
     for (st, prod, met), series in tot.items():
         if prod == "igaming":
             vert = "igaming"
         elif prod == "osb":
             vert = "osb"
+        elif prod == "retail_sb":
+            vert = "retail"
         elif prod == "sb_total" and "osb" not in states_with[st]:
             vert = "osb"
             combined.add(st)
@@ -78,6 +84,8 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
             vals[mi[p]] = round(v)
             us[mi[p]] = uidx(u)
         totals[k], src[k] = vals, us
+        if est.get((st, prod, met)):
+            est_out[k] = {str(mi[p]): lab for p, lab in est[(st, prod, met)].items()}
 
     op_out = {}
     for (st, prod, met), by_name in ops.items():
@@ -105,6 +113,7 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         "src": src,
         "urls": urls,
         "combined": sorted(combined),
+        "est": est_out,
         "ops": op_out,
         "parents": PARENT_ORDER + [NOT_REPORTED, STATE_RUN],
         "rollup": [p for p in PARENT_ORDER if in_rollup(p)],
