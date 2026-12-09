@@ -13,10 +13,9 @@ cache and sees a new upload the minute it lands.
 
     python ny_weekly.py build            # download everything, write data + page data
     python ny_weekly.py watch --minutes 340 [--push]
-        Poll for the newest week (Thu/Fri 6am-6pm CT once a minute, otherwise
-        every 15 minutes). Rebuild and, with --push, commit + push the moment
-        any file changes. Exits 0 when the statewide file and every active
-        operator have the week; prints done=true/false for GitHub Actions.
+        Check every operator still missing the newest week once a minute, around
+        the clock. Rebuild and, with --push, commit + push the moment any file
+        changes; alert (push + email) once the statewide figure for a week is in.
 """
 import argparse
 import csv
@@ -61,8 +60,6 @@ FILES = {
     "Resorts World Bet": ("resorts-world-bet", "Stopped reporting after week ending 22 Mar 2026"),
 }
 
-WINDOW_DAYS = (3, 4)            # Thursday, Friday
-WINDOW = ((5, 45), (18, 30))    # Central time, a little either side of 6am-6pm
 
 
 # ---------------------------------------------------------------- fetching
@@ -191,7 +188,7 @@ def write_page_data(rows, st):
         "files": {op: f.get("last_modified") for op, f in st["files"].items()},
         "releases": st.get("releases", {}),
         "series": series,
-        "schedule": "Thursdays and Fridays, 6am-6pm CT",
+        "schedule": "usually Thursdays or Fridays, 6am-6pm CT",
     }
     os.makedirs(DOCS, exist_ok=True)
     with open(os.path.join(DOCS, "data.json"), "w") as f:
@@ -334,19 +331,6 @@ def notify(title, body):
     return sent
 
 
-def maybe_alert(rows, st, week):
-    """One alert per week, as soon as the statewide figure is in."""
-    rel = st["releases"].setdefault(week.isoformat(), {})
-    if rel.get("alerted") or not have(rows, "Statewide", week):
-        return False
-    title, body = summary(rows, week)
-    print(body, flush=True)
-    if notify(title, body):
-        rel["alerted"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        return True
-    return False
-
-
 # ---------------------------------------------------------------- commands
 def build(push=False):
     st, rows = load_state(), {}
@@ -375,57 +359,79 @@ def check(rows):
     print(f"check: {len(by)} weeks, {bad} where operator handle != statewide", flush=True)
 
 
-def in_window(now):
-    if now.weekday() not in WINDOW_DAYS:
-        return False
-    hm = (now.hour, now.minute)
-    return WINDOW[0] <= hm <= WINDOW[1]
+POLL_SECONDS = 60
+ALERT_LOOKBACK_DAYS = 35     # a week posted late (holidays) still gets its alert
+
+
+def missing_ops(rows, week):
+    """Operators (incl. Statewide) still short of the target week. An operator is
+    expected if it reported the week before."""
+    return [op for op in active_ops(rows, week) if not have(rows, op, week)]
+
+
+def alert_due(rows, st):
+    """Weeks with a statewide figure that have not been alerted (recent ones only)."""
+    cutoff = (datetime.now(CT).date() - timedelta(days=ALERT_LOOKBACK_DAYS)).isoformat()
+    return sorted(wk for (op, wk) in rows
+                  if op == "Statewide" and wk >= cutoff and not st["releases"].get(wk, {}).get("alerted"))
 
 
 def watch(minutes, push, week=None):
+    """Check NY every minute, around the clock, for `minutes`. The target is always
+    the latest finished week (it rolls over at midnight CT going into Monday);
+    once every operator has it there is nothing to fetch until the next Sunday ends."""
     st, rows = load_state(), load_rows()
-    week = week or target_week()
-    # Give up for the week at midnight CT going into Saturday (Sunday week-end + 6 days).
-    give_up = datetime(week.year, week.month, week.day, tzinfo=CT) + timedelta(days=6)
-    stop = min(time.time() + minutes * 60, give_up.timestamp())
-    print(f"watching for week ending {week} until {datetime.fromtimestamp(stop, CT):%a %H:%M} CT", flush=True)
-    done = False
-    while True:
-        ops = active_ops(rows, week)
-        missing = [op for op in ops if not have(rows, op, week)]
-        if not missing:
-            done = True
-            print(f"week ending {week}: statewide + {len(ops) - 1} operators all in", flush=True)
-            break
-        now = datetime.now(CT)
-        print(f"{now:%a %H:%M:%S} CT  waiting on: {', '.join(missing)}", flush=True)
-        changed = poll(rows, st, missing)
+    if not st.get("alert_baseline"):
+        # first run: don't alert for weeks that were already published
+        for wk in alert_due(rows, st):
+            st["releases"].setdefault(wk, {})["alerted"] = "baseline"
+        st["alert_baseline"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        save_state(st)
+    stop = time.time() + minutes * 60
+    print(f"watching every {POLL_SECONDS}s until {datetime.fromtimestamp(stop, CT):%a %H:%M} CT", flush=True)
+    last_note = None
+    while time.time() < stop:
+        tick = time.time()
+        wk = week or target_week()
+        missing = missing_ops(rows, wk)
+        note = f"week ending {wk}: " + (f"waiting on {', '.join(missing)}" if missing else "all in")
+        if note != last_note:
+            print(f"{datetime.now(CT):%a %H:%M:%S} CT  {note}", flush=True)
+            last_note = note
+        changed = poll(rows, st, missing) if missing else []
         if changed:
-            note_release(rows, st, week, changed)
+            note_release(rows, st, wk, changed)
             write_rows(rows)
             save_state(st)
             write_page_data(rows, st)
             if push:
-                got = [op for op in changed if have(rows, op, week)]
-                git_push(f"NY weekly: week ending {week} - {', '.join(got or changed)}")
-                if maybe_alert(rows, st, week):   # after the push, so the link shows the new week
-                    save_state(st)
-                    write_page_data(rows, st)
-                    git_push(f"NY weekly: alert sent for week ending {week}")
-            continue
-        wait = 60 if in_window(now) else 900
-        if time.time() + wait > stop:
-            if stop - time.time() > 5:
-                time.sleep(stop - time.time())
-                continue
-            break
-        time.sleep(wait)
-    over = time.time() >= give_up.timestamp() - 60
-    out = os.environ.get("GITHUB_OUTPUT")
-    if out:
-        with open(out, "a") as f:
-            f.write(f"done={'true' if done else 'false'}\nover={'true' if over else 'false'}\nweek={week}\n")
-    print(f"done={'true' if done else 'false'}", flush=True)
+                got = [op for op in changed if have(rows, op, wk)]
+                git_push(f"NY weekly: week ending {wk} - {', '.join(got or changed)}")
+        due = alert_due(rows, st)
+        if due:
+            sent = []
+            for w in due:    # after the push, so the link in the alert shows the new week
+                title, body = summary(rows, date.fromisoformat(w))
+                print(body, flush=True)
+                if notify(title, body):
+                    st["releases"].setdefault(w, {})["alerted"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                    sent.append(w)
+            if sent:
+                save_state(st)
+                write_page_data(rows, st)
+                if push:
+                    git_push(f"NY weekly: alert sent for week ending {', '.join(sent)}")
+            else:
+                # nothing went out (no channel set, or all failed): retry for ~10 minutes, then stop
+                for w in due:
+                    rel = st["releases"].setdefault(w, {})
+                    rel["alert_tries"] = rel.get("alert_tries", 0) + 1
+                    if rel["alert_tries"] >= 10:
+                        rel["alerted"] = "failed"
+                        print(f"::error::alert for week ending {w} could not be sent", flush=True)
+                save_state(st)
+        time.sleep(max(1, POLL_SECONDS - (time.time() - tick)))
+    print("leg finished", flush=True)
 
 
 def main():

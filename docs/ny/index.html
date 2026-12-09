@@ -143,7 +143,6 @@ const ratio = (a, b) => a == null || !b ? null : a / b - 1;
 
 // ---------- status / live refresh
 function ctNow() { return new Date(new Date().toLocaleString("en-US", { timeZone: "America/Chicago" })); }
-function inWindow() { const n = ctNow(), d = n.getDay(), m = n.getHours() * 60 + n.getMinutes(); return (d === 4 || d === 5) && m >= 345 && m <= 1110; }
 function expectedWeek() { const n = ctNow(); const back = ((n.getDay() + 7) % 7) || 7; const t = new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate() - back)); return t.toISOString().slice(0, 10); }
 function ctTime(s) { return new Date(s).toLocaleString("en-US", { timeZone: "America/Chicago", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " CT"; }
 function renderStatus() {
@@ -157,7 +156,7 @@ function renderStatus() {
     if (sw && sw.seen_utc) txt += `, picked up ${Math.max(0, Math.round((Date.parse(sw.seen_utc) - posted) / 60000))} min later`;
   } else {
     wait = true;
-    txt = `Waiting for week ending ${dfmt(exp)}. ` + (inWindow() ? "NY is checked every minute; this page reloads its data every minute." : "Expected Thu or Fri, 6am–6pm CT.") +
+    txt = `Waiting for week ending ${dfmt(exp)}. ` + "NY is checked every minute, around the clock (usually posts Thu or Fri, 6am–6pm CT)." +
       (posted ? ` Latest: week ending ${dfmt(latest, false)}, posted ${ctTime(posted)}` : "");
   }
   $("#statusText").textContent = txt;
@@ -173,7 +172,7 @@ async function load(first) {
   fillSelectors(); render();
   if (!first) { $("#tiles").classList.remove("flash"); void $("#tiles").offsetWidth; $("#tiles").classList.add("flash"); }
 }
-function schedule() { setTimeout(async () => { try { await load(false); } catch (e) {} schedule(); }, inWindow() ? 60e3 : 600e3); }
+function schedule() { setTimeout(async () => { try { await load(false); } catch (e) {} schedule(); }, 60e3); }
 
 // ---------- controls
 function fillSelectors() {
@@ -219,7 +218,7 @@ function render() {
   $("#foot").innerHTML = `Source: NY State Gaming Commission, <a href="${D.source_page}" target="_blank" rel="noopener">Revenue Reports</a> → "Mobile Sports Wagering Weekly Reports" (one Excel file per operator plus a statewide file). Files used: ` +
     D.operators.filter(o => D.links[o]).map(o => `<a href="${D.links[o]}" target="_blank" rel="noopener">${o}</a>`).join(" · ") +
     `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
-    `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute in that window and republishes this page within a few minutes of a new file.`;
+    `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute, around the clock, and republishes this page about 2 minutes after a new file; this page re-reads its data every minute.`;
 }
 
 function renderTable(wk, lw) {
