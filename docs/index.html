@@ -67,7 +67,10 @@ svg text{font-family:Manrope,system-ui,sans-serif;fill:var(--ink)}
 .row .st{font-weight:800}
 .row.stale .bar{opacity:.4}
 .note{font-size:13px;color:var(--mute);margin:6px 0 0}
-.shares .row{grid-template-columns:minmax(8em,13em) minmax(0,1fr) 4.4em;cursor:default}
+.h3{font-size:16px;font-weight:800;margin:0 0 6px}
+.kpi.co{border-top:4px solid var(--cc)}.kpi.co .nm{font-weight:800;font-size:15px;color:var(--cc)}
+#ms td,#ms th{padding:6px 6px}#ms td.sh{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;position:relative}
+#ms tbody tr{cursor:pointer}#ms tbody tr:hover{background:var(--panel)}#ms tr.sel{background:var(--panel);outline:1px solid var(--accent)}#ms tfoot td{font-weight:800;border-top:2px solid var(--line)}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--mute);font-weight:700}
@@ -121,17 +124,21 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
   <div class="fig" style="min-height:300px"><svg id="trend" role="img" aria-label="Monthly trend"></svg></div>
 </div></section>
 
-<section class="band" id="co"><div class="wrap grid2">
-  <div>
-    <h2 id="coT">Company share</h2>
-    <p class="note" id="coN"></p>
-    <div class="fig" style="min-height:300px"><svg id="share" role="img" aria-label="Monthly share by parent company"></svg></div>
-    <div class="legend" id="coL"></div>
-  </div>
-  <div>
-    <h2 id="ltmT">Last 12 months</h2>
-    <p class="note" id="ltmN"></p>
-    <div class="shares" id="ltm"></div>
+<section class="band" id="co"><div class="wrap">
+  <h2 id="coT">Market share</h2>
+  <p class="note" id="coN"></p>
+  <div class="kpis" id="coK"></div>
+  <div class="grid2" style="margin-top:22px">
+    <div>
+      <h3 class="h3" id="shT">Share by month</h3>
+      <div class="fig" style="min-height:300px"><svg id="share" role="img" aria-label="Monthly market share of FanDuel, DraftKings, Fanatics and Rush Street"></svg></div>
+      <div class="legend" id="coL"></div>
+    </div>
+    <div>
+      <h3 class="h3" id="msT">By state</h3>
+      <p class="note" id="msN"></p>
+      <div class="scroll"><table id="ms"></table></div>
+    </div>
   </div>
 </div></section>
 
@@ -147,7 +154,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
     <ul class="notes">
       <li><b>GGR</b> is gross gaming revenue: stakes kept after paying winners, before promotional credits. <b>NGR</b> is the regulator's taxable or adjusted figure after its allowed promo deduction. <b>Hold</b> is GGR ÷ handle.</li>
       <li>Year-over-year changes compare only states that reported both months, so a newly launched or late-posting state never inflates growth.</li>
-      <li>Company shares use states whose reports name the app or brand. Pennsylvania and Illinois report only the casino licensee; Delaware and Rhode Island are state-run monopolies. Those count in state totals, not company shares.</li>
+      <li><b>Market share</b> covers the states whose reports name the app (FanDuel, DraftKings, Fanatics, BetRivers…). Pennsylvania, Illinois and Maryland name only the casino licensee; Delaware and Rhode Island are state-run; others publish statewide totals only. Those count in state totals, not market share. The trend line uses only states with an app split every month of the past year, so states joining or leaving don't bend it. RSI = Rush Street Interactive, which runs BetRivers.</li>
       <li>A blank is deliberate: the regulator has not published that figure. The one exception is marked <b>~ est.</b> with a dashed yellow outline: Tennessee publishes only handle, so its GGR is estimated as its handle × that month's handle-weighted online hold of every other state reporting both (states that report online + retail combined are left out). Hover it to see the hold and states used.</li>
       <li><b>Weekly-reporting states.</b> Montana publishes only weekly figures, and West Virginia's newest month comes from its weekly files before the monthly report is out. Those months are built by splitting each week evenly by day; the green <span class="wk">wk 28/30d</span> tag shows how many days of the month the weeks cover. A month with missing days is scaled up to the full month and marked as an estimate.</li>
       <li><b>How each state updates.</b> A dot on a map tile or ranking row marks a state that does not come straight from the regulator on schedule. <span style="color:#f08a5d">●</span> <b>Secondary source</b> (Arizona, Colorado, Kansas, Kentucky, Maine, Missouri): the regulator's site refuses automated downloads, so figures come from <a href="https://www.covers.com/betting/betting-revenue-tracker">Covers.com's revenue tracker</a>, which compiles the regulators' reports. They are online + retail combined (marked *), can trail the regulator by a few weeks, and in our cross-check against 17 states we download directly they were typically within 1–5% of the official figures. <span style="color:#e9c46a">●</span> <b>May be delayed</b> (Ohio, Tennessee): downloaded automatically, but the regulator's site currently fails or blocks the scheduled run, so the newest month can be missing. Every other state is read from the regulator's own files every three days.</li>
@@ -299,33 +306,58 @@ function shareData(){
 }
 const colorOf=p=>{const top=["Flutter (FanDuel)","DraftKings","BetMGM (MGM/Entain JV)","Fanatics","Caesars","bet365","PENN (theScore Bet / ESPN BET)","Hard Rock Digital"];const k=top.indexOf(p);return k>=0?`var(${COL[k]})`:"var(--c9)"};
 const groupOf=p=>colorOf(p)==="var(--c9)"?"Other / independent":p;
+const FOCUS=[["Flutter (FanDuel)","FanDuel","#4ea8ff"],["DraftKings","DraftKings","#a3e635"],["Fanatics","Fanatics","#ff6b6b"],["Rush Street (BetRivers)","RSI (BetRivers)","#f4b942"]],OTH=["Others","All other brands","#7d968a"];
+const FOC=FOCUS.map(f=>f[0]);
+// shares of the brand-reporting market in one month: {FanDuel..., Others, t}
+function focusShare(o){const r={t:0};for(const p in o){const q=FOC.includes(p)?p:"Others";r[q]=(r[q]||0)+o[p];r.t+=o[p]}return r}
 function companies(){
-  const{m,set,by}=shareData(),v=S.v,i=S.i,n=D.months.length,ml=m.toUpperCase()==="HANDLE"?"handle":m.toUpperCase();
-  const brandKnown=set.length>0;
-  $("coT").textContent=S.st?`${NAMES[S.st]}: ${VNAME[v]} ${ml} share by parent`:`Share of ${VNAME[v]} ${ml} by parent company`;
-  const why=S.st&&!brandKnown?"":"";
-  $("co").hidden=!brandKnown;
-  if(!brandKnown){$("coN").textContent=S.st?`${NAMES[S.st]} does not report ${VNAME[v]} revenue by app, so no company split. `+(["PA","IL"].includes(S.st)?"It names only the casino licensee.":["DE","RI"].includes(S.st)?"It is a state-run monopoly.":""):"No state reports this split.";$("share").innerHTML="";$("coL").innerHTML="";$("ltm").innerHTML="";$("ltmN").textContent="";return}
-  $("coN").textContent=`${S.st?"":"States: "+set.join(", ")+" (those naming the app every month of the last year). "}${S.m!==m?"Shown on GGR, as "+MET[v].find(x=>x[0]===S.m)[1]+" is not split by brand. ":""}Grey = BetRivers, Bally's and smaller brands.`;
-  const groups=[...new Set(D.rollup.map(groupOf))];
-  const series=by.map(o=>{const g={};let t=0;for(const p in o){const q=groupOf(p);g[q]=(g[q]||0)+o[p];t+=o[p]}return{g,t}});
-  const s=$("share");
-  const draw=()=>{const W=s.clientWidth,H=s.clientHeight,L=40,R=6,T=8,B=26,pw=W-L-R,ph=H-T-B,first=Math.max(0,n-24),cnt=n-first,bw=pw/cnt,out=[];
-    [0,.25,.5,.75,1].forEach(t=>out.push(`<line x1="${L}" x2="${W-R}" y1="${T+ph*(1-t)}" y2="${T+ph*(1-t)}" stroke="${css("--line")}"/><text x="${L-6}" y="${T+ph*(1-t)+4}" text-anchor="end" font-size="12" style="fill:${css("--mute")}">${t*100}%</text>`));
-    for(let k=first;k<n;k++){const{g,t}=series[k];if(!t)continue;let acc=0;for(const q of groups){const x=g[q]||0;if(!x)continue;const h=x/t*ph;out.push(`<rect x="${L+(k-first)*bw+1}" y="${T+ph-acc-h+1}" width="${Math.max(1,bw-2)}" height="${Math.max(0,h-2)}" fill="${colorOf(q)}" opacity="${k===i?1:.85}"/>`);acc+=h}
-      if(k===i)out.push(`<rect x="${L+(k-first)*bw}" y="${T}" width="${bw}" height="${ph}" fill="none" stroke="${css("--ink")}" stroke-width="2"/>`)}
-    for(let k=first;k<n;k++)if(D.months[k].endsWith("-01")||D.months[k].endsWith("-07"))out.push(`<text x="${L+(k-first)*bw+bw/2}" y="${H-8}" text-anchor="middle" font-size="12" style="fill:${css("--mute")}">${esc(mLab(D.months[k],true))}</text>`);
+  const{m,set,by}=shareData(),v=S.v,i=S.i,n=D.months.length,ml=m==="handle"?"handle":m.toUpperCase();
+  $("co").hidden=false;
+  // every state with a brand split in the selected month (table); 'set' (trend + cards) = states with 12 straight months
+  const brandStates=Object.keys(D.states).filter(st=>opsFor(st,v,m).some(r=>D.rollup.includes(r[2])&&r[3][i]!=null));
+  const noSplit=statesFor(v,m).filter(st=>val(st,v,m,i)!=null&&!brandStates.includes(st));
+  $("coT").textContent=S.st?`${NAMES[S.st]}: ${VNAME[v]} market share`:`${VNAME[v][0].toUpperCase()+VNAME[v].slice(1)} market share: FanDuel, DraftKings, Fanatics, RSI`;
+  if(!set.length){$("coN").textContent=`${NAMES[S.st]} does not report ${VNAME[v]} revenue by app, so no market share. `+(["PA","IL","MD"].includes(S.st)?"It names only the casino licensee, not the app.":["DE","RI"].includes(S.st)?"It is a state-run monopoly.":"It publishes statewide totals only.");["coK","share","coL","ms","msN"].forEach(k=>$(k).innerHTML="");return}
+  const cur=focusShare(by[i]),prev=i>=12?focusShare(by[i-12]):null;
+  const lo=Math.max(0,i-11),ltm={t:0};for(let k=lo;k<=i;k++){const f=focusShare(by[k]);for(const q in f)ltm[q]=(ltm[q]||0)+f[q]}
+  $("coN").innerHTML=`Share of ${esc(ml)} ${S.st?"in "+esc(NAMES[S.st]):"across the "+set.length+" states that name the app every month of the last year: "+esc(set.join(", "))}. ${S.m!==m?"Shown on GGR, as "+esc(MET[v].find(x=>x[0]===S.m)[1])+" is not split by app. ":""}${S.st?"":(()=>{const lic=noSplit.filter(x=>["PA","IL","MD"].includes(x)),sr=noSplit.filter(x=>["DE","RI"].includes(x)),rest=noSplit.filter(x=>!lic.includes(x)&&!sr.includes(x));return"Not included, as they don't report by app: "+[lic.length?esc(lic.join(", "))+" (casino licensee only)":"",sr.length?esc(sr.join(", "))+" (state-run)":"",rest.length?esc(rest.join(", "))+" (statewide totals only)":""].filter(Boolean).join("; ")+"."})()} RSI = Rush Street Interactive (BetRivers).`;
+  const card=([p,nm,c])=>{const x=cur.t?(cur[p]||0)/cur.t:null,y=prev&&prev.t?(prev[p]||0)/prev.t:null,d=x!=null&&y!=null?x-y:null;
+    return`<div class="kpi co" style="--cc:${c}"><div class="nm">${esc(nm)}</div><div class="v">${pct(x)}</div><div class="k">${esc(mLab(D.months[i]))} · ${esc(money(cur[p]||0))} ${esc(ml)}</div><div class="k">${d==null?"–":`<span class="${d>=0?"up":"down"}">${d>=0?"+":""}${(d*100).toFixed(1)} pts</span>`} vs a year earlier</div><div class="k">12-month share: ${pct(ltm.t?(ltm[p]||0)/ltm.t:null)}</div></div>`};
+  const big=Object.keys(by[i]).filter(p=>!FOC.includes(p)&&p!=="Other / independent").sort((a,b)=>by[i][b]-by[i][a]).slice(0,2);
+  $("coK").innerHTML=FOCUS.map(card).join("")+card(OTH).replace('</div></div>',`</div><div class="k">Largest: ${big.map(p=>esc(SHORT[p]||p)+" "+pct(by[i][p]/cur.t)).join(", ")}</div></div>`);
+  $("shT").textContent=`Share of ${ml} by month`;
+  $("coL").innerHTML=[...FOCUS,OTH].map(([,nm,c])=>`<span><span class="sw" style="background:${c}"></span>${esc(nm)}</span>`).join("")+`<span>Hover for detail · click to pick a month</span>`;
+  const series=by.map(focusShare),s=$("share");
+  const draw=()=>{const W=s.clientWidth,H=s.clientHeight,Lm=40,R=118,T=10,B=26,pw=W-Lm-R,ph=H-T-B,first=Math.max(0,n-24),cnt=n-first,out=[];
+    const ks=[];for(let k=first;k<n;k++)if(series[k].t)ks.push(k);
+    const mx=Math.max(.1,...ks.flatMap(k=>[...FOC,"Others"].map(q=>(series[k][q]||0)/series[k].t)));const top=Math.ceil(mx*10)/10;
+    const X=k=>Lm+(k-first+.5)*pw/cnt,Y=x=>T+ph*(1-x/top);
+    for(let t=0;t<=top+1e-9;t+=top>.5?.2:.1)out.push(`<line x1="${Lm}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="${css("--line")}"/><text x="${Lm-6}" y="${Y(t)+4}" text-anchor="end" font-size="12" style="fill:${css("--mute")}">${Math.round(t*100)}%</text>`);
+    out.push(`<rect x="${X(i)-pw/cnt/2}" y="${T}" width="${pw/cnt}" height="${ph}" fill="#ffffff" opacity=".06"/>`);
+    const labs=[];
+    for(const[q,nm,c]of[...FOCUS,OTH].map(f=>f[0]==="Others"?["Others",f[1],f[2]]:f)){const pts=ks.map(k=>[X(k),Y((series[k][q]||0)/series[k].t)]);if(!pts.length)continue;
+      out.push(`<polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${c}" stroke-width="${q==="Others"?2:3}"${q==="Others"?' stroke-dasharray="5 4"':""} stroke-linejoin="round"/>`);
+      const lk=ks[ks.length-1];labs.push({y:Y((series[lk][q]||0)/series[lk].t),t:`${nm.replace(" (BetRivers)","").replace("All other brands","Others")} ${pct((series[lk][q]||0)/series[lk].t)}`,c})}
+    labs.sort((a,b)=>a.y-b.y);for(let j=1;j<labs.length;j++)if(labs[j].y-labs[j-1].y<15)labs[j].y=labs[j-1].y+15;
+    labs.forEach(l=>out.push(`<text x="${W-R+6}" y="${l.y+4}" font-size="12" font-weight="700" style="fill:${l.c}">${esc(l.t)}</text>`));
+    for(let k=first;k<n;k++)if(D.months[k].endsWith("-01")||D.months[k].endsWith("-07"))out.push(`<text x="${X(k)}" y="${H-8}" text-anchor="middle" font-size="12" style="fill:${css("--mute")}">${esc(mLab(D.months[k],true))}</text>`);
     s.innerHTML=out.join("");
-    s.onmousemove=e=>{const r=s.getBoundingClientRect(),k=first+Math.floor((e.clientX-r.left-L)/bw);if(k<first||k>=n||!series[k].t)return hideTip();const{g,t}=series[k];
-      showTip(e,`<b>${esc(mLab(D.months[k]))}</b> · ${esc(money(t))}<br>`+groups.filter(q=>g[q]).sort((a,b)=>g[b]-g[a]).map(q=>`<span class="sw" style="background:${colorOf(q)}"></span>${esc(SHORT[q]||q)} ${pct(g[q]/t)}`).join("<br>"))};
-    s.onmouseleave=hideTip};
+    const pick=e=>{const r=s.getBoundingClientRect();return first+Math.floor((e.clientX-r.left-Lm)/(pw/cnt))};
+    s.onmousemove=e=>{const k=pick(e);if(k<first||k>=n||!series[k].t)return hideTip();const f=series[k];
+      showTip(e,`<b>${esc(mLab(D.months[k]))}</b> · ${esc(money(f.t))} ${esc(ml)}<br>`+[...FOCUS,OTH].map(([q,nm,c])=>`<span class="sw" style="background:${c}"></span>${esc(nm)} ${pct((f[q==="All other brands"?"Others":q]||0)/f.t)}`).join("<br>"))};
+    s.onmouseleave=hideTip;s.onclick=e=>{const k=pick(e);if(k>=first&&k<n&&series[k].t){S.i=k;$("month").value=k;render()}}};
   companies.draw=draw;draw();
-  $("coL").innerHTML=groups.map(q=>`<span><span class="sw" style="background:${colorOf(q)}"></span>${esc(SHORT[q]||q)}</span>`).join("");
-  const lo=Math.max(0,i-11),tot={};let all=0;for(let k=lo;k<=i;k++)for(const p in by[k]){tot[p]=(tot[p]||0)+by[k][p];all+=by[k][p]}
-  const ranked=Object.keys(tot).sort((a,b)=>tot[b]-tot[a]),mx=Math.max(...ranked.map(p=>tot[p]));
-  $("ltmT").textContent=`12 months to ${mLab(D.months[i])}`;
-  $("ltmN").textContent=`${money(all)} of ${ml} across ${S.st?NAMES[S.st]:set.join(", ")}.`;
-  $("ltm").innerHTML=ranked.map(p=>`<div class="row"><span>${esc(SHORT[p]||p)}</span><span><div class="bar" style="width:${tot[p]/mx*100}%;background:${colorOf(p)}"></div></span><span class="n">${pct(tot[p]/all)}</span></div>`).join("");
+  // state table
+  const rows=(S.st?[S.st]:brandStates).map(st=>{const o={};for(const[,,p,vals]of opsFor(st,v,m))if(D.rollup.includes(p)&&vals[i]!=null)o[p]=(o[p]||0)+vals[i];return[st,focusShare(o)]}).filter(r=>r[1].t>0).sort((a,b)=>b[1].t-a[1].t);
+  const tot={t:0};rows.forEach(([,f])=>{for(const q in f)tot[q]=(tot[q]||0)+f[q]});
+  const cols=[...FOCUS.map(f=>[f[0],f[1].replace(" (BetRivers)",""),f[2]]),["Others","Others",OTH[2]]];
+  const cell=(f,q,c)=>{const x=f.t?(f[q]||0)/f.t:0;return`<td class="sh" style="background:linear-gradient(90deg,${c}${Math.round(26+x*150).toString(16).padStart(2,"0")} ${Math.max(2,x*100)}%,transparent 0)">${x?pct(x):"–"}</td>`};
+  $("msT").textContent=`By state, ${mLab(D.months[i])}`;
+  $("msN").textContent=`Share of each state's ${ml} reported by app. Click a state to focus on it.`;
+  $("ms").innerHTML=`<thead><tr><th>State</th>${cols.map(([,nm,c])=>`<th class="n" style="color:${c}">${esc(nm)}</th>`).join("")}<th class="n">${esc(ml)}</th></tr></thead><tbody>`+
+    rows.map(([st,f])=>`<tr data-st="${st}" class="${S.st===st?"sel":""}" title="${esc(NAMES[st])}"><td><b>${st}</b></td>${cols.map(([q,,c])=>cell(f,q,c)).join("")}<td class="n">${esc(money(f.t))}</td></tr>`).join("")+`</tbody>`+
+    (rows.length>1?`<tfoot><tr><td title="All ${rows.length} states above">All ${rows.length}</td>${cols.map(([q,,c])=>cell(tot,q,c)).join("")}<td class="n">${esc(money(tot.t))}</td></tr></tfoot>`:"");
+  $("ms").querySelectorAll("tbody tr").forEach(tr=>tr.onclick=()=>{S.st=S.st===tr.dataset.st?null:tr.dataset.st;render()});
 }
 function opsTable(){
   const v=S.v,i=S.i;

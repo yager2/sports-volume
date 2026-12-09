@@ -1,17 +1,17 @@
 state,period,product,operator,metric,value,label,source_url
-DE,2024-01,igaming,TOTAL,ggr,3826228.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-01,igaming,TOTAL,ggr,3408944.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,TOTAL,handle,103377295.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,TOTAL,ngr,3408944.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,TOTAL,promo,417284.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-01,igaming,Bally's Dover,ggr,710408.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-01,igaming,Bally's Dover,ggr,616412.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Bally's Dover,handle,19715530.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Bally's Dover,ngr,616412.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Bally's Dover,promo,93996.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-01,igaming,Delaware Park,ggr,2191876.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-01,igaming,Delaware Park,ggr,1968158.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Delaware Park,handle,58828018.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Delaware Park,ngr,1968158.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Delaware Park,promo,223718.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-01,igaming,Harrington,ggr,923945.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-01,igaming,Harrington,ggr,824375.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Harrington,handle,24833747.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Harrington,ngr,824375.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,igaming,Harrington,promo,99570.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
@@ -58,19 +58,19 @@ DE,2024-01,sb_total,Harrington,handle,3114778.0,Sports Sales (Lottery accounting
 DE,2024-01,sb_total,Harrington,tax,131921.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,sb_total,Retailers,handle,2269661.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-01,sb_total,Retailers,tax,534343.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-02,igaming,TOTAL,ggr,4337376.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-02,igaming,TOTAL,ggr,3869854.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,TOTAL,handle,117150711.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,TOTAL,ngr,3869854.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,TOTAL,promo,467522.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-02,igaming,Bally's Dover,ggr,826915.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-02,igaming,Bally's Dover,ggr,717119.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Bally's Dover,handle,27253808.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Bally's Dover,ngr,717119.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Bally's Dover,promo,109796.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-02,igaming,Delaware Park,ggr,2373559.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-02,igaming,Delaware Park,ggr,2144770.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Delaware Park,handle,63150805.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Delaware Park,ngr,2144770.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Delaware Park,promo,228789.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-02,igaming,Harrington,ggr,1136901.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-02,igaming,Harrington,ggr,1007964.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Harrington,handle,26746097.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Harrington,ngr,1007964.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,igaming,Harrington,promo,128937.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
@@ -117,19 +117,19 @@ DE,2024-02,sb_total,Harrington,handle,2247334.0,Sports Sales (Lottery accounting
 DE,2024-02,sb_total,Harrington,tax,66995.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,sb_total,Retailers,handle,815988.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-02,sb_total,Retailers,tax,-116745.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-03,igaming,TOTAL,ggr,5212520.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-03,igaming,TOTAL,ggr,4631369.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,TOTAL,handle,136002336.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,TOTAL,ngr,4631369.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,TOTAL,promo,581151.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-03,igaming,Bally's Dover,ggr,1080431.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-03,igaming,Bally's Dover,ggr,951095.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Bally's Dover,handle,26052014.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Bally's Dover,ngr,951095.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Bally's Dover,promo,129336.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-03,igaming,Delaware Park,ggr,2335535.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-03,igaming,Delaware Park,ggr,2073258.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Delaware Park,handle,71098786.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Delaware Park,ngr,2073258.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Delaware Park,promo,262277.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-03,igaming,Harrington,ggr,1796553.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-03,igaming,Harrington,ggr,1607016.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Harrington,handle,38851535.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Harrington,ngr,1607016.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,igaming,Harrington,promo,189537.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
@@ -176,19 +176,19 @@ DE,2024-03,sb_total,Harrington,handle,3349275.0,Sports Sales (Lottery accounting
 DE,2024-03,sb_total,Harrington,tax,88292.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,sb_total,Retailers,handle,990664.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-03,sb_total,Retailers,tax,52523.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-04,igaming,TOTAL,ggr,5074340.73,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-04,igaming,TOTAL,ggr,4438542.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,TOTAL,handle,134557728.48,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,TOTAL,ngr,4438542.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,TOTAL,promo,635798.73,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-04,igaming,Bally's Dover,ggr,1185143.82,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-04,igaming,Bally's Dover,ggr,1040439.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Bally's Dover,handle,33335694.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Bally's Dover,ngr,1040439.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Bally's Dover,promo,144704.82,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-04,igaming,Delaware Park,ggr,2302912.67,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-04,igaming,Delaware Park,ggr,2000092.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Delaware Park,handle,70395704.87,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Delaware Park,ngr,2000092.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Delaware Park,promo,302820.67,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-04,igaming,Harrington,ggr,1586283.24,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-04,igaming,Harrington,ggr,1398010.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Harrington,handle,30826329.61,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Harrington,ngr,1398010.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,igaming,Harrington,promo,188273.24,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
@@ -235,19 +235,19 @@ DE,2024-04,sb_total,Harrington,handle,2895601.0,Sports Sales (Lottery accounting
 DE,2024-04,sb_total,Harrington,tax,114792.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,sb_total,Retailers,handle,715036.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-04,sb_total,Retailers,tax,77558.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-05,igaming,TOTAL,ggr,4611975.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-05,igaming,TOTAL,ggr,3896433.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,TOTAL,handle,133819347.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,TOTAL,ngr,3896433.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,TOTAL,promo,715542.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-05,igaming,Bally's Dover,ggr,933590.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-05,igaming,Bally's Dover,ggr,776191.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Bally's Dover,handle,23820904.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Bally's Dover,ngr,776191.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Bally's Dover,promo,157399.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-05,igaming,Delaware Park,ggr,2624053.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-05,igaming,Delaware Park,ggr,2271888.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Delaware Park,handle,72399498.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Delaware Park,ngr,2271888.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Delaware Park,promo,352165.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-05,igaming,Harrington,ggr,1054332.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-05,igaming,Harrington,ggr,848354.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Harrington,handle,37598944.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Harrington,ngr,848354.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,igaming,Harrington,promo,205978.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
@@ -294,19 +294,19 @@ DE,2024-05,sb_total,Harrington,handle,2928977.0,Sports Sales (Lottery accounting
 DE,2024-05,sb_total,Harrington,tax,106311.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,sb_total,Retailers,handle,718183.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-05,sb_total,Retailers,tax,29971.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-06,igaming,TOTAL,ggr,5686343.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-06,igaming,TOTAL,ggr,5027201.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,TOTAL,handle,164136456.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,TOTAL,ngr,5027201.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,TOTAL,promo,659142.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-06,igaming,Bally's Dover,ggr,1041835.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-06,igaming,Bally's Dover,ggr,906939.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Bally's Dover,handle,28922892.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Bally's Dover,ngr,906939.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Bally's Dover,promo,134896.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-06,igaming,Delaware Park,ggr,3013548.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-06,igaming,Delaware Park,ggr,2681943.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Delaware Park,handle,99004360.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Delaware Park,ngr,2681943.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Delaware Park,promo,331605.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-06,igaming,Harrington,ggr,1630961.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
+DE,2024-06,igaming,Harrington,ggr,1438319.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Harrington,handle,36209204.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Harrington,ngr,1438319.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,igaming,Harrington,promo,192642.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2024
@@ -353,19 +353,19 @@ DE,2024-06,sb_total,Harrington,handle,2462360.0,Sports Sales (Lottery accounting
 DE,2024-06,sb_total,Harrington,tax,70604.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,sb_total,Retailers,handle,786412.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
 DE,2024-06,sb_total,Retailers,tax,53017.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2024
-DE,2024-07,igaming,TOTAL,ggr,5999445.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-07,igaming,TOTAL,ggr,5193734.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,TOTAL,handle,153385344.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,TOTAL,ngr,5193734.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,TOTAL,promo,805711.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-07,igaming,Bally's Dover,ggr,1200762.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-07,igaming,Bally's Dover,ggr,1018743.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Bally's Dover,handle,32020330.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Bally's Dover,ngr,1018743.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Bally's Dover,promo,182019.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-07,igaming,Delaware Park,ggr,3238142.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-07,igaming,Delaware Park,ggr,2851216.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Delaware Park,handle,83177330.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Delaware Park,ngr,2851216.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Delaware Park,promo,386926.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-07,igaming,Harrington,ggr,1560542.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-07,igaming,Harrington,ggr,1323776.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Harrington,handle,38187684.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Harrington,ngr,1323776.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,igaming,Harrington,promo,236766.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -412,19 +412,19 @@ DE,2024-07,sb_total,Harrington,handle,2049274.0,Sports Sales (Lottery accounting
 DE,2024-07,sb_total,Harrington,tax,114615.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,sb_total,Retailers,handle,498962.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-07,sb_total,Retailers,tax,82479.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-08,igaming,TOTAL,ggr,6638933.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-08,igaming,TOTAL,ggr,5750795.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,TOTAL,handle,164310633.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,TOTAL,ngr,5750795.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,TOTAL,promo,888138.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-08,igaming,Bally's Dover,ggr,1297093.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-08,igaming,Bally's Dover,ggr,1078384.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Bally's Dover,handle,36398481.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Bally's Dover,ngr,1078384.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Bally's Dover,promo,218709.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-08,igaming,Delaware Park,ggr,3552711.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-08,igaming,Delaware Park,ggr,3132140.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Delaware Park,handle,86184665.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Delaware Park,ngr,3132140.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Delaware Park,promo,420571.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-08,igaming,Harrington,ggr,1789129.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-08,igaming,Harrington,ggr,1540271.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Harrington,handle,41727486.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Harrington,ngr,1540271.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,igaming,Harrington,promo,248858.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -471,19 +471,19 @@ DE,2024-08,sb_total,Harrington,handle,2222631.0,Sports Sales (Lottery accounting
 DE,2024-08,sb_total,Harrington,tax,85371.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,sb_total,Retailers,handle,619592.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-08,sb_total,Retailers,tax,30696.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-09,igaming,TOTAL,ggr,6772826.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-09,igaming,TOTAL,ggr,5818425.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,TOTAL,handle,170674398.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,TOTAL,ngr,5818425.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,TOTAL,promo,954401.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-09,igaming,Bally's Dover,ggr,1504995.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-09,igaming,Bally's Dover,ggr,1295617.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Bally's Dover,handle,35571856.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Bally's Dover,ngr,1295617.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Bally's Dover,promo,209378.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-09,igaming,Delaware Park,ggr,3254914.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-09,igaming,Delaware Park,ggr,2806288.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Delaware Park,handle,86627371.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Delaware Park,ngr,2806288.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Delaware Park,promo,448626.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-09,igaming,Harrington,ggr,2012916.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-09,igaming,Harrington,ggr,1716520.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Harrington,handle,48475171.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Harrington,ngr,1716520.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,igaming,Harrington,promo,296396.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -530,19 +530,19 @@ DE,2024-09,sb_total,Harrington,handle,3952248.0,Sports Sales (Lottery accounting
 DE,2024-09,sb_total,Harrington,tax,191604.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,sb_total,Retailers,handle,4183314.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-09,sb_total,Retailers,tax,987058.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-10,igaming,TOTAL,ggr,7902558.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-10,igaming,TOTAL,ggr,6737429.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,TOTAL,handle,179809236.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,TOTAL,ngr,6737429.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,TOTAL,promo,1165129.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-10,igaming,Bally's Dover,ggr,1512096.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-10,igaming,Bally's Dover,ggr,1268420.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Bally's Dover,handle,33789949.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Bally's Dover,ngr,1268420.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Bally's Dover,promo,243676.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-10,igaming,Delaware Park,ggr,3933649.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-10,igaming,Delaware Park,ggr,3365931.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Delaware Park,handle,92243990.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Delaware Park,ngr,3365931.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Delaware Park,promo,567718.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-10,igaming,Harrington,ggr,2456811.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-10,igaming,Harrington,ggr,2103077.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Harrington,handle,53775296.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Harrington,ngr,2103077.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,igaming,Harrington,promo,353734.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -589,19 +589,19 @@ DE,2024-10,sb_total,Harrington,handle,4320715.0,Sports Sales (Lottery accounting
 DE,2024-10,sb_total,Harrington,tax,101933.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,sb_total,Retailers,handle,3884119.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-10,sb_total,Retailers,tax,-373320.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-11,igaming,TOTAL,ggr,7646396.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-11,igaming,TOTAL,ggr,6204986.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,TOTAL,handle,207028617.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,TOTAL,ngr,6204986.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,TOTAL,promo,1441410.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-11,igaming,Bally's Dover,ggr,1513009.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-11,igaming,Bally's Dover,ggr,1228628.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Bally's Dover,handle,37209463.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Bally's Dover,ngr,1228628.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Bally's Dover,promo,284381.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-11,igaming,Delaware Park,ggr,4002143.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-11,igaming,Delaware Park,ggr,3273063.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Delaware Park,handle,111250925.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Delaware Park,ngr,3273063.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Delaware Park,promo,729080.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-11,igaming,Harrington,ggr,2131245.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-11,igaming,Harrington,ggr,1703295.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Harrington,handle,58568230.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Harrington,ngr,1703295.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,igaming,Harrington,promo,427950.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -648,19 +648,19 @@ DE,2024-11,sb_total,Harrington,handle,4909030.0,Sports Sales (Lottery accounting
 DE,2024-11,sb_total,Harrington,tax,210220.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,sb_total,Retailers,handle,4006597.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-11,sb_total,Retailers,tax,780799.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-12,igaming,TOTAL,ggr,9222467.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-12,igaming,TOTAL,ggr,7660948.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,TOTAL,handle,224859002.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,TOTAL,ngr,7660948.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,TOTAL,promo,1561519.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-12,igaming,Bally's Dover,ggr,1932393.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-12,igaming,Bally's Dover,ggr,1631157.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Bally's Dover,handle,39469861.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Bally's Dover,ngr,1631157.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Bally's Dover,promo,301236.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-12,igaming,Delaware Park,ggr,4546720.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-12,igaming,Delaware Park,ggr,3736578.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Delaware Park,handle,118598450.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Delaware Park,ngr,3736578.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Delaware Park,promo,810142.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2024-12,igaming,Harrington,ggr,2743353.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2024-12,igaming,Harrington,ggr,2293212.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Harrington,handle,66790690.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Harrington,ngr,2293212.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,igaming,Harrington,promo,450141.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -707,19 +707,19 @@ DE,2024-12,sb_total,Harrington,handle,4938018.0,Sports Sales (Lottery accounting
 DE,2024-12,sb_total,Harrington,tax,36930.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,sb_total,Retailers,handle,4585993.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2024-12,sb_total,Retailers,tax,-438843.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-01,igaming,TOTAL,ggr,9275290.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-01,igaming,TOTAL,ggr,7877368.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,TOTAL,handle,240735274.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,TOTAL,ngr,7877368.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,TOTAL,promo,1397922.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-01,igaming,Bally's Dover,ggr,1880114.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-01,igaming,Bally's Dover,ggr,1588820.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Bally's Dover,handle,48657220.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Bally's Dover,ngr,1588820.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Bally's Dover,promo,291294.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-01,igaming,Delaware Park,ggr,4614576.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-01,igaming,Delaware Park,ggr,3896443.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Delaware Park,handle,128714449.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Delaware Park,ngr,3896443.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Delaware Park,promo,718133.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-01,igaming,Harrington,ggr,2780601.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-01,igaming,Harrington,ggr,2392106.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Harrington,handle,63363605.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Harrington,ngr,2392106.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,igaming,Harrington,promo,388495.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -766,19 +766,19 @@ DE,2025-01,sb_total,Harrington,handle,4609496.0,Sports Sales (Lottery accounting
 DE,2025-01,sb_total,Harrington,tax,193767.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,sb_total,Retailers,handle,2075532.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-01,sb_total,Retailers,tax,181726.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-02,igaming,TOTAL,ggr,8163234.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-02,igaming,TOTAL,ggr,6595936.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,TOTAL,handle,235831016.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,TOTAL,ngr,6595936.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,TOTAL,promo,1567298.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-02,igaming,Bally's Dover,ggr,1802530.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-02,igaming,Bally's Dover,ggr,1450835.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Bally's Dover,handle,48502696.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Bally's Dover,ngr,1450835.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Bally's Dover,promo,351695.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-02,igaming,Delaware Park,ggr,4032081.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-02,igaming,Delaware Park,ggr,3280935.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Delaware Park,handle,125499405.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Delaware Park,ngr,3280935.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Delaware Park,promo,751146.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-02,igaming,Harrington,ggr,2328622.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-02,igaming,Harrington,ggr,1864166.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Harrington,handle,61828914.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Harrington,ngr,1864166.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,igaming,Harrington,promo,464456.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -825,19 +825,19 @@ DE,2025-02,sb_total,Harrington,handle,3214832.0,Sports Sales (Lottery accounting
 DE,2025-02,sb_total,Harrington,tax,83532.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,sb_total,Retailers,handle,774155.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-02,sb_total,Retailers,tax,-27817.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-03,igaming,TOTAL,ggr,10275647.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-03,igaming,TOTAL,ggr,8782905.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,TOTAL,handle,279913635.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,TOTAL,ngr,8782905.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,TOTAL,promo,1492742.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-03,igaming,Bally's Dover,ggr,2082050.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-03,igaming,Bally's Dover,ggr,1778725.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Bally's Dover,handle,46424721.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Bally's Dover,ngr,1778725.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Bally's Dover,promo,303325.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-03,igaming,Delaware Park,ggr,4963610.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-03,igaming,Delaware Park,ggr,4197126.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Delaware Park,handle,163009653.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Delaware Park,ngr,4197126.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Delaware Park,promo,766484.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-03,igaming,Harrington,ggr,3229988.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-03,igaming,Harrington,ggr,2807054.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Harrington,handle,70479262.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Harrington,ngr,2807054.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,igaming,Harrington,promo,422934.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -884,19 +884,19 @@ DE,2025-03,sb_total,Harrington,handle,4704120.0,Sports Sales (Lottery accounting
 DE,2025-03,sb_total,Harrington,tax,78144.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,sb_total,Retailers,handle,1092026.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-03,sb_total,Retailers,tax,64149.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-04,igaming,TOTAL,ggr,9933314.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-04,igaming,TOTAL,ggr,8453922.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,TOTAL,handle,253144743.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,TOTAL,ngr,8453922.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,TOTAL,promo,1479392.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-04,igaming,Bally's Dover,ggr,2002986.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-04,igaming,Bally's Dover,ggr,1695348.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Bally's Dover,handle,50147790.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Bally's Dover,ngr,1695348.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Bally's Dover,promo,307638.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-04,igaming,Delaware Park,ggr,5004894.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-04,igaming,Delaware Park,ggr,4285970.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Delaware Park,handle,137274260.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Delaware Park,ngr,4285970.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Delaware Park,promo,718924.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-04,igaming,Harrington,ggr,2925434.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-04,igaming,Harrington,ggr,2472604.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Harrington,handle,65722695.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Harrington,ngr,2472604.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,igaming,Harrington,promo,452830.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -943,19 +943,19 @@ DE,2025-04,sb_total,Harrington,handle,3950508.0,Sports Sales (Lottery accounting
 DE,2025-04,sb_total,Harrington,tax,125770.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,sb_total,Retailers,handle,740579.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-04,sb_total,Retailers,tax,54048.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-05,igaming,TOTAL,ggr,10403472.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-05,igaming,TOTAL,ggr,8392161.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,TOTAL,handle,264346227.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,TOTAL,ngr,8392161.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,TOTAL,promo,2011311.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-05,igaming,Bally's Dover,ggr,2211627.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-05,igaming,Bally's Dover,ggr,1802365.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Bally's Dover,handle,50390695.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Bally's Dover,ngr,1802365.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Bally's Dover,promo,409262.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-05,igaming,Delaware Park,ggr,4876428.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-05,igaming,Delaware Park,ggr,3911935.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Delaware Park,handle,138867030.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Delaware Park,ngr,3911935.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Delaware Park,promo,964493.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-05,igaming,Harrington,ggr,3315416.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-05,igaming,Harrington,ggr,2677861.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Harrington,handle,75088502.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Harrington,ngr,2677861.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,igaming,Harrington,promo,637555.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -1002,19 +1002,19 @@ DE,2025-05,sb_total,Harrington,handle,4112130.0,Sports Sales (Lottery accounting
 DE,2025-05,sb_total,Harrington,tax,107584.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,sb_total,Retailers,handle,696178.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-05,sb_total,Retailers,tax,40948.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-06,igaming,TOTAL,ggr,9832875.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-06,igaming,TOTAL,ggr,8022509.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,TOTAL,handle,263072910.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,TOTAL,ngr,8022509.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,TOTAL,promo,1810366.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-06,igaming,Bally's Dover,ggr,2257745.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-06,igaming,Bally's Dover,ggr,1856878.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Bally's Dover,handle,46603755.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Bally's Dover,ngr,1856878.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Bally's Dover,promo,400867.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-06,igaming,Delaware Park,ggr,4543518.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-06,igaming,Delaware Park,ggr,3686832.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Delaware Park,handle,146481790.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Delaware Park,ngr,3686832.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Delaware Park,promo,856686.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-06,igaming,Harrington,ggr,3031613.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
+DE,2025-06,igaming,Harrington,ggr,2478800.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Harrington,handle,69987365.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Harrington,ngr,2478800.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,igaming,Harrington,promo,552813.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2025
@@ -1069,19 +1069,19 @@ DE,2025-06,sb_total,Harrington,handle,3051507.0,Sports Sales (Lottery accounting
 DE,2025-06,sb_total,Harrington,tax,134420.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,sb_total,Retailers,handle,742911.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
 DE,2025-06,sb_total,Retailers,tax,73922.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2025
-DE,2025-07,igaming,TOTAL,ggr,11330317.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-07,igaming,TOTAL,ggr,9384598.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,TOTAL,handle,257201391.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,TOTAL,ngr,9384598.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,TOTAL,promo,1945719.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-07,igaming,Bally's Dover,ggr,2076058.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-07,igaming,Bally's Dover,ggr,1659814.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Bally's Dover,handle,49726475.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Bally's Dover,ngr,1659814.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Bally's Dover,promo,416244.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-07,igaming,Delaware Park,ggr,5728809.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-07,igaming,Delaware Park,ggr,4828708.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Delaware Park,handle,131156427.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Delaware Park,ngr,4828708.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Delaware Park,promo,900101.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-07,igaming,Harrington,ggr,3525450.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-07,igaming,Harrington,ggr,2896076.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Harrington,handle,76318489.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Harrington,ngr,2896076.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,igaming,Harrington,promo,629374.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1136,19 +1136,19 @@ DE,2025-07,sb_total,Harrington,handle,2720325.0,Sports Sales (Lottery accounting
 DE,2025-07,sb_total,Harrington,tax,117920.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,sb_total,Retailers,handle,486178.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-07,sb_total,Retailers,tax,78294.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-08,igaming,TOTAL,ggr,11352797.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-08,igaming,TOTAL,ggr,9528491.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,TOTAL,handle,285149264.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,TOTAL,ngr,9528491.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,TOTAL,promo,1824306.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-08,igaming,Bally's Dover,ggr,2298162.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-08,igaming,Bally's Dover,ggr,1878261.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Bally's Dover,handle,65265082.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Bally's Dover,ngr,1878261.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Bally's Dover,promo,419901.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-08,igaming,Delaware Park,ggr,5396232.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-08,igaming,Delaware Park,ggr,4594322.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Delaware Park,handle,137959687.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Delaware Park,ngr,4594322.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Delaware Park,promo,801910.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-08,igaming,Harrington,ggr,3658403.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-08,igaming,Harrington,ggr,3055908.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Harrington,handle,81924496.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Harrington,ngr,3055908.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,igaming,Harrington,promo,602495.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1203,19 +1203,19 @@ DE,2025-08,sb_total,Harrington,handle,3364230.0,Sports Sales (Lottery accounting
 DE,2025-08,sb_total,Harrington,tax,113699.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,sb_total,Retailers,handle,634050.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-08,sb_total,Retailers,tax,32370.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-09,igaming,TOTAL,ggr,11644531.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-09,igaming,TOTAL,ggr,9907673.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,TOTAL,handle,283624780.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,TOTAL,ngr,9907673.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,TOTAL,promo,1736858.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-09,igaming,Bally's Dover,ggr,2476624.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-09,igaming,Bally's Dover,ggr,2081903.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Bally's Dover,handle,61663296.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Bally's Dover,ngr,2081903.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Bally's Dover,promo,394721.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-09,igaming,Delaware Park,ggr,6015346.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-09,igaming,Delaware Park,ggr,5178516.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Delaware Park,handle,147799069.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Delaware Park,ngr,5178516.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Delaware Park,promo,836830.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-09,igaming,Harrington,ggr,3152561.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-09,igaming,Harrington,ggr,2647255.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Harrington,handle,74162415.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Harrington,ngr,2647255.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,igaming,Harrington,promo,505306.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1270,19 +1270,19 @@ DE,2025-09,sb_total,Harrington,handle,5704107.0,Sports Sales (Lottery accounting
 DE,2025-09,sb_total,Harrington,tax,87951.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,sb_total,Retailers,handle,3962505.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-09,sb_total,Retailers,tax,785692.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-10,igaming,TOTAL,ggr,12916398.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-10,igaming,TOTAL,ggr,10984403.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,TOTAL,handle,311418491.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,TOTAL,ngr,10984403.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,TOTAL,promo,1931995.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-10,igaming,Bally's Dover,ggr,2809403.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-10,igaming,Bally's Dover,ggr,2374322.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Bally's Dover,handle,60071344.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Bally's Dover,ngr,2374322.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Bally's Dover,promo,435081.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-10,igaming,Delaware Park,ggr,6027221.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-10,igaming,Delaware Park,ggr,5106146.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Delaware Park,handle,160159767.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Delaware Park,ngr,5106146.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Delaware Park,promo,921075.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-10,igaming,Harrington,ggr,4079775.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-10,igaming,Harrington,ggr,3503936.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Harrington,handle,91187379.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Harrington,ngr,3503936.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,igaming,Harrington,promo,575839.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1337,19 +1337,19 @@ DE,2025-10,sb_total,Harrington,handle,5732338.0,Sports Sales (Lottery accounting
 DE,2025-10,sb_total,Harrington,tax,222743.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,sb_total,Retailers,handle,3537409.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-10,sb_total,Retailers,tax,612076.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-11,igaming,TOTAL,ggr,12702940.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-11,igaming,TOTAL,ggr,10629509.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,TOTAL,handle,324961516.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,TOTAL,ngr,10629509.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,TOTAL,promo,2073431.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-11,igaming,Bally's Dover,ggr,2586571.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-11,igaming,Bally's Dover,ggr,2082185.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Bally's Dover,handle,75198208.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Bally's Dover,ngr,2082185.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Bally's Dover,promo,504386.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-11,igaming,Delaware Park,ggr,6724309.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-11,igaming,Delaware Park,ggr,5758256.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Delaware Park,handle,160958380.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Delaware Park,ngr,5758256.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Delaware Park,promo,966053.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-11,igaming,Harrington,ggr,3392060.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-11,igaming,Harrington,ggr,2789068.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Harrington,handle,88804927.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Harrington,ngr,2789068.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,igaming,Harrington,promo,602992.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1404,19 +1404,19 @@ DE,2025-11,sb_total,Harrington,handle,6253394.0,Sports Sales (Lottery accounting
 DE,2025-11,sb_total,Harrington,tax,324318.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,sb_total,Retailers,handle,4334121.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-11,sb_total,Retailers,tax,1053834.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-12,igaming,TOTAL,ggr,14701083.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-12,igaming,TOTAL,ggr,11756542.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,TOTAL,handle,361595466.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,TOTAL,ngr,11756542.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,TOTAL,promo,2944541.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-12,igaming,Bally's Dover,ggr,3525531.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-12,igaming,Bally's Dover,ggr,2818577.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Bally's Dover,handle,86926978.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Bally's Dover,ngr,2818577.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Bally's Dover,promo,706954.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-12,igaming,Delaware Park,ggr,7217462.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-12,igaming,Delaware Park,ggr,5819294.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Delaware Park,handle,175003039.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Delaware Park,ngr,5819294.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Delaware Park,promo,1398168.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2025-12,igaming,Harrington,ggr,3958090.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2025-12,igaming,Harrington,ggr,3118671.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Harrington,handle,99665449.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Harrington,ngr,3118671.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,igaming,Harrington,promo,839419.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1471,19 +1471,19 @@ DE,2025-12,sb_total,Harrington,handle,4637655.0,Sports Sales (Lottery accounting
 DE,2025-12,sb_total,Harrington,tax,258752.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,sb_total,Retailers,handle,2704980.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2025-12,sb_total,Retailers,tax,844313.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-01,igaming,TOTAL,ggr,14686837.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-01,igaming,TOTAL,ggr,12194329.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,TOTAL,handle,350318228.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,TOTAL,ngr,12194329.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,TOTAL,promo,2492508.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-01,igaming,Bally's Dover,ggr,3154460.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-01,igaming,Bally's Dover,ggr,2677681.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Bally's Dover,handle,80467343.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Bally's Dover,ngr,2677681.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Bally's Dover,promo,476779.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-01,igaming,Delaware Park,ggr,6857747.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-01,igaming,Delaware Park,ggr,5746134.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Delaware Park,handle,175784432.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Delaware Park,ngr,5746134.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Delaware Park,promo,1111613.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-01,igaming,Harrington,ggr,4536300.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-01,igaming,Harrington,ggr,3770514.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Harrington,handle,94066454.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Harrington,ngr,3770514.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,igaming,Harrington,promo,765786.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1538,19 +1538,19 @@ DE,2026-01,sb_total,Harrington,handle,4210454.0,Sports Sales (Lottery accounting
 DE,2026-01,sb_total,Harrington,tax,186977.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,sb_total,Retailers,handle,1834636.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-01,sb_total,Retailers,tax,347483.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-02,igaming,TOTAL,ggr,14392537.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-02,igaming,TOTAL,ggr,11761527.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,TOTAL,handle,317531587.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,TOTAL,ngr,11761527.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,TOTAL,promo,2631010.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-02,igaming,Bally's Dover,ggr,3388061.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-02,igaming,Bally's Dover,ggr,2771992.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Bally's Dover,handle,68595619.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Bally's Dover,ngr,2771992.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Bally's Dover,promo,616069.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-02,igaming,Delaware Park,ggr,6618809.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-02,igaming,Delaware Park,ggr,5385587.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Delaware Park,handle,163815630.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Delaware Park,ngr,5385587.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Delaware Park,promo,1233222.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-02,igaming,Harrington,ggr,4385668.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-02,igaming,Harrington,ggr,3603948.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Harrington,handle,85120339.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Harrington,ngr,3603948.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,igaming,Harrington,promo,781720.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1605,19 +1605,19 @@ DE,2026-02,sb_total,Harrington,handle,3432375.0,Sports Sales (Lottery accounting
 DE,2026-02,sb_total,Harrington,tax,142589.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,sb_total,Retailers,handle,685107.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-02,sb_total,Retailers,tax,46177.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-03,igaming,TOTAL,ggr,16198267.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-03,igaming,TOTAL,ggr,13596001.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,TOTAL,handle,348649154.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,TOTAL,ngr,13596001.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,TOTAL,promo,2602266.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-03,igaming,Bally's Dover,ggr,4111941.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-03,igaming,Bally's Dover,ggr,3446943.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Bally's Dover,handle,78726275.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Bally's Dover,ngr,3446943.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Bally's Dover,promo,664998.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-03,igaming,Delaware Park,ggr,7507407.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-03,igaming,Delaware Park,ggr,6295328.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Delaware Park,handle,172812615.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Delaware Park,ngr,6295328.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Delaware Park,promo,1212079.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-03,igaming,Harrington,ggr,4578918.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-03,igaming,Harrington,ggr,3853729.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Harrington,handle,97110264.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Harrington,ngr,3853729.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,igaming,Harrington,promo,725189.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1672,19 +1672,19 @@ DE,2026-03,sb_total,Harrington,handle,4002561.0,Sports Sales (Lottery accounting
 DE,2026-03,sb_total,Harrington,tax,180438.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,sb_total,Retailers,handle,972528.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-03,sb_total,Retailers,tax,142614.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-04,igaming,TOTAL,ggr,14089709.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-04,igaming,TOTAL,ggr,10883090.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,TOTAL,handle,368464496.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,TOTAL,ngr,10883090.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,TOTAL,promo,3206619.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-04,igaming,Bally's Dover,ggr,3412507.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-04,igaming,Bally's Dover,ggr,2605789.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Bally's Dover,handle,99643172.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Bally's Dover,ngr,2605789.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Bally's Dover,promo,806718.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-04,igaming,Delaware Park,ggr,6434927.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-04,igaming,Delaware Park,ggr,4988027.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Delaware Park,handle,174490013.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Delaware Park,ngr,4988027.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Delaware Park,promo,1446900.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-04,igaming,Harrington,ggr,4242274.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-04,igaming,Harrington,ggr,3289275.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Harrington,handle,94331313.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Harrington,ngr,3289275.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,igaming,Harrington,promo,952999.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1739,19 +1739,19 @@ DE,2026-04,sb_total,Harrington,handle,3525529.0,Sports Sales (Lottery accounting
 DE,2026-04,sb_total,Harrington,tax,144892.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,sb_total,Retailers,handle,689443.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-04,sb_total,Retailers,tax,49836.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-05,igaming,TOTAL,ggr,15076283.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-05,igaming,TOTAL,ggr,12742742.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,TOTAL,handle,376613208.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,TOTAL,ngr,12742742.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,TOTAL,promo,2333541.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-05,igaming,Bally's Dover,ggr,3536811.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-05,igaming,Bally's Dover,ggr,2929930.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Bally's Dover,handle,84702573.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Bally's Dover,ngr,2929930.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Bally's Dover,promo,606881.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-05,igaming,Delaware Park,ggr,7131134.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-05,igaming,Delaware Park,ggr,6065364.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Delaware Park,handle,188490627.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Delaware Park,ngr,6065364.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Delaware Park,promo,1065770.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-05,igaming,Harrington,ggr,4408338.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-05,igaming,Harrington,ggr,3747448.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Harrington,handle,103420009.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Harrington,ngr,3747448.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,igaming,Harrington,promo,660890.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1806,19 +1806,19 @@ DE,2026-05,sb_total,Harrington,handle,4086541.0,Sports Sales (Lottery accounting
 DE,2026-05,sb_total,Harrington,tax,101152.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,sb_total,Retailers,handle,782193.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-05,sb_total,Retailers,tax,51384.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-06,igaming,TOTAL,ggr,14802136.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-06,igaming,TOTAL,ggr,12559989.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,TOTAL,handle,361470714.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,TOTAL,ngr,12559989.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,TOTAL,promo,2242147.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-06,igaming,Bally's Dover,ggr,3775596.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-06,igaming,Bally's Dover,ggr,3196418.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Bally's Dover,handle,78316877.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Bally's Dover,ngr,3196418.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Bally's Dover,promo,579178.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-06,igaming,Delaware Park,ggr,7268097.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-06,igaming,Delaware Park,ggr,6220523.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Delaware Park,handle,180403699.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Delaware Park,ngr,6220523.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Delaware Park,promo,1047574.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-06,igaming,Harrington,ggr,3758444.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
+DE,2026-06,igaming,Harrington,ggr,3143049.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Harrington,handle,102750139.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Harrington,ngr,3143049.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,igaming,Harrington,promo,615395.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2026
@@ -1873,19 +1873,19 @@ DE,2026-06,sb_total,Harrington,handle,3620753.0,Sports Sales (Lottery accounting
 DE,2026-06,sb_total,Harrington,tax,124479.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,sb_total,Retailers,handle,900252.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
 DE,2026-06,sb_total,Retailers,tax,52925.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2026
-DE,2026-07,igaming,TOTAL,ggr,16234202.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-07,igaming,TOTAL,ggr,13438251.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,TOTAL,handle,358444641.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,TOTAL,ngr,13438251.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,TOTAL,promo,2795951.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-07,igaming,Bally's Dover,ggr,3982687.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-07,igaming,Bally's Dover,ggr,3230910.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Bally's Dover,handle,84412276.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Bally's Dover,ngr,3230910.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Bally's Dover,promo,751777.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-07,igaming,Delaware Park,ggr,7193109.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-07,igaming,Delaware Park,ggr,5981219.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Delaware Park,handle,177937049.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Delaware Park,ngr,5981219.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Delaware Park,promo,1211890.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-07,igaming,Harrington,ggr,5058407.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-07,igaming,Harrington,ggr,4226122.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Harrington,handle,96095316.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Harrington,ngr,4226122.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,igaming,Harrington,promo,832285.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
@@ -1940,19 +1940,19 @@ DE,2026-07,sb_total,Harrington,handle,3545405.0,Sports Sales (Lottery accounting
 DE,2026-07,sb_total,Harrington,tax,146681.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,sb_total,Retailers,handle,1307193.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-07,sb_total,Retailers,tax,104062.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-08,igaming,TOTAL,ggr,15632879.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-08,igaming,TOTAL,ggr,12966612.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,TOTAL,handle,348014480.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,TOTAL,ngr,12966612.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,TOTAL,promo,2666267.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-08,igaming,Bally's Dover,ggr,3926730.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-08,igaming,Bally's Dover,ggr,3277020.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Bally's Dover,handle,78238961.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Bally's Dover,ngr,3277020.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Bally's Dover,promo,649710.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-08,igaming,Delaware Park,ggr,7427844.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-08,igaming,Delaware Park,ggr,6205578.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Delaware Park,handle,171976900.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Delaware Park,ngr,6205578.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Delaware Park,promo,1222266.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-08,igaming,Harrington,ggr,4278305.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-08,igaming,Harrington,ggr,3484014.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Harrington,handle,97798618.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Harrington,ngr,3484014.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,igaming,Harrington,promo,794291.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
@@ -2007,19 +2007,19 @@ DE,2026-08,sb_total,Harrington,handle,3126191.0,Sports Sales (Lottery accounting
 DE,2026-08,sb_total,Harrington,tax,82999.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,sb_total,Retailers,handle,1794068.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-08,sb_total,Retailers,tax,161335.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-09,igaming,TOTAL,ggr,15042625.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-09,igaming,TOTAL,ggr,12841811.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,TOTAL,handle,348729992.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,TOTAL,ngr,12841811.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,TOTAL,promo,2200814.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-09,igaming,Bally's Dover,ggr,3817658.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-09,igaming,Bally's Dover,ggr,3253540.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Bally's Dover,handle,83707890.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Bally's Dover,ngr,3253540.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Bally's Dover,promo,564118.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-09,igaming,Delaware Park,ggr,6787410.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-09,igaming,Delaware Park,ggr,5794674.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Delaware Park,handle,167837131.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Delaware Park,ngr,5794674.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Delaware Park,promo,992736.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-09,igaming,Harrington,ggr,4437556.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-09,igaming,Harrington,ggr,3793597.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Harrington,handle,97184970.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Harrington,ngr,3793597.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,igaming,Harrington,promo,643959.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
@@ -2074,19 +2074,19 @@ DE,2026-09,sb_total,Harrington,handle,4933645.0,Sports Sales (Lottery accounting
 DE,2026-09,sb_total,Harrington,tax,205074.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,sb_total,Retailers,handle,3496251.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-09,sb_total,Retailers,tax,777101.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-10,igaming,TOTAL,ggr,15493607.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-10,igaming,TOTAL,ggr,13046579.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,TOTAL,handle,370240739.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,TOTAL,ngr,13046579.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,TOTAL,promo,2447028.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-10,igaming,Bally's Dover,ggr,3690076.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-10,igaming,Bally's Dover,ggr,3092751.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Bally's Dover,handle,90449821.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Bally's Dover,ngr,3092751.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Bally's Dover,promo,597325.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-10,igaming,Delaware Park,ggr,7155311.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-10,igaming,Delaware Park,ggr,6016612.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Delaware Park,handle,180387220.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Delaware Park,ngr,6016612.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Delaware Park,promo,1138699.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-10,igaming,Harrington,ggr,4648220.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-10,igaming,Harrington,ggr,3937215.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Harrington,handle,99403698.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Harrington,ngr,3937215.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,igaming,Harrington,promo,711005.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
@@ -2141,19 +2141,19 @@ DE,2026-10,sb_total,Harrington,handle,5185905.0,Sports Sales (Lottery accounting
 DE,2026-10,sb_total,Harrington,tax,199285.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,sb_total,Retailers,handle,3956221.0,Sports Sales (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-10,sb_total,Retailers,tax,882984.0,State Share (Lottery accounting period ),https://www.delottery.com/Sports-Lottery/Sportsbooks/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-11,igaming,TOTAL,ggr,15112900.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-11,igaming,TOTAL,ggr,12497793.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,TOTAL,handle,352590183.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,TOTAL,ngr,12497793.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,TOTAL,promo,2615107.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-11,igaming,Bally's Dover,ggr,3624797.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-11,igaming,Bally's Dover,ggr,2997974.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Bally's Dover,handle,81653190.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Bally's Dover,ngr,2997974.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Bally's Dover,promo,626823.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-11,igaming,Delaware Park,ggr,7368840.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-11,igaming,Delaware Park,ggr,6147546.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Delaware Park,handle,178457617.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Delaware Park,ngr,6147546.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Delaware Park,promo,1221294.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
-DE,2026-11,igaming,Harrington,ggr,4119262.0,DERIVED: Total Net Gaming Revenue + promo deductions,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
+DE,2026-11,igaming,Harrington,ggr,3352273.0,Total Net Gaming Revenue (reported; after promo deductions),https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Harrington,handle,92479376.0,Tables + Video handle,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Harrington,ngr,3352273.0,Total Net Gaming Revenue,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027
 DE,2026-11,igaming,Harrington,promo,766989.0,Tables + Video promo,https://www.delottery.com/More/iGaming/Revenue-Distribution/Monthly-Proceeds-And-Distribution-Financial-Year/2027

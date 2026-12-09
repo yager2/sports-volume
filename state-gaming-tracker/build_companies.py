@@ -276,3 +276,132 @@ def add_operator_map(wb, ops):
     ws.auto_filter.ref = f"A1:I{len(seen) + 1}"
     ws.freeze_panes = "A2"
     return ws
+
+
+# ---------------------------------------------------------------- market share
+FOCUS = [("Flutter (FanDuel)", "FanDuel", "4EA8FF"), ("DraftKings", "DraftKings", "53B83A"),
+         ("Fanatics", "Fanatics", "E0484E"), ("Rush Street (BetRivers)", "RSI (BetRivers)", "E0A030")]
+OTHERS = "All other brands"
+
+
+def _states_and_months(agg):
+    """Like-for-like state set (as in Company Trend) and the months all of them report."""
+    by_state = defaultdict(set)
+    for (s, p, _) in agg:
+        by_state[s].add(p)
+    latest = max(p for v in by_state.values() for p in v)
+    longest = max(len(v) for v in by_state.values())
+    states = sorted(s for s, v in by_state.items() if latest in v and len(v) >= 0.6 * longest)
+    months = sorted(p for p in set().union(*by_state.values()) if all(p in by_state[x] for x in states))
+    return states, months, by_state
+
+
+def add_market_share(wb, ops, index):
+    """FanDuel / DraftKings / Fanatics / RSI share of GGR: by state (latest month and
+    last 12 months) and by month. Dollar cells are regulator figures; totals and
+    shares are formulas."""
+    ws = wb.create_sheet("Market Share", index)
+    ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, Fanatics, RSI (Rush Street Interactive / BetRivers)").font = FT
+    ws.cell(row=2, column=1, value=(
+        "Share of GGR in states whose reports name the app. Not included: PA, IL, MD (casino licensee only), DE, RI "
+        "(state-run) and states that publish statewide totals only. 'All other brands' = BetMGM, Caesars, bet365, "
+        "PENN, Hard Rock, Bally's and smaller apps. Left: $ (regulator figures); right: share (formulas).")).font = FI
+    ws.column_dimensions["A"].width = 11
+    for c in range(2, 15):
+        ws.column_dimensions[L(c)].width = 14
+    cols = [f[0] for f in FOCUS] + [OTHERS]
+    names = [f[1] for f in FOCUS] + [OTHERS]
+    colors = [f[2] for f in FOCUS] + ["8C9C94"]
+    r = 4
+
+    def head(h, first="State"):
+        _hdr(ws, h, 1, first)
+        for j, nm in enumerate(names):
+            _hdr(ws, h, 2 + j, f"{nm} $", fill=PatternFill("solid", fgColor=colors[j]), font=FH)
+            _hdr(ws, h, 9 + j, f"{nm} %", fill=SUB, font=FB)
+        _hdr(ws, h, 7, "Total $")
+
+    def line(rr, label, vals, bold=False):
+        ws.cell(row=rr, column=1, value=label).font = FB if bold else F
+        for j, v in enumerate(vals):  # vals empty for the 'All' row (SUM formulas already there)
+            c = ws.cell(row=rr, column=2 + j, value=v)
+            c.font, c.number_format = (FB if bold else F), MONEY
+        c = ws.cell(row=rr, column=7, value=f"=SUM(B{rr}:F{rr})")
+        c.font, c.number_format = FB, MONEY
+        for j in range(5):
+            c = ws.cell(row=rr, column=9 + j, value=f'=IF($G{rr}=0,"",{L(2 + j)}{rr}/$G{rr})')
+            c.font, c.number_format = (FB if bold else F), PCT
+
+    def split(agg, states, periods):
+        out = []
+        for s in states:
+            v = defaultdict(float)
+            for (st, p, par), x in agg.items():
+                if st == s and p in periods:
+                    v[par if par in cols else OTHERS] += x
+            out.append((s, [round(v[c], 2) for c in cols]))
+        return out
+
+    for product, label in (("osb", "Online sports betting"), ("igaming", "iGaming")):
+        agg = _aggregate(ops, product, "ggr")
+        if not agg:
+            continue
+        states, months, by_state = _states_and_months(agg)
+        last = months[-1]
+        ltm = months[-12:]
+        ws.cell(row=r, column=1, value=f"{label}: GGR share").font = FS
+        r += 1
+        for title, periods, sts in (
+                (f"By state, {last}", {last}, sorted((s for s in by_state if last in by_state[s]),
+                                                    key=lambda s: -sum(x for (st, p, _), x in agg.items() if st == s and p == last))),
+                (f"By state, 12 months {ltm[0]} to {last}", set(ltm), states)):
+            ws.cell(row=r, column=1, value=title).font = FB
+            head(r + 1)
+            rows = split(agg, sts, periods)
+            for k, (s, vals) in enumerate(rows):
+                line(r + 2 + k, s, vals)
+            tr = r + 2 + len(rows)
+            ws.cell(row=tr, column=1, value="All").font = FB
+            for j in range(5):
+                c = ws.cell(row=tr, column=2 + j, value=f"=SUM({L(2 + j)}{r + 2}:{L(2 + j)}{tr - 1})")
+                c.font, c.number_format = FB, MONEY
+            line(tr, "All", [None] * 0, bold=True)
+            for c in range(1, 14):
+                ws.cell(row=tr, column=c).fill = TOT
+            for j in range(5):  # shade shares
+                ws.conditional_formatting.add(f"{L(9 + j)}{r + 2}:{L(9 + j)}{tr - 1}",
+                                              ColorScaleRule(start_type="num", start_value=0, start_color="FFFFFF",
+                                                             end_type="num", end_value=1, end_color=colors[j]))
+            r = tr + 2
+        # monthly trend
+        ws.cell(row=r, column=1, value=f"By month ({', '.join(states)}: every state with an app split each month, so the line is like-for-like)").font = FB
+        head(r + 1, "Month")
+        h = r + 1
+        for k, p in enumerate(months):
+            v = defaultdict(float)
+            for s in states:
+                for par in {par for (st, pp, par) in agg if st == s and pp == p}:
+                    v[par if par in cols else OTHERS] += agg[(s, p, par)]
+            line(h + 1 + k, p, [round(v[c], 2) for c in cols])
+        end = h + len(months)
+        ch = LineChart()
+        ch.title = f"{label}: share of GGR ({', '.join(states)})"
+        ch.y_axis.title = "Share of GGR"
+        for j in range(4):
+            ch.add_data(Reference(ws, min_col=9 + j, min_row=h, max_row=end), titles_from_data=True)
+            ch.series[j].graphicalProperties.line.solidFill = colors[j]
+            ch.series[j].graphicalProperties.line.width = 28000
+            ch.series[j].smooth = False
+        ch.set_categories(Reference(ws, min_col=1, min_row=h + 1, max_row=end))
+        ch.y_axis.number_format = "0%"
+        ch.height, ch.width = 9, 22
+        ch.roundedCorners = False
+        ch.legend.overlay = False
+        ch.legend.position = "b"
+        ch.x_axis.delete = False
+        ch.y_axis.delete = False
+        ch.x_axis.tickLblSkip = 3
+        ws.add_chart(ch, f"O{h}")
+        r = end + 3
+    ws.freeze_panes = "B4"
+    return ws

@@ -81,7 +81,7 @@ SOURCES = [
      "Sports taxable revenue = written - voids - cashed (no promo deduction) = GGR. iGaming taxable revenue = AGR (ngr). Newest month not yet in the monthly file is built from weekly summaries (split by day, marked ESTIMATE). Tax derived at 10% / 15%.", "automated"),
     ("DE", "Delaware Lottery", "Sports Lottery (online+retail), iGaming",
      "https://www.delottery.com/More/iGaming/Monthly-Net-Proceeds | https://www.delottery.com/Sports-Lottery/Monthly-Net-Proceeds", "Monthly HTML tables per fiscal year",
-     "iGaming bets, promo, NGR by game & casino; sports sales, amount won, state share", "Sports months are Lottery accounting periods (4-5 weeks).", "automated"),
+     "iGaming bets, promo, NGR by game & casino; sports sales, amount won, state share", "iGaming GGR = the Lottery's reported Total Net Gaming Revenue (tables + video + poker, after promo deductions). Sports months are Lottery accounting periods (4-5 weeks).", "automated"),
     ("RI", "Rhode Island Lottery", "OSB, retail SB, iGaming",
      "https://www.rilot.com/en-us/about-us/financials.html", "Fiscal-year PDFs (Sportsbook Summary, iGaming Website Data)",
      "Write/wagers, payouts/prizes, book revenue / NGR", "No promo figures.", "automated"),

@@ -107,7 +107,7 @@ def parse_igaming(html, url):
             v = num(cells[i]) if i < len(cells) else None
             if v is not None:
                 rows.append(Row(STATE, period, prod, metric, v, url, operator=op, label=lab))
-    # roll-ups: total handle / promo, and GGR = NGR + promo
+    # roll-ups: total handle / promo; igaming GGR = Total Net Gaming Revenue
     idx = {(r.period, r.product, r.operator, r.metric): r.value for r in rows}
     for (p, prod, op, m), v in list(idx.items()):
         if m != "ngr":
@@ -125,9 +125,10 @@ def parse_igaming(html, url):
                 if all(x is not None for x in vals):
                     rows.append(Row(STATE, p, "igaming", metric, sum(vals), url, operator=op,
                                     label=f"Tables + Video {metric}"))
-            promo = sum(idx.get((p, s, op, "promo"), 0) for s in parts)
-            rows.append(Row(STATE, p, "igaming", "ggr", v + promo, url, operator=op,
-                            label="DERIVED: Total Net Gaming Revenue + promo deductions"))
+            # GGR for Delaware = the Lottery's reported "Total Net Gaming Revenue"
+            # (tables + video + poker, after promo deductions), as the user asked.
+            rows.append(Row(STATE, p, "igaming", "ggr", v, url, operator=op,
+                            label="Total Net Gaming Revenue (reported; after promo deductions)"))
     return rows
 
 

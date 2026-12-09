@@ -390,6 +390,8 @@ def build(path=OUT):
         ("  Last column 'How this month was built': MT (weekly only) and WV's newest month come from weekly reports, split evenly by day into months. "
          "It shows how many days of the month the weeks cover, e.g. 'Weekly reports: 28 of 30 days'; yellow rows have missing days and are scaled up to the full month (estimates). "
          "Orange rows (AZ, CO, KS, KY, ME, MO) come from a secondary source, Covers.com, because those regulators' sites refuse automated downloads; they are online + retail combined.", F),
+        ("Market Share - FanDuel, DraftKings, Fanatics and RSI (Rush Street / BetRivers) share of GGR, by state (latest month and last 12 months) and by month, "
+         "in the states that report revenue by app. 'All other brands' = BetMGM, Caesars, bet365 and the rest.", F),
         ("By Company - GGR and handle by parent company (DraftKings, Flutter/FanDuel, BetMGM, ...) and their share of each state, latest month and last 12 months.", F),
         ("Company Trend - monthly GGR and share by parent company across the states that report by brand.", F),
         ("Operators - operator / licensee detail where the state publishes it, with brand and parent company (filter by state, month, operator).", F),
@@ -420,7 +422,8 @@ def build(path=OUT):
         c.alignment = Alignment(wrap_text=True)
 
     # company sheets right after Latest Month; Operator Map next to Operators
-    build_companies.add_by_company(wb, ops, wb.sheetnames.index("Latest Month") + 1)
+    build_companies.add_market_share(wb, ops, wb.sheetnames.index("Latest Month") + 1)
+    build_companies.add_by_company(wb, ops, wb.sheetnames.index("Market Share") + 1)
     build_companies.add_trend(wb, ops, wb.sheetnames.index("By Company") + 1)
     build_companies.add_operator_map(wb, ops)
     wb.move_sheet("Operator Map", offset=wb.sheetnames.index("Operators") + 1 - wb.sheetnames.index("Operator Map"))
