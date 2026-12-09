@@ -3,7 +3,7 @@
 Generated from `tracker/sources.py`. Every number in the workbook carries the URL of the
 exact file it came from (Data sheet, `source_url` column).
 
-## Automated (scraped every run) (23)
+## Automated (scraped every run) (24)
 
 | State | Regulator | Products | Source | Format | Metrics | Notes |
 |---|---|---|---|---|---|---|
@@ -23,6 +23,7 @@ exact file it came from (Data sheet, `source_url` column).
 | NJ | Division of Gaming Enforcement (DGE) | OSB, iGaming, retail SB | <https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf> | Monthly PDF press release + per-casino tax returns (DGE-105/107) | iGaming win by brand, OSB revenue by brand, handle, promo credits wagered, taxable OSB revenue, taxes | Since Dec-2025 releases give completed-events handle (online+retail combined); earlier ones split handle online/retail (incl. futures). |
 | NY | State Gaming Commission | OSB | <https://gaming.ny.gov/revenue-reports> | Monthly Excel per operator + statewide (fiscal-year sheets) | Handle, GGR, net revenue to education (tax) | Mobile only: retail sportsbooks are inside each casino's own report. Tax = 'Net Revenue to Education' (51% of GGR + adjustments). |
 | OH | Casino Control Commission (OCCC) | OSB, retail SB | <https://casinocontrol.ohio.gov/about/revenue-reports> | Monthly, Excel per year (sheet per month) by proprietor | Gross receipts (handle), winnings, voids, promotional, revenue, taxable revenue | Promos reported but NOT deductible. |
+| OR | Oregon Lottery (DraftKings) | OSB | <https://private.filesanywhere.com/guest/fs?v=906b648b8e65a9aa729e&C=915> | Monthly PDF (from DraftKings' 'OR Monthly Bet Type Summary') | Turnover (handle), GGR, margin | DraftKings is the only online operator. Excludes tribal sports betting. Downloaded with a headless browser because the share only works in one. |
 | PA | Gaming Control Board (PGCB) | OSB, iGaming (slots/tables/poker), retail SB | <https://gamingcontrolboard.pa.gov/news-and-transparency/revenue> | Monthly, Excel per fiscal year by casino | OSB: handle, revenue, promo credits, taxable revenue, tax. iGaming: wagers, GGR, tax | No promo deduction for iGaming, so iGaming NGR = GGR. |
 | RI | Rhode Island Lottery | OSB, retail SB, iGaming | <https://www.rilot.com/en-us/about-us/financials.html> | Fiscal-year PDFs (Sportsbook Summary, iGaming Website Data) | Write/wagers, payouts/prizes, book revenue / NGR | No promo figures. |
 | TN | Sports Wagering Council (SWC) | OSB (online only) | <https://www.tn.gov/swac/reports.html> | Monthly PDF + CSV | Handle, privilege tax | Tax is 1.85% of HANDLE, so no GGR is published. |
@@ -35,19 +36,18 @@ exact file it came from (Data sheet, `source_url` column).
 
 | State | Regulator | Products | Source | Format | Metrics | Notes |
 |---|---|---|---|---|---|---|
-| AZ | Department of Gaming | OSB, retail SB | <https://gaming.az.gov/resources/reports> | Monthly PDF (EW Website Revenue Report) | Gross wagers, payouts, free-bet deduction, adjusted gross receipts, privilege fee | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/az.csv. |
-| CO | Division of Gaming | OSB, retail SB | <https://sbg.colorado.gov/sports-betting-proceeds> | Monthly PDF summary | Wagers, GGR, free bets, net sports betting proceeds, tax | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/co.csv. |
-| KS | Kansas Lottery | OSB, retail SB | <https://www.kslottery.gov/> | Monthly PDF (summary + detail) | Settled wagers, promo deductions, net revenue, state share | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/ks.csv. |
+| AZ | Department of Gaming | OSB, retail SB | <https://gaming.az.gov/resources/reports#current-adg-reports> | Monthly PDF (EW Website Revenue Report) | Gross wagers, payouts, free-bet deduction, adjusted gross receipts, privilege fee | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/az.csv. |
+| CO | Division of Gaming | OSB, retail SB | <https://sbg.colorado.gov/sports-betting-monthly-reports> | Monthly PDF summary | Wagers, GGR, free bets, net sports betting proceeds, tax | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/co.csv. |
+| KS | Kansas Lottery | OSB, retail SB | <https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/> | Monthly PDF (summary + detail) | Settled wagers, promo deductions, net revenue, state share | Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/ks.csv. |
 | KY | Horse Racing and Gaming Corp. | OSB, retail SB | <https://public.tableau.com/app/profile/khrc.sports.wagering/viz/SportsWageringMarketReport/SWStory> | Tableau Public dashboard | Handle, AGR, excise tax | Published only as a Tableau dashboard with downloads switched off by the publisher; enter figures in data/manual/ky.csv. |
 | ME | Gambling Control Unit | OSB | <https://www.maine.gov/dps/gcu/sports-wagering/sports-wagering-revenue> | Monthly PDF per operator | Handle, GGR, promo, AGR | iGaming legalised 2026 but not launched as of Dec 2026. Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/me.csv. |
-| MO | Gaming Commission | OSB, retail SB | <https://www.mgc.dps.mo.gov/SportsWagering/> | Monthly PDF | Handle, promo credits, revenue, tax | Launched Dec 2025. Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/mo.csv. |
+| MO | Gaming Commission | OSB, retail SB | <http://mgc.dps.mo.gov/SportsWagering/sw_financials/rb_SWFin_main.html> | Monthly PDF | Handle, promo credits, revenue, tax | Launched Dec 2025. Site answers automated requests with a bot challenge / firewall block, so it is not scraped; enter figures in data/manual/mo.csv. |
 
-## Source identified, not automated yet (2)
+## Source identified, not automated yet (1)
 
 | State | Regulator | Products | Source | Format | Metrics | Notes |
 |---|---|---|---|---|---|---|
 | NV | Gaming Control Board | OSB (mobile), retail SB | <https://www.gaming.nv.gov/about-us/gaming-revenue-information-gri/> | Monthly PDF | Mobile sports win (no handle) |  |
-| OR | Oregon Lottery (DraftKings) | OSB | <https://www.oregonlottery.org/> | Monthly | Handle, revenue | Excludes tribal sports betting. |
 
 ## No usable public data (7)
 

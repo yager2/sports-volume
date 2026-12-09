@@ -39,6 +39,12 @@ jobs:
       - name: Python deps
         run: pip install --quiet -r state-gaming-tracker/requirements.txt
 
+      - name: Headless browser for Oregon's shared folder
+        working-directory: state-gaming-tracker
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1
+          npx playwright install --with-deps chromium
+
       - name: Keep downloaded reports between runs
         uses: actions/cache@v4
         with:
