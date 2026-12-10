@@ -3,11 +3,14 @@ name: state-gaming
 # Re-scrapes every state regulator, rebuilds the workbook and the dashboard,
 # and commits them. The website (GitHub Pages, folder /docs on main) then shows
 # the new months automatically. Regulators post between ~the 5th and 25th of
-# the following month; a daily run picks each report up within a day.
+# the following month, on business days; four weekday runs pick each report up
+# within a few hours.
 
 on:
   schedule:
-    - cron: "37 13 * * *"     # daily, 13:37 UTC = 8:37am New York (odd minute dodges GitHub's queue)
+    # Mon-Fri at 12:37, 15:37, 18:37 and 21:37 UTC = 7:37am, 10:37am, 1:37pm, 4:37pm New York
+    # in winter (an hour later in summer). Odd minute dodges GitHub's top-of-hour queue.
+    - cron: "37 12,15,18,21 * * 1-5"
   workflow_dispatch: {}        # "Run workflow" button for manual / first runs
   push:                        # rebuild as soon as someone saves a hand-entered figure
     branches: [main]

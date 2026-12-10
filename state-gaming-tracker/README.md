@@ -45,7 +45,7 @@ Every state has an update mode (shown as a chip on the dashboard's coverage tabl
 map, and the Status column of the workbook's Sources sheet):
 
 - **Automatic (22)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MT, NC, NH, NJ, NY, OR, PA, RI, VA, VT, WV, WY.
-  Read from the regulator's own files every day.
+  Read from the regulator's own files on every scheduled run (4 times each weekday).
 - **Automatic, may be delayed (2)**: OH (the Casino Control Commission's site returns "not found" for
   every page), TN (its site blocks GitHub's servers). The scrapers retry every run and stored months are kept.
 - **Secondary source (6)**: AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
@@ -113,7 +113,7 @@ Results: `data/states/<st>.csv` (one per state, merged so history is kept),
 Downloads are cached in `.cache/`. `START_PERIOD` (default `2024-01`) sets the earliest month.
 
 `.github/workflows/state_gaming.yml` (at the repository root, so GitHub runs it) does all of
-this every day on GitHub Actions once it is on `main`, and commits the new data, workbook
+this 4 times each weekday (Mon–Fri, 12:37, 15:37, 18:37, 21:37 UTC) on GitHub Actions once it is on `main`, and commits the new data, workbook
 and dashboard, which refreshes the GitHub Pages site.
 
 ## Adding a state
