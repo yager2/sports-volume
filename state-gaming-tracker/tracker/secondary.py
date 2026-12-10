@@ -48,8 +48,9 @@ def tables():
     return out
 
 
-def rows_for(state, name, regulator):
-    """Statewide sb_total handle + ggr rows for one state, labelled SECONDARY."""
+def rows_for(state, name, regulator, product="sb_total", scope="online + retail combined"):
+    """Statewide handle + ggr rows for one state, labelled SECONDARY (sb_total unless the
+    Covers figure is known to be online only)."""
     data = tables().get(name)
     if not data:
         raise RuntimeError(f"{name} not found on {URL}")
@@ -59,9 +60,9 @@ def rows_for(state, name, regulator):
             continue
         for metric, v in (("handle", h), ("ggr", g)):
             if v is not None:
-                rows.append(Row(state, p, "sb_total", metric, v, URL,
+                rows.append(Row(state, p, product, metric, v, URL,
                                 label=f"SECONDARY: Covers.com betting revenue tracker, compiled from {regulator} "
-                                      f"reports; online + retail combined. The regulator's site refuses automated downloads."))
+                                      f"reports; {scope}. The regulator's site refuses automated downloads."))
     return rows
 
 

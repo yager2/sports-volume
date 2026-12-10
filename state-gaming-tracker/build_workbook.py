@@ -389,7 +389,7 @@ def build(path=OUT):
         ("<ST> sheets - everything one state publishes, by month. Hover a column header to see the regulator's own label.", F),
         ("  Last column 'How this month was built': MT (weekly only) and WV's newest month come from weekly reports, split evenly by day into months. "
          "It shows how many days of the month the weeks cover, e.g. 'Weekly reports: 28 of 30 days'; yellow rows have missing days and are scaled up to the full month (estimates). "
-         "Orange rows (AZ, CO, KS, KY, ME, MO) come from a secondary source, Covers.com, because those regulators' sites refuse automated downloads; they are online + retail combined. TN uses Covers (online handle) only for months its regulator's site fails to serve.", F),
+         "Orange rows (AZ, CO, KS, KY, ME, MO) come from a secondary source, Covers.com, because those regulators' sites refuse automated downloads; they are online + retail combined, except KY (online only). TN uses Covers (online handle) only for months its regulator's site fails to serve.", F),
         ("Market Share - FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365 and RSI (Rush Street / BetRivers) share of GGR (and online sports handle), by state (latest month and last 12 months) and by month, "
          "in the states that report revenue by app. 'All other brands' = BetMGM, Caesars, bet365 and the rest.", F),
         ("By Company - GGR and handle by parent company (DraftKings, Flutter/FanDuel, BetMGM, ...) and their share of each state, latest month and last 12 months.", F),

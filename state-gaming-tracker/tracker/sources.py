@@ -91,7 +91,7 @@ SOURCES = [
      "https://irgc.iowa.gov/publications-reports/sports-wagering-revenue", "Monthly PDF by casino (+ FY PDFs in archive)", "Handle, payouts, net receipts, state tax", "No promo figures.", "automated"),
     ("KY", "Horse Racing and Gaming Corp.", "OSB, retail SB",
      "https://public.tableau.com/app/profile/khrc.sports.wagering/viz/SportsWageringMarketReport/SWStory", "Tableau Public dashboard",
-     "Handle, AGR, excise tax", "Published only as a Tableau dashboard with downloads switched off by the publisher. Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/ky.csv replace them.", "secondary"),
+     "Handle, AGR, excise tax", "Published only as a Tableau dashboard with downloads switched off by the publisher. Figures come from Covers.com's betting revenue tracker (compiled from these reports), labelled SECONDARY. Covers' Kentucky figures are ONLINE ONLY: Oct 2026 handle $325,070,381 vs the dashboard's online Grand Total $325,070,382. The dashboard also shows online by app (FanDuel, DraftKings, bet365...), readable on screen but not downloadable; official numbers entered in data/manual/ky.csv replace Covers'.", "secondary"),
     ("LA", "State Police - Gaming Enforcement (Gaming Audit)", "OSB, retail SB",
      "https://lsp.org/about/leadershipsections/bureau-of-investigation/gaming-enforcement-division/gaming-revenue-reports/", "Monthly xlsx + PDF (mobile, retail), FY history sheets",
      "Wagers written, promo deduction, net proceeds, taxes paid", "", "automated"),
