@@ -46,8 +46,10 @@ map, and the Status column of the workbook's Sources sheet):
 
 - **Automatic (22)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MT, NC, NH, NJ, NY, OR, PA, RI, VA, VT, WV, WY.
   Read from the regulator's own files on every scheduled run (4 times each weekday).
-- **Automatic, may be delayed (2)**: OH (the Casino Control Commission's site returns "not found" for
-  every page), TN (its site blocks GitHub's servers). The scrapers retry every run and stored months are kept.
+- **Secondary fallback (2)**: OH (the Casino Control Commission's site returns "not found"), TN (tn.gov
+  refuses automated downloads). Each run tries the regulator first; months it cannot fetch come from
+  Covers.com (online only; TN handle only), labelled `SECONDARY:`, and are replaced by the regulator's
+  figure once it can be fetched. Stored regulator months, with operators, are kept.
 - **Secondary source (6)**: AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
   (a firewall / bot challenge) and KY publishes only a Tableau dashboard with downloads switched off, so
   monthly handle and gross revenue come from Covers.com's betting revenue tracker

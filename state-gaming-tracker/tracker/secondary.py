@@ -63,3 +63,36 @@ def rows_for(state, name, regulator):
                                 label=f"SECONDARY: Covers.com betting revenue tracker, compiled from {regulator} "
                                       f"reports; online + retail combined. The regulator's site refuses automated downloads."))
     return rows
+
+
+def fallback(state, name, regulator, primary, metrics=("handle", "ggr"), note=""):
+    """Regulator first; Covers only when the regulator's site fails.
+
+    For states whose regulator data (with operator splits) is already stored: run the
+    regulator scraper; if it raises, return Covers rows for the months AFTER the latest
+    stored regulator month only, as product "osb" (Covers' figures for these states are
+    online-only). A regulator figure for the same month later overwrites the Covers one,
+    because it has the same key."""
+    from .common import load_state
+    try:
+        return primary()
+    except Exception as e:  # site down / blocked
+        err = f"{type(e).__name__}: {e}"
+    have = [d["period"] for d in load_state(state)
+            if d["product"] == "osb" and d["operator"] == "TOTAL" and d["metric"] == "handle"
+            and not (d.get("label") or "").startswith("SECONDARY")]
+    last = max(have) if have else START_PERIOD
+    data = tables().get(name) or {}
+    rows = []
+    for p, (h, g) in sorted(data.items()):
+        if p <= last:
+            continue
+        for metric, v in (("handle", h), ("ggr", g)):
+            if metric in metrics and v is not None:
+                rows.append(Row(state, p, "osb", metric, v, URL,
+                                label=f"SECONDARY: Covers.com betting revenue tracker, compiled from {regulator} reports "
+                                      f"(online). Used because the regulator's site failed this run ({err[:120]}); "
+                                      f"replaced by the regulator's own figure once it can be fetched.{note}"))
+    if not rows:
+        print(f"  {state}: regulator failed ({err[:100]}); Covers has nothing newer than {last}")
+    return rows

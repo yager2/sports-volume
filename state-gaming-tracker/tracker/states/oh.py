@@ -66,7 +66,7 @@ def _parse_ws(ws, year, url):
     return out
 
 
-def scrape():
+def _regulator():
     html = fetch(INDEX, max_age_days=0.5, binary=False)
     rows = []
     for u in links(html, r"Sports.*\.xlsx$", "https://casinocontrol.ohio.gov"):
@@ -86,3 +86,10 @@ def scrape():
             seen.add(k)
             out.append(r)
     return out
+
+
+def scrape():
+    """Regulator first; Covers.com (secondary) fills newer months if the site fails."""
+    from ..secondary import fallback
+    return fallback(STATE, "Ohio", "Ohio Casino Control Commission", _regulator, metrics=("handle", "ggr"),
+                    note=" Covers' Ohio GGR ran about 4% above the Commission's in Feb-Sep 2026; handle matched exactly.")

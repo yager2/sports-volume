@@ -18,7 +18,7 @@ STATE = "TN"
 INDEX = "https://www.tn.gov/swac/reports.html"
 
 
-def scrape():
+def _regulator():
     html = fetch(INDEX, max_age_days=0.5, binary=False)
     rows = []
     for u in links(html, r"\.csv$", "https://www.tn.gov"):
@@ -44,3 +44,9 @@ def scrape():
             elif lab.lower().startswith("privilege tax"):
                 rows.append(Row(STATE, period, "osb", "tax", v, u, "TOTAL", "Privilege Tax Assessed (1.85% of handle)"))
     return rows
+
+
+def scrape():
+    """Regulator first; Covers.com (secondary) fills newer months if the site fails."""
+    from ..secondary import fallback
+    return fallback(STATE, "Tennessee", "Tennessee Sports Wagering Council", _regulator, metrics=("handle",))

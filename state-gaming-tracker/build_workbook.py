@@ -389,7 +389,7 @@ def build(path=OUT):
         ("<ST> sheets - everything one state publishes, by month. Hover a column header to see the regulator's own label.", F),
         ("  Last column 'How this month was built': MT (weekly only) and WV's newest month come from weekly reports, split evenly by day into months. "
          "It shows how many days of the month the weeks cover, e.g. 'Weekly reports: 28 of 30 days'; yellow rows have missing days and are scaled up to the full month (estimates). "
-         "Orange rows (AZ, CO, KS, KY, ME, MO) come from a secondary source, Covers.com, because those regulators' sites refuse automated downloads; they are online + retail combined.", F),
+         "Orange rows (AZ, CO, KS, KY, ME, MO) come from a secondary source, Covers.com, because those regulators' sites refuse automated downloads; they are online + retail combined. OH and TN use Covers (online) only for months their regulator's site fails to serve.", F),
         ("Market Share - FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365 and RSI (Rush Street / BetRivers) share of GGR (and online sports handle), by state (latest month and last 12 months) and by month, "
          "in the states that report revenue by app. 'All other brands' = BetMGM, Caesars, bet365 and the rest.", F),
         ("By Company - GGR and handle by parent company (DraftKings, Flutter/FanDuel, BetMGM, ...) and their share of each state, latest month and last 12 months.", F),
@@ -397,8 +397,8 @@ def build(path=OUT):
         ("Operators - operator / licensee detail where the state publishes it, with brand and parent company (filter by state, month, operator).", F),
         ("Operator Map - every name a regulator reports, the brand and parent it maps to, and why. PA, IL and MD report casino licensees only; the app behind each licence is the tracker owner's mapping in data/operator_map_overrides.csv (PA's Penn National iGaming licence is split 30% BetMGM / 50% DraftKings / 15% Fanatics / 5% theScore by assumption).", F),
         ("Data - every statewide number with the regulator's wording and the exact source file.", F),
-        ("Sources - all states, their regulator, link, cadence and update mode: automated (green), delayed (yellow: scraped automatically but the "
-         "regulator's site currently blocks or fails the scheduled run - OH, TN), secondary (orange: Covers.com figures), not covered.", F),
+        ("Sources - all states, their regulator, link, cadence and update mode: automated (green), secondary (orange: Covers.com figures - AZ, CO, KS, KY, ME, MO; "
+         "and OH, TN as a fallback for months their regulator's site fails to serve), not covered.", F),
         ("", F),
         ("METRIC DEFINITIONS (normalised - states use different words; see each number's label)", FB),
         ("Handle - amount wagered. For iGaming this is total wagers, which recycle winnings (much larger than deposits).", F),
