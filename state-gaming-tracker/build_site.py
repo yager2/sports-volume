@@ -71,10 +71,24 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
     # Secondary-source states (combined online + retail from Covers.com): hand-entered
     # official online figures take over only once they cover as many months, so a few
     # typed-in months never wipe out the history.
+    # Covers-only states switch basis by month (combined until Aug 2025, online after):
+    # merge into one online series, filling months without an online figure from the
+    # combined one, and remember which months are combined (comb_months).
+    comb_months = defaultdict(set)
     for st in list(states_with):
         if {"osb", "sb_total"} <= states_with[st]:
             n = lambda prod: len(tot.get((st, prod, "ggr"), {}) or tot.get((st, prod, "handle"), {}))
-            if n("osb") < n("sb_total"):
+            secondary_mix = any(str(u).find("covers.com") >= 0 for (v, u) in tot.get((st, "sb_total", "handle"), {}).values())
+            if secondary_mix:
+                for met in ("handle", "ggr"):
+                    comb = tot.get((st, "sb_total", met), {})
+                    onl = tot.setdefault((st, "osb", met), {})
+                    for p, vu in comb.items():
+                        if p not in onl:
+                            onl[p] = vu
+                            comb_months[st].add(p)
+                states_with[st].discard("sb_total")
+            elif n("osb") < n("sb_total"):
                 states_with[st].discard("osb")
 
     totals, src, combined, est_out, basis_out = {}, {}, set(), {}, {}
@@ -139,7 +153,10 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         "totals": totals,
         "src": src,
         "urls": urls,
-        "combined": sorted(combined),
+        "combined": sorted(combined | set(comb_months)),
+        # months (index into months) whose online-sports figure is online + retail combined,
+        # for states that switch basis; states in "combined" but not here are combined throughout
+        "comb_months": {st: sorted(mi[p] for p in ps if p in mi) for st, ps in comb_months.items()},
         "est": est_out,
         "proxy": proxy,
         "basis": basis_out,

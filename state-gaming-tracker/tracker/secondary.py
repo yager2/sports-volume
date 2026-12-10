@@ -48,9 +48,17 @@ def tables():
     return out
 
 
-def rows_for(state, name, regulator, product="sb_total", scope="online + retail combined"):
-    """Statewide handle + ggr rows for one state, labelled SECONDARY (sb_total unless the
-    Covers figure is known to be online only)."""
+# Covers changed method in September 2025: up to August 2025 its state figures are online +
+# retail combined, from September 2025 online only. Checked against states this tracker
+# downloads directly (IA, IN, LA, NH, PA, RI, WV): every one switches at 2025-09; Kentucky's
+# Aug 2025 article gives total handle $193.1M (= Covers), and Oct 2026 Covers handle equals
+# the KHRGC dashboard's online total.
+ONLINE_FROM = "2025-09"
+
+
+def rows_for(state, name, regulator):
+    """Statewide handle + ggr rows for one state, labelled SECONDARY: product sb_total
+    (online + retail) before ONLINE_FROM, osb (online only) from then on."""
     data = tables().get(name)
     if not data:
         raise RuntimeError(f"{name} not found on {URL}")
@@ -58,11 +66,15 @@ def rows_for(state, name, regulator, product="sb_total", scope="online + retail 
     for p, (h, g) in sorted(data.items()):
         if p < START_PERIOD:
             continue
+        online = p >= ONLINE_FROM
+        product = "osb" if online else "sb_total"
+        scope = ("online only (Covers reports online only from September 2025)" if online
+                 else "online + retail combined (Covers' method until August 2025)")
         for metric, v in (("handle", h), ("ggr", g)):
             if v is not None:
                 rows.append(Row(state, p, product, metric, v, URL,
                                 label=f"SECONDARY: Covers.com betting revenue tracker, compiled from {regulator} "
-                                      f"reports; {scope}. The regulator's site refuses automated downloads."))
+                                      f"reports; {scope}. The regulator does not offer automated downloads."))
     return rows
 
 

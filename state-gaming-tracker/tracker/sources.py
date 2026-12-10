@@ -7,7 +7,7 @@ status:
               the scheduled run, so the newest month can arrive late (stored data is kept)
   secondary - the regulator's site refuses automated downloads, so figures come from a
               secondary publication (Covers.com, compiled from the regulator's reports);
-              online + retail combined, may trail the regulator by a few weeks.
+              combined online + retail up to Aug 2025, online only from Sep 2025; may trail the regulator by a few weeks.
               Official numbers typed into data/manual/<st>.csv take priority.
   manual    - official data exists but can't be fetched automatically
               (bot wall etc.); paste numbers into data/manual/<st>.csv
@@ -60,9 +60,9 @@ SOURCES = [
      "Promos are not deductible; 'NGR' = taxable revenue = win less the 0.25% federal excise tax.", "automated"),
     ("AZ", "Department of Gaming", "OSB, retail SB",
      "https://gaming.az.gov/resources/reports#current-adg-reports", "Monthly PDF (EW Website Revenue Report)",
-     "Gross wagers, payouts, free-bet deduction, adjusted gross receipts, privilege fee", "Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/az.csv replace them.", "secondary"),
+     "Gross wagers, payouts, free-bet deduction, adjusted gross receipts, privilege fee", "Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; combined online + retail up to Aug 2025, online only from Sep 2025), labelled SECONDARY; official numbers entered in data/manual/az.csv replace them.", "secondary"),
     ("CO", "Division of Gaming", "OSB, retail SB",
-     "https://sbg.colorado.gov/sports-betting-monthly-reports", "Monthly PDF summary", "Wagers, GGR, free bets, net sports betting proceeds, tax", "Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/co.csv replace them.", "secondary"),
+     "https://sbg.colorado.gov/sports-betting-monthly-reports", "Monthly PDF summary", "Wagers, GGR, free bets, net sports betting proceeds, tax", "Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; combined online + retail up to Aug 2025, online only from Sep 2025), labelled SECONDARY; official numbers entered in data/manual/co.csv replace them.", "secondary"),
     ("VA", "Virginia Lottery", "OSB + retail SB (combined)",
      "https://rga.lis.virginia.gov/Published/2026/RD532 (monthly 'Sports Betting Report' letters to the General Assembly)", "Monthly PDF letter",
      "Wagers, winnings, eligible promotions, voids, AGR, tax", "No online/retail split. New letters found by probing RD numbers.", "automated"),
@@ -86,20 +86,20 @@ SOURCES = [
      "https://www.rilot.com/en-us/about-us/financials.html", "Fiscal-year PDFs (Sportsbook Summary, iGaming Website Data)",
      "Write/wagers, payouts/prizes, book revenue / NGR", "No promo figures.", "automated"),
     ("KS", "Kansas Lottery", "OSB, retail SB",
-     "https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/", "Monthly PDF (summary + detail)", "Settled wagers, promo deductions, net revenue, state share", "Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/ks.csv replace them.", "secondary"),
+     "https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/", "Monthly PDF (summary + detail)", "Settled wagers, promo deductions, net revenue, state share", "Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; combined online + retail up to Aug 2025, online only from Sep 2025), labelled SECONDARY; official numbers entered in data/manual/ks.csv replace them.", "secondary"),
     ("IA", "Racing and Gaming Commission", "OSB, retail SB",
      "https://irgc.iowa.gov/publications-reports/sports-wagering-revenue", "Monthly PDF by casino (+ FY PDFs in archive)", "Handle, payouts, net receipts, state tax", "No promo figures.", "automated"),
     ("KY", "Horse Racing and Gaming Corp.", "OSB, retail SB",
      "https://public.tableau.com/app/profile/khrc.sports.wagering/viz/SportsWageringMarketReport/SWStory", "Tableau Public dashboard",
-     "Handle, AGR, excise tax", "Published only as a Tableau dashboard with downloads switched off by the publisher. Figures come from Covers.com's betting revenue tracker (compiled from these reports), labelled SECONDARY. Covers' Kentucky figures are ONLINE ONLY: Oct 2026 handle $325,070,381 vs the dashboard's online Grand Total $325,070,382. The dashboard also shows online by app (FanDuel, DraftKings, bet365...), readable on screen but not downloadable; official numbers entered in data/manual/ky.csv replace Covers'.", "secondary"),
+     "Handle, AGR, excise tax", "Published only as a Tableau dashboard with downloads switched off by the publisher. Figures come from Covers.com's betting revenue tracker (compiled from these reports), labelled SECONDARY. Covers' Kentucky figures are online only from Sep 2025 (Oct 2026 handle $325,070,381 vs the dashboard's online Grand Total $325,070,382) and combined before (Aug 2025: $193.1M = online $187.5M + retail $5.5M). The dashboard also shows online by app (FanDuel, DraftKings, bet365...), readable on screen but not downloadable; official numbers entered in data/manual/ky.csv replace Covers'.", "secondary"),
     ("LA", "State Police - Gaming Enforcement (Gaming Audit)", "OSB, retail SB",
      "https://lsp.org/about/leadershipsections/bureau-of-investigation/gaming-enforcement-division/gaming-revenue-reports/", "Monthly xlsx + PDF (mobile, retail), FY history sheets",
      "Wagers written, promo deduction, net proceeds, taxes paid", "", "automated"),
     ("ME", "Gambling Control Unit", "OSB",
      "https://www.maine.gov/dps/gcu/sports-wagering/sports-wagering-revenue", "Monthly PDF per operator",
-     "Handle, GGR, promo, AGR", "iGaming legalised 2026 but not launched as of Dec 2026. Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/me.csv replace them.", "secondary"),
+     "Handle, GGR, promo, AGR", "iGaming legalised 2026 but not launched as of Dec 2026. Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; combined online + retail up to Aug 2025, online only from Sep 2025), labelled SECONDARY; official numbers entered in data/manual/me.csv replace them.", "secondary"),
     ("MO", "Gaming Commission", "OSB, retail SB",
-     "http://mgc.dps.mo.gov/SportsWagering/sw_financials/rb_SWFin_main.html", "Monthly PDF", "Handle, promo credits, revenue, tax", "Launched Dec 2025. Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/mo.csv replace them.", "secondary"),
+     "http://mgc.dps.mo.gov/SportsWagering/sw_financials/rb_SWFin_main.html", "Monthly PDF", "Handle, promo credits, revenue, tax", "Launched Dec 2025. Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; combined online + retail up to Aug 2025, online only from Sep 2025), labelled SECONDARY; official numbers entered in data/manual/mo.csv replace them.", "secondary"),
     ("DC", "Office of Lottery and Gaming (OLG)", "OSB (Class C), stadium + retail SB (Class A/B)",
      "https://dclottery.com/olg/financials", "Monthly HTML page per month, by licensee",
      "Handle, payouts, GGR, tax",
@@ -146,7 +146,7 @@ def write_markdown(path):
     order = {"automated": 0, "delayed": 1, "secondary": 2, "manual": 3, "todo": 4, "none": 5}
     head = {"automated": "Automated (scraped every run)",
             "delayed": "Automated, but may be delayed (regulator site blocks or fails the scheduled run)",
-            "secondary": "Secondary source (regulator blocks downloads; Covers.com figures: online + retail combined, except OH/TN online)",
+            "secondary": "Secondary source (regulator blocks downloads; Covers.com figures: online only from Sep 2025, online + retail before)",
             "manual": "Manual entry (official data exists but blocks automated download)",
             "todo": "Source identified, not automated yet",
             "none": "No usable public data"}
