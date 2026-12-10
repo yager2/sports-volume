@@ -23298,144 +23298,672 @@ NH,2026-10,retail_sb,TOTAL,handle,9340709.0,Handle,https://assets.ctfassets.net/
 NH,2026-10,retail_sb,TOTAL,tax,175381.0,State Rev Share,https://assets.ctfassets.net/1h4s33nxm7rw/s0iZPmKwJOBrmYjDGzHIW/8819478290055876af6a1bf9457165e2/Sports_Betting_Summary_FY27.pdf
 NJ,2024-01,igaming,TOTAL,ggr,183281386.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/January2024.pdf
 NJ,2024-01,igaming,TOTAL,promo,17152639.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/January2024.pdf
+NJ,2024-01,igaming,Bally Bet,ggr,5511248.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Bet365,ggr,1066215.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,BetFanatics,ggr,0.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,BetMGM,ggr,21386317.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,BetRivers,ggr,6690177.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Betway,ggr,237329.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Borgata,ggr,17801996.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Caesars Palace,ggr,10302299.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Discontinued Brands (b),ggr,2987794.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,DraftKings,ggr,40818130.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,ESPN Bet,ggr,3864953.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,FanDuel,ggr,39347270.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Golden Nugget,ggr,5958102.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Hard Rock Bet,ggr,7882800.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Harrah's Casino,ggr,1146879.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Jackpocket,ggr,210039.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Jackpot City,ggr,0.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Mohegan Sun,ggr,978368.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Monopoly,ggr,1883077.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Ocean,ggr,2205410.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Pala/Stardust,ggr,829203.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Party Poker,ggr,1513440.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Parx,ggr,1012417.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Playstar,ggr,1483524.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,PokerStars,ggr,1553269.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Resorts Casino,ggr,2057278.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Tropicana Casino,ggr,2918946.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,WSOP,ggr,1145573.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,igaming,Wheel of Fortune,ggr,489333.0,Internet Gaming Win Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
 NJ,2024-01,igaming_poker,TOTAL,ggr,2487488.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/January2024.pdf
 NJ,2024-01,osb,TOTAL,ggr,166861567.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/January2024.pdf
 NJ,2024-01,osb,TOTAL,handle,1671566914.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/January2024.pdf
 NJ,2024-01,osb,TOTAL,ngr,166887668.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/January2024.pdf
 NJ,2024-01,osb,TOTAL,promo,-1515.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/January2024.pdf
 NJ,2024-01,osb,TOTAL,tax,21826195.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/January2024.pdf
+NJ,2024-01,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,Bet365,ggr,3753622.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,BetFanatics,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,BetMGM,ggr,6924872.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,BetParx,ggr,216207.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,BetRivers,ggr,1250503.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,Borgata,ggr,1113783.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,Caesars Sportsbook,ggr,2945515.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,Discontinued Brands (b),ggr,29505980.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,DraftKings,ggr,40255187.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,ESPN Bet,ggr,-1405852.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,FanDuel,ggr,80725429.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,Hard Rock Bet,ggr,994450.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,Prime,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2024-01,osb,SportTrade,ggr,581871.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the January 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
 NJ,2024-01,retail_sb,TOTAL,ggr,3896767.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/January2024.pdf
 NJ,2024-01,retail_sb,TOTAL,handle,47603174.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/January2024.pdf
 NJ,2024-01,sb_total,TOTAL,ggr,170758334.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/January2024.pdf
 NJ,2024-01,sb_total,TOTAL,handle,1719170088.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/January2024.pdf
 NJ,2024-02,igaming,TOTAL,ggr,182334796.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/February2024.pdf
 NJ,2024-02,igaming,TOTAL,promo,15635413.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/February2024.pdf
+NJ,2024-02,igaming,Bally Bet,ggr,5977503.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Bet365,ggr,1127749.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,BetFanatics,ggr,0.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,BetMGM,ggr,20763541.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,BetRivers,ggr,5696665.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Betway,ggr,290930.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Borgata,ggr,16331782.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Caesars Palace,ggr,11447243.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Discontinued Brands (b),ggr,3210512.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,DraftKings,ggr,40688907.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,ESPN Bet,ggr,3521452.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,FanDuel,ggr,39967273.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Golden Nugget,ggr,5524313.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Hard Rock Bet,ggr,8827602.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Harrah's Casino,ggr,1193163.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Jackpocket,ggr,802840.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Jackpot City,ggr,0.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Mohegan Sun,ggr,758754.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Monopoly,ggr,1650732.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Ocean,ggr,2304409.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Pala/Stardust,ggr,734625.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Party Poker,ggr,1742506.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Parx,ggr,995231.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Playstar,ggr,1574886.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,PokerStars,ggr,1326503.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Resorts Casino,ggr,1711886.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Tropicana Casino,ggr,2773447.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,WSOP,ggr,949174.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,igaming,Wheel of Fortune,ggr,441168.0,Internet Gaming Win Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
 NJ,2024-02,igaming_poker,TOTAL,ggr,2292588.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/February2024.pdf
 NJ,2024-02,osb,TOTAL,ggr,65452945.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/February2024.pdf
 NJ,2024-02,osb,TOTAL,handle,1043234576.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/February2024.pdf
 NJ,2024-02,osb,TOTAL,ngr,65503599.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/February2024.pdf
 NJ,2024-02,osb,TOTAL,promo,-1515.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/February2024.pdf
 NJ,2024-02,osb,TOTAL,tax,8939967.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/February2024.pdf
+NJ,2024-02,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,Bet365,ggr,2985079.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,BetFanatics,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,BetMGM,ggr,4158199.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,BetParx,ggr,178970.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,BetRivers,ggr,281334.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,Borgata,ggr,273867.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,Caesars Sportsbook,ggr,2235791.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,Discontinued Brands (b),ggr,6862260.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,DraftKings,ggr,24247106.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,ESPN Bet,ggr,-2465000.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,FanDuel,ggr,26634160.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,Hard Rock Bet,ggr,475074.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,Prime,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2024-02,osb,SportTrade,ggr,-413895.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the February 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
 NJ,2024-02,retail_sb,TOTAL,ggr,2111441.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/February2024.pdf
 NJ,2024-02,retail_sb,TOTAL,handle,37937259.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/February2024.pdf
 NJ,2024-02,sb_total,TOTAL,ggr,67564386.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/February2024.pdf
 NJ,2024-02,sb_total,TOTAL,handle,1081171835.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/February2024.pdf
 NJ,2024-03,igaming,TOTAL,ggr,197195071.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/March2024.pdf
 NJ,2024-03,igaming,TOTAL,promo,16262102.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/March2024.pdf
+NJ,2024-03,igaming,Bally Bet,ggr,6341563.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Bet365,ggr,1336637.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,BetFanatics,ggr,0.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,BetMGM,ggr,22141133.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,BetRivers,ggr,7299433.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Borgata,ggr,18158105.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Caesars Palace,ggr,13112671.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Discontinued Brands (b),ggr,3149498.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,DraftKings,ggr,41189450.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,ESPN Bet,ggr,3260209.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,FanDuel,ggr,41577477.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Golden Nugget,ggr,7934817.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Hard Rock Bet,ggr,9003059.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Harrah's Casino,ggr,1328581.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Jackpocket,ggr,969726.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Jackpot City,ggr,115907.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Mohegan Sun,ggr,1087850.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Monopoly,ggr,1866713.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Ocean,ggr,2515187.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Pala/Stardust,ggr,795980.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Party Poker,ggr,1991751.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Parx,ggr,1291002.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Playstar,ggr,1823752.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,PokerStars,ggr,1407522.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Resorts Casino,ggr,1935095.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Spin Palace,ggr,199328.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Tropicana Casino,ggr,3352763.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,WSOP,ggr,1273133.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,igaming,Wheel of Fortune,ggr,736729.0,Internet Gaming Win Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
 NJ,2024-03,igaming_poker,TOTAL,ggr,2358271.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/March2024.pdf
 NJ,2024-03,osb,TOTAL,ggr,85659373.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/March2024.pdf
 NJ,2024-03,osb,TOTAL,handle,1285251244.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/March2024.pdf
 NJ,2024-03,osb,TOTAL,ngr,85666869.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/March2024.pdf
 NJ,2024-03,osb,TOTAL,promo,-1515.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/March2024.pdf
 NJ,2024-03,osb,TOTAL,tax,10713035.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/March2024.pdf
+NJ,2024-03,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,Bet365,ggr,3052522.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,BetFanatics,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,BetMGM,ggr,5894475.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,BetParx,ggr,232242.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,BetRivers,ggr,939959.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,Borgata,ggr,219444.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,Caesars Sportsbook,ggr,3486456.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,Discontinued Brands (b),ggr,20606027.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,DraftKings,ggr,17582183.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,ESPN Bet,ggr,4294677.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,FanDuel,ggr,29533888.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,Hard Rock Bet,ggr,7351.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,Prime,ggr,-1958.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2024-03,osb,SportTrade,ggr,-187893.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the March 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
 NJ,2024-03,retail_sb,TOTAL,ggr,4028598.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/March2024.pdf
 NJ,2024-03,retail_sb,TOTAL,handle,43759584.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/March2024.pdf
 NJ,2024-03,sb_total,TOTAL,ggr,89687971.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/March2024.pdf
 NJ,2024-03,sb_total,TOTAL,handle,1329010828.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/March2024.pdf
 NJ,2024-04,igaming,TOTAL,ggr,187879067.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/April2024.pdf
 NJ,2024-04,igaming,TOTAL,promo,16022166.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/April2024.pdf
+NJ,2024-04,igaming,Bally Bet,ggr,5782576.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Bet365,ggr,1366337.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,BetFanatics,ggr,0.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,BetMGM,ggr,23184189.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,BetRivers,ggr,6874855.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Borgata,ggr,17594111.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Caesars Palace,ggr,11350554.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Discontinued Brands (b),ggr,2484882.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,DraftKings,ggr,39238978.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,ESPN Bet,ggr,3324547.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,FanDuel,ggr,39063216.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Golden Nugget,ggr,6711779.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Hard Rock Bet,ggr,8881657.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Harrah's Casino,ggr,1133605.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Jackpocket,ggr,1584574.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Jackpot City,ggr,25348.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Mohegan Sun,ggr,1189180.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Monopoly,ggr,1696962.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Ocean,ggr,2171438.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Pala/Stardust,ggr,950919.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Party Poker,ggr,1868784.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Parx,ggr,1055662.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Playstar,ggr,2357442.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,PokerStars,ggr,1545396.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Resorts Casino,ggr,2214128.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Spin Palace,ggr,429175.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Tropicana Casino,ggr,2318071.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,WSOP,ggr,929836.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,igaming,Wheel of Fortune,ggr,550866.0,Internet Gaming Win Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
 NJ,2024-04,igaming_poker,TOTAL,ggr,2295974.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/April2024.pdf
 NJ,2024-04,osb,TOTAL,ggr,104296629.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/April2024.pdf
 NJ,2024-04,osb,TOTAL,handle,1009565037.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/April2024.pdf
 NJ,2024-04,osb,TOTAL,ngr,104884432.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/April2024.pdf
 NJ,2024-04,osb,TOTAL,promo,-1515.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/April2024.pdf
 NJ,2024-04,osb,TOTAL,tax,13554569.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/April2024.pdf
+NJ,2024-04,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,Bet365,ggr,3271805.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,BetFanatics,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,BetMGM,ggr,4803441.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,BetParx,ggr,33840.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,BetRivers,ggr,624258.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,Borgata,ggr,584922.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,Caesars Sportsbook,ggr,1762482.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,Discontinued Brands (b),ggr,33631293.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,DraftKings,ggr,18918917.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,ESPN Bet,ggr,2063526.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,FanDuel,ggr,37852363.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,Hard Rock Bet,ggr,464993.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,Prime,ggr,31634.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2024-04,osb,SportTrade,ggr,253155.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the April 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
 NJ,2024-04,retail_sb,TOTAL,ggr,1931308.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/April2024.pdf
 NJ,2024-04,retail_sb,TOTAL,handle,34718551.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/April2024.pdf
 NJ,2024-04,sb_total,TOTAL,ggr,106227937.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/April2024.pdf
 NJ,2024-04,sb_total,TOTAL,handle,1044283588.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/April2024.pdf
 NJ,2024-05,igaming,TOTAL,ggr,192072857.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/May2024.pdf
 NJ,2024-05,igaming,TOTAL,promo,18097777.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/May2024.pdf
+NJ,2024-05,igaming,Bally Bet,ggr,5853692.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Bet365,ggr,1411714.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,BetFanatics,ggr,963543.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,BetMGM,ggr,22781335.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,BetRivers,ggr,7220115.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Borgata,ggr,18026418.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Caesars Palace,ggr,12372232.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Discontinued Brands (b),ggr,1630405.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,DraftKings,ggr,42228550.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,ESPN Bet,ggr,2425265.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,FanDuel,ggr,40001890.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Golden Nugget,ggr,6730445.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Hard Rock Bet,ggr,8990471.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Harrah's Casino,ggr,1254856.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Jackpocket,ggr,1515461.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Jackpot City,ggr,338967.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Mohegan Sun,ggr,1036067.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Monopoly,ggr,1712633.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Ocean,ggr,2485318.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Pala/Stardust,ggr,1015675.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Party Poker,ggr,1436753.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Parx,ggr,1041739.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Playstar,ggr,2044646.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,PokerStars,ggr,1464877.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Resorts Casino,ggr,2110340.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Spin Palace,ggr,211114.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Tropicana Casino,ggr,2350754.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,WSOP,ggr,725738.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,igaming,Wheel of Fortune,ggr,691844.0,Internet Gaming Win Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
 NJ,2024-05,igaming_poker,TOTAL,ggr,2157523.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/May2024.pdf
 NJ,2024-05,osb,TOTAL,ggr,77689182.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/May2024.pdf
 NJ,2024-05,osb,TOTAL,handle,801473576.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/May2024.pdf
 NJ,2024-05,osb,TOTAL,ngr,79078427.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/May2024.pdf
 NJ,2024-05,osb,TOTAL,promo,-1515.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/May2024.pdf
 NJ,2024-05,osb,TOTAL,tax,10209081.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/May2024.pdf
+NJ,2024-05,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,Bet365,ggr,3526596.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,BetFanatics,ggr,2021293.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,BetMGM,ggr,4967921.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,BetParx,ggr,223793.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,BetRivers,ggr,1170177.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,Borgata,ggr,653542.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,Caesars Sportsbook,ggr,2972695.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,Discontinued Brands (b),ggr,173481.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,DraftKings,ggr,22088570.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,ESPN Bet,ggr,2630934.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,FanDuel,ggr,36661269.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,Hard Rock Bet,ggr,404794.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,Prime,ggr,171740.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2024-05,osb,SportTrade,ggr,22377.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the May 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
 NJ,2024-05,retail_sb,TOTAL,ggr,1061801.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/May2024.pdf
 NJ,2024-05,retail_sb,TOTAL,handle,37472481.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/May2024.pdf
 NJ,2024-05,sb_total,TOTAL,ggr,78750983.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/May2024.pdf
 NJ,2024-05,sb_total,TOTAL,handle,838946057.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/May2024.pdf
 NJ,2024-06,igaming,TOTAL,ggr,186847052.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/June2024.pdf
 NJ,2024-06,igaming,TOTAL,promo,11502919.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/June2024.pdf
+NJ,2024-06,igaming,Bally Bet,ggr,5839019.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Bet365,ggr,1117169.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,BetFanatics,ggr,1844790.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,BetMGM,ggr,22314799.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,BetRivers,ggr,6944975.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Borgata,ggr,17853987.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Caesars Palace,ggr,11344088.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Discontinued Brands (b),ggr,1003663.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,DraftKings,ggr,41033491.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,ESPN Bet,ggr,3265337.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,FanDuel,ggr,35975523.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Golden Nugget,ggr,7792420.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Hard Rock Bet,ggr,9593197.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Harrah's Casino,ggr,814393.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Jackpocket,ggr,1407228.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Jackpot City,ggr,393831.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Mohegan Sun,ggr,1080729.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Monopoly,ggr,1531955.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Ocean,ggr,2023053.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Pala/Stardust,ggr,648018.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Party Poker,ggr,1482998.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Parx,ggr,1268654.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Playstar,ggr,1920338.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,PokerStars,ggr,1377285.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Resorts Casino,ggr,1836820.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Spin Palace,ggr,396223.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Tropicana Casino,ggr,2754532.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,WSOP,ggr,1403987.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,igaming,Wheel of Fortune,ggr,584550.0,Internet Gaming Win Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
 NJ,2024-06,igaming_poker,TOTAL,ggr,2475349.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/June2024.pdf
 NJ,2024-06,osb,TOTAL,ggr,58877386.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/June2024.pdf
 NJ,2024-06,osb,TOTAL,handle,718951632.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/June2024.pdf
 NJ,2024-06,osb,TOTAL,ngr,59391787.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/June2024.pdf
 NJ,2024-06,osb,TOTAL,promo,-1414.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/June2024.pdf
 NJ,2024-06,osb,TOTAL,tax,7718599.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/June2024.pdf
+NJ,2024-06,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,Bet365,ggr,3359835.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,BetFanatics,ggr,1780482.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,BetMGM,ggr,3659154.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,BetParx,ggr,152284.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,BetRivers,ggr,686954.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,Borgata,ggr,334253.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,Caesars Sportsbook,ggr,2059988.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,Discontinued Brands (b),ggr,537046.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,DraftKings,ggr,14357001.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,ESPN Bet,ggr,1682312.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,FanDuel,ggr,29147618.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,Hard Rock Bet,ggr,1192177.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,Prime,ggr,-206598.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2024-06,osb,SportTrade,ggr,134880.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the June 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
 NJ,2024-06,retail_sb,TOTAL,ggr,1189541.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/June2024.pdf
 NJ,2024-06,retail_sb,TOTAL,handle,29466333.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/June2024.pdf
 NJ,2024-06,sb_total,TOTAL,ggr,60066927.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/June2024.pdf
 NJ,2024-06,sb_total,TOTAL,handle,748417965.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/June2024.pdf
 NJ,2024-07,igaming,TOTAL,ggr,195395847.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/July2024.pdf
 NJ,2024-07,igaming,TOTAL,promo,18024473.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/July2024.pdf
+NJ,2024-07,igaming,Bally Bet,ggr,5707197.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Bet365,ggr,1669923.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,BetFanatics,ggr,2452037.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,BetMGM,ggr,25262988.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,BetRivers,ggr,6528522.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Borgata,ggr,18774803.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Caesars Palace,ggr,12185659.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Discontinued Brands (b),ggr,3054.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,DraftKings,ggr,41668119.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,ESPN Bet,ggr,2780711.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,FanDuel,ggr,37761067.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Golden Nugget,ggr,8679224.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Hard Rock Bet,ggr,10353857.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Harrah's Casino,ggr,1224618.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Jackpocket,ggr,970669.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Jackpot City,ggr,417876.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Mohegan Sun,ggr,1199012.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Monopoly,ggr,1628199.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Ocean,ggr,1553782.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Pala/Stardust,ggr,938633.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Party Poker,ggr,1369322.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Parx,ggr,1271499.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Playstar,ggr,2490233.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,PokerStars,ggr,1379929.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Resorts Casino,ggr,1941427.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Spin Palace,ggr,157848.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Tropicana Casino,ggr,2674231.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,WSOP,ggr,1646525.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,igaming,Wheel of Fortune,ggr,704883.0,Internet Gaming Win Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
 NJ,2024-07,igaming_poker,TOTAL,ggr,2635693.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/July2024.pdf
 NJ,2024-07,osb,TOTAL,ggr,77951908.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/July2024.pdf
 NJ,2024-07,osb,TOTAL,handle,624272786.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/July2024.pdf
 NJ,2024-07,osb,TOTAL,ngr,78055127.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/July2024.pdf
 NJ,2024-07,osb,TOTAL,promo,-1515.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/July2024.pdf
 NJ,2024-07,osb,TOTAL,tax,10143276.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/July2024.pdf
+NJ,2024-07,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,Bet365,ggr,3029262.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,BetFanatics,ggr,2661170.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,BetMGM,ggr,5248028.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,BetParx,ggr,147724.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,BetRivers,ggr,928369.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,Borgata,ggr,789471.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,Caesars Sportsbook,ggr,3362117.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,Discontinued Brands (b),ggr,117614.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,DraftKings,ggr,25947164.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,ESPN Bet,ggr,2437139.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,FanDuel,ggr,31932815.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,Hard Rock Bet,ggr,1152267.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,Prime,ggr,398061.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2024-07,osb,SportTrade,ggr,-199293.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the July 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
 NJ,2024-07,retail_sb,TOTAL,ggr,2075312.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/July2024.pdf
 NJ,2024-07,retail_sb,TOTAL,handle,28002738.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/July2024.pdf
 NJ,2024-07,sb_total,TOTAL,ggr,80027220.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/July2024.pdf
 NJ,2024-07,sb_total,TOTAL,handle,652275524.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/July2024.pdf
 NJ,2024-08,igaming,TOTAL,ggr,198377828.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/August2024.pdf
 NJ,2024-08,igaming,TOTAL,promo,18221964.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/August2024.pdf
+NJ,2024-08,igaming,Bally Bet,ggr,5610243.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Bet365,ggr,1354274.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,BetFanatics,ggr,2610999.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,BetMGM,ggr,22162665.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,BetRivers,ggr,5873509.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Borgata,ggr,20295091.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Caesars Palace,ggr,14021440.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Discontinued Brands (b),ggr,0.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,DraftKings,ggr,43221374.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,ESPN Bet,ggr,3213500.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,FanDuel,ggr,41331301.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Golden Nugget,ggr,6696947.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Hard Rock Bet,ggr,9938704.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Harrah's Casino,ggr,1071636.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Jackpocket,ggr,1763812.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Jackpot City,ggr,608713.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Mohegan Sun,ggr,1142008.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Monopoly,ggr,1507756.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Ocean,ggr,1479599.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Pala/Stardust,ggr,1043655.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Party Poker,ggr,1477884.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Parx,ggr,1168687.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Playstar,ggr,2347584.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,PokerStars,ggr,1290882.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Resorts Casino,ggr,2141521.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Spin Palace,ggr,520825.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Tropicana Casino,ggr,2461529.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,WSOP,ggr,1243527.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,igaming,Wheel of Fortune,ggr,778163.0,Internet Gaming Win Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
 NJ,2024-08,igaming_poker,TOTAL,ggr,2397732.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/August2024.pdf
 NJ,2024-08,osb,TOTAL,ggr,60292665.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/August2024.pdf
 NJ,2024-08,osb,TOTAL,handle,666309360.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/August2024.pdf
 NJ,2024-08,osb,TOTAL,ngr,60369825.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/August2024.pdf
 NJ,2024-08,osb,TOTAL,promo,-1414.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/August2024.pdf
 NJ,2024-08,osb,TOTAL,tax,7848107.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/August2024.pdf
+NJ,2024-08,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,Bet365,ggr,3522015.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,BetFanatics,ggr,3396453.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,BetMGM,ggr,4461393.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,BetParx,ggr,209227.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,BetRivers,ggr,939161.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,Borgata,ggr,935840.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,Caesars Sportsbook,ggr,2855484.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,Discontinued Brands (b),ggr,-56828.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,DraftKings,ggr,15482629.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,ESPN Bet,ggr,2736610.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,FanDuel,ggr,24216476.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,Hard Rock Bet,ggr,1315586.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,Prime,ggr,227408.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2024-08,osb,SportTrade,ggr,51211.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the August 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
 NJ,2024-08,retail_sb,TOTAL,ggr,2433778.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/August2024.pdf
 NJ,2024-08,retail_sb,TOTAL,handle,32530347.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/August2024.pdf
 NJ,2024-08,sb_total,TOTAL,ggr,62726443.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/August2024.pdf
 NJ,2024-08,sb_total,TOTAL,handle,698839707.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/August2024.pdf
 NJ,2024-09,igaming,TOTAL,ggr,208117642.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/September2024.pdf
 NJ,2024-09,igaming,TOTAL,promo,18569428.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/September2024.pdf
+NJ,2024-09,igaming,Bally Bet,ggr,5389852.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Bet365,ggr,1434106.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,BetFanatics,ggr,2745772.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,BetMGM,ggr,26008814.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,BetRivers,ggr,6649134.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Borgata,ggr,19095147.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Caesars Palace,ggr,12534151.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Discontinued Brands (b),ggr,-4669.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,DraftKings,ggr,45828904.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,ESPN Bet,ggr,2559370.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,FanDuel,ggr,45333648.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Golden Nugget,ggr,8913425.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Hard Rock Bet,ggr,10840437.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Harrah's Casino,ggr,951661.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Jackpocket,ggr,1574804.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Jackpot City,ggr,424058.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Mohegan Sun,ggr,1098192.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Monopoly,ggr,1146368.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Ocean,ggr,1666751.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Pala/Stardust,ggr,882313.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Party Poker,ggr,1383309.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Parx,ggr,1063581.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Playstar,ggr,2147060.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,PokerStars,ggr,1347057.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Resorts Casino,ggr,2035285.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Spin Palace,ggr,478510.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Tropicana Casino,ggr,2568535.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,WSOP,ggr,1227533.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,igaming,Wheel of Fortune,ggr,794534.0,Internet Gaming Win Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
 NJ,2024-09,igaming_poker,TOTAL,ggr,2233000.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/September2024.pdf
 NJ,2024-09,osb,TOTAL,ggr,111485387.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/September2024.pdf
 NJ,2024-09,osb,TOTAL,handle,1031241396.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/September2024.pdf
 NJ,2024-09,osb,TOTAL,ngr,111544864.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/September2024.pdf
 NJ,2024-09,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/September2024.pdf
 NJ,2024-09,osb,TOTAL,tax,14502030.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/September2024.pdf
+NJ,2024-09,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,Bet365,ggr,4809434.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,BetFanatics,ggr,2464524.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,BetMGM,ggr,7813005.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,BetParx,ggr,54266.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,BetRivers,ggr,1407075.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,Borgata,ggr,1009616.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,Caesars Sportsbook,ggr,4232294.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,Discontinued Brands (b),ggr,-116259.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,DraftKings,ggr,36569895.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,ESPN Bet,ggr,2528432.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,FanDuel,ggr,48757471.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,Hard Rock Bet,ggr,2033565.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,Prime,ggr,57321.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2024-09,osb,SportTrade,ggr,-135252.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the September 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
 NJ,2024-09,retail_sb,TOTAL,ggr,8070947.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/September2024.pdf
 NJ,2024-09,retail_sb,TOTAL,handle,58460017.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/September2024.pdf
 NJ,2024-09,sb_total,TOTAL,ggr,119556334.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/September2024.pdf
 NJ,2024-09,sb_total,TOTAL,handle,1089701413.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/September2024.pdf
 NJ,2024-10,igaming,TOTAL,ggr,213630006.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/October2024.pdf
 NJ,2024-10,igaming,TOTAL,promo,18534101.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/October2024.pdf
+NJ,2024-10,igaming,Bally Bet,ggr,4818540.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Bet365,ggr,1587500.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,BetFanatics,ggr,3722390.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,BetMGM,ggr,25498472.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,BetRivers,ggr,6921944.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Borgata,ggr,16463851.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Caesars Palace,ggr,14637401.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Discontinued Brands (b),ggr,0.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,DraftKings,ggr,45619219.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,ESPN Bet,ggr,3181853.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,FanDuel,ggr,48276474.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Golden Nugget,ggr,10520157.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Hard Rock Bet,ggr,10351396.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Harrah's Casino,ggr,821975.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Jackpocket,ggr,1848249.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Jackpot City,ggr,756220.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Mohegan Sun,ggr,815422.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Monopoly,ggr,1385299.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Ocean,ggr,1885021.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Pala/Stardust,ggr,1016438.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Party Poker,ggr,1483648.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Parx,ggr,1278486.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Playstar,ggr,2551003.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,PokerStars,ggr,1155855.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Resorts Casino,ggr,2196142.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Spin Palace,ggr,613421.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Tropicana Casino,ggr,2250212.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,WSOP,ggr,1218774.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,igaming,Wheel of Fortune,ggr,754644.0,Internet Gaming Win Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
 NJ,2024-10,igaming_poker,TOTAL,ggr,2349038.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/October2024.pdf
 NJ,2024-10,osb,TOTAL,ggr,75892758.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/October2024.pdf
 NJ,2024-10,osb,TOTAL,handle,1087890557.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/October2024.pdf
 NJ,2024-10,osb,TOTAL,ngr,75910453.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/October2024.pdf
 NJ,2024-10,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/October2024.pdf
 NJ,2024-10,osb,TOTAL,tax,9868363.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/October2024.pdf
+NJ,2024-10,osb,Bally Bet,ggr,0.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,Bet365,ggr,3658506.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,BetFanatics,ggr,1639251.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,BetMGM,ggr,7262990.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,BetParx,ggr,128692.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,BetRivers,ggr,930826.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,Borgata,ggr,700718.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,Caesars Sportsbook,ggr,3651505.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,Discontinued Brands (b),ggr,-9322.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,DraftKings,ggr,22233491.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,ESPN Bet,ggr,1583171.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,FanDuel,ggr,34834326.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,Hard Rock Bet,ggr,-1016114.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,Prime,ggr,214513.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2024-10,osb,SportTrade,ggr,80205.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the October 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
 NJ,2024-10,retail_sb,TOTAL,ggr,1570642.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/October2024.pdf
 NJ,2024-10,retail_sb,TOTAL,handle,43793809.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/October2024.pdf
 NJ,2024-10,sb_total,TOTAL,ggr,77463400.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/October2024.pdf
 NJ,2024-10,sb_total,TOTAL,handle,1131684366.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/October2024.pdf
 NJ,2024-11,igaming,TOTAL,ggr,214021732.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/November2024.pdf
 NJ,2024-11,igaming,TOTAL,promo,16314493.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/November2024.pdf
+NJ,2024-11,igaming,Bally Bet,ggr,4360446.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Bet365,ggr,1646665.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,BetFanatics,ggr,4434506.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,BetMGM,ggr,27544091.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,BetRivers,ggr,6000473.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Borgata,ggr,22156618.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Caesars Palace,ggr,13199420.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Discontinued Brands (b),ggr,0.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,DraftKings,ggr,42157663.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,ESPN Bet,ggr,2851197.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,FanDuel,ggr,47861010.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Golden Nugget,ggr,9563952.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Hard Rock Bet,ggr,9780985.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Harrah's Casino,ggr,929925.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Jackpocket,ggr,1377376.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Jackpot City,ggr,987609.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Mohegan Sun,ggr,1133344.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Monopoly,ggr,989460.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Ocean,ggr,1596205.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Pala/Stardust,ggr,1056239.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Party Poker,ggr,1784720.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Parx,ggr,1162461.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Playstar,ggr,3041742.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,PokerStars,ggr,1159187.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Resorts Casino,ggr,1760733.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Spin Palace,ggr,817107.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Tropicana Casino,ggr,2935865.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,WSOP,ggr,890713.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,igaming,Wheel of Fortune,ggr,842020.0,Internet Gaming Win Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
 NJ,2024-11,igaming_poker,TOTAL,ggr,2346852.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/November2024.pdf
 NJ,2024-11,osb,TOTAL,ggr,114863588.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/November2024.pdf
 NJ,2024-11,osb,TOTAL,handle,1171778677.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/November2024.pdf
 NJ,2024-11,osb,TOTAL,ngr,114876249.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/November2024.pdf
 NJ,2024-11,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/November2024.pdf
 NJ,2024-11,osb,TOTAL,tax,14971707.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/November2024.pdf
+NJ,2024-11,osb,Bally Bet,ggr,100336.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,Bet365,ggr,5914171.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,BetFanatics,ggr,3683364.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,BetMGM,ggr,9379114.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,BetParx,ggr,-115995.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,BetRivers,ggr,1337791.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,Borgata,ggr,991759.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,Caesars Sportsbook,ggr,4789430.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,Discontinued Brands (b),ggr,-68033.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,DraftKings,ggr,35641932.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,ESPN Bet,ggr,2233024.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,FanDuel,ggr,49381812.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,Hard Rock Bet,ggr,1674494.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,Prime,ggr,-173343.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2024-11,osb,SportTrade,ggr,93732.0,Online Sports Wagering Gross Revenue Comparison - prior-year column of the November 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
 NJ,2024-11,retail_sb,TOTAL,ggr,4099076.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/November2024.pdf
 NJ,2024-11,retail_sb,TOTAL,handle,53104435.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/November2024.pdf
 NJ,2024-11,sb_total,TOTAL,ggr,118962664.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/November2024.pdf
 NJ,2024-11,sb_total,TOTAL,handle,1224883112.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/November2024.pdf
 NJ,2024-12,igaming,TOTAL,ggr,228010888.0,Internet Gaming Win,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/December2024.pdf
 NJ,2024-12,igaming,TOTAL,promo,20346107.0,Promotional Gaming Credits Wagered - Internet (sum of DGE-105),https://www.nj.gov/oag/ge/docs/Financials/IGRTaxReturns/2024/December2024.pdf
+NJ,2024-12,igaming,Bally Bet,ggr,4464780.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Bet365,ggr,1795491.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,BetFanatics,ggr,3531300.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,BetMGM,ggr,28641185.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,BetParx,ggr,1222630.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,BetRivers,ggr,8024219.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Borgata,ggr,21495647.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Caesars Palace,ggr,16777345.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Discontinued Brands (b),ggr,0.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,DraftKings,ggr,51260045.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,FanDuel,ggr,50098805.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Golden Nugget,ggr,5924842.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Hard Rock Bet,ggr,11067212.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Harrah's Casino,ggr,1007726.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Jackpocket,ggr,1444650.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Jackpot City,ggr,1158128.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Mohegan Sun,ggr,1171598.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Monopoly,ggr,953868.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Ocean,ggr,1861231.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Pala/Stardust,ggr,1075166.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Party Poker,ggr,1158468.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Playstar,ggr,2523600.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,PokerStars,ggr,1392776.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Resorts Casino,ggr,1839106.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Spin Palace,ggr,1007366.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Tropicana Casino,ggr,2494296.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,WSOP,ggr,1005639.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,Wheel of Fortune,ggr,835674.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,igaming,theScore Bet (a),ggr,2778095.0,Internet Gaming Win Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
 NJ,2024-12,igaming_poker,TOTAL,ggr,2437958.0,Peer-to-Peer,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/December2024.pdf
 NJ,2024-12,osb,TOTAL,ggr,61811483.0,Monthly Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/December2024.pdf
 NJ,2024-12,osb,TOTAL,handle,1163284623.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/December2024.pdf
 NJ,2024-12,osb,TOTAL,ngr,61817666.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/December2024.pdf
 NJ,2024-12,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/December2024.pdf
 NJ,2024-12,osb,TOTAL,tax,8050861.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/December2024.pdf
+NJ,2024-12,osb,Bally Bet,ggr,143266.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,Bet365,ggr,2916878.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,BetFanatics,ggr,5037305.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,BetMGM,ggr,6089181.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,BetParx,ggr,171537.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,BetRivers,ggr,1291637.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,Borgata,ggr,679487.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,Caesars Sportsbook,ggr,1648668.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,Discontinued Brands (b),ggr,-6304.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,DraftKings,ggr,15736942.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,FanDuel,ggr,29682371.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,Hard Rock Bet,ggr,-451957.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,Prime,ggr,-227978.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,SportTrade,ggr,-543375.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2024-12,osb,theScore Bet (a),ggr,-356175.0,Online Sportsbook Gross Revenue Comparison - prior-year column of the December 2025 release,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
 NJ,2024-12,retail_sb,TOTAL,ggr,1026258.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2024/December2024.pdf
 NJ,2024-12,retail_sb,TOTAL,handle,52370113.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/December2024.pdf
 NJ,2024-12,sb_total,TOTAL,ggr,62837741.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/December2024.pdf
@@ -23477,6 +24005,21 @@ NJ,2025-01,osb,TOTAL,handle,1106152571.0,Industry sports wagering handle (incl. 
 NJ,2025-01,osb,TOTAL,ngr,118550169.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/January2025.pdf
 NJ,2025-01,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/January2025.pdf
 NJ,2025-01,osb,TOTAL,tax,15442803.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/January2025.pdf
+NJ,2025-01,osb,Bally Bet,ggr,231257.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,Bet365,ggr,4844701.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,BetFanatics,ggr,6751590.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,BetMGM,ggr,7363804.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,BetParx,ggr,297320.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,BetRivers,ggr,1237923.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,Borgata,ggr,1029439.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,Caesars Sportsbook,ggr,4008486.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,Discontinued Brands (b),ggr,-15998.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,DraftKings,ggr,35640850.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,ESPN Bet,ggr,2306719.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,FanDuel,ggr,53109144.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,Hard Rock Bet,ggr,1887068.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,Prime,ggr,-239939.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
+NJ,2025-01,osb,SportTrade,ggr,97059.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
 NJ,2025-01,retail_sb,TOTAL,ggr,3645442.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/January2025.pdf
 NJ,2025-01,retail_sb,TOTAL,handle,45992105.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
 NJ,2025-01,sb_total,TOTAL,ggr,122194865.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf
@@ -23518,6 +24061,21 @@ NJ,2025-02,osb,TOTAL,handle,949582276.0,Industry sports wagering handle (incl. f
 NJ,2025-02,osb,TOTAL,ngr,72734846.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/February2025.pdf
 NJ,2025-02,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/February2025.pdf
 NJ,2025-02,osb,TOTAL,tax,9440671.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/February2025.pdf
+NJ,2025-02,osb,Bally Bet,ggr,186907.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,Bet365,ggr,4031886.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,BetFanatics,ggr,3451548.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,BetMGM,ggr,5898650.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,BetParx,ggr,235471.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,BetRivers,ggr,517908.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,Borgata,ggr,231108.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,Caesars Sportsbook,ggr,1314925.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,Discontinued Brands (b),ggr,-1545.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,DraftKings,ggr,20274945.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,ESPN Bet,ggr,1511518.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,FanDuel,ggr,33877858.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,Hard Rock Bet,ggr,866048.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,Prime,ggr,114764.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
+NJ,2025-02,osb,SportTrade,ggr,221633.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
 NJ,2025-02,retail_sb,TOTAL,ggr,824895.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/February2025.pdf
 NJ,2025-02,retail_sb,TOTAL,handle,39300632.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
 NJ,2025-02,sb_total,TOTAL,ggr,73558519.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf
@@ -23559,6 +24117,21 @@ NJ,2025-03,osb,TOTAL,handle,1062817687.0,Industry sports wagering handle (incl. 
 NJ,2025-03,osb,TOTAL,ngr,68013443.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/March2025.pdf
 NJ,2025-03,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/March2025.pdf
 NJ,2025-03,osb,TOTAL,tax,8794733.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/March2025.pdf
+NJ,2025-03,osb,Bally Bet,ggr,172190.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,Bet365,ggr,2798556.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,BetFanatics,ggr,4376863.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,BetMGM,ggr,8003105.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,BetParx,ggr,167780.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,BetRivers,ggr,1229168.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,Borgata,ggr,586914.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,Caesars Sportsbook,ggr,3319413.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,Discontinued Brands (b),ggr,0.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,DraftKings,ggr,19934324.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,ESPN Bet,ggr,2639936.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,FanDuel,ggr,23421610.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,Hard Rock Bet,ggr,846738.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,Prime,ggr,360322.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
+NJ,2025-03,osb,SportTrade,ggr,157156.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
 NJ,2025-03,retail_sb,TOTAL,ggr,3330860.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/March2025.pdf
 NJ,2025-03,retail_sb,TOTAL,handle,44373368.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
 NJ,2025-03,sb_total,TOTAL,ggr,71344935.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf
@@ -23600,6 +24173,21 @@ NJ,2025-04,osb,TOTAL,handle,954053098.0,Industry sports wagering handle (incl. f
 NJ,2025-04,osb,TOTAL,ngr,88134652.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/April2025.pdf
 NJ,2025-04,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/April2025.pdf
 NJ,2025-04,osb,TOTAL,tax,11462762.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/April2025.pdf
+NJ,2025-04,osb,Bally Bet,ggr,330074.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,Bet365,ggr,5568667.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,BetFanatics,ggr,12915061.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,BetMGM,ggr,7100987.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,BetParx,ggr,-131306.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,BetRivers,ggr,483399.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,Borgata,ggr,678757.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,Caesars Sportsbook,ggr,1661011.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,Discontinued Brands (b),ggr,-4170.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,DraftKings,ggr,22385869.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,ESPN Bet,ggr,3525850.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,FanDuel,ggr,31811251.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,Hard Rock Bet,ggr,1522297.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,Prime,ggr,79617.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
+NJ,2025-04,osb,SportTrade,ggr,-5804.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
 NJ,2025-04,retail_sb,TOTAL,ggr,2588936.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/April2025.pdf
 NJ,2025-04,retail_sb,TOTAL,handle,40381718.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
 NJ,2025-04,sb_total,TOTAL,ggr,90510496.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf
@@ -23641,6 +24229,21 @@ NJ,2025-05,osb,TOTAL,handle,967147293.0,Industry sports wagering handle (incl. f
 NJ,2025-05,osb,TOTAL,ngr,98014860.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/May2025.pdf
 NJ,2025-05,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/May2025.pdf
 NJ,2025-05,osb,TOTAL,tax,12735198.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/May2025.pdf
+NJ,2025-05,osb,Bally Bet,ggr,240244.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,Bet365,ggr,5975243.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,BetFanatics,ggr,6202133.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,BetMGM,ggr,1452191.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,BetParx,ggr,212353.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,BetRivers,ggr,1031318.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,Borgata,ggr,592139.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,Caesars Sportsbook,ggr,3345848.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,Discontinued Brands (b),ggr,-238.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,DraftKings,ggr,28306058.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,ESPN Bet,ggr,4943197.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,FanDuel,ggr,44280092.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,Hard Rock Bet,ggr,1079653.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,Prime,ggr,-79335.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
+NJ,2025-05,osb,SportTrade,ggr,433607.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
 NJ,2025-05,retail_sb,TOTAL,ggr,4529270.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/May2025.pdf
 NJ,2025-05,retail_sb,TOTAL,handle,43498572.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
 NJ,2025-05,sb_total,TOTAL,ggr,102543773.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf
@@ -23682,6 +24285,21 @@ NJ,2025-06,osb,TOTAL,handle,755046187.0,Industry sports wagering handle (incl. f
 NJ,2025-06,osb,TOTAL,ngr,99899321.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/June2025.pdf
 NJ,2025-06,osb,TOTAL,promo,-1313.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/June2025.pdf
 NJ,2025-06,osb,TOTAL,tax,13003376.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/June2025.pdf
+NJ,2025-06,osb,Bally Bet,ggr,283847.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,Bet365,ggr,4792045.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,BetFanatics,ggr,11951692.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,BetMGM,ggr,5867907.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,BetParx,ggr,329890.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,BetRivers,ggr,1145815.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,Borgata,ggr,727804.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,Caesars Sportsbook,ggr,2944968.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,Discontinued Brands (b),ggr,0.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,DraftKings,ggr,24291306.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,ESPN Bet,ggr,1549057.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,FanDuel,ggr,35823212.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,Hard Rock Bet,ggr,1709388.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,Prime,ggr,-127092.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
+NJ,2025-06,osb,SportTrade,ggr,-44203.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
 NJ,2025-06,retail_sb,TOTAL,ggr,612656.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/June2025.pdf
 NJ,2025-06,retail_sb,TOTAL,handle,35369126.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
 NJ,2025-06,sb_total,TOTAL,ggr,91858292.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf
@@ -23724,6 +24342,21 @@ NJ,2025-07,osb,TOTAL,handle,630920498.0,Industry sports wagering handle (incl. f
 NJ,2025-07,osb,TOTAL,ngr,75447652.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/July2025.pdf
 NJ,2025-07,osb,TOTAL,promo,0.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/July2025.pdf
 NJ,2025-07,osb,TOTAL,tax,14863075.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/July2025.pdf
+NJ,2025-07,osb,Bally Bet,ggr,237555.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,Bet365,ggr,4405309.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,BetFanatics,ggr,7989130.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,BetMGM,ggr,6374425.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,BetParx,ggr,316053.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,BetRivers,ggr,711978.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,Borgata,ggr,448769.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,Caesars Sportsbook,ggr,2659026.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,Discontinued Brands (b),ggr,0.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,DraftKings,ggr,21072137.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,ESPN Bet,ggr,2232847.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,FanDuel,ggr,26915337.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,Hard Rock Bet,ggr,1755575.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,Prime,ggr,378429.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
+NJ,2025-07,osb,SportTrade,ggr,-47118.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
 NJ,2025-07,retail_sb,TOTAL,ggr,-680018.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/July2025.pdf
 NJ,2025-07,retail_sb,TOTAL,handle,33077272.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
 NJ,2025-07,sb_total,TOTAL,ggr,74769434.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf
@@ -23766,6 +24399,21 @@ NJ,2025-08,osb,TOTAL,handle,778776377.0,Industry sports wagering handle (incl. f
 NJ,2025-08,osb,TOTAL,ngr,79274795.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/August2025.pdf
 NJ,2025-08,osb,TOTAL,promo,0.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/August2025.pdf
 NJ,2025-08,osb,TOTAL,tax,16400088.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/August2025.pdf
+NJ,2025-08,osb,Bally Bet,ggr,249974.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,Bet365,ggr,5176625.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,BetFanatics,ggr,-4065367.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,BetMGM,ggr,7729311.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,BetParx,ggr,304904.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,BetRivers,ggr,921143.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,Borgata,ggr,724960.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,Caesars Sportsbook,ggr,3765216.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,Discontinued Brands (b),ggr,0.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,DraftKings,ggr,27887754.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,ESPN Bet,ggr,2709541.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,FanDuel,ggr,31639746.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,Hard Rock Bet,ggr,1663790.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,Prime,ggr,514545.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
+NJ,2025-08,osb,SportTrade,ggr,51773.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
 NJ,2025-08,retail_sb,TOTAL,ggr,2627873.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/August2025.pdf
 NJ,2025-08,retail_sb,TOTAL,handle,35535840.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
 NJ,2025-08,sb_total,TOTAL,ggr,81901788.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf
@@ -23808,6 +24456,21 @@ NJ,2025-09,osb,TOTAL,handle,1069913122.0,Industry sports wagering handle (incl. 
 NJ,2025-09,osb,TOTAL,ngr,93026983.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/September2025.pdf
 NJ,2025-09,osb,TOTAL,promo,0.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/September2025.pdf
 NJ,2025-09,osb,TOTAL,tax,17631490.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/September2025.pdf
+NJ,2025-09,osb,Bally Bet,ggr,-28805.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,Bet365,ggr,5405320.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,BetFanatics,ggr,6877542.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,BetMGM,ggr,7106497.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,BetParx,ggr,180197.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,BetRivers,ggr,784235.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,Borgata,ggr,748669.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,Caesars Sportsbook,ggr,3662745.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,Discontinued Brands (b),ggr,0.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,DraftKings,ggr,22644376.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,ESPN Bet,ggr,2427181.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,FanDuel,ggr,37672702.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,Hard Rock Bet,ggr,1713024.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,Prime,ggr,493210.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
+NJ,2025-09,osb,SportTrade,ggr,144015.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
 NJ,2025-09,retail_sb,TOTAL,ggr,-13173.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/September2025.pdf
 NJ,2025-09,retail_sb,TOTAL,handle,60095055.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
 NJ,2025-09,sb_total,TOTAL,ggr,89817735.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf
@@ -23850,6 +24513,21 @@ NJ,2025-10,osb,TOTAL,handle,1193464864.0,Industry sports wagering handle (incl. 
 NJ,2025-10,osb,TOTAL,ngr,111489182.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/October2025.pdf
 NJ,2025-10,osb,TOTAL,promo,0.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/October2025.pdf
 NJ,2025-10,osb,TOTAL,tax,22019113.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/October2025.pdf
+NJ,2025-10,osb,Bally Bet,ggr,355246.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,Bet365,ggr,6539163.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,BetFanatics,ggr,11395959.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,BetMGM,ggr,10154727.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,BetParx,ggr,164428.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,BetRivers,ggr,1253353.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,Borgata,ggr,791030.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,Caesars Sportsbook,ggr,3765764.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,Discontinued Brands (b),ggr,0.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,DraftKings,ggr,30520414.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,ESPN Bet,ggr,2702997.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,FanDuel,ggr,39870470.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,Hard Rock Bet,ggr,2591843.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,Prime,ggr,542481.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
+NJ,2025-10,osb,SportTrade,ggr,43373.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
 NJ,2025-10,retail_sb,TOTAL,ggr,5380051.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/October2025.pdf
 NJ,2025-10,retail_sb,TOTAL,handle,43770791.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
 NJ,2025-10,sb_total,TOTAL,ggr,116071299.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf
@@ -23892,6 +24570,21 @@ NJ,2025-11,osb,TOTAL,handle,1220982229.0,Industry sports wagering handle (incl. 
 NJ,2025-11,osb,TOTAL,ngr,142813621.0,Monthly Taxable Online Sportsbook Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/November2025.pdf
 NJ,2025-11,osb,TOTAL,promo,0.0,Monthly Online Sportsbook Promotional Gaming Credits Wagered (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/November2025.pdf
 NJ,2025-11,osb,TOTAL,tax,28315311.0,Total Online Sports Wagering Tax Payment (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/November2025.pdf
+NJ,2025-11,osb,Bally Bet,ggr,173017.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,Bet365,ggr,8964337.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,BetFanatics,ggr,11109928.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,BetMGM,ggr,10452185.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,BetParx,ggr,162007.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,BetRivers,ggr,932585.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,Borgata,ggr,968524.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,Caesars Sportsbook,ggr,4848438.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,Discontinued Brands (b),ggr,0.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,DraftKings,ggr,38338924.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,ESPN Bet,ggr,2943773.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,FanDuel,ggr,61450863.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,Hard Rock Bet,ggr,2698284.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,Prime,ggr,-555278.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
+NJ,2025-11,osb,SportTrade,ggr,-18761.0,Online Sports Wagering Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
 NJ,2025-11,retail_sb,TOTAL,ggr,3851886.0,Monthly Sportsbook Lounge Gross Revenue (sum of DGE-107),https://www.nj.gov/oag/ge/docs/Financials/SWRTaxReturns/2025/November2025.pdf
 NJ,2025-11,retail_sb,TOTAL,handle,60540593.0,Industry sports wagering handle (incl. futures),https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
 NJ,2025-11,sb_total,TOTAL,ggr,146320712.0,Sports Wagering Revenue,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf
@@ -23941,7 +24634,7 @@ NJ,2025-12,osb,BetMGM,ggr,8333181.0,Online Sportsbook Gross Revenue Comparison -
 NJ,2025-12,osb,BetParx,ggr,198329.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
 NJ,2025-12,osb,BetRivers,ggr,1384763.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
 NJ,2025-12,osb,Borgata,ggr,788488.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
-NJ,2025-12,osb,Caesars Sportsbook,ggr,371031.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
+NJ,2025-12,osb,Caesars Sportsbook,ggr,3521628.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
 NJ,2025-12,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
 NJ,2025-12,osb,DraftKings,ggr,34018744.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
 NJ,2025-12,osb,FanDuel,ggr,50184660.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf
@@ -23993,7 +24686,7 @@ NJ,2026-01,osb,BetMGM,ggr,7586892.0,Online Sportsbook Gross Revenue Comparison -
 NJ,2026-01,osb,BetParx,ggr,129137.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf
 NJ,2026-01,osb,BetRivers,ggr,1331606.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf
 NJ,2026-01,osb,Borgata,ggr,811689.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf
-NJ,2026-01,osb,Caesars Sportsbook,ggr,347235.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf
+NJ,2026-01,osb,Caesars Sportsbook,ggr,3574493.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf
 NJ,2026-01,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf
 NJ,2026-01,osb,DraftKings,ggr,30598912.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf
 NJ,2026-01,osb,FanDuel,ggr,45628686.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf
@@ -24047,7 +24740,7 @@ NJ,2026-02,osb,BetParx,ggr,175413.0,Online Sportsbook Gross Revenue Comparison -
 NJ,2026-02,osb,BetRivers,ggr,535670.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf
 NJ,2026-02,osb,Betinia,ggr,271.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf
 NJ,2026-02,osb,Borgata,ggr,534981.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf
-NJ,2026-02,osb,Caesars Sportsbook,ggr,413706.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf
+NJ,2026-02,osb,Caesars Sportsbook,ggr,2015315.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf
 NJ,2026-02,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf
 NJ,2026-02,osb,DraftKings,ggr,17252722.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf
 NJ,2026-02,osb,FanDuel,ggr,29552379.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf
@@ -24101,7 +24794,7 @@ NJ,2026-03,osb,BetParx,ggr,190736.0,Online Sportsbook Gross Revenue Comparison -
 NJ,2026-03,osb,BetRivers,ggr,1222569.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf
 NJ,2026-03,osb,Betinia,ggr,711.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf
 NJ,2026-03,osb,Borgata,ggr,674399.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf
-NJ,2026-03,osb,Caesars Sportsbook,ggr,554457.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf
+NJ,2026-03,osb,Caesars Sportsbook,ggr,3757556.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf
 NJ,2026-03,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf
 NJ,2026-03,osb,DraftKings,ggr,22342805.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf
 NJ,2026-03,osb,FanDuel,ggr,32164970.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf
@@ -24156,7 +24849,7 @@ NJ,2026-04,osb,BetParx,ggr,36018.0,Online Sportsbook Gross Revenue Comparison - 
 NJ,2026-04,osb,BetRivers,ggr,651199.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf
 NJ,2026-04,osb,Betinia,ggr,35.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf
 NJ,2026-04,osb,Borgata,ggr,563885.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf
-NJ,2026-04,osb,Caesars Sportsbook,ggr,361015.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf
+NJ,2026-04,osb,Caesars Sportsbook,ggr,2951658.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf
 NJ,2026-04,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf
 NJ,2026-04,osb,DraftKings,ggr,25751064.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf
 NJ,2026-04,osb,FanDuel,ggr,39748750.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf
@@ -24212,7 +24905,7 @@ NJ,2026-05,osb,BetParx,ggr,162218.0,Online Sportsbook Gross Revenue Comparison -
 NJ,2026-05,osb,BetRivers,ggr,682840.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf
 NJ,2026-05,osb,Betinia,ggr,1014.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf
 NJ,2026-05,osb,Borgata,ggr,734370.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf
-NJ,2026-05,osb,Caesars Sportsbook,ggr,357045.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf
+NJ,2026-05,osb,Caesars Sportsbook,ggr,2188921.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf
 NJ,2026-05,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf
 NJ,2026-05,osb,DraftKings,ggr,21686623.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf
 NJ,2026-05,osb,FanDuel,ggr,34545157.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf
@@ -24269,7 +24962,7 @@ NJ,2026-06,osb,BetParx,ggr,206880.0,Online Sportsbook Gross Revenue Comparison -
 NJ,2026-06,osb,BetRivers,ggr,380579.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf
 NJ,2026-06,osb,Betinia,ggr,352.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf
 NJ,2026-06,osb,Borgata,ggr,668797.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf
-NJ,2026-06,osb,Caesars Sportsbook,ggr,137397.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf
+NJ,2026-06,osb,Caesars Sportsbook,ggr,873949.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf
 NJ,2026-06,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf
 NJ,2026-06,osb,DraftKings,ggr,13682612.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf
 NJ,2026-06,osb,FanDuel,ggr,25003944.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf
@@ -24325,7 +25018,7 @@ NJ,2026-07,osb,BetParx,ggr,147683.0,Online Sportsbook Gross Revenue Comparison -
 NJ,2026-07,osb,BetRivers,ggr,1069403.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf
 NJ,2026-07,osb,Betinia,ggr,34493.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf
 NJ,2026-07,osb,Borgata,ggr,789554.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf
-NJ,2026-07,osb,Caesars Sportsbook,ggr,288064.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf
+NJ,2026-07,osb,Caesars Sportsbook,ggr,2422698.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf
 NJ,2026-07,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf
 NJ,2026-07,osb,DraftKings,ggr,25661153.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf
 NJ,2026-07,osb,FanDuel,ggr,32843751.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf
@@ -24382,7 +25075,7 @@ NJ,2026-08,osb,BetParx,ggr,87307.0,Online Sportsbook Gross Revenue Comparison - 
 NJ,2026-08,osb,BetRivers,ggr,915657.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf
 NJ,2026-08,osb,Betinia,ggr,36777.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf
 NJ,2026-08,osb,Borgata,ggr,642258.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf
-NJ,2026-08,osb,Caesars Sportsbook,ggr,236595.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf
+NJ,2026-08,osb,Caesars Sportsbook,ggr,1772519.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf
 NJ,2026-08,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf
 NJ,2026-08,osb,DraftKings,ggr,16892386.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf
 NJ,2026-08,osb,FanDuel,ggr,22563369.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf
@@ -24439,7 +25132,7 @@ NJ,2026-09,osb,BetParx,ggr,85733.0,Online Sportsbook Gross Revenue Comparison - 
 NJ,2026-09,osb,BetRivers,ggr,904909.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf
 NJ,2026-09,osb,Betinia,ggr,34872.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf
 NJ,2026-09,osb,Borgata,ggr,423871.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf
-NJ,2026-09,osb,Caesars Sportsbook,ggr,347186.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf
+NJ,2026-09,osb,Caesars Sportsbook,ggr,3218134.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf
 NJ,2026-09,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf
 NJ,2026-09,osb,DraftKings,ggr,21311250.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf
 NJ,2026-09,osb,FanDuel,ggr,24702296.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf
@@ -24496,7 +25189,7 @@ NJ,2026-10,osb,BetParx,ggr,110271.0,Online Sportsbook Gross Revenue Comparison -
 NJ,2026-10,osb,BetRivers,ggr,653084.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf
 NJ,2026-10,osb,Betinia,ggr,41120.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf
 NJ,2026-10,osb,Borgata,ggr,691806.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf
-NJ,2026-10,osb,Caesars Sportsbook,ggr,211999.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf
+NJ,2026-10,osb,Caesars Sportsbook,ggr,2973754.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf
 NJ,2026-10,osb,Discontinued Brands (b),ggr,0.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf
 NJ,2026-10,osb,DraftKings,ggr,30422437.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf
 NJ,2026-10,osb,FanDuel,ggr,44478783.0,Online Sportsbook Gross Revenue Comparison - current month,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf

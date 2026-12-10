@@ -395,7 +395,7 @@ def build(path=OUT):
         ("By Company - GGR and handle by parent company (DraftKings, Flutter/FanDuel, BetMGM, ...) and their share of each state, latest month and last 12 months.", F),
         ("Company Trend - monthly GGR and share by parent company across the states that report by brand.", F),
         ("Operators - operator / licensee detail where the state publishes it, with brand and parent company (filter by state, month, operator).", F),
-        ("Operator Map - every name a regulator reports, the brand and parent it maps to, and why. PA, IL and MD report casino licensees only, so they are not in company totals or market share; type the app for each licensee in data/operator_map_overrides.csv (see data/manual/README.md).", F),
+        ("Operator Map - every name a regulator reports, the brand and parent it maps to, and why. PA, IL and MD report casino licensees only; the app behind each licence is the tracker owner's mapping in data/operator_map_overrides.csv (PA's Penn National iGaming licence is split 30% BetMGM / 50% DraftKings / 15% Fanatics / 5% theScore by assumption).", F),
         ("Data - every statewide number with the regulator's wording and the exact source file.", F),
         ("Sources - all states, their regulator, link, cadence and update mode: automated (green), delayed (yellow: scraped automatically but the "
          "regulator's site currently blocks or fails the scheduled run - OH, TN), secondary (orange: Covers.com figures), not covered.", F),

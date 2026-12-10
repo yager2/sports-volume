@@ -24,7 +24,7 @@ import os
 from collections import defaultdict
 from datetime import date
 
-from tracker.operators import NOT_REPORTED, PARENT_ORDER, STATE_RUN, classify, in_rollup
+from tracker.operators import NOT_REPORTED, PARENT_ORDER, STATE_RUN, allocate, classify, in_rollup
 from tracker.sources import as_dicts
 from tracker.weekly import basis
 
@@ -118,11 +118,13 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
             continue
         lst = []
         for name, series in by_name.items():
-            brand, parent, _ = classify(st, name, prod)
-            vals = [None] * len(months)
-            for p, v in series.items():
-                vals[mi[p]] = round(v)
-            lst.append([name, brand, parent, vals])
+            alloc = allocate(st, name, prod)
+            for brand, parent, frac, _ in alloc:
+                vals = [None] * len(months)
+                for p, v in series.items():
+                    vals[mi[p]] = round(v * frac)
+                label = name if len(alloc) == 1 else f"{name} → {brand} ({frac:.0%} assumed)"
+                lst.append([label, brand, parent, vals])
         lst.sort(key=lambda x: -sum(v or 0 for v in x[3][-12:]))
         op_out[f"{st}|{prod}|{met}"] = lst
 

@@ -28,7 +28,7 @@ Mapping
 
 import re
 
-from ..common import Row, fetch, month_name, num, numbers_in, pdf_text, periods
+from ..common import START_PERIOD, Row, fetch, month_name, num, numbers_in, pdf_text, periods
 
 STATE = "NJ"
 BASE = "https://www.nj.gov/oag/ge/docs/Financials"
@@ -45,23 +45,37 @@ def _first_after(text, label, start=0):
 
 
 def _brand_table(text, header, product, period, url, rows):
+    """Brand rows of a press-release comparison table: current month, and the
+    same month a year earlier (second column) for months before brand tables
+    were published (2024). A brand listed twice (e.g. Caesars Sportsbook at two
+    licensees) is summed."""
     i = text.find(header)
     if i < 0:
         return
     j = text.find("Total:", i)
+    cur, prev = {}, {}
     for line in text[i:j].splitlines():
         parts = re.split(r"\s{2,}", line.strip())
         if len(parts) < 4 or not re.match(r"^[A-Za-z]", parts[0]):
             continue
-        nums = [num(p) for p in parts[1:]]
-        vals = [v for v in nums if v is not None]
-        if not vals or parts[0].lower().startswith(("brand", "casino")):
+        if parts[0].lower().startswith(("brand", "casino")):
             continue
-        # first numeric column after the casino name is the current month
-        first_num = next(p for p in parts[1:] if num(p) is not None or p.strip() == "-")
-        v = num(first_num) or 0.0
-        rows.append(Row(STATE, period, product, "ggr", v, url, parts[0].strip(),
-                        f"{header.title()} - current month"))
+        cells = [p for p in parts[1:] if num(p) is not None or p.strip() == "-"]
+        if not cells:
+            continue
+        name = parts[0].strip()
+        cur[name] = cur.get(name, 0.0) + (num(cells[0]) or 0.0)
+        if len(cells) > 1:
+            prev[name] = prev.get(name, 0.0) + (num(cells[1]) or 0.0)
+    label = f"{header.title()} - current month"
+    for name, v in cur.items():
+        rows.append(Row(STATE, period, product, "ggr", v, url, name, label))
+    y, m = int(period[:4]), period[5:]
+    py = f"{y - 1}-{m}"
+    if py >= START_PERIOD and py < "2025-01":  # no brand table in 2024 releases
+        for name, v in prev.items():
+            rows.append(Row(STATE, py, product, "ggr", v, url, name,
+                            f"{header.title()} - prior-year column of the {month_name(period)} {y} release"))
 
 
 def _press(period, rows):
@@ -117,7 +131,9 @@ def _press(period, rows):
             rows.append(Row(STATE, period, "sb_total", "handle", num(m.group(2)), url, "TOTAL",
                             "Sports Wagering Handle (completed events, online + retail)"))
     _brand_table(t, "INTERNET GAMING WIN COMPARISON", "igaming", period, url, rows)
-    _brand_table(t, "ONLINE SPORTSBOOK GROSS REVENUE COMPARISON", "osb", period, url, rows)
+    # titled "ONLINE SPORTS WAGERING ..." until Nov 2025, "ONLINE SPORTSBOOK ..." from Dec 2025
+    for h in ("ONLINE SPORTSBOOK GROSS REVENUE COMPARISON", "ONLINE SPORTS WAGERING GROSS REVENUE COMPARISON"):
+        _brand_table(t, h, "osb", period, url, rows)
 
 
 def _sum_line(text, pattern):

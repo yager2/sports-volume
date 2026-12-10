@@ -73,7 +73,7 @@ SOURCES = [
     ("MD", "Lottery and Gaming", "OSB, retail SB",
      "https://www.mdgaming.com/maryland-sports-wagering/revenue-reports/ (files via the site's media API)",
      "Monthly Excel by licensee", "Handle, prizes, promo play, taxable win, contribution to the state",
-     "GGR is DERIVED as handle - prizes. Several apps are listed only by partner licensee ('(M)' rows), so no company split.", "automated"),
+     "GGR is DERIVED as handle - prizes. Several apps are listed only by partner licensee ('(M)' rows); the app for each is mapped in data/operator_map_overrides.csv.", "automated"),
     ("WV", "West Virginia Lottery", "OSB, retail SB, iGaming (by app and casino)",
      "https://business.wvlottery.com/resourcesPayments (Other reports: Sports_Wagering_Monthly_Summary_by_Skin.zip, i-Gaming_Monthly_Summary_by_Skin.zip, weekly Sports_Wagering.zip / i-Gaming.zip)",
      "Monthly Excel by skin + casino; weekly Excel summaries",

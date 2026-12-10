@@ -1,64 +1,64 @@
 state,reported_name,product,ggr_last_12m,app,parent,basis
-IL,"Casino Queen, Inc.",online sports,"446,814,280",,,
-IL,"Fairmount Park, Inc.",online sports,"440,378,958",,,
-IL,"Alton Casino, LLC",online sports,"65,140,383",,,
-IL,Par-A-Dice Gaming Corporation,online sports,"64,981,843",,,
-IL,"WALKER'S BLUFF CASINO RESORT, LLC",online sports,"60,553,894",,,
-IL,"Midwest Gaming & Entertainment, LLC",online sports,"59,953,286",,,
-IL,Elgin Riverboat Resort,online sports,"41,585,834",,,
-IL,"Hawthorne Race Course, Inc.",online sports,"34,242,912",,,
-IL,"HC Aurora, LLC",online sports,"27,131,488",,,
-IL,815 Entertainment,online sports,"24,303,696",,,
-IL,"The Rock Island Boatworks, LLC",online sports,"1,306,682",,,
-IL,FHR-Illinois  LLC,online sports,"532,010",,,
+IL,"Casino Queen, Inc.",online sports,"446,814,280",DraftKings,,"mapping provided by the tracker's owner, Dec 2026"
+IL,"Fairmount Park, Inc.",online sports,"440,378,958",FanDuel,,"mapping provided by the tracker's owner, Dec 2026"
+IL,"Alton Casino, LLC",online sports,"65,140,383",Fanatics,,"mapping provided by the tracker's owner, Dec 2026"
+IL,Par-A-Dice Gaming Corporation,online sports,"64,981,843",BetMGM,,"mapping provided by the tracker's owner, Dec 2026"
+IL,"WALKER'S BLUFF CASINO RESORT, LLC",online sports,"60,553,894",bet365,,"mapping provided by the tracker's owner, Dec 2026"
+IL,"Midwest Gaming & Entertainment, LLC",online sports,"59,953,286",BetRivers,,"mapping provided by the tracker's owner, Dec 2026"
+IL,Elgin Riverboat Resort,online sports,"41,585,834",Caesars Sportsbook,,"mapping provided by the tracker's owner, Dec 2026"
+IL,"Hawthorne Race Course, Inc.",online sports,"34,242,912",Unidentified app,,"not in the owner's list: app unknown, counted in All other brands until confirmed"
+IL,"HC Aurora, LLC",online sports,"27,131,488",theScore Bet,,"mapping provided by the tracker's owner, Dec 2026"
+IL,815 Entertainment,online sports,"24,303,696",Hard Rock Bet,,Hard Rock Casino Rockford's online sportsbook (added by Claude; please check)
+IL,"The Rock Island Boatworks, LLC",online sports,"1,306,682",Unidentified app,,"not in the owner's list: app unknown, counted in All other brands until confirmed"
+IL,FHR-Illinois  LLC,online sports,"532,010",Unidentified app,,"not in the owner's list: app unknown, counted in All other brands until confirmed"
 IL,"HC Joliet, LLC",online sports,0,,,
 IL,WIND CREEK IL LLC,online sports,0,,,
 IL,Northside Crown Gaming LLC,online sports,0,,,
 IL,Southern Illinois Riverboat/Casino Cruises LLC,online sports,0,,,
-MD,Live! Casino (M),online sports,"369,269,353",,,
-MD,Draft Kings,online sports,"216,877,429",,,
-MD,BetMGM,online sports,"51,400,802",,,
-MD,Maryland Stadium Sub (M),online sports,"47,214,730",,,
-MD,Riverboat on the Potomac / Bet365 (M),online sports,"40,609,531",,,
-MD,Caesars,online sports,"21,326,664",,,
-MD,Hollywood Casino (M),online sports,"12,434,652",,,
-MD,Bingo World (M),online sports,"8,495,180",,,
-MD,Bally's,online sports,"2,744,312",,,
-MD,Greenmount (M),online sports,"1,177,221",,,
-MD,Veterans Services,online sports,"784,380",,,
-MD,Crab Sports,online sports,"185,271",,,
-MD,Riverboat on the Potomac (M),online sports,0,,,
+MD,Live! Casino (M),online sports,"369,269,353",FanDuel,,"mapping provided by the tracker's owner, Dec 2026"
+MD,Draft Kings,online sports,"216,877,429",DraftKings,,"mapping provided by the tracker's owner, Dec 2026"
+MD,BetMGM,online sports,"51,400,802",BetMGM,,"mapping provided by the tracker's owner, Dec 2026"
+MD,Maryland Stadium Sub (M),online sports,"47,214,730",Fanatics,,"mapping provided by the tracker's owner, Dec 2026"
+MD,Riverboat on the Potomac / Bet365 (M),online sports,"40,609,531",bet365,,"mapping provided by the tracker's owner, Dec 2026"
+MD,Caesars,online sports,"21,326,664",Caesars Sportsbook,,"mapping provided by the tracker's owner, Dec 2026"
+MD,Hollywood Casino (M),online sports,"12,434,652",theScore Bet,,"mapping provided by the tracker's owner, Dec 2026"
+MD,Bingo World (M),online sports,"8,495,180",BetRivers,,"mapping provided by the tracker's owner, Dec 2026"
+MD,Bally's,online sports,"2,744,312",Bally Bet,,named in the report
+MD,Greenmount (M),online sports,"1,177,221",Unidentified app,,"not in the owner's list: app unknown, counted in All other brands until confirmed"
+MD,Veterans Services,online sports,"784,380",Unidentified app,,"not in the owner's list: app unknown, counted in All other brands until confirmed"
+MD,Crab Sports,online sports,"185,271",Crab Sports,,licensee's own-brand app (added by Claude; please check)
+MD,Riverboat on the Potomac (M),online sports,0,Unidentified app,,"not in the owner's list: app unknown, counted in All other brands until confirmed"
 MD,Riverboat on the Potomac / Pointsbet (M),online sports,0,,,
-MD,Long Shot's (M),online sports,0,,,
-MD,SuperBook,online sports,0,,,
-PA,VALLEY FORGE CASINO,online sports,"379,716,670",,,
-PA,HOLLYWOOD CASINO AT THE MEADOWS,online sports,"250,323,383",,,
-PA,HOLLYWOOD CASINO YORK,online sports,"60,996,620",,,
-PA,HOLLYWOOD CASINO MORGANTOWN,online sports,"55,201,160",,,
-PA,PRESQUE ISLE,online sports,"52,611,773",,,
-PA,HOLLYWOOD CASINO,online sports,"27,239,581",,,
-PA,RIVERS - PITTSBURGH,online sports,"23,566,048",,,
-PA,HARRAH'S,online sports,"14,915,519",,,
-PA,PARX CASINO,online sports,"9,445,761",,,
-PA,RIVERS - PHILADELPHIA,online sports,"7,517,056",,,
-PA,MOHEGAN,online sports,"576,689",,,
+MD,Long Shot's (M),online sports,0,Unidentified app,,"not in the owner's list: app unknown, counted in All other brands until confirmed"
+MD,SuperBook,online sports,0,SuperBook,,named in the report
+PA,VALLEY FORGE CASINO,online sports,"379,716,670",FanDuel,,"mapping provided by the tracker's owner, Dec 2026"
+PA,HOLLYWOOD CASINO AT THE MEADOWS,online sports,"250,323,383",DraftKings,,"mapping provided by the tracker's owner, Dec 2026"
+PA,HOLLYWOOD CASINO YORK,online sports,"60,996,620",Fanatics,,"mapping provided by the tracker's owner, Dec 2026"
+PA,HOLLYWOOD CASINO MORGANTOWN,online sports,"55,201,160",BetMGM,,"mapping provided by the tracker's owner, Dec 2026"
+PA,PRESQUE ISLE,online sports,"52,611,773",bet365,,"mapping provided by the tracker's owner, Dec 2026"
+PA,HOLLYWOOD CASINO,online sports,"27,239,581",theScore Bet,,"mapping provided by the tracker's owner, Dec 2026"
+PA,RIVERS - PITTSBURGH,online sports,"23,566,048",BetRivers,,"mapping provided by the tracker's owner, Dec 2026"
+PA,HARRAH'S,online sports,"14,915,519",Caesars Sportsbook,,"mapping provided by the tracker's owner, Dec 2026"
+PA,PARX CASINO,online sports,"9,445,761",betPARX,,licensee's own-brand app (added by Claude; please check)
+PA,RIVERS - PHILADELPHIA,online sports,"7,517,056",BetRivers,,"mapping provided by the tracker's owner, Dec 2026"
+PA,MOHEGAN,online sports,"576,689",Unidentified app,,"not in the owner's list: app unknown, counted in All other brands until confirmed"
 PA,SOUTH PHILADELPHIA RACE AND SPORTSBOOK,online sports,0,,,
 PA,LIVE! CASINO PITTSBURGH,online sports,0,,,
 PA,MOHEGAN - LEHIGH VALLEY,online sports,0,,,
-PA,LIVE! CASINO PHILADELPHIA,online sports,0,,,
+PA,LIVE! CASINO PHILADELPHIA,online sports,0,Live! Sportsbook,,licensee's own-brand app (added by Claude; please check)
 PA,PARX AT MALVERN,online sports,0,,,
-PA,MOUNT AIRY,online sports,0,,,
-PA,WIND CREEK,online sports,0,,,
+PA,MOUNT AIRY,online sports,0,Mount Airy Casino,,licensee's own-brand app (added by Claude; please check)
+PA,WIND CREEK,online sports,0,Wind Creek Casino,,licensee's own-brand app (added by Claude; please check)
 PA,PARX SHIPPENSBURG,online sports,0,,,
-PA,PENN NATIONAL,online casino,"1,179,579,661",,,
-PA,VALLEY FORGE,online casino,"827,966,454",,,
-PA,THE RIVERS-PHILADELPHIA,online casino,"475,677,054",,,
-PA,CAESARS INTERACTIVE ENTERTAINMENT,online casino,"173,985,795",,,
-PA,GOLDEN NUGGET,online casino,"93,043,420",,,
-PA,PARX,online casino,"71,763,706",,,
-PA,"BALLY'S PENNSYLVANIA, LLC",online casino,"57,162,913",,,
-PA,PRESQUE ISLE,online casino,"56,745,453",,,
-PA,MOHEGAN,online casino,"28,797,830",,,
-PA,LIVE! PHILADELPHIA,online casino,"21,404,526",,,
-PA,WIND CREEK,online casino,"14,284,156",,,
-PA,MOUNT AIRY,online casino,"11,915,671",,,
+PA,PENN NATIONAL,online casino,"1,179,579,661",BetMGM 30%; DraftKings 50%; Fanatics 15%; theScore 5%,,"mapping provided by the tracker's owner, Dec 2026"
+PA,VALLEY FORGE,online casino,"827,966,454",FanDuel Casino,,"mapping provided by the tracker's owner, Dec 2026"
+PA,THE RIVERS-PHILADELPHIA,online casino,"475,677,054",BetRivers Casino,,"mapping provided by the tracker's owner, Dec 2026"
+PA,CAESARS INTERACTIVE ENTERTAINMENT,online casino,"173,985,795",Caesars Palace Online Casino,,"mapping provided by the tracker's owner, Dec 2026"
+PA,GOLDEN NUGGET,online casino,"93,043,420",Golden Nugget Online (DraftKings),,"mapping provided by the tracker's owner, Dec 2026"
+PA,PARX,online casino,"71,763,706",betPARX Casino,,licensee's own-brand app (added by Claude; please check)
+PA,"BALLY'S PENNSYLVANIA, LLC",online casino,"57,162,913",Bally Casino,,licensee's own-brand app (added by Claude; please check)
+PA,PRESQUE ISLE,online casino,"56,745,453",bet365 Casino,,"mapping provided by the tracker's owner, Dec 2026"
+PA,MOHEGAN,online casino,"28,797,830",Mohegan Casino,,licensee's own-brand app (added by Claude; please check)
+PA,LIVE! PHILADELPHIA,online casino,"21,404,526",Live! Casino,,licensee's own-brand app (added by Claude; please check)
+PA,WIND CREEK,online casino,"14,284,156",Wind Creek Casino,,licensee's own-brand app (added by Claude; please check)
+PA,MOUNT AIRY,online casino,"11,915,671",Mount Airy Casino,,licensee's own-brand app (added by Claude; please check)

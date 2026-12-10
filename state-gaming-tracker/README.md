@@ -77,7 +77,7 @@ Regulators report operators at different levels, which decides what can be rolle
 | Brand / app | IN (skin), MI (platform provider), NJ (brand; online sports from Dec 2025, iGaming from Jan 2025), OH (proprietor - brand) | yes |
 | Operating company | IA (entity; brand from the [IRGC licensee list](https://irgc.iowa.gov/licensing-information/sports-wagering)) | yes |
 | Licensee with one app each | CT (DraftKings, FanDuel, Fanatics) | yes |
-| Casino licensee only | PA, IL | no - the app-level split is not published |
+| Casino licensee only | PA, IL, MD | yes - app per licensee from the owner's mapping in `data/operator_map_overrides.csv`; PA's Penn National iGaming licence split 30/50/15/5% (BetMGM/DraftKings/Fanatics/theScore) by assumption |
 | State-run | DE, RI | no |
 
 The mapping lives in `tracker/operators.py`. If you know how a PA or IL licensee's revenue

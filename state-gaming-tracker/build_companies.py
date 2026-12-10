@@ -9,7 +9,7 @@
                  and the basis for the mapping
 
 Only rows whose brand is known go into company totals (see
-tracker/operators.py): PA and IL report casino licensees only, and DE / RI
+tracker/operators.py): PA, IL and MD licensees are mapped to apps in data/operator_map_overrides.csv, and DE / RI
 are state-run, so they are listed in Operator Map but not rolled up.
 Dollar cells are regulator figures summed in Python; totals and shares are
 Excel formulas.
@@ -23,7 +23,7 @@ from openpyxl.formatting.rule import ColorScaleRule
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter as L
 
-from tracker.operators import PARENT_ORDER, classify, in_rollup
+from tracker.operators import PARENT_ORDER, allocate, classify, in_rollup
 
 FONT = "Arial"
 F = Font(name=FONT, size=10)
@@ -52,11 +52,11 @@ def _aggregate(ops, product, metric):
     for r in ops:
         if r["product"] != product or r["metric"] != metric:
             continue
-        brand, parent, _ = classify(r["state"], r["operator"], r["product"])
-        if in_rollup(parent):
-            agg[(r["state"], r["period"], parent)] += r["value"]
-        elif r["value"]:
-            gap.add((r["state"], r["period"]))
+        for brand, parent, frac, _ in allocate(r["state"], r["operator"], r["product"]):
+            if in_rollup(parent):
+                agg[(r["state"], r["period"], parent)] += r["value"] * frac
+            elif r["value"]:
+                gap.add((r["state"], r["period"]))
     # a state-month with any unmapped revenue is left out entirely (a partial split
     # would overstate the apps that are mapped), unless it is all state-run/unmapped anyway
     return defaultdict(float, {k: v for k, v in agg.items() if (k[0], k[1]) not in gap})
@@ -151,8 +151,8 @@ def add_by_company(wb, ops, index):
     ws.cell(row=1, column=1, value="Revenue by parent company").font = FT
     ws.cell(row=2, column=1, value=(
         "Sum of the operator / brand rows each regulator publishes, grouped by parent company (mapping and its "
-        "basis: Operator Map sheet). Only states that publish brand-level figures are included: PA and IL report "
-        "casino licensees only, DE and RI are state-run, NY/MA/MD etc. are manual-entry. Shares are Excel formulas.")).font = FI
+        "basis: Operator Map sheet). PA, IL and MD report casino licensees, mapped to apps by the tracker owner "
+        "(PA's Penn National iGaming licence split 30/50/15/5% BetMGM/DraftKings/Fanatics/theScore by assumption); DE and RI are state-run. Shares are Excel formulas.")).font = FI
     ws.cell(row=2, column=1).alignment = Alignment(wrap_text=True, vertical="top")
     ws.merge_cells("A2:P2")
     ws.row_dimensions[2].height = 42
@@ -201,9 +201,9 @@ def add_trend(wb, ops, index):
             by_state[s].add(p)
         # fixed state set: states with brand data in the latest month; window
         # starts when all of them report, so shares are like-for-like
-        latest = max(p for v in by_state.values() for p in v)
+        all_m = sorted(set().union(*by_state.values()))
         longest = max(len(v) for v in by_state.values())
-        states = sorted(s for s, v in by_state.items() if latest in v and len(v) >= 0.6 * longest)
+        states = sorted(s for s, v in by_state.items() if (all_m[-1] in v or all_m[-2] in v) and len(v) >= 0.6 * longest)
         dropped = sorted(s for s, v in by_state.items() if s not in states)
         start = max(min(by_state[s]) for s in states)
         months = sorted({p for s in states for p in by_state[s] if p >= start and
@@ -293,10 +293,12 @@ def _states_and_months(agg):
     by_state = defaultdict(set)
     for (s, p, _) in agg:
         by_state[s].add(p)
-    latest = max(p for v in by_state.values() for p in v)
+    all_m = sorted(set().union(*by_state.values()))
     longest = max(len(v) for v in by_state.values())
-    states = sorted(s for s, v in by_state.items() if latest in v and len(v) >= 0.6 * longest)
-    months = sorted(p for p in set().union(*by_state.values()) if all(p in by_state[x] for x in states))
+    # states with a long brand-level history that have posted one of the two latest months
+    # (IL posts a month after the others), so the latest common month includes them
+    states = sorted(s for s, v in by_state.items() if (all_m[-1] in v or all_m[-2] in v) and len(v) >= 0.6 * longest)
+    months = sorted(p for p in all_m if all(p in by_state[x] for x in states))
     return states, months, by_state
 
 
@@ -307,8 +309,8 @@ def add_market_share(wb, ops, index):
     ws = wb.create_sheet("Market Share", index)
     ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, Fanatics, RSI (Rush Street Interactive / BetRivers)").font = FT
     ws.cell(row=2, column=1, value=(
-        "Share of GGR (and, for online sports, handle = amount wagered) in states whose reports name the app. Not included: PA, IL, MD (casino licensee only), DE, RI "
-        "(state-run) and states that publish statewide totals only. 'All other brands' = BetMGM, Caesars, bet365, "
+        "Share of GGR (and, for online sports, handle = amount wagered) in states whose reports name the app. PA, IL and MD report casino licensees, mapped to apps by the tracker owner (PA's Penn National iGaming licence split "
+        "30/50/15/5% BetMGM/DraftKings/Fanatics/theScore by assumption). Not included: DE, RI (state-run) and states that publish statewide totals only. 'All other brands' = BetMGM, Caesars, bet365, "
         "PENN, Hard Rock, Bally's and smaller apps. West Virginia iGaming uses taxable revenue as GGR (the only figure it publishes by app). "
         "Left: $ (regulator figures); right: share (formulas).")).font = FI
     ws.column_dimensions["A"].width = 11

@@ -125,6 +125,32 @@ def _parent_alias(x):
     return x if x in PARENT_ORDER else OTHER
 
 
+SPLIT = "Split across apps (assumed shares)"
+
+
+def _split(text):
+    """'BetMGM 30%; DraftKings 50%' -> [('BetMGM', 0.3), ('DraftKings', 0.5)] (None if not a split)."""
+    parts = re.findall(r"([^;%]+?)\s*(\d+(?:\.\d+)?)\s*%", text or "")
+    return [(n.strip(" ,;"), float(x) / 100) for n, x in parts] if len(parts) > 1 else None
+
+
+def allocate(state, name, product=""):
+    """[(brand, parent, fraction, basis)] - one entry, or several when a licensee's revenue
+    is split between apps by assumed shares in data/operator_map_overrides.csv."""
+    global _OVR
+    if _OVR is None:
+        _OVR = _overrides()
+    n = _clean(name)
+    vert = "osb" if product == "osb" else "igaming" if product.startswith("igaming") else ""
+    o = _OVR.get((state, n.lower(), vert)) or _OVR.get((state, n.lower(), ""))
+    sp = _split(o.get("app")) if o else None
+    if sp:
+        basis = "manual assumed split: " + (o.get("basis") or o.get("app"))
+        return [(b, _parent_alias(b), f, basis) for b, f in sp]
+    brand, parent, basis = classify(state, name, product)
+    return [(brand, parent, 1.0, basis)]
+
+
 def classify(state, name, product=""):
     """(brand, parent, basis) for a reported operator name."""
     global _OVR
@@ -133,10 +159,12 @@ def classify(state, name, product=""):
     n = _clean(name)
     vert = "osb" if product == "osb" else "igaming" if product.startswith("igaming") else ""
     o = _OVR.get((state, n.lower(), vert)) or _OVR.get((state, n.lower(), ""))
+    if o and _split(o.get("app")):
+        return o["app"].strip(), SPLIT, "manual assumed split: " + (o.get("basis") or o["app"].strip())
     if o and (o.get("app") or o.get("parent") or "").strip():
         parent = _parent_alias((o.get("parent") or o.get("app") or "").strip())
         return ((o.get("app") or o.get("brand") or n).strip(), parent,
-                "your mapping: " + (o.get("basis") or "entered in data/operator_map_overrides.csv"))
+                "manual mapping: " + (o.get("basis") or "entered in data/operator_map_overrides.csv"))
     if state == "CT" and n.startswith("Mohegan Digital") and product.startswith("igaming"):
         return ("Mohegan Sun Casino", OTHER,
                 "CT licensee Mohegan Digital; online casino brand is Mohegan Sun Casino (tribal-owned)")
