@@ -11,16 +11,21 @@ statewide one (e.g. `/fanduel-weekly-report-excel`, which redirects to
 Columns: Week-Ending (Sunday) | Handle | GGR. History back to week ending 9 Jan 2022.
 Operator rows add up to the statewide file for every week (checked on each build).
 
-**How it updates:** `.github/workflows/ny_weekly.yml` runs around the clock. Every
-minute it checks each operator file that is still missing the newest week (HEAD
-requests with a cache-busting query, since the site's Cloudflare cache holds the links
-15 min and the files up to a day). When a file changes it re-downloads it, rewrites
-`docs/ny/data.json` and pushes; Pages republishes in ~1 minute, and the page re-reads
-`data.json` every minute. Once every operator has the week, nothing is fetched until
-the next week ends (Sunday midnight CT). GitHub stops a job after 6 hours, so each run
-watches ~5h35m and then starts the next one (about a minute's gap); an hourly schedule
-restarts the relay if it ever breaks. To switch it off: Actions → ny-weekly → ⋯ →
-Disable workflow.
+**How it updates:** `.github/workflows/ny_weekly.yml` watches **Wednesday to Friday,
+5am-7pm CT** (NY posts the prior week Wed-Fri, 6am-6pm CT). In that window it checks
+once a minute every operator file still missing the newest week (HEAD requests with a
+cache-busting query, since the site's Cloudflare cache holds the links 15 min and the
+files up to a day); the first minute of each run re-downloads every file, which also
+picks up revised or late weeks. When a file changes it rewrites `docs/ny/data.json` and
+pushes; Pages republishes in ~1 minute. Outside the window it makes no requests.
+
+GitHub stops a job after 6 hours, so each run lasts ~5h35m and starts the next (about a
+minute's gap), from Tuesday (idle until Wednesday 5am) to Friday 7pm CT. Tuesday's
+schedule starts the week, with backups because GitHub often starts schedules late. To
+switch it off: Actions → ny-weekly → ⋯ → Disable workflow.
+
+**Gaps:** a report posted Saturday-Tuesday (e.g. a holiday week) is picked up, and
+alerted, the next Wednesday at 5am CT.
 
 | file | what |
 |---|---|
@@ -46,6 +51,20 @@ New repository secret). Any channel without its secrets is skipped.
 | `GMAIL_USER` | the Gmail address that sends the alert |
 | `GMAIL_APP_PASSWORD` | a Gmail app password (Google Account → Security → 2-Step Verification → App passwords) |
 | `NOTIFY_EMAIL_TO` | optional: where to send it (defaults to `GMAIL_USER`); comma-separate several |
+
+## Watchdog (alerts if the watcher itself stops)
+
+The watcher already alerts you (push + email) if NY's site can't be read for 15
+minutes in a row, and pushes a note to your phone if an alert email fails. To also
+be told if the watcher stops running, use healthchecks.io (free): it expects a ping
+every minute in the window and emails you if they stop for 20 minutes.
+
+1. Sign up at <https://healthchecks.io> and click **Add Check**.
+2. Schedule: **Cron**, expression `* 5-18 * * 3-5`, time zone `America/Chicago`,
+   grace time **20 minutes**. Save.
+3. Copy the check's ping URL (`https://hc-ping.com/...`) into a repository secret
+   named `HEALTHCHECK_URL`.
+4. Optional: Integrations → add **ntfy** with the same topic to get it on your phone.
 
 Check it: Actions → **ny-weekly-test-alert** → Run workflow sends a `[TEST]` alert
 for the latest week. GitHub also emails the repo owner if a watcher run fails.

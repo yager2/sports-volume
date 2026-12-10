@@ -175,7 +175,7 @@ function renderStatus() {
     if (sw && sw.seen_utc) txt += `, picked up ${Math.max(0, Math.round((Date.parse(sw.seen_utc) - posted) / 60000))} min later`;
   } else {
     wait = true;
-    txt = `Waiting for week ending ${dfmt(exp)}. ` + "NY is checked every minute, around the clock (usually posts Thu or Fri, 6am–6pm CT)." +
+    txt = `Waiting for week ending ${dfmt(exp)}. ` + (watching() ? "NY is checked every minute; this page reloads every minute." : "NY posts Wed–Fri, 6am–6pm CT; checking starts Wed 5am CT.") +
       (posted ? ` Latest: week ending ${dfmt(latest, false)}, posted ${ctTime(posted)}` : "");
   }
   $("#statusText").textContent = txt;
@@ -191,7 +191,8 @@ async function load(first) {
   fillSelectors(); render();
   if (!first) { $("#tiles").classList.remove("flash"); void $("#tiles").offsetWidth; $("#tiles").classList.add("flash"); }
 }
-function schedule() { setTimeout(async () => { try { await load(false); } catch (e) {} schedule(); }, 60e3); }
+function watching() { const n = ctNow(), d = n.getDay(), h = n.getHours(); return d >= 3 && d <= 5 && h >= 5 && h < 19; }
+function schedule() { setTimeout(async () => { try { await load(false); } catch (e) {} schedule(); }, watching() ? 60e3 : 600e3); }
 
 // ---------- controls
 function fillSelectors() {
@@ -238,7 +239,7 @@ function render() {
   $("#foot").innerHTML = `Source: NY State Gaming Commission, <a href="${D.source_page}" target="_blank" rel="noopener">Revenue Reports</a> → "Mobile Sports Wagering Weekly Reports" (one Excel file per operator plus a statewide file). Files used: ` +
     D.operators.filter(o => D.links[o]).map(o => `<a href="${D.links[o]}" target="_blank" rel="noopener">${o}</a>`).join(" · ") +
     `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. Kalshi hold: this repo's Kalshi hold tracker (<a href="https://github.com/yager2/sports-volume/blob/main/all_sports_hold_weekly.csv" target="_blank" rel="noopener">all_sports_hold_weekly.csv</a>, method in <a href="https://github.com/yager2/sports-volume/blob/main/NFL_HOLD_METHODOLOGY.md" target="_blank" rel="noopener">NFL_HOLD_METHODOLOGY.md</a>), built from Kalshi's public trade data. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
-    `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute, around the clock, and republishes this page about 2 minutes after a new file; this page re-reads its data every minute.`;
+    `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute Wednesday to Friday, 5am–7pm CT, and republishes this page about 2 minutes after a new file; in that window this page re-reads its data every minute.`;
 }
 
 function renderTable(wk, lw) {
