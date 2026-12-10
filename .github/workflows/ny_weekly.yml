@@ -1,20 +1,31 @@
 name: ny-weekly
 
-# Watches New York's weekly mobile sports wagering files around the clock and
-# republishes docs/ny/ (GitHub Pages) + sends the alert within about a minute of
-# a new file. NY usually posts Thu/Fri 6am-6pm CT, but holiday weeks move.
+# Watches New York's weekly mobile sports wagering files Wednesday to Friday,
+# 5am-7pm CT (NY posts the prior week Wed-Fri, 6am-6pm CT). In that window it
+# checks once a minute and, the moment a file changes, commits docs/ny/data.json
+# (GitHub Pages republishes in ~1 min) and sends the alert. Outside the window it
+# makes no requests.
 #
-# GitHub caps a job at 6 hours, so this is a relay: each run watches for ~5h35m,
-# then starts the next run of itself (a workflow_dispatch made with the job's
-# own token is allowed to start a run). The hand-over gap is about a minute.
-# To switch it off: Actions > ny-weekly > "..." > Disable workflow.
-# The hourly schedule is only a safety net in case the relay ever breaks: while
-# a run is active, the scheduled one just waits in the queue.
-# Public repo: Actions minutes are free.
+# GitHub caps a job at 6 hours, so it's a relay: each run lasts ~5h35m, then
+# starts the next run of itself (about a minute's gap), from Tuesday until
+# Friday 7pm CT, when the relay stops for the weekend. Runs that start on
+# Tuesday just wait, idle, for Wednesday 5am.
+#
+# GitHub starts scheduled runs late (hours, sometimes), so the week is kicked off
+# on Tuesday with backups after it; a backup that arrives while the relay is
+# running waits in the queue and does nothing new.
+# Watchdog: with HEALTHCHECK_URL set, every minute in the window pings
+# healthchecks.io, which alerts if the pings stop (see ny-weekly/README.md).
+# To switch it all off: Actions > ny-weekly > "..." > Disable workflow.
 
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "17 18 * * 2"     # Tue 12:17pm CST
+    - cron: "47 23 * * 2"     # backup: Tue  5:47pm CST
+    - cron: "17 5 * * 3"      # backup: Tue 11:17pm CST
+    - cron: "17 10 * * 3"     # backup: Wed  4:17am CST
+    - cron: "17 10 * * 4"     # backup: Thu  4:17am CST
+    - cron: "17 10 * * 5"     # backup: Fri  4:17am CST
   workflow_dispatch: {}
 
 permissions:
@@ -34,6 +45,7 @@ jobs:
       GMAIL_USER: ${{ secrets.GMAIL_USER }}
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_EMAIL_TO: ${{ secrets.NOTIFY_EMAIL_TO }}
+      HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,13 +59,11 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-      - name: Full re-download (picks up any revised past weeks)
-        run: python ny-weekly/ny_weekly.py build --push
-        continue-on-error: true
-      - name: Watch every minute
+      - name: Watch (once a minute Wed-Fri 5am-7pm CT; idle otherwise)
+        id: w
         run: python -u ny-weekly/ny_weekly.py watch --minutes 335 --push
       - name: Start the next run (it queues, then starts as soon as this one ends)
-        if: ${{ !cancelled() }}   # cancelling a run stops the relay; the hourly schedule restarts it
+        if: ${{ !cancelled() && steps.w.outputs.relay != 'false' }}   # stops Friday 7pm CT
         run: gh workflow run ny_weekly.yml --ref main --repo "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ github.token }}

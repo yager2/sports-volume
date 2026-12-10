@@ -12,10 +12,11 @@ Cloudflare, so every request carries a throw-away query string: that skips the
 cache and sees a new upload the minute it lands.
 
     python ny_weekly.py build            # download everything, write data + page data
-    python ny_weekly.py watch --minutes 340 [--push]
-        Check every operator still missing the newest week once a minute, around
-        the clock. Rebuild and, with --push, commit + push the moment any file
-        changes; alert (push + email) once the statewide figure for a week is in.
+    python ny_weekly.py watch --minutes 335 [--push]
+        Wed-Fri 5am-7pm CT: check every operator still missing the newest week once
+        a minute (idle, no requests, outside that window). Rebuild and, with --push,
+        commit + push the moment any file changes; alert (push + email) once the
+        statewide figure for a week is in.
 """
 import argparse
 import csv
@@ -167,6 +168,36 @@ def have(rows, op, week):
     return (op, week.isoformat()) in rows
 
 
+# Kalshi taker hold by NY week (Sunday-ending), from the repo's Kalshi hold tracker
+# (sports_hold_report.py -> all_sports_hold_weekly.csv; method in NFL_HOLD_METHODOLOGY.md).
+KALSHI_CSV = os.path.join(ROOT, "all_sports_hold_weekly.csv")
+KALSHI_COLS = {   # key in data.json -> CSV column
+    "incl_parlays": "all_with_parlays_hold",
+    "straight": "all_hold",
+    "parlays": "parlay_hold",
+    "nfl": "nfl_hold",
+}
+
+
+def load_kalshi():
+    """{week_end: {key: hold}} for finished weeks only."""
+    if not os.path.exists(KALSHI_CSV):
+        return {}
+    last = target_week().isoformat()
+    out = {}
+    with open(KALSHI_CSV) as f:
+        for r in csv.DictReader(f):
+            wk = r.get("week_ending", "")
+            if not wk or wk > last:
+                continue
+            v = {k: float(r[c]) for k, c in KALSHI_COLS.items() if r.get(c) not in (None, "")}
+            if r.get("all_taker_dollars"):
+                v["dollars"] = round(float(r["all_taker_dollars"]) + float(r.get("parlay_stakes") or 0))
+            if v:
+                out[wk] = v
+    return out
+
+
 def write_page_data(rows, st):
     ops = [op for op in FILES]
     weeks = sorted({wk for (_, wk) in rows})
@@ -188,7 +219,8 @@ def write_page_data(rows, st):
         "files": {op: f.get("last_modified") for op, f in st["files"].items()},
         "releases": st.get("releases", {}),
         "series": series,
-        "schedule": "usually Thursdays or Fridays, 6am-6pm CT",
+        "schedule": "Wednesday to Friday, 6am-6pm CT",
+        "kalshi": load_kalshi(),
     }
     os.makedirs(DOCS, exist_ok=True)
     with open(os.path.join(DOCS, "data.json"), "w") as f:
@@ -198,13 +230,14 @@ def write_page_data(rows, st):
 def poll(rows, st, ops, force=False):
     """Check each operator's file; download + parse any that changed.
     Returns the operators whose numbers changed."""
-    changed = []
+    changed, poll.failed = [], []
     for op in ops:
         slug = FILES[op][0]
         try:
             url, lm = locate(slug)
         except Exception as e:
             print(f"  {op}: locate failed ({e})", flush=True)
+            poll.failed.append(op)
             continue
         key = f"{url}|{lm}"
         prev = st["files"].get(op, {})
@@ -214,6 +247,7 @@ def poll(rows, st, ops, force=False):
             got = parse(download(url))
         except Exception as e:
             print(f"  {op}: download/parse failed ({e})", flush=True)
+            poll.failed.append(op)
             continue
         new = {(op, d.isoformat()): (round(v[0], 2), round(v[1], 2)) for d, v in got.items()}
         old = {k: v for k, v in rows.items() if k[0] == op}
@@ -280,6 +314,11 @@ def summary(rows, week):
         f"Handle  {m(s[0]):>10}  {yoy(s[0], l and l[0])} vs same week LY ({m(l[0]) if l else 'n/a'})",
         f"GGR     {m(s[1]):>10}  {yoy(s[1], l and l[1])} vs same week LY ({m(l[1]) if l else 'n/a'})",
         f"Hold    {hold * 100:>9.1f}%  LY {lhold * 100:.1f}%" if lhold is not None else f"Hold    {hold * 100:>9.1f}%",
+    ]
+    k = load_kalshi().get(wk, {})
+    if "incl_parlays" in k:
+        lines.append(f"Kalshi  {k['incl_parlays'] * 100:>9.1f}%  taker hold, same week, all sports incl. parlays")
+    lines += [
         "",
         f"{'Operator':<14} {'Handle':>8} {'y/y':>7} {'Share':>7} {'GGR':>8} {'Hold':>6}",
     ]
@@ -327,6 +366,14 @@ def notify(title, body):
             sent.append("email")
         except Exception as e:
             print(f"::warning::email failed: {e}", flush=True)
+            if "ntfy" in sent:   # say so on the phone, e.g. a revoked Gmail app password
+                try:
+                    urllib.request.urlopen(urllib.request.Request(
+                        f"https://ntfy.sh/{topic}", method="POST",
+                        data=f"The NY alert email could not be sent: {e}".encode(),
+                        headers={"Title": "NY watcher: email failed"}), timeout=30).read()
+                except Exception:
+                    pass
     print(f"alert sent via: {', '.join(sent) or 'nothing (no secrets set)'}", flush=True)
     return sent
 
@@ -361,6 +408,46 @@ def check(rows):
 
 POLL_SECONDS = 60
 ALERT_LOOKBACK_DAYS = 35     # a week posted late (holidays) still gets its alert
+# NY posts the prior week's report Wed-Fri, 6am-6pm CT. Watch Wed/Thu/Fri 5:00am-6:59pm CT
+# (whole hours, so the healthchecks.io schedule "* 5-18 * * 3-5" matches it exactly).
+WATCH_DAYS = (2, 3, 4)       # Mon=0: Wednesday, Thursday, Friday
+WATCH_HOURS = (5, 19)        # from 5:00 up to (not incl.) 19:00 CT
+FAIL_ALERT_MINUTES = 15      # NY's site failing this long in a row -> one alert
+HEALTHCHECK_URL = os.environ.get("HEALTHCHECK_URL", "").strip()
+
+
+def in_window(now=None):
+    now = now or datetime.now(CT)
+    return now.weekday() in WATCH_DAYS and WATCH_HOURS[0] <= now.hour < WATCH_HOURS[1]
+
+
+def next_window_start(now=None):
+    now = now or datetime.now(CT)
+    d = now.date()
+    for k in range(8):
+        day = d + timedelta(days=k)
+        start = datetime(day.year, day.month, day.day, WATCH_HOURS[0], tzinfo=CT)
+        if day.weekday() in WATCH_DAYS and start > now:
+            return start
+
+
+def keep_relaying(now=None):
+    """Hand over to another run only while a watch window is still ahead this week:
+    Tuesday (waiting for Wednesday 5am) through Friday 7pm CT. Sat-Mon the relay stops
+    and the Tuesday schedule starts it again."""
+    now = now or datetime.now(CT)
+    wd = now.weekday()
+    return 1 <= wd <= 3 or (wd == 4 and now.hour < WATCH_HOURS[1])
+
+
+def ping_health(ok=True):
+    """Dead-man's switch: healthchecks.io alerts if these pings stop during the window."""
+    if not HEALTHCHECK_URL:
+        return
+    try:
+        urllib.request.urlopen(HEALTHCHECK_URL + ("" if ok else "/fail"), timeout=10).read()
+    except Exception as e:
+        print(f"  healthcheck ping failed ({e})", flush=True)
 
 
 def missing_ops(rows, week):
@@ -376,10 +463,19 @@ def alert_due(rows, st):
                   if op == "Statewide" and wk >= cutoff and not st["releases"].get(wk, {}).get("alerted"))
 
 
+def _output(**kv):
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            for k, v in kv.items():
+                f.write(f"{k}={v}\n")
+
+
 def watch(minutes, push, week=None):
-    """Check NY every minute, around the clock, for `minutes`. The target is always
-    the latest finished week (it rolls over at midnight CT going into Monday);
-    once every operator has it there is nothing to fetch until the next Sunday ends."""
+    """Check NY once a minute during the watch window (Wed-Fri 5am-7pm CT) for up to
+    `minutes`; sleep, making no requests, outside it. The first minute in the window
+    re-downloads every file (catches revised or late weeks); after that only files
+    still missing the newest week are checked."""
     st, rows = load_state(), load_rows()
     if not st.get("alert_baseline"):
         # first run: don't alert for weeks that were already published
@@ -388,17 +484,47 @@ def watch(minutes, push, week=None):
         st["alert_baseline"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         save_state(st)
     stop = time.time() + minutes * 60
-    print(f"watching every {POLL_SECONDS}s until {datetime.fromtimestamp(stop, CT):%a %H:%M} CT", flush=True)
-    last_note = None
+    print(f"leg runs until {datetime.fromtimestamp(stop, CT):%a %H:%M} CT; "
+          f"watch window Wed-Fri {WATCH_HOURS[0]}:00-{WATCH_HOURS[1]}:00 CT", flush=True)
+    last_note, refreshed, fail_streak, fail_alerted = None, False, 0, False
     while time.time() < stop:
+        now = datetime.now(CT)
+        if not in_window(now):
+            if not keep_relaying(now):
+                print(f"{now:%a %H:%M} CT  past Friday's window: stopping until next week", flush=True)
+                break
+            nxt = next_window_start(now)
+            wait = min(nxt.timestamp(), stop) - time.time()
+            if wait > 0:
+                print(f"{now:%a %H:%M} CT  outside the window; idle until {nxt:%a %H:%M} CT", flush=True)
+                time.sleep(wait)
+            continue
         tick = time.time()
         wk = week or target_week()
         missing = missing_ops(rows, wk)
         note = f"week ending {wk}: " + (f"waiting on {', '.join(missing)}" if missing else "all in")
         if note != last_note:
-            print(f"{datetime.now(CT):%a %H:%M:%S} CT  {note}", flush=True)
+            print(f"{now:%a %H:%M:%S} CT  {note}", flush=True)
             last_note = note
-        changed = poll(rows, st, missing) if missing else []
+        changed, failed = [], []
+        if not refreshed:    # full re-download once per leg, inside the window
+            changed, failed = poll(rows, st, list(FILES), force=True), poll.failed
+            refreshed = True
+        elif missing:
+            changed, failed = poll(rows, st, missing), poll.failed
+        if failed:
+            fail_streak += 1
+            if fail_streak >= FAIL_ALERT_MINUTES and not fail_alerted:
+                notify("NY watcher: can't read NY's site",
+                       f"For {fail_streak} minutes in a row the watcher could not read these files: "
+                       f"{', '.join(failed)}.\nIt keeps trying every minute. If NY changed or blocked the "
+                       f"files, the page won't update until it's fixed.\nSource: {PAGE}")
+                fail_alerted = True
+        else:
+            if fail_alerted:
+                notify("NY watcher: NY's site is reachable again", "The watcher is reading NY's files again.")
+            fail_streak, fail_alerted = 0, False
+        ping_health(ok=not failed)
         if changed:
             note_release(rows, st, wk, changed)
             write_rows(rows)
@@ -431,7 +557,9 @@ def watch(minutes, push, week=None):
                         print(f"::error::alert for week ending {w} could not be sent", flush=True)
                 save_state(st)
         time.sleep(max(1, POLL_SECONDS - (time.time() - tick)))
-    print("leg finished", flush=True)
+    cont = keep_relaying()
+    _output(relay="true" if cont else "false")
+    print(f"leg finished; next run: {'yes' if cont else 'no (weekend)'}", flush=True)
 
 
 def main():

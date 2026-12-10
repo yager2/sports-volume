@@ -74,6 +74,13 @@ svg text { fill: var(--text-secondary); font-size: 11px; }
 .tip { position: fixed; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.12); z-index: 10; display: none; min-width: 150px; font-variant-numeric: tabular-nums; }
 .tip b { display: block; margin-bottom: 3px; }
 .tip div { display: flex; justify-content: space-between; gap: 12px; }
+.kgrid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; }
+.kstats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 8px 0 4px; }
+.kstats div { background: var(--surface-0); border-radius: 8px; padding: 6px 8px; }
+.kstats b { display: block; font-size: 18px; font-variant-numeric: tabular-nums; }
+.kstats span { font-size: 11px; color: var(--text-secondary); }
+.h3 { font-size: 12px; font-weight: 600; color: var(--text-secondary); margin: 4px 0 2px; }
+@media (max-width: 860px) { .kgrid { grid-template-columns: 1fr; } .kstats { grid-template-columns: 1fr 1fr; } }
 footer { font-size: 12px; color: var(--text-secondary); margin-top: 16px; line-height: 1.6; }
 footer a, .sub a { color: inherit; }
 @media (max-width: 860px) { .tiles { grid-template-columns: 1fr 1fr; } .grid2 { grid-template-columns: 1fr; } .tablewrap { overflow-x: auto; } }
@@ -110,6 +117,17 @@ footer a, .sub a { color: inherit; }
   <div class="card" style="margin-top:14px"><h2>Market share by operator <span class="seg" id="shareSeg"><button data-v="handle" class="on">Handle</button><button data-v="ggr">GGR</button></span></h2>
     <div class="note">Weekly share of the statewide total, last 52 weeks. "Other" is every operator outside the top six.</div><div id="c5"></div></div>
 
+  <div class="card" id="kcard"><h2>NY sportsbook hold vs Kalshi taker hold
+      <span class="seg" id="kSeg"><button data-v="incl_parlays" class="on">All incl. parlays</button><button data-v="straight">Straight bets</button><button data-v="parlays">Parlays</button><button data-v="nfl">NFL straight</button></span></h2>
+    <div class="note">Same Sunday-ending weeks. NY = statewide mobile GGR ÷ handle. Kalshi = what takers lost ÷ what they staked, across NFL, NBA, MLB, NHL and college games, from this repo's Kalshi hold tracker. Kalshi's number is ready the morning after the games; NY's comes days later.</div>
+    <div class="kgrid">
+      <div><div class="h3">Weekly hold</div><div id="c6"></div></div>
+      <div><div class="h3">Each dot is one week: Kalshi (across) vs NY (up)</div><div id="c7"></div></div>
+    </div>
+    <div class="kstats" id="kstats"></div>
+    <div class="note" id="knote"></div>
+  </div>
+
   <footer id="foot"></footer>
 </div>
 <div class="tip" id="tip"></div>
@@ -121,7 +139,7 @@ const DAY = 864e5;
 const COLORS = { "FanDuel": "--s1", "DraftKings": "--s2", "Fanatics": "--s3", "BetMGM": "--s4", "Caesars": "--s5", "BetRivers": "--s6" };
 const css = v => getComputedStyle($(".viz-root")).getPropertyValue(v).trim();
 const colorOf = op => css(COLORS[op] || "--other");
-let D = null, idx = {}, state = { week: null, op: "Statewide", idxN: 1, share: "handle", follow: true };
+let D = null, idx = {}, state = { week: null, op: "Statewide", idxN: 1, share: "handle", follow: true, kal: "incl_parlays" };
 
 // ---------- formatting
 const money = v => { if (v == null) return "–"; if (v === 0) return "$0"; const a = Math.abs(v), sg = v < 0 ? "-" : "";
@@ -139,6 +157,7 @@ function val(op, m, wk) { const i = idx[wk]; if (i == null || !D.series[op]) ret
 function hold(op, wk) { const h = val(op, "handle", wk), g = val(op, "ggr", wk); return h ? g / h : null; }
 function sumN(op, m, wk, n) { let s = 0; for (let k = 0; k < n; k++) { const v = val(op, m, shift(wk, -7 * k)); if (v == null) return null; s += v; } return s; }
 const ly = wk => shift(wk, -364);
+const kal = (wk, k) => (D.kalshi && D.kalshi[wk] && D.kalshi[wk][k] != null) ? D.kalshi[wk][k] : null;
 const ratio = (a, b) => a == null || !b ? null : a / b - 1;
 
 // ---------- status / live refresh
@@ -156,7 +175,7 @@ function renderStatus() {
     if (sw && sw.seen_utc) txt += `, picked up ${Math.max(0, Math.round((Date.parse(sw.seen_utc) - posted) / 60000))} min later`;
   } else {
     wait = true;
-    txt = `Waiting for week ending ${dfmt(exp)}. ` + "NY is checked every minute, around the clock (usually posts Thu or Fri, 6am–6pm CT)." +
+    txt = `Waiting for week ending ${dfmt(exp)}. ` + (watching() ? "NY is checked every minute; this page reloads every minute." : "NY posts Wed–Fri, 6am–6pm CT; checking starts Wed 5am CT.") +
       (posted ? ` Latest: week ending ${dfmt(latest, false)}, posted ${ctTime(posted)}` : "");
   }
   $("#statusText").textContent = txt;
@@ -172,7 +191,8 @@ async function load(first) {
   fillSelectors(); render();
   if (!first) { $("#tiles").classList.remove("flash"); void $("#tiles").offsetWidth; $("#tiles").classList.add("flash"); }
 }
-function schedule() { setTimeout(async () => { try { await load(false); } catch (e) {} schedule(); }, 60e3); }
+function watching() { const n = ctNow(), d = n.getDay(), h = n.getHours(); return d >= 3 && d <= 5 && h >= 5 && h < 19; }
+function schedule() { setTimeout(async () => { try { await load(false); } catch (e) {} schedule(); }, watching() ? 60e3 : 600e3); }
 
 // ---------- controls
 function fillSelectors() {
@@ -185,7 +205,7 @@ function fillSelectors() {
 }
 $("#weekSel").onchange = e => { state.week = e.target.value; state.follow = state.week === D.weeks[D.weeks.length - 1]; fillSelectors(); render(); };
 $("#opSel").onchange = e => { state.op = e.target.value; render(); };
-for (const [id, key] of [["#idxSeg", "idxN"], ["#shareSeg", "share"]]) {
+for (const [id, key] of [["#idxSeg", "idxN"], ["#shareSeg", "share"], ["#kSeg", "kal"]]) {
   $(id).onclick = e => { const b = e.target.closest("button"); if (!b) return; $(id).querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); state[key] = key === "idxN" ? +b.dataset.v : b.dataset.v; render(); };
 }
 
@@ -204,12 +224,13 @@ function render() {
   $("#tiles").innerHTML =
     tile(`${name} handle`, money(h), [["vs LY", `${span(ratio(h, hl), chg)} (LY ${money(hl)})`], ["vs prior wk", span(ratio(h, val(op, "handle", pw)), chg)], ["Last 4 wks vs LY", span(ratio(h4, h4l), chg)]]) +
     tile(`${name} GGR`, money(g), [["vs LY", `${span(ratio(g, gl), chg)} (LY ${money(gl)})`], ["vs prior wk", span(ratio(g, val(op, "ggr", pw)), chg)], ["Last 4 wks vs LY", span(ratio(g4, g4l), chg)]]) +
-    tile(`${name} hold`, pct(hd), [["LY same week", `${pct(hdl)} (${span(hd - hdl, pp)})`], ["Last 4 wks", `${pct(g4 / h4)} vs LY ${pct(g4l / h4l)}`], ["52-wk average", pct(avg52)]]) +
+    tile(`${name} hold`, pct(hd), [["LY same week", `${pct(hdl)} (${span(hd - hdl, pp)})`], ["Last 4 wks", `${pct(g4 / h4)} vs LY ${pct(g4l / h4l)}`], ["52-wk average", pct(avg52)]].concat(op === "Statewide" && kal(wk, "incl_parlays") != null ? [["Kalshi same wk", pct(kal(wk, "incl_parlays")) + " (incl. parlays)"]] : [])) +
     (op === "Statewide"
       ? tile("Indexed to LY week", (h && hl ? Math.round(100 * h / hl) : "–") + `<span style="font-size:15px;color:var(--text-secondary);font-weight:500"> handle</span>`, [["GGR index", g != null && gl ? Math.round(100 * g / gl) : "–"], ["Handle, 4-wk", h4l ? Math.round(100 * h4 / h4l) : "–"], ["GGR, 4-wk", g4l ? Math.round(100 * g4 / g4l) : "–"]])
       : tile(`${name} handle share`, pct(share), [["LY same week", `${pct(shareL)} (${span(share - shareL, pp)})`], ["GGR share", pct(g / val("Statewide", "ggr", wk))], ["Indexed to LY (handle)", h && hl ? Math.round(100 * h / hl) : "–"]]));
   renderTable(wk, lw);
   renderCharts(wk);
+  renderKalshi(wk);
   $("#t1").textContent = `${name} handle: this year vs last year`;
   $("#t2").textContent = `${name} GGR: this year vs last year`;
   $("#t3").textContent = `${name} hold %`;
@@ -217,8 +238,8 @@ function render() {
   const files = D.files || {};
   $("#foot").innerHTML = `Source: NY State Gaming Commission, <a href="${D.source_page}" target="_blank" rel="noopener">Revenue Reports</a> → "Mobile Sports Wagering Weekly Reports" (one Excel file per operator plus a statewide file). Files used: ` +
     D.operators.filter(o => D.links[o]).map(o => `<a href="${D.links[o]}" target="_blank" rel="noopener">${o}</a>`).join(" · ") +
-    `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
-    `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute, around the clock, and republishes this page about 2 minutes after a new file; this page re-reads its data every minute.`;
+    `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. Kalshi hold: this repo's Kalshi hold tracker (<a href="https://github.com/yager2/sports-volume/blob/main/all_sports_hold_weekly.csv" target="_blank" rel="noopener">all_sports_hold_weekly.csv</a>, method in <a href="https://github.com/yager2/sports-volume/blob/main/NFL_HOLD_METHODOLOGY.md" target="_blank" rel="noopener">NFL_HOLD_METHODOLOGY.md</a>), built from Kalshi's public trade data. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
+    `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute Wednesday to Friday, 5am–7pm CT, and republishes this page about 2 minutes after a new file; in that window this page re-reads its data every minute.`;
 }
 
 function renderTable(wk, lw) {
@@ -302,6 +323,71 @@ function line(sel, xs, series, fmt, o = {}) {
   };
   svg.onmouseleave = () => { xh.style.display = "none"; tip.style.display = "none"; };
 }
+// ---------- NY vs Kalshi
+const KNAME = { incl_parlays: "Kalshi, all incl. parlays", straight: "Kalshi, straight bets", parlays: "Kalshi, parlays", nfl: "Kalshi, NFL straight" };
+function stats(pts) {
+  const n = pts.length, mx = pts.reduce((a, p) => a + p.x, 0) / n, my = pts.reduce((a, p) => a + p.y, 0) / n;
+  let sxy = 0, sxx = 0, syy = 0; for (const p of pts) { sxy += (p.x - mx) * (p.y - my); sxx += (p.x - mx) ** 2; syy += (p.y - my) ** 2; }
+  const r = sxy / Math.sqrt(sxx * syy), b = sxy / sxx, a = my - b * mx;
+  const rank = v => { const o = v.map((x, i) => [x, i]).sort((p, q) => p[0] - q[0]), rk = []; o.forEach(([, i], j) => rk[i] = j); return rk; };
+  const rx = rank(pts.map(p => p.x)), ry = rank(pts.map(p => p.y));
+  const rs = (() => { const m = (n - 1) / 2; let s1 = 0, s2 = 0, s3 = 0; for (let i = 0; i < n; i++) { s1 += (rx[i] - m) * (ry[i] - m); s2 += (rx[i] - m) ** 2; s3 += (ry[i] - m) ** 2; } return s1 / Math.sqrt(s2 * s3); })();
+  return { n, r, r2: r * r, rs, a, b };
+}
+function renderKalshi(wk) {
+  const k = state.kal, kw = Object.keys(D.kalshi || {}).sort();
+  if (!kw.length) { $("#kcard").style.display = "none"; return; }
+  const last = [wk, kw[kw.length - 1]].sort()[1];
+  const xs = []; for (let w = kw[0]; w <= last; w = shift(w, 7)) xs.push(w);
+  const NYC = css("--s1"), KC = css("--s2");
+  line("#c6", xs, [{ name: "NY sportsbooks", color: NYC, v: xs.map(w => hold("Statewide", w)) }, { name: KNAME[k], color: KC, v: xs.map(w => kal(w, k)) }], v => pct(v), { zero: true, h: 240 });
+  const pts = xs.filter(w => w <= wk && hold("Statewide", w) != null && kal(w, k) != null).map(w => ({ w, x: kal(w, k), y: hold("Statewide", w) }));
+  if (pts.length < 3) return;
+  const st = stats(pts);
+  scatter("#c7", pts, st, wk);
+  const desc = Math.abs(st.r) >= .7 ? "strong" : Math.abs(st.r) >= .4 ? "moderate" : Math.abs(st.r) >= .2 ? "weak" : "little or no";
+  $("#kstats").innerHTML = [["r " + (st.r >= 0 ? "+" : "") + st.r.toFixed(2), `correlation (${desc})`], ["R² " + st.r2.toFixed(2), `share of NY's weekly swings the line explains`],
+    ["ρ " + (st.rs >= 0 ? "+" : "") + st.rs.toFixed(2), "rank correlation (less swayed by outlier weeks)"], [st.n + " wks", `${dfmt(pts[0].w)} – ${dfmt(pts[pts.length - 1].w)}`]]
+    .map(([a, b]) => `<div><b>${a}</b><span>${b}</span></div>`).join("");
+  // Kalshi weeks finished but not yet in NY's report: what the line implies
+  const pend = kw.filter(w => w > D.weeks[D.weeks.length - 1] && kal(w, k) != null);
+  let note = `Line of best fit: NY hold ≈ ${pct(st.a)} + ${st.b.toFixed(2)} × Kalshi hold, so each 1 pp of Kalshi hold goes with about ${st.b.toFixed(2)} pp of NY hold. Correlation is not a forecast: NY books also earn the built-in margin on every bet, and their mix of sports and bettors differs from Kalshi's.`;
+  if (pend.length) note = pend.map(w => `<b>Week ending ${dfmt(w)} (not in NY's report yet): Kalshi ${pct(kal(w, k))} → the line implies NY ≈ ${pct(st.a + st.b * kal(w, k))}</b>`).join("<br>") + " (rough: R² " + st.r2.toFixed(2) + ").<br>" + note;
+  $("#knote").innerHTML = note;
+}
+function scatter(sel, pts, st, cur) {
+  const el = $(sel), W = el.clientWidth || 420, H = 240, m = { l: 46, r: 12, t: 8, b: 30 };
+  const pw = W - m.l - m.r, ph = H - m.t - m.b;
+  const ext = (a, pad) => { let lo = Math.min(...a), hi = Math.max(...a); const p = (hi - lo) * pad || .01; return [lo - p, hi + p]; };
+  let [x0, x1] = ext(pts.map(p => p.x), .06), [y0, y1] = ext(pts.map(p => p.y), .08);
+  const tx = niceTicks(x0, x1, 5), ty = niceTicks(y0, y1, 5);
+  x0 = Math.min(x0, tx[0]); x1 = Math.max(x1, tx[tx.length - 1]); y0 = Math.min(y0, ty[0]); y1 = Math.max(y1, ty[ty.length - 1]);
+  const X = v => m.l + (v - x0) / (x1 - x0) * pw, Y = v => m.t + ph - (v - y0) / (y1 - y0) * ph;
+  let s = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img">`;
+  for (const t of ty) s += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="${css(t === 0 ? "--text-tertiary" : "--grid")}"/><text x="${m.l - 6}" y="${Y(t) + 4}" text-anchor="end">${pct(t, 0)}</text>`;
+  for (const t of tx) s += `<line x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${m.t + ph}" stroke="${css(t === 0 ? "--text-tertiary" : "--grid")}"/><text x="${X(t)}" y="${H - 14}" text-anchor="middle">${pct(t, 0)}</text>`;
+  s += `<text x="${m.l + pw / 2}" y="${H}" text-anchor="middle">Kalshi taker hold →</text>`;
+  const fy = v => st.a + st.b * v, cl = v => Math.max(y0, Math.min(y1, v));
+  s += `<line x1="${X(x0)}" y1="${Y(cl(fy(x0)))}" x2="${X(x1)}" y2="${Y(cl(fy(x1)))}" stroke="${css("--text-tertiary")}" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+  const C = css("--s1"), surf = css("--surface-1");
+  pts.forEach((p, i) => { if (p.w !== cur) s += `<circle data-i="${i}" cx="${X(p.x)}" cy="${Y(p.y)}" r="4" fill="${C}" fill-opacity=".55" stroke="${surf}" stroke-width="1"/>`; });
+  const c = pts.find(p => p.w === cur);
+  if (c) s += `<circle cx="${X(c.x)}" cy="${Y(c.y)}" r="6" fill="${css("--s2")}" stroke="${surf}" stroke-width="2"/><text x="${X(c.x) + 9}" y="${Y(c.y) - 7}" style="fill:${css("--text-primary")}">${dfmt(c.w, false)}</text>`;
+  s += `</svg>`;
+  el.innerHTML = s;
+  const svg = el.querySelector("svg"), tip = $("#tip");
+  svg.onmousemove = e => {
+    const r = svg.getBoundingClientRect(), mx = (e.clientX - r.left) * W / r.width, my = (e.clientY - r.top) * H / r.height;
+    let best = null, bd = 1e9; for (const p of pts) { const d = (X(p.x) - mx) ** 2 + (Y(p.y) - my) ** 2; if (d < bd) { bd = d; best = p; } }
+    if (!best || bd > 400) { tip.style.display = "none"; return; }
+    tip.innerHTML = `<b>Week ending ${dfmt(best.w)}</b><div><span>NY hold</span><span>${pct(best.y)}</span></div><div><span>${KNAME[state.kal]}</span><span>${pct(best.x)}</span></div><div><span>Line implies NY</span><span>${pct(st.a + st.b * best.x)}</span></div>`;
+    tip.style.display = "block";
+    const tx2 = e.clientX + 14 + tip.offsetWidth > innerWidth ? e.clientX - 14 - tip.offsetWidth : e.clientX + 14;
+    tip.style.left = tx2 + "px"; tip.style.top = (e.clientY + 12) + "px";
+  };
+  svg.onmouseleave = () => tip.style.display = "none";
+}
+
 function niceTicks(lo, hi, n) {
   const raw = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), st = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => raw <= k);
   const out = []; for (let v = Math.ceil(lo / st) * st; v <= hi + 1e-9; v += st) out.push(+v.toFixed(10)); return out;
