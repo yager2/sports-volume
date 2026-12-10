@@ -166,8 +166,11 @@ def classify(state, name, product=""):
         return ((o.get("app") or o.get("brand") or n).strip(), parent,
                 "manual mapping: " + (o.get("basis") or "entered in data/operator_map_overrides.csv"))
     if state == "CT" and n.startswith("Mohegan Digital") and product.startswith("igaming"):
-        return ("Mohegan Sun Casino", OTHER,
-                "CT licensee Mohegan Digital; online casino brand is Mohegan Sun Casino (tribal-owned)")
+        return ("FanDuel Casino (Mohegan Digital)", FLUTTER,
+                "CT online casino has two operators, DraftKings (MPI) and FanDuel (Mohegan Digital); owner's correction, Dec 2026")
+    if state == "DE" and product.startswith("igaming"):
+        return ("BetRivers (Delaware Lottery platform)", RSI,
+                "Delaware Lottery's iGaming runs on Rush Street Interactive's platform; revenue counted to RSI (owner's correction, Dec 2026)")
     for st, pat, brand, parent, basis in RULES:
         if st not in ("*", state):
             continue

@@ -285,6 +285,7 @@ def add_operator_map(wb, ops):
 # ---------------------------------------------------------------- market share
 FOCUS = [("Flutter (FanDuel)", "FanDuel", "4EA8FF"), ("DraftKings", "DraftKings", "53B83A"),
          ("Fanatics", "Fanatics", "E0484E"), ("Rush Street (BetRivers)", "RSI (BetRivers)", "E0A030")]
+FOCUS_IG = FOCUS[:2] + [("BetMGM (MGM/Entain JV)", "BetMGM", "B98AF0"), ("Caesars", "Caesars", "2BBFA4")] + FOCUS[2:]
 OTHERS = "All other brands"
 
 
@@ -303,44 +304,54 @@ def _states_and_months(agg):
 
 
 def add_market_share(wb, ops, index):
-    """FanDuel / DraftKings / Fanatics / RSI share of GGR: by state (latest month and
-    last 12 months) and by month. Dollar cells are regulator figures; totals and
-    shares are formulas."""
+    """Share of GGR (and online sports handle) for the focus companies: FanDuel,
+    DraftKings, Fanatics, RSI (+ BetMGM and Caesars for iGaming). By state (latest
+    month and last 12 months) and by month. Dollar cells are regulator figures;
+    totals and shares are formulas."""
     ws = wb.create_sheet("Market Share", index)
-    ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, Fanatics, RSI (Rush Street Interactive / BetRivers)").font = FT
+    ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, Fanatics, RSI (+ BetMGM, Caesars in iGaming)").font = FT
     ws.cell(row=2, column=1, value=(
-        "Share of GGR (and, for online sports, handle = amount wagered) in states whose reports name the app. PA, IL and MD report casino licensees, mapped to apps by the tracker owner (PA's Penn National iGaming licence split "
-        "30/50/15/5% BetMGM/DraftKings/Fanatics/theScore by assumption). Not included: DE, RI (state-run) and states that publish statewide totals only. 'All other brands' = BetMGM, Caesars, bet365, "
-        "PENN, Hard Rock, Bally's and smaller apps. West Virginia iGaming uses taxable revenue as GGR (the only figure it publishes by app). "
-        "Left: $ (regulator figures); right: share (formulas).")).font = FI
+        "Share of GGR (and, for online sports, handle = amount wagered) in states whose reports name the app. PA, IL and MD report casino "
+        "licensees, mapped to apps by the tracker owner (PA's Penn National iGaming licence split 30/50/15/5% BetMGM/DraftKings/Fanatics/theScore "
+        "by assumption). iGaming: BetMGM includes Borgata and Party Poker (NJ); Caesars includes Caesars Palace, Horseshoe, Tropicana, Harrah's and "
+        "William Hill; DraftKings includes Golden Nugget (GNOG) and Jackpocket; Delaware's state-run iGaming is counted to RSI (it runs on RSI's "
+        "platform; Delaware reports net gaming revenue); CT iGaming = DraftKings + FanDuel (Mohegan Digital). West Virginia iGaming uses taxable "
+        "revenue as GGR. Not included: RI (state-run sports) and states that publish statewide totals only. Left: $ (regulator figures); right: share (formulas).")).font = FI
     ws.column_dimensions["A"].width = 11
-    for c in range(2, 15):
-        ws.column_dimensions[L(c)].width = 14
-    cols = [f[0] for f in FOCUS] + [OTHERS]
-    names = [f[1] for f in FOCUS] + [OTHERS]
-    colors = [f[2] for f in FOCUS] + ["8C9C94"]
+    for c in range(2, 20):
+        ws.column_dimensions[L(c)].width = 13
     r = 4
+    cfg = {}
+
+    def setup(product):
+        focus = FOCUS_IG if product == "igaming" else FOCUS
+        cfg["cols"] = [f[0] for f in focus] + [OTHERS]
+        cfg["names"] = [f[1] for f in focus] + [OTHERS]
+        cfg["colors"] = [f[2] for f in focus] + ["8C9C94"]
+        k = len(cfg["cols"])
+        cfg["k"], cfg["tot"], cfg["sh"] = k, 2 + k, 4 + k   # $ cols 2..1+k, total, gap, share cols
 
     def head(h, first="State"):
         _hdr(ws, h, 1, first)
-        for j, nm in enumerate(names):
-            _hdr(ws, h, 2 + j, f"{nm} $", fill=PatternFill("solid", fgColor=colors[j]), font=FH)
-            _hdr(ws, h, 9 + j, f"{nm} %", fill=SUB, font=FB)
-        _hdr(ws, h, 7, "Total $")
+        for j, nm in enumerate(cfg["names"]):
+            _hdr(ws, h, 2 + j, f"{nm} $", fill=PatternFill("solid", fgColor=cfg["colors"][j]), font=FH)
+            _hdr(ws, h, cfg["sh"] + j, f"{nm} %", fill=SUB, font=FB)
+        _hdr(ws, h, cfg["tot"], "Total $")
 
     def line(rr, label, vals, bold=False):
+        k, tc = cfg["k"], L(cfg["tot"])
         ws.cell(row=rr, column=1, value=label).font = FB if bold else F
         for j, v in enumerate(vals):  # vals empty for the 'All' row (SUM formulas already there)
             c = ws.cell(row=rr, column=2 + j, value=v)
             c.font, c.number_format = (FB if bold else F), MONEY
-        c = ws.cell(row=rr, column=7, value=f"=SUM(B{rr}:F{rr})")
+        c = ws.cell(row=rr, column=cfg["tot"], value=f"=SUM(B{rr}:{L(1 + k)}{rr})")
         c.font, c.number_format = FB, MONEY
-        for j in range(5):
-            c = ws.cell(row=rr, column=9 + j, value=f'=IF($G{rr}=0,"",{L(2 + j)}{rr}/$G{rr})')
+        for j in range(k):
+            c = ws.cell(row=rr, column=cfg["sh"] + j, value=f'=IF(${tc}{rr}=0,"",{L(2 + j)}{rr}/${tc}{rr})')
             c.font, c.number_format = (FB if bold else F), PCT
 
     def split(agg, states, periods):
-        out = []
+        out, cols = [], cfg["cols"]
         for s in states:
             v = defaultdict(float)
             for (st, p, par), x in agg.items():
@@ -352,11 +363,13 @@ def add_market_share(wb, ops, index):
     for product, metric, label in (("osb", "ggr", "Online sports betting"), ("osb", "handle", "Online sports betting"),
                                    ("igaming", "ggr", "iGaming")):
         agg = _aggregate(ops, product, metric)
-        if product == "igaming":  # WV publishes taxable revenue (ngr) only: used as GGR, as on the dashboard (marked there with a dagger)
+        if product == "igaming":  # WV and DE publish net / taxable revenue by app only: used as GGR, as on the dashboard
             have = {k[0] for k in agg}
             agg.update({k: v for k, v in _aggregate(ops, product, "ngr").items() if k[0] not in have})
         if not agg:
             continue
+        setup(product)
+        k, cols, colors = cfg["k"], cfg["cols"], cfg["colors"]
         states, months, by_state = _states_and_months(agg)
         last = months[-1]
         ltm = months[-12:]
@@ -370,18 +383,18 @@ def add_market_share(wb, ops, index):
             ws.cell(row=r, column=1, value=title).font = FB
             head(r + 1)
             rows = split(agg, sts, periods)
-            for k, (s, vals) in enumerate(rows):
-                line(r + 2 + k, s, vals)
+            for i, (s, vals) in enumerate(rows):
+                line(r + 2 + i, s, vals)
             tr = r + 2 + len(rows)
             ws.cell(row=tr, column=1, value="All").font = FB
-            for j in range(5):
+            for j in range(k):
                 c = ws.cell(row=tr, column=2 + j, value=f"=SUM({L(2 + j)}{r + 2}:{L(2 + j)}{tr - 1})")
                 c.font, c.number_format = FB, MONEY
-            line(tr, "All", [None] * 0, bold=True)
-            for c in range(1, 14):
+            line(tr, "All", [], bold=True)
+            for c in range(1, cfg["sh"] + k):
                 ws.cell(row=tr, column=c).fill = TOT
-            for j in range(5):  # shade shares
-                ws.conditional_formatting.add(f"{L(9 + j)}{r + 2}:{L(9 + j)}{tr - 1}",
+            for j in range(k):  # shade shares
+                ws.conditional_formatting.add(f"{L(cfg['sh'] + j)}{r + 2}:{L(cfg['sh'] + j)}{tr - 1}",
                                               ColorScaleRule(start_type="num", start_value=0, start_color="FFFFFF",
                                                              end_type="num", end_value=1, end_color=colors[j]))
             r = tr + 2
@@ -389,18 +402,18 @@ def add_market_share(wb, ops, index):
         ws.cell(row=r, column=1, value=f"By month ({', '.join(states)}: every state with an app split each month, so the line is like-for-like)").font = FB
         head(r + 1, "Month")
         h = r + 1
-        for k, p in enumerate(months):
+        for i, p in enumerate(months):
             v = defaultdict(float)
             for s in states:
                 for par in {par for (st, pp, par) in agg if st == s and pp == p}:
                     v[par if par in cols else OTHERS] += agg[(s, p, par)]
-            line(h + 1 + k, p, [round(v[c], 2) for c in cols])
+            line(h + 1 + i, p, [round(v[c], 2) for c in cols])
         end = h + len(months)
         ch = LineChart()
         ch.title = f"{label}: share of {mname} ({', '.join(states)})"
         ch.y_axis.title = f"Share of {mname}"
-        for j in range(4):
-            ch.add_data(Reference(ws, min_col=9 + j, min_row=h, max_row=end), titles_from_data=True)
+        for j in range(k - 1):  # focus companies (not 'All other brands')
+            ch.add_data(Reference(ws, min_col=cfg["sh"] + j, min_row=h, max_row=end), titles_from_data=True)
             ch.series[j].graphicalProperties.line.solidFill = colors[j]
             ch.series[j].graphicalProperties.line.width = 28000
             ch.series[j].smooth = False
@@ -413,7 +426,7 @@ def add_market_share(wb, ops, index):
         ch.x_axis.delete = False
         ch.y_axis.delete = False
         ch.x_axis.tickLblSkip = 3
-        ws.add_chart(ch, f"O{h}")
+        ws.add_chart(ch, f"{L(cfg['sh'] + k + 1)}{h}")
         r = end + 3
     ws.freeze_panes = "B4"
     return ws
