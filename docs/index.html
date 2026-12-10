@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>US Online Gambling Tracker</title>
+<title>Gambling Data Dashboard</title>
 <meta name="claude:search" content="Interactive dashboard of US state online sports betting and online casino revenue, built from each regulator's monthly reports. Pick a month, vertical and metric to color a tile map of states, rank them, drill into one state's operators and parent companies, and follow every figure to its source document. Similar to a gaming revenue terminal or market-share tracker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -25,7 +25,7 @@ a{color:var(--accent)}
 header.band{border-bottom:1px solid var(--line);padding-bottom:22px;box-shadow:0 1px 0 rgba(95,211,141,.15)}
 .topbar{padding:14px max(4vw,16px);border-bottom:1px solid var(--line);background:rgba(6,20,13,.55);backdrop-filter:blur(6px);position:sticky;top:0;z-index:5}
 .topin{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.logo{width:26px;height:26px;border-radius:7px;background:conic-gradient(from 210deg,var(--accent),#e9c46a,var(--accent));box-shadow:0 0 0 3px rgba(95,211,141,.18)}
+.logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(145deg,#1f7a4a,#0f4a2c);box-shadow:0 0 0 3px rgba(95,211,141,.18);display:grid;place-items:center;flex:none}.logo svg{width:26px;height:26px;display:block}
 .brand{font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.01em}
 .tag{font-size:13px;color:var(--mute);margin-left:auto}
 @media(max-width:600px){.tag{display:none}}
@@ -94,7 +94,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap topin"><span class="logo" aria-hidden="true"></span><span class="brand">US Online Gambling Tracker</span><span class="tag">State regulator data · online sports · online casino</span></div></div>
+<div class="topbar"><div class="wrap topin"><span class="logo" aria-hidden="true"><svg viewBox="0 0 26 26"><g transform="rotate(-14 9 16)"><rect x="3.5" y="5" width="11" height="15" rx="1.8" fill="#f4f1e8" stroke="#0b2a1a" stroke-width=".6"/><path d="M9 9.2c-.9 1.3-2.6 2.2-2.6 3.6 0 .9.7 1.5 1.5 1.5.4 0 .8-.2 1-.5-.1.8-.4 1.3-.9 1.7h2c-.5-.4-.8-.9-.9-1.7.2.3.6.5 1 .5.8 0 1.5-.6 1.5-1.5 0-1.4-1.7-2.3-2.6-3.6z" fill="#14221a"/></g><g transform="rotate(12 17 15)"><rect x="11.5" y="4" width="11" height="15" rx="1.8" fill="#fffdf6" stroke="#0b2a1a" stroke-width=".6"/><path d="M17 15.2l-2.6-2.7c-.8-.8-.8-2 0-2.6.7-.6 1.8-.5 2.6.4.8-.9 1.9-1 2.6-.4.8.6.8 1.8 0 2.6z" fill="#e0484e"/></g></svg></span><span class="brand">Gambling Data Dashboard</span><span class="tag">State regulator data · online sports · online casino</span></div></div>
 <header class="band"><div class="wrap">
     <h1 id="title">US online gaming revenue, state by state</h1>
   <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports (six states that block downloads via a secondary source, marked ●). <span id="load">Loading data…</span></p>
