@@ -5109,3 +5109,163 @@ MD,2026-10,retail_sb,Whitman Gaming,handle,505552.25,Handle (incl. free promotio
 MD,2026-10,retail_sb,Whitman Gaming,ngr,23518.62,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/11/October-2026-Sports-Wagering-Data.xlsx
 MD,2026-10,retail_sb,Whitman Gaming,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/11/October-2026-Sports-Wagering-Data.xlsx
 MD,2026-10,retail_sb,Whitman Gaming,tax,3527.79,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/11/October-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,TOTAL,ggr,54693385.74,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,TOTAL,handle,718956590.78,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,TOTAL,ngr,52170094.09,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,TOTAL,promo,767526.47,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,TOTAL,tax,10434018.82,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bally's,ggr,249812.62,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bally's,handle,2253539.35,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bally's,ngr,244178.77,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bally's,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bally's,tax,48835.75,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,BetMGM,ggr,3183561.7,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,BetMGM,handle,47636703.14,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,BetMGM,ngr,3067187.84,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,BetMGM,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,BetMGM,tax,613437.57,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bingo World (M),ggr,595659.51,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bingo World (M),handle,5986289.46,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bingo World (M),ngr,543039.71,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bingo World (M),promo,37654.08,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Bingo World (M),tax,108607.94,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Caesars,ggr,1443345.53,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Caesars,handle,22755898.22,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Caesars,ngr,1387496.78,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Caesars,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Caesars,tax,277499.36,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Crab Sports,ggr,0.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Crab Sports,handle,0.0,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Crab Sports,ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Crab Sports,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Crab Sports,tax,0.0,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Draft Kings,ggr,15050559.44,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Draft Kings,handle,197864042.99,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Draft Kings,ngr,14564010.44,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Draft Kings,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Draft Kings,tax,2912802.09,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Greenmount (M),ggr,84024.27,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Greenmount (M),handle,832991.7,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Greenmount (M),ngr,81941.79,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Greenmount (M),promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Greenmount (M),tax,16388.36,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Hollywood Casino (M),ggr,688013.71,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Hollywood Casino (M),handle,9662609.07,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Hollywood Casino (M),ngr,479194.06,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Hollywood Casino (M),promo,184663.13,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Hollywood Casino (M),tax,95838.81,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Live! Casino (M),ggr,26077862.42,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Live! Casino (M),handle,319048113.75,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Live! Casino (M),ngr,25303151.55,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Live! Casino (M),promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Live! Casino (M),tax,5060630.31,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Long Shot's (M),ggr,0.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Long Shot's (M),handle,0.0,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Long Shot's (M),ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Long Shot's (M),promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Long Shot's (M),tax,0.0,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Maryland Stadium Sub (M),ggr,4505632.97,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Maryland Stadium Sub (M),handle,73885466.36,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Maryland Stadium Sub (M),ngr,3779131.98,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Maryland Stadium Sub (M),promo,545209.26,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Maryland Stadium Sub (M),tax,755826.4,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Bet365 (M),ggr,2771981.98,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Bet365 (M),handle,38214125.96,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Bet365 (M),ngr,2679871.6,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Bet365 (M),promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Bet365 (M),tax,535974.32,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Pointsbet (M),ggr,0.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Pointsbet (M),handle,0.0,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Pointsbet (M),ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Pointsbet (M),promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Riverboat on the Potomac / Pointsbet (M),tax,0.0,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,SuperBook,ggr,0.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,SuperBook,handle,0.0,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,SuperBook,ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,SuperBook,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,SuperBook,tax,0.0,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Veterans Services,ggr,42931.59,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Veterans Services,handle,816810.78,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Veterans Services,ngr,40889.56,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Veterans Services,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,osb,Veterans Services,tax,8177.91,Contribution to the State (20% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,TOTAL,ggr,547917.54,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,TOTAL,handle,9436022.36,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,TOTAL,ngr,537155.25,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,TOTAL,promo,6050.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,TOTAL,tax,80573.29,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Bingo World,ggr,14.78,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Bingo World,handle,380702.62,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Bingo World,ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Bingo World,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Bingo World,tax,0.0,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Canton,ggr,0.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Canton,handle,0.0,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Canton,ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Canton,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Canton,tax,0.0,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Towson,ggr,0.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Towson,handle,0.0,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Towson,ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Towson,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming / Towson,tax,0.0,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming/Pikesville,ggr,0.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming/Pikesville,handle,0.0,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming/Pikesville,ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming/Pikesville,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Canton Gaming/Pikesville,tax,0.0,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Greenmount OTB,ggr,19748.02,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Greenmount OTB,handle,176252.25,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Greenmount OTB,ngr,19307.39,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Greenmount OTB,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Greenmount OTB,tax,2896.11,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Hollywood Casino,ggr,80147.56,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Hollywood Casino,handle,491963.78,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Hollywood Casino,ngr,78917.65,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Hollywood Casino,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Hollywood Casino,tax,11837.65,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Horseshoe Casino,ggr,45255.2,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Horseshoe Casino,handle,857269.55,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Horseshoe Casino,ngr,43071.91,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Horseshoe Casino,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Horseshoe Casino,tax,6460.79,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Live! Casino,ggr,138387.5,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Live! Casino,handle,2420692.75,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Live! Casino,ngr,126344.14,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Live! Casino,promo,6050.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Live! Casino,tax,18951.62,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Betfred,ggr,0.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Betfred,handle,0.0,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Betfred,ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Betfred,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Betfred,tax,0.0,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Caesars,ggr,-17882.2,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Caesars,handle,15131.1,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Caesars,ngr,0.0,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Caesars,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Long Shot's / Caesars,tax,0.0,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,MGM National Harbor,ggr,62470.75,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,MGM National Harbor,handle,3346784.6,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,MGM National Harbor,ngr,54103.79,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,MGM National Harbor,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,MGM National Harbor,tax,8115.57,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Maryland Stadium Sub,ggr,24206.24,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Maryland Stadium Sub,handle,343814.68,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Maryland Stadium Sub,ngr,23346.7,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Maryland Stadium Sub,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Maryland Stadium Sub,tax,3502.01,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Ocean Downs Casino,ggr,96646.0,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Ocean Downs Casino,handle,683374.92,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Ocean Downs Casino,ngr,94937.56,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Ocean Downs Casino,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Ocean Downs Casino,tax,14240.63,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Riverboat on the Potomac,ggr,13602.94,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Riverboat on the Potomac,handle,243051.61,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Riverboat on the Potomac,ngr,12995.31,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Riverboat on the Potomac,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Riverboat on the Potomac,tax,1949.3,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Whitman Gaming,ggr,85320.75,DERIVED: Handle - Prizes Paid (the state's 'Hold'),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Whitman Gaming,handle,476984.5,Handle (incl. free promotional wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Whitman Gaming,ngr,84130.79,Taxable Win,https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Whitman Gaming,promo,0.0,Promotion Play (deductible free wagers),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
+MD,2026-11,retail_sb,Whitman Gaming,tax,12619.62,Contribution to the State (15% of taxable win),https://www.mdgaming.com/wp-content/uploads/2026/12/November-2026-Sports-Wagering-Data.xlsx
