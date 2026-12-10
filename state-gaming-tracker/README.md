@@ -44,12 +44,14 @@ the regulator document it came from.
 Every state has an update mode (shown as a chip on the dashboard's coverage table, a dot on the
 map, and the Status column of the workbook's Sources sheet):
 
-- **Automatic (22)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MT, NC, NH, NJ, NY, OR, PA, RI, VA, VT, WV, WY.
+- **Automatic (24)**: CT, DC, DE, IA, IL, IN, LA, MA, MD, MI, MT, NC, NH, NJ, NV, NY, OH, OR, PA, RI, VA, VT, WV, WY.
+  (NV: online = the Gaming Control Board's "Sports - Mobile" line; handle derived as win / win %.
+  OH: the Commission's yearly workbook, now on dam.assets.ohio.gov.)
   Read from the regulator's own files on every scheduled run (4 times each weekday).
-- **Secondary fallback (2)**: OH (the Casino Control Commission's site returns "not found"), TN (tn.gov
-  refuses automated downloads). Each run tries the regulator first; months it cannot fetch come from
-  Covers.com (online only; TN handle only), labelled `SECONDARY:`, and are replaced by the regulator's
-  figure once it can be fetched. Stored regulator months, with operators, are kept.
+- **Secondary fallback (1)**: TN (tn.gov refuses automated downloads). Each run tries the regulator
+  first; months it cannot fetch take handle from Covers.com, labelled `SECONDARY:`, and are replaced by
+  the regulator's figure once it can be fetched. Stored regulator months are kept. (OH also falls back to
+  Covers if its file server fails, but normally reads the Commission's own workbook.)
 - **Secondary source (6)**: AZ, CO, KS, KY, ME, MO. AZ, CO, KS, ME and MO refuse automated requests
   (a firewall / bot challenge) and KY publishes only a Tableau dashboard with downloads switched off, so
   monthly handle and gross revenue come from Covers.com's betting revenue tracker
@@ -57,7 +59,6 @@ map, and the Status column of the workbook's Sources sheet):
   These are online + retail combined (marked `*`), labelled `SECONDARY:` in the data, and were typically
   within 1-5% of official figures in a cross-check of 17 states downloaded directly. Official online
   figures typed into `data/manual/<st>.csv` take over once they cover as many months; see `data/manual/README.md`.
-- **Source found, not automated yet (1)**: NV.
 - **No usable public data (7)**: AR (combined casino + sports tax only), FL, ND, NE, NM, WA, WI
 
 The scrapers identify themselves honestly (`User-Agent: state-gaming-tracker/1.0`) and do not try to

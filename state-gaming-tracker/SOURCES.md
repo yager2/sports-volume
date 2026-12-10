@@ -3,7 +3,7 @@
 Generated from `tracker/sources.py`. Every number in the workbook carries the URL of the
 exact file it came from (Data sheet, `source_url` column).
 
-## Automated (scraped every run) (22)
+## Automated (scraped every run) (24)
 
 | State | Regulator | Products | Source | Format | Metrics | Notes |
 |---|---|---|---|---|---|---|
@@ -21,7 +21,9 @@ exact file it came from (Data sheet, `source_url` column).
 | NC | State Lottery Commission | OSB | <https://ncgaming.gov/> | Fiscal-year PDF, re-posted monthly | Paid + promo wagers, winnings, gross wagering revenue, estimated tax | Statewide only (no operator split). Handle includes promo wagers. Launched 11 Mar 2024. |
 | NH | New Hampshire Lottery | OSB, retail SB (DraftKings monopoly) | <https://www.nhlottery.com/About-Us/Financial-Reports> | Monthly rows in one PDF per fiscal year | Handle, GGR, state revenue share (mobile / retail / combined) | State share of GGR under the DraftKings contract recorded as tax. |
 | NJ | Division of Gaming Enforcement (DGE) | OSB, iGaming, retail SB | <https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf> | Monthly PDF press release + per-casino tax returns (DGE-105/107) | iGaming win by brand, OSB revenue by brand, handle, promo credits wagered, taxable OSB revenue, taxes | Since Dec-2025 releases give completed-events handle (online+retail combined); earlier ones split handle online/retail (incl. futures). |
+| NV | Gaming Control Board | OSB (mobile), retail SB | <https://www.gaming.nv.gov/about-us/gaming-revenue-information-gri/> | Monthly PDF (Gaming Revenue Report) | Sports Pool win and win %, with Sports - Mobile shown separately | Statewide table, current month. Online = 'Sports - Mobile' (wagers from phones, computers, tablets); retail = Sports Pool minus Mobile. Nevada publishes win (GGR) and win percent, not handle: handle is DERIVED as win / win %, which is rounded to two decimals (about +/-0.1%). No operator split; no online casino (Nevada allows online poker only). |
 | NY | State Gaming Commission | OSB | <https://gaming.ny.gov/revenue-reports> | Monthly Excel per operator + statewide (fiscal-year sheets) | Handle, GGR, net revenue to education (tax) | Mobile only: retail sportsbooks are inside each casino's own report. Tax = 'Net Revenue to Education' (51% of GGR + adjustments). |
+| OH | Casino Control Commission (OCCC) | OSB, retail SB | <https://dam.assets.ohio.gov/raw/upload/casinocontrol.ohio.gov/revenue-reports/2026/Sports/2026_Sports_Gaming_Revenue_Report10.xlsx> | Monthly, Excel per year (sheet per month) by proprietor | Gross receipts (handle), winnings, voids, promotional, revenue, taxable revenue | Promos reported but NOT deductible. The Commission moved its files to the state's asset server (dam.assets.ohio.gov) in late 2026; the yearly workbook is named after its latest month (Report10 = January-October). If that server fails, Covers.com fills newer months as a labelled SECONDARY fallback. |
 | OR | Oregon Lottery (DraftKings) | OSB | <https://private.filesanywhere.com/guest/fs?v=906b648b8e65a9aa729e&C=915> | Monthly PDF (from DraftKings' 'OR Monthly Bet Type Summary') | Turnover (handle), GGR, margin | DraftKings is the only online operator. Excludes tribal sports betting. Downloaded with a headless browser because the share only works in one. |
 | PA | Gaming Control Board (PGCB) | OSB, iGaming (slots/tables/poker), retail SB | <https://gamingcontrolboard.pa.gov/news-and-transparency/revenue> | Monthly, Excel per fiscal year by casino | OSB: handle, revenue, promo credits, taxable revenue, tax. iGaming: wagers, GGR, tax | No promo deduction for iGaming, so iGaming NGR = GGR. |
 | RI | Rhode Island Lottery | OSB, retail SB, iGaming | <https://www.rilot.com/en-us/about-us/financials.html> | Fiscal-year PDFs (Sportsbook Summary, iGaming Website Data) | Write/wagers, payouts/prizes, book revenue / NGR | No promo figures. |
@@ -30,7 +32,7 @@ exact file it came from (Data sheet, `source_url` column).
 | WV | West Virginia Lottery | OSB, retail SB, iGaming (by app and casino) | <https://business.wvlottery.com/resourcesPayments> | Monthly Excel by skin + casino; weekly Excel summaries | Handle (tickets sold) and taxable revenue by skin; weekly written/voids/cashed/taxable | Sports taxable revenue = written - voids - cashed (no promo deduction) = GGR. iGaming taxable revenue = AGR (ngr). Newest month not yet in the monthly file is built from weekly summaries (split by day, marked ESTIMATE). Tax derived at 10% / 15%. |
 | WY | Gaming Commission | OSB | <https://gaming.wyo.gov/revenue-reports/financial-reports/combined-wagering-activity-reports> | Monthly Combined Wagering Activity PDF on Google Drive, by operator | Wagers, cash + non-cash payouts, GGR, taxable GGR, tax | Promo = DERIVED (GGR - taxable GGR). |
 
-## Secondary source (regulator blocks downloads; Covers.com figures: online + retail combined, except OH/TN online) (8)
+## Secondary source (regulator blocks downloads; Covers.com figures: online + retail combined, except OH/TN online) (7)
 
 | State | Regulator | Products | Source | Format | Metrics | Notes |
 |---|---|---|---|---|---|---|
@@ -40,14 +42,7 @@ exact file it came from (Data sheet, `source_url` column).
 | KY | Horse Racing and Gaming Corp. | OSB, retail SB | <https://public.tableau.com/app/profile/khrc.sports.wagering/viz/SportsWageringMarketReport/SWStory> | Tableau Public dashboard | Handle, AGR, excise tax | Published only as a Tableau dashboard with downloads switched off by the publisher. Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/ky.csv replace them. |
 | ME | Gambling Control Unit | OSB | <https://www.maine.gov/dps/gcu/sports-wagering/sports-wagering-revenue> | Monthly PDF per operator | Handle, GGR, promo, AGR | iGaming legalised 2026 but not launched as of Dec 2026. Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/me.csv replace them. |
 | MO | Gaming Commission | OSB, retail SB | <http://mgc.dps.mo.gov/SportsWagering/sw_financials/rb_SWFin_main.html> | Monthly PDF | Handle, promo credits, revenue, tax | Launched Dec 2025. Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; online + retail combined), labelled SECONDARY; official numbers entered in data/manual/mo.csv replace them. |
-| OH | Casino Control Commission (OCCC) | OSB, retail SB | <https://casinocontrol.ohio.gov/about/revenue-reports> | Monthly, Excel per year (sheet per month) by proprietor | Gross receipts (handle), winnings, voids, promotional, revenue, taxable revenue | Promos reported but NOT deductible. SECONDARY FALLBACK: the Commission's site has returned 'not found' since late 2026. Each run still tries it first; months it cannot fetch come from Covers.com's betting revenue tracker (online handle and GGR, compiled from the Commission's reports; handle matched exactly in Feb-Sep 2026, GGR about 4% higher), labelled SECONDARY, with no operator split. Stored regulator months (with operators) are kept. |
 | TN | Sports Wagering Council (SWC) | OSB (online only) | <https://www.tn.gov/swac/reports.html> | Monthly PDF + CSV | Handle, privilege tax | Tax is 1.85% of HANDLE, so no GGR is published. SECONDARY FALLBACK: tn.gov refuses automated downloads (403). Each run still tries it first; months it cannot fetch take HANDLE from Covers.com's betting revenue tracker (compiled from the SWC's reports; within 1% of the SWC's Gross Handle in 2026), labelled SECONDARY. GGR stays the tracker's estimate (handle x other states' online hold). |
-
-## Source identified, not automated yet (1)
-
-| State | Regulator | Products | Source | Format | Metrics | Notes |
-|---|---|---|---|---|---|---|
-| NV | Gaming Control Board | OSB (mobile), retail SB | <https://www.gaming.nv.gov/about-us/gaming-revenue-information-gri/> | Monthly PDF | Mobile sports win (no handle) |  |
 
 ## No usable public data (7)
 

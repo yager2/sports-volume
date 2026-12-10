@@ -22,7 +22,7 @@ import openpyxl
 from ..common import Row, fetch, links, month_from_text, num, MONTHS, START_PERIOD
 
 STATE = "OH"
-INDEX = "https://casinocontrol.ohio.gov/about/revenue-reports"
+INDEX = "https://casinocontrol.ohio.gov/about/revenue-reports"  # 404 since late 2026; files now on dam.assets.ohio.gov (DAM below)
 COLS = {"total gross receipts": "handle", "revenue": "ggr", "promotional": "promo", "taxable revenue": "ngr"}
 
 
@@ -66,19 +66,30 @@ def _parse_ws(ws, year, url):
     return out
 
 
+DAM = "https://dam.assets.ohio.gov/raw/upload/casinocontrol.ohio.gov/revenue-reports/{y}/Sports/{y}_Sports_Gaming_Revenue_Report{m:02d}.xlsx"
+
+
 def _regulator():
-    html = fetch(INDEX, max_age_days=0.5, binary=False)
+    """The Commission moved its files to the state's asset server (dam.assets.ohio.gov) in
+    late 2026; the old casinocontrol.ohio.gov pages return 404. Each year has one cumulative
+    workbook named after its latest month (Report10 = sheets January..October), so for each
+    year take the highest-numbered workbook that exists."""
+    import datetime
     rows = []
-    for u in links(html, r"Sports.*\.xlsx$", "https://casinocontrol.ohio.gov"):
-        y = re.search(r"(20\d\d)", u.split("/")[-1]) or re.search(r"/(20\d\d)/", u)
-        year = int(y.group(1))
-        if year < int(START_PERIOD[:4]):
-            continue
-        wb = openpyxl.load_workbook(io.BytesIO(fetch(u, max_age_days=1)), data_only=True)
-        for ws in wb.worksheets:
-            if ws.title.strip().lower() in MONTHS:
-                rows += _parse_ws(ws, year, u)
-    # keep the newest file's figure if a month appears in two workbooks
+    for year in range(int(START_PERIOD[:4]), datetime.date.today().year + 1):
+        for m in range(12, 0, -1):
+            u = DAM.format(y=year, m=m)
+            try:
+                data = fetch(u, max_age_days=1)
+            except FileNotFoundError:
+                continue
+            wb = openpyxl.load_workbook(io.BytesIO(data), data_only=True)
+            for ws in wb.worksheets:
+                if ws.title.strip().lower() in MONTHS:
+                    rows += _parse_ws(ws, year, u)
+            break
+    if not rows:
+        raise FileNotFoundError("no Ohio sports workbook found on dam.assets.ohio.gov")
     seen, out = set(), []
     for r in rows:
         k = (r.period, r.product, r.operator, r.metric)
