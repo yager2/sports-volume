@@ -309,11 +309,11 @@ def add_market_share(wb, ops, index):
     month and last 12 months) and by month. Dollar cells are regulator figures;
     totals and shares are formulas."""
     ws = wb.create_sheet("Market Share", index)
-    ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, Fanatics, RSI (+ BetMGM, Caesars in iGaming)").font = FT
+    ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, BetMGM, Caesars, Fanatics, RSI").font = FT
     ws.cell(row=2, column=1, value=(
         "Share of GGR (and, for online sports, handle = amount wagered) in states whose reports name the app. PA, IL and MD report casino "
         "licensees, mapped to apps by the tracker owner (PA's Penn National iGaming licence split 30/50/15/5% BetMGM/DraftKings/Fanatics/theScore "
-        "by assumption). iGaming: BetMGM includes Borgata and Party Poker (NJ); Caesars includes Caesars Palace, Horseshoe, Tropicana, Harrah's and "
+        "by assumption). Online sports: BetMGM includes Borgata Sportsbook; Caesars includes Caesars Sportsbook and William Hill. iGaming: BetMGM includes Borgata and Party Poker (NJ); Caesars includes Caesars Palace, Horseshoe, Tropicana, Harrah's and "
         "William Hill; DraftKings includes Golden Nugget (GNOG) and Jackpocket; Delaware's state-run iGaming is counted to RSI (it runs on RSI's "
         "platform; Delaware reports net gaming revenue); CT iGaming = DraftKings + FanDuel (Mohegan Digital). West Virginia iGaming uses taxable "
         "revenue as GGR. Not included: RI (state-run sports) and states that publish statewide totals only. Left: $ (regulator figures); right: share (formulas).")).font = FI
@@ -324,7 +324,7 @@ def add_market_share(wb, ops, index):
     cfg = {}
 
     def setup(product):
-        focus = FOCUS_IG if product == "igaming" else FOCUS
+        focus = FOCUS_IG  # same six named operators for online sports and online casino
         cfg["cols"] = [f[0] for f in focus] + [OTHERS]
         cfg["names"] = [f[1] for f in focus] + [OTHERS]
         cfg["colors"] = [f[2] for f in focus] + ["8C9C94"]
