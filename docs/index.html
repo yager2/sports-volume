@@ -337,10 +337,10 @@ function companies(){
   const big=Object.keys(by[i]).filter(p=>!FOC.includes(p)&&p!=="Other / independent").sort((a,b)=>by[i][b]-by[i][a]).slice(0,2);
   $("coK").innerHTML=FOCUS.map(card).join("")+card(OTH).replace('</div></div>',`</div><div class="k">Largest: ${big.map(p=>esc(SHORT[p]||p)+" "+pct(by[i][p]/cur.t)).join(", ")}</div></div>`);
   $("shT").textContent=`Share of ${ml} by month`;
-  $("coL").innerHTML=[...FOCUS,OTH].map(([,nm,c])=>`<span><span class="sw" style="background:${c}"></span>${esc(nm)}</span>`).join("")+`<span>Hover for detail · click to pick a month</span>`;
+  $("coL").innerHTML=[...FOCUS,OTH].map(([,nm,c])=>`<span><span class="sw" style="background:${c}"></span>${esc(nm)}</span>`).join("")+`<span>24 months to the selected month · hover for detail · click to pick a month</span>`;
   const series=by.map(focusShare),s=$("share");
-  const draw=()=>{const W=s.clientWidth,H=s.clientHeight,Lm=40,R=118,T=10,B=26,pw=W-Lm-R,ph=H-T-B,first=Math.max(0,n-24),cnt=n-first,out=[];
-    const ks=[];for(let k=first;k<n;k++)if(series[k].t)ks.push(k);
+  const draw=()=>{const W=s.clientWidth,H=s.clientHeight,Lm=40,R=118,T=10,B=26,pw=W-Lm-R,ph=H-T-B,end=i+1,first=Math.max(0,end-24),cnt=end-first,out=[];
+    const ks=[];for(let k=first;k<end;k++)if(series[k].t)ks.push(k);
     const mx=Math.max(.1,...ks.flatMap(k=>[...FOC,"Others"].map(q=>(series[k][q]||0)/series[k].t)));const top=Math.ceil(mx*10)/10;
     const X=k=>Lm+(k-first+.5)*pw/cnt,Y=x=>T+ph*(1-x/top);
     for(let t=0;t<=top+1e-9;t+=top>.5?.2:.1)out.push(`<line x1="${Lm}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="${css("--line")}"/><text x="${Lm-6}" y="${Y(t)+4}" text-anchor="end" font-size="12" style="fill:${css("--mute")}">${Math.round(t*100)}%</text>`);
@@ -351,12 +351,12 @@ function companies(){
       const lk=ks[ks.length-1];labs.push({y:Y((series[lk][q]||0)/series[lk].t),t:`${nm.replace(" (BetRivers)","").replace("All other brands","Others")} ${pct((series[lk][q]||0)/series[lk].t)}`,c})}
     labs.sort((a,b)=>a.y-b.y);for(let j=1;j<labs.length;j++)if(labs[j].y-labs[j-1].y<15)labs[j].y=labs[j-1].y+15;
     labs.forEach(l=>out.push(`<text x="${W-R+6}" y="${l.y+4}" font-size="12" font-weight="700" style="fill:${l.c}">${esc(l.t)}</text>`));
-    for(let k=first;k<n;k++)if(D.months[k].endsWith("-01")||D.months[k].endsWith("-07"))out.push(`<text x="${X(k)}" y="${H-8}" text-anchor="middle" font-size="12" style="fill:${css("--mute")}">${esc(mLab(D.months[k],true))}</text>`);
+    for(let k=first;k<end;k++)if(D.months[k].endsWith("-01")||D.months[k].endsWith("-07"))out.push(`<text x="${X(k)}" y="${H-8}" text-anchor="middle" font-size="12" style="fill:${css("--mute")}">${esc(mLab(D.months[k],true))}</text>`);
     s.innerHTML=out.join("");
     const pick=e=>{const r=s.getBoundingClientRect();return first+Math.floor((e.clientX-r.left-Lm)/(pw/cnt))};
-    s.onmousemove=e=>{const k=pick(e);if(k<first||k>=n||!series[k].t)return hideTip();const f=series[k];
+    s.onmousemove=e=>{const k=pick(e);if(k<first||k>=end||!series[k].t)return hideTip();const f=series[k];
       showTip(e,`<b>${esc(mLab(D.months[k]))}</b> · ${esc(money(f.t))} ${esc(ml)}<br>`+[...FOCUS,OTH].map(([q,nm,c])=>`<span class="sw" style="background:${c}"></span>${esc(nm)} ${pct((f[q==="All other brands"?"Others":q]||0)/f.t)}`).join("<br>"))};
-    s.onmouseleave=hideTip;s.onclick=e=>{const k=pick(e);if(k>=first&&k<n&&series[k].t){S.i=k;$("month").value=k;render()}}};
+    s.onmouseleave=hideTip;s.onclick=e=>{const k=pick(e);if(k>=first&&k<end&&series[k].t){S.i=k;$("month").value=k;render()}}};
   companies.draw=draw;draw();
   // state table
   const rows=(S.st?[S.st]:brandStates).map(st=>{const o={};for(const[,,p,vals]of opsFor(st,v,m))if(D.rollup.includes(p)&&vals[i]!=null)o[p]=(o[p]||0)+vals[i];return[st,focusShare(o)]}).filter(r=>r[1].t>0).sort((a,b)=>b[1].t-a[1].t);
