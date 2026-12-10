@@ -307,9 +307,10 @@ def add_market_share(wb, ops, index):
     ws = wb.create_sheet("Market Share", index)
     ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, Fanatics, RSI (Rush Street Interactive / BetRivers)").font = FT
     ws.cell(row=2, column=1, value=(
-        "Share of GGR in states whose reports name the app. Not included: PA, IL, MD (casino licensee only), DE, RI "
+        "Share of GGR (and, for online sports, handle = amount wagered) in states whose reports name the app. Not included: PA, IL, MD (casino licensee only), DE, RI "
         "(state-run) and states that publish statewide totals only. 'All other brands' = BetMGM, Caesars, bet365, "
-        "PENN, Hard Rock, Bally's and smaller apps. Left: $ (regulator figures); right: share (formulas).")).font = FI
+        "PENN, Hard Rock, Bally's and smaller apps. West Virginia iGaming uses taxable revenue as GGR (the only figure it publishes by app). "
+        "Left: $ (regulator figures); right: share (formulas).")).font = FI
     ws.column_dimensions["A"].width = 11
     for c in range(2, 15):
         ws.column_dimensions[L(c)].width = 14
@@ -346,14 +347,19 @@ def add_market_share(wb, ops, index):
             out.append((s, [round(v[c], 2) for c in cols]))
         return out
 
-    for product, label in (("osb", "Online sports betting"), ("igaming", "iGaming")):
-        agg = _aggregate(ops, product, "ggr")
+    for product, metric, label in (("osb", "ggr", "Online sports betting"), ("osb", "handle", "Online sports betting"),
+                                   ("igaming", "ggr", "iGaming")):
+        agg = _aggregate(ops, product, metric)
+        if product == "igaming":  # WV publishes taxable revenue (ngr) only: used as GGR, as on the dashboard (marked there with a dagger)
+            have = {k[0] for k in agg}
+            agg.update({k: v for k, v in _aggregate(ops, product, "ngr").items() if k[0] not in have})
         if not agg:
             continue
         states, months, by_state = _states_and_months(agg)
         last = months[-1]
         ltm = months[-12:]
-        ws.cell(row=r, column=1, value=f"{label}: GGR share").font = FS
+        mname = "GGR" if metric == "ggr" else "handle"
+        ws.cell(row=r, column=1, value=f"{label}: share of {mname}").font = FS
         r += 1
         for title, periods, sts in (
                 (f"By state, {last}", {last}, sorted((s for s in by_state if last in by_state[s]),
@@ -389,8 +395,8 @@ def add_market_share(wb, ops, index):
             line(h + 1 + k, p, [round(v[c], 2) for c in cols])
         end = h + len(months)
         ch = LineChart()
-        ch.title = f"{label}: share of GGR ({', '.join(states)})"
-        ch.y_axis.title = "Share of GGR"
+        ch.title = f"{label}: share of {mname} ({', '.join(states)})"
+        ch.y_axis.title = f"Share of {mname}"
         for j in range(4):
             ch.add_data(Reference(ws, min_col=9 + j, min_row=h, max_row=end), titles_from_data=True)
             ch.series[j].graphicalProperties.line.solidFill = colors[j]

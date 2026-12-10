@@ -67,6 +67,10 @@ svg text{font-family:Manrope,system-ui,sans-serif;fill:var(--ink)}
 .row .st{font-weight:800}
 .row.stale .bar{opacity:.4}
 .note{font-size:13px;color:var(--mute);margin:6px 0 0}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.dl a,.dl button{font:inherit;font-size:13px;font-weight:700;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 12px;min-height:34px;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer}
+.dl a:hover,.dl button:hover{border-color:var(--accent);color:var(--accent)}
+.cohead{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
 .h3{font-size:16px;font-weight:800;margin:0 0 6px}
 .kpi.co{border-top:4px solid var(--cc)}.kpi.co .nm{font-weight:800;font-size:15px;color:var(--cc)}
 #ms td,#ms th{padding:6px 6px}#ms td.sh{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;position:relative}
@@ -97,6 +101,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
     <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button></div>
     <div class="seg" id="met" role="group" aria-label="Metric"></div>
     <span><label class="l" for="month">Month</label><select id="month"></select></span>
+    <div class="dl" aria-label="Downloads"><a href="https://github.com/yager2/sports-volume/raw/main/state-gaming-tracker/state_gaming_tracker.xlsx" download title="Every sheet: states, market share, operators, sources. Refreshed daily.">⤓ Workbook (.xlsx)</a><a href="https://github.com/yager2/sports-volume/raw/main/state-gaming-tracker/data/all_states_long.csv" download title="Every figure for every state, operator and month, with the regulator's label and source file (about 8 MB)">⤓ All data (.csv)</a><button id="dlView" title="The selected vertical and measure for every state and month, with source links">⤓ This view (.csv)</button></div>
   </div>
   <div class="kpis" id="kpis"></div>
 </div></header>
@@ -125,7 +130,9 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
 </div></section>
 
 <section class="band" id="co"><div class="wrap">
-  <h2 id="coT">Market share</h2>
+  <div class="cohead"><h2 id="coT">Market share</h2>
+    <div class="ctl" style="margin:0"><div class="seg" id="smSeg" role="group" aria-label="Share of"><button data-sm="ggr">GGR</button><button data-sm="handle">Handle</button></div>
+    <div class="dl" style="margin:0"><button id="dlShare" title="This market-share view: by state for the month and by month">⤓ Market share (.csv)</button></div></div></div>
   <p class="note" id="coN"></p>
   <div class="kpis" id="coK"></div>
   <div class="grid2" style="margin-top:22px">
@@ -191,8 +198,8 @@ const pct=(v,d=1)=>v==null||!isFinite(v)?"–":(v*100).toFixed(d)+"%";
 const chg=v=>v==null||!isFinite(v)?"<span>–</span>":`<span class="${v>=0?"up":"down"}">${v>=0?"+":""}${(v*100).toFixed(1)}%</span>`;
 const mLab=(m,short)=>{const[y,mo]=m.split("-");const d=new Date(+y,+mo-1,1);return d.toLocaleString("en-US",{month:short?"short":"long"})+(short?" ’"+y.slice(2):" "+y)};
 const css=v=>getComputedStyle(document.body).getPropertyValue(v).trim();
-let D,S={v:"osb",m:"ggr",i:0,st:null};
-try{const s=JSON.parse(localStorage.getItem("sgr")||"{}");if(s.v&&MET[s.v])S.v=s.v;if(s.m)S.m=s.m}catch(e){}
+let D,S={v:"osb",m:"ggr",i:0,st:null,sm:"ggr"};
+try{const s=JSON.parse(localStorage.getItem("sgr")||"{}");if(s.v&&MET[s.v])S.v=s.v;if(s.m)S.m=s.m;if(["ggr","handle"].includes(s.sm))S.sm=s.sm}catch(e){}
 const tip=$("tip");
 const showTip=(e,h)=>{tip.innerHTML=h;tip.style.display="block";const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=e.clientY+16+tip.offsetHeight>innerHeight?e.clientY-tip.offsetHeight-10:e.clientY+16;tip.style.left=x+"px";tip.style.top=y+"px"};
 const hideTip=()=>tip.style.display="none";
@@ -220,7 +227,7 @@ const fmt=(m,x)=>m==="hold"?pct(x,1):money(x);
 const fmtChg=(m,x)=>m==="hold"?(x==null?"–":`<span class="${x>=0?"up":"down"}">${x>=0?"+":""}${(x*100).toFixed(1)} pts</span>`):chg(x);
 
 function setHash(){const h=S.st?"st-"+S.st.toLowerCase():"";if(location.hash.slice(1)!==h)history.replaceState(null,"",h?"#"+h:location.pathname+location.search)}
-function save(){try{localStorage.setItem("sgr",JSON.stringify({v:S.v,m:S.m}))}catch(e){}}
+function save(){try{localStorage.setItem("sgr",JSON.stringify({v:S.v,m:S.m,sm:S.sm}))}catch(e){}}
 
 function controls(){
   for(const b of $("vert").children)b.setAttribute("aria-pressed",b.dataset.v===S.v);
@@ -300,7 +307,7 @@ function opsFor(st,v,m){return(D.ops[st+"|"+v+"|"+m]||[])}
 // brand split usable in month k only if no revenue that month is unmapped (licensee-only rows)
 const fullSplit=(st,v,m,k)=>{const o=opsFor(st,v,m);return o.some(r=>D.rollup.includes(r[2])&&r[3][k]!=null)&&!o.some(r=>!D.rollup.includes(r[2])&&r[3][k])};
 function shareData(){
-  const v=S.v,m=["ggr","handle","ngr"].includes(S.m)?S.m:"ggr",n=D.months.length;
+  const v=S.v,m=v==="osb"&&S.sm==="handle"?"handle":"ggr",n=D.months.length;
   let set;if(S.st)set=D.months.some((_,k)=>fullSplit(S.st,v,m,k))?[S.st]:[];else set=Object.keys(D.states).filter(st=>{for(let k=n-13;k<n-1;k++)if(!fullSplit(st,v,m,k))return false;return true});
   const by=D.months.map(()=>({}));
   for(const st of set)for(const[,,p,vals]of opsFor(st,v,m)){if(!D.rollup.includes(p))continue;vals.forEach((x,k)=>{if(x!=null&&fullSplit(st,v,m,k))by[k][p]=(by[k][p]||0)+x})}
@@ -315,6 +322,8 @@ function focusShare(o){const r={t:0};for(const p in o){const q=FOC.includes(p)?p
 function companies(){
   const{m,set,by}=shareData(),v=S.v,i=S.i,n=D.months.length,ml=m==="handle"?"handle":m.toUpperCase();
   $("co").hidden=false;
+  $("smSeg").hidden=v!=="osb";$("smSeg").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.sm===m));
+  companies.last={m,set,by,v,i};
   // every state with a brand split in the selected month (table); 'set' (trend + cards) = states with 12 straight months
   const brandStates=Object.keys(D.states).filter(st=>fullSplit(st,v,m,i));
   const noSplit=statesFor(v,m).filter(st=>val(st,v,m,i)!=null&&!brandStates.includes(st));
@@ -322,7 +331,7 @@ function companies(){
   if(!set.length){$("coN").textContent=`${NAMES[S.st]} does not report ${VNAME[v]} revenue by app, so no market share. `+(["PA","IL","MD"].includes(S.st)?"It names only the casino licensee, not the app.":["DE","RI"].includes(S.st)?"It is a state-run monopoly.":"It publishes statewide totals only.");["coK","share","coL","ms","msN"].forEach(k=>$(k).innerHTML="");return}
   const cur=focusShare(by[i]),prev=i>=12?focusShare(by[i-12]):null;
   const lo=Math.max(0,i-11),ltm={t:0};for(let k=lo;k<=i;k++){const f=focusShare(by[k]);for(const q in f)ltm[q]=(ltm[q]||0)+f[q]}
-  $("coN").innerHTML=`Share of ${esc(ml)} ${S.st?"in "+esc(NAMES[S.st]):"across the "+set.length+" states that name the app every month of the last year: "+esc(set.join(", "))}. ${S.m!==m?"Shown on GGR, as "+esc(MET[v].find(x=>x[0]===S.m)[1])+" is not split by app. ":""}${S.st?"":(()=>{const lic=noSplit.filter(x=>opsFor(x,v,m).some(r=>r[2]==="Brand not reported (licensee only)"&&r[3][i])),sr=noSplit.filter(x=>["DE","RI"].includes(x)),rest=noSplit.filter(x=>!lic.includes(x)&&!sr.includes(x));return"Not included, as they don't report by app: "+[lic.length?esc(lic.join(", "))+" (casino licensee only, map them in data/operator_map_overrides.csv)":"",sr.length?esc(sr.join(", "))+" (state-run)":"",rest.length?esc(rest.join(", "))+" (statewide totals only)":""].filter(Boolean).join("; ")+"."})()} RSI = Rush Street Interactive (BetRivers).`;
+  $("coN").innerHTML=`Share of ${esc(ml)} ${S.st?"in "+esc(NAMES[S.st]):"across the "+set.length+" states that name the app every month of the last year: "+esc(set.join(", "))}. ${m==="handle"?"Handle = amount wagered; New Jersey reports GGR by app but not handle, so it drops out here. ":""}${S.st?"":(()=>{const lic=noSplit.filter(x=>opsFor(x,v,m).some(r=>r[2]==="Brand not reported (licensee only)"&&r[3][i])),sr=noSplit.filter(x=>["DE","RI"].includes(x)),rest=noSplit.filter(x=>!lic.includes(x)&&!sr.includes(x));return"Not included, as they don't report by app: "+[lic.length?esc(lic.join(", "))+" (casino licensee only, map them in data/operator_map_overrides.csv)":"",sr.length?esc(sr.join(", "))+" (state-run)":"",rest.length?esc(rest.join(", "))+(m==="handle"?" (no handle split by app)":" (statewide totals only)"):""].filter(Boolean).join("; ")+"."})()} RSI = Rush Street Interactive (BetRivers).`;
   const card=([p,nm,c])=>{const x=cur.t?(cur[p]||0)/cur.t:null,y=prev&&prev.t?(prev[p]||0)/prev.t:null,d=x!=null&&y!=null?x-y:null;
     return`<div class="kpi co" style="--cc:${c}"><div class="nm">${esc(nm)}</div><div class="v">${pct(x)}</div><div class="k">${esc(mLab(D.months[i]))} · ${esc(money(cur[p]||0))} ${esc(ml)}</div><div class="k">${d==null?"–":`<span class="${d>=0?"up":"down"}">${d>=0?"+":""}${(d*100).toFixed(1)} pts</span>`} vs a year earlier</div><div class="k">12-month share: ${pct(ltm.t?(ltm[p]||0)/ltm.t:null)}</div></div>`};
   const big=Object.keys(by[i]).filter(p=>!FOC.includes(p)&&p!=="Other / independent").sort((a,b)=>by[i][b]-by[i][a]).slice(0,2);
@@ -351,7 +360,7 @@ function companies(){
   companies.draw=draw;draw();
   // state table
   const rows=(S.st?[S.st]:brandStates).map(st=>{const o={};for(const[,,p,vals]of opsFor(st,v,m))if(D.rollup.includes(p)&&vals[i]!=null)o[p]=(o[p]||0)+vals[i];return[st,focusShare(o)]}).filter(r=>r[1].t>0).sort((a,b)=>b[1].t-a[1].t);
-  const tot={t:0};rows.forEach(([,f])=>{for(const q in f)tot[q]=(tot[q]||0)+f[q]});
+  const tot={t:0};rows.forEach(([,f])=>{for(const q in f)tot[q]=(tot[q]||0)+f[q]});companies.last.rows=rows;companies.last.tot=tot;
   const cols=[...FOCUS.map(f=>[f[0],f[1].replace(" (BetRivers)",""),f[2]]),["Others","Others",OTH[2]]];
   const cell=(f,q,c)=>{const x=f.t?(f[q]||0)/f.t:0;return`<td class="sh" style="background:linear-gradient(90deg,${c}${Math.round(26+x*150).toString(16).padStart(2,"0")} ${Math.max(2,x*100)}%,transparent 0)">${x?pct(x):"–"}</td>`};
   $("msT").textContent=`By state, ${mLab(D.months[i])}`;
@@ -397,6 +406,21 @@ function coverage(){
   $("cov").innerHTML=`<thead><tr><th>State</th><th>Updates</th><th>Products</th><th>Latest month</th><th>Regulator and source</th><th>Notes</th></tr></thead><tbody>`+
     rows.map(([st,c])=>{const k=last(st),url=(c.url.match(/https?:\/\/\S+/)||[""])[0];return`<tr><td data-l="State"><b>${esc(NAMES[st]||st)}</b></td><td data-l="Updates"><span class="chip s-${esc(c.status)}">${esc(lab[c.status]||c.status)}</span></td><td data-l="Products">${esc(c.products)}</td><td data-l="Latest month" style="white-space:nowrap">${k>=0?esc(mLab(D.months[k],true)):"–"}</td><td data-l="Source">${url?`<a href="${esc(url)}">${esc(c.regulator)}</a>`:esc(c.regulator)}</td><td data-l="Notes">${esc(c.notes)}</td></tr>`}).join("")+"</tbody>";
 }
+function csvDl(name,rows){const q=x=>x==null?"":/[",\n]/.test(String(x))?'"'+String(x).replace(/"/g,'""')+'"':String(x);
+  const blob=new Blob(["﻿"+rows.map(r=>r.map(q).join(",")).join("\r\n")],{type:"text/csv;charset=utf-8"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function dlView(){const v=S.v,m=S.m,ml=MET[v].find(x=>x[0]===m)[1],out=[["state","state_name","vertical","measure","month","value","note","source_url"]];
+  for(const st of statesFor(v,m).sort())D.months.forEach((mo,k)=>{const x=val(st,v,m,k);if(x==null)return;
+    const note=[estLab(st,v,m,k)||"",wkLab(st,v,k)||"",D.combined.includes(st)&&v==="osb"?"online + retail combined":"",D.states[st].status==="secondary"?"secondary source: Covers.com":""].filter(Boolean).join("; ");
+    out.push([st,NAMES[st],VNAME[v],ml,mo,m==="hold"?+x.toFixed(4):Math.round(x),note,m==="hold"?"":srcUrl(st,v,m,k)||""])});
+  csvDl(`${v}_${m}_by_state_month.csv`,out)}
+function dlShare(){const L=companies.last;if(!L||!L.set.length)return;const{m,by,v,i,rows,tot}=L,mo=D.months[i];
+  const names=[...FOCUS.map(f=>f[1]),"All other brands"],keys=[...FOC,"Others"];
+  const out=[[`${VNAME[v]} market share of ${m.toUpperCase()}, ${mo}`],["state",...names.map(n=>n+" $"),"total $",...names.map(n=>n+" %")]];
+  for(const[st,f]of[...rows,["ALL",tot]])out.push([st,...keys.map(q=>Math.round(f[q]||0)),Math.round(f.t),...keys.map(q=>f.t?+((f[q]||0)/f.t).toFixed(4):"")]);
+  out.push([],[`By month (states: ${L.set.join(" ")})`],["month",...names.map(n=>n+" $"),"total $",...names.map(n=>n+" %")]);
+  by.forEach((o,k)=>{const f=focusShare(o);if(f.t)out.push([D.months[k],...keys.map(q=>Math.round(f[q]||0)),Math.round(f.t),...keys.map(q=>+((f[q]||0)/f.t).toFixed(4))])});
+  csvDl(`${v}_market_share_${m}_${mo}.csv`,out)}
 function render(){if(!MET[S.v].some(x=>x[0]===S.m))S.m="ggr";controls();kpis();map();rank();trend();companies();opsTable();notes();setHash();save()}
 function pick(st){S.st=st&&S.st!==st?st:null;if(S.st){const has=v=>Object.keys(D.totals).some(k=>k.startsWith(S.st+'|'+v+'|'));if(!has(S.v)&&has(S.v==='osb'?'igaming':'osb'))S.v=S.v==='osb'?'igaming':'osb';if(!statesFor(S.v,S.m).includes(S.st)){const f=['ggr','handle','ngr'].find(m=>statesFor(S.v,m).includes(S.st));if(f)S.m=f}}render();if(S.st)$("drill").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
 $("vert").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.v=b.dataset.v;render()};
@@ -421,7 +445,9 @@ const ro=new ResizeObserver(()=>{if(!D)return;map();trend.draw&&trend.draw();com
   $("built").textContent="Data built "+D.built+".";
   const m=location.hash.match(/^#st-([a-z]{2})$/);if(m&&D.states[m[1].toUpperCase()])S.st=m[1].toUpperCase();
   if(!MET[S.v].some(x=>x[0]===S.m))S.m="ggr";
-  coverage();render();ro.observe($("mapF"));ro.observe($("trend"));ro.observe($("share"));
+  coverage();render();
+  $("dlView").onclick=dlView;$("dlShare").onclick=dlShare;
+  $("smSeg").onclick=e=>{const b=e.target.closest("button");if(b){S.sm=b.dataset.sm;render()}};ro.observe($("mapF"));ro.observe($("trend"));ro.observe($("share"));
 }).catch(e=>{$("load").textContent="Could not load data.json ("+e.message+"). Open this page through a web server, not as a local file."});
 }
 </script>
