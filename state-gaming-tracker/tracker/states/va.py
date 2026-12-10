@@ -95,9 +95,18 @@ def parse(text, url, period):
                 v = _first_money(line)
                 if v is not None:
                     got[k] = v
+    # The "Total Taxes" table is cash collected the FOLLOWING month (and can include
+    # audit catch-up for earlier periods). The tax on this month's activity is in the
+    # text: "total sports betting tax collections in <Month> were $X".
+    flat = re.sub(r"\s+", " ", text)
+    m = re.search(r"tax collections in \w+ (?:\d{4} )?were \$([\d,]+\.?\d*)", flat, re.I)
+    tax_label = "Total Taxes (collected the following month)"
+    if m:
+        got["tax"] = float(m.group(1).replace(",", ""))
+        tax_label = "Sports betting tax on the month's activity (15% of adjusted gross revenue)"
     rows = []
     labels = {"handle": "Total wagers", "promo": "Noncash Winnings (eligible promotions)",
-              "ngr": "Total, Virginia Adjusted Gross Revenues (taxable)", "tax": "Total Taxes (15%)"}
+              "ngr": "Total, Virginia Adjusted Gross Revenues (taxable)", "tax": tax_label}
     for k, lab in labels.items():
         if k in got:
             rows.append(Row(STATE, period, "sb_total", k, got[k], url, label=lab))
