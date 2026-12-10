@@ -285,7 +285,7 @@ def add_operator_map(wb, ops):
 # ---------------------------------------------------------------- market share
 FOCUS = [("Flutter (FanDuel)", "FanDuel", "4EA8FF"), ("DraftKings", "DraftKings", "53B83A"),
          ("Fanatics", "Fanatics", "E0484E"), ("Rush Street (BetRivers)", "RSI (BetRivers)", "E0A030")]
-FOCUS_IG = FOCUS[:2] + [("BetMGM (MGM/Entain JV)", "BetMGM", "B98AF0"), ("Caesars", "Caesars", "2BBFA4")] + FOCUS[2:]
+FOCUS_IG = FOCUS[:2] + [("BetMGM (MGM/Entain JV)", "BetMGM", "B98AF0"), ("Caesars", "Caesars", "2BBFA4")] + FOCUS[2:3] + [("bet365", "bet365", "E87AB8")] + FOCUS[3:]
 OTHERS = "All other brands"
 
 
@@ -309,7 +309,7 @@ def add_market_share(wb, ops, index):
     month and last 12 months) and by month. Dollar cells are regulator figures;
     totals and shares are formulas."""
     ws = wb.create_sheet("Market Share", index)
-    ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, BetMGM, Caesars, Fanatics, RSI").font = FT
+    ws.cell(row=1, column=1, value="Market share: FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365, RSI").font = FT
     ws.cell(row=2, column=1, value=(
         "Share of GGR (and, for online sports, handle = amount wagered) in states whose reports name the app. PA, IL and MD report casino "
         "licensees, mapped to apps by the tracker owner (PA's Penn National iGaming licence split 30/50/15/5% BetMGM/DraftKings/Fanatics/theScore "
