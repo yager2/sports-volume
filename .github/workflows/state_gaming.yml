@@ -8,9 +8,11 @@ name: state-gaming
 
 on:
   schedule:
-    # Mon-Fri at 12:37, 15:37, 18:37 and 21:37 UTC = 7:37am, 10:37am, 1:37pm, 4:37pm New York
-    # in winter (an hour later in summer). Odd minute dodges GitHub's top-of-hour queue.
-    - cron: "37 12,15,18,21 * * 1-5"
+    # Mon-Fri at 6am, 9am, noon and 3pm New York time (5 past, to dodge GitHub's top-of-hour
+    # queue). Cron is UTC, so both lines are listed and the "when" job below keeps only the
+    # one that matches New York's current offset: summer (EDT, UTC-4) or winter (EST, UTC-5).
+    - cron: "5 10,13,16,19 * * 1-5"   # EDT
+    - cron: "5 11,14,17,20 * * 1-5"   # EST
   workflow_dispatch: {}        # "Run workflow" button for manual / first runs
   push:                        # rebuild as soon as someone saves a hand-entered figure
     branches: [main]
@@ -24,7 +26,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  when:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.tz.outputs.go }}
+    steps:
+      - id: tz
+        env:
+          SCHED: ${{ github.event.schedule }}
+        run: |
+          # Non-scheduled runs (button, hand-entered data) always go ahead.
+          if [ -z "$SCHED" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          off=$(TZ=America/New_York date +%z)   # -0400 in summer, -0500 in winter
+          if { [ "$off" = "-0400" ] && [ "$SCHED" = "5 10,13,16,19 * * 1-5" ]; } || \
+             { [ "$off" = "-0500" ] && [ "$SCHED" = "5 11,14,17,20 * * 1-5" ]; }; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"; echo "Skipping: not 6am/9am/noon/3pm in New York ($off)"
+          fi
+
   update:
+    needs: when
+    if: needs.when.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
