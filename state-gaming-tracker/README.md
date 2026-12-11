@@ -58,8 +58,10 @@ map, and the Status column of the workbook's Sources sheet):
   (<https://www.covers.com/betting/betting-revenue-tracker>), which compiles the regulators' reports.
   Covers changed method in September 2025: figures are online + retail combined up to August 2025
   (marked `*`) and online only from September 2025 (checked against IA, IN, LA, NH, PA, RI, WV). Labelled `SECONDARY:` in the data, and were typically
-  within 1-5% of official figures in a cross-check of 17 states downloaded directly. Official online
-  figures typed into `data/manual/<st>.csv` take over once they cover as many months; see `data/manual/README.md`.
+  within 1-5% of official figures in a cross-check of 17 states downloaded directly. Official figures
+  typed in by hand replace the Covers figure month by month: by app in `data/manual/apps/<st>.csv`
+  (KY, AZ, KS, ME, MO; a complete month also joins market share) or as totals in `data/manual/<st>.csv`.
+  See `data/manual/README.md`.
 - **No usable public data (7)**: AR (combined casino + sports tax only), FL, ND, NE, NM, WA, WI
 
 The scrapers identify themselves honestly (`User-Agent: state-gaming-tracker/1.0`) and do not try to

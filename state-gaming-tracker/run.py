@@ -65,7 +65,33 @@ def combine() -> str:
     # hand-entered figures for states that can't be scraped (data/manual/<st>.csv,
     # same columns). A scraped figure always wins over a manual one.
     extend_manual_templates()
-    have = {(r["state"], r["period"], r["product"], r["operator"], r["metric"]) for r in rows}
+    key = lambda r: (r["state"], r["period"], r["product"], r["operator"], r["metric"])
+    # a regulator figure always wins; a hand-entered (official) figure replaces a SECONDARY one
+    have = {key(r) for r in rows if not (r.get("label") or "").startswith("SECONDARY")}
+    secondary = {key(r): i for i, r in enumerate(rows) if (r.get("label") or "").startswith("SECONDARY")}
+    drop = set()
+    # hand-entered figures BY APP (data/manual/apps/<st>.csv): complete months only; their
+    # sum also becomes the statewide online total for that month
+    from tracker import manual_apps
+    manual_apps.extend_templates()
+    app_rows = manual_apps.rows()
+    sums = {}
+    for r in app_rows:
+        k = (r["state"], r["period"], "osb", r["operator"], r["metric"])
+        if k in have:
+            continue
+        rows.append({c: r.get(c, "") for c in COLUMNS})
+        t = (r["state"], r["period"], "osb", "TOTAL", r["metric"])
+        sums[t] = sums.get(t, 0.0) + float(r["value"])
+    for t, v in sums.items():
+        if t in have:
+            continue
+        if t in secondary:
+            drop.add(secondary[t])
+        rows.append(dict(zip(("state", "period", "product", "operator", "metric"), t),
+                         value=round(v, 2), label="Online total = sum of the apps entered by hand [manual entry]",
+                         source_url=manual_apps.APPS[t[0]][3]))
+        have.add(t)
     for p in sorted(glob.glob(os.path.join(DATA_DIR, "manual", "*.csv"))):
         with open(p, newline="", encoding="utf-8") as f:
             for r in csv.DictReader(f):
@@ -83,10 +109,15 @@ def combine() -> str:
                 r["value"] = v
                 r.setdefault("operator", "TOTAL")
                 r["operator"] = r["operator"] or "TOTAL"
-                k = (r["state"], r["period"], r["product"], r["operator"], r["metric"])
+                k = key(r)
                 if k not in have:
+                    if k in secondary:
+                        drop.add(secondary[k])
+                    have.add(k)
                     r["label"] = (r.get("label") or "") + " [manual entry]"
                     rows.append({c: r.get(c, "") for c in COLUMNS})
+    if drop:
+        rows = [r for i, r in enumerate(rows) if i not in drop]
     # labelled estimates for figures a state does not publish (see tracker/estimates.py)
     from tracker.estimates import tennessee_ggr
     rows += [{c: r.get(c, "") for c in COLUMNS} for r in tennessee_ggr(rows)]
