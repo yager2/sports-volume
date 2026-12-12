@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04T16:49:18.413230+00:00",
+ "as_of": "2026-12-12T01:19:55.143163+00:00",
  "series": {
   "KXNBA1H": {
    "fee_multiplier": 1.0,
@@ -282,6 +282,12 @@
    "fee_type": "quadratic",
    "product": "player_prop",
    "title": "NBA Player Points"
+  },
+  "KXNBAPTSCOMBINED": {
+   "fee_multiplier": 1.0,
+   "fee_type": "quadratic",
+   "product": "game_prop",
+   "title": "NBA Combined Player Points"
   },
   "KXNBAPTSLEADER": {
    "fee_multiplier": 1.0,
