@@ -121,6 +121,8 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
         g, n = f"{st}|igaming|ggr", f"{st}|igaming|ngr"
         if g not in totals and n in totals:
             totals[g], src[g] = totals[n], src[n]
+            if n in est_out:
+                est_out[g] = est_out[n]
             proxy[g] = (f"{st} publishes no online casino GGR; its reported taxable revenue "
                         "(adjusted gross receipts) is shown instead")
             for (st2, prod, met), by_name in list(ops.items()):

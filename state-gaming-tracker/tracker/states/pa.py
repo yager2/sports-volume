@@ -42,12 +42,17 @@ def _find_files() -> dict[tuple[str, int], str]:
     """{(kind, fy_start_year): url}"""
     found = {}
     html = fetch(INDEX, max_age_days=0.5, binary=False)
+    # forgiving about how PGCB writes the name ("FY26-27 Monthly Sports Wagering Report Summary",
+    # "FY 2026-2027 ...", underscores, "_0" suffixes ...)
+    words = {"sw": ("sports", "wagering", "summary"), "ig": ("interactive", "gaming", "summary")}
     for u in links(html, r"\.xlsx$", BASE):
-        for kind, stem in KINDS.items():
-            if stem.replace("%20", " ").lower() in u.replace("%20", " ").lower():
-                m = re.search(r"FY(\d{2})-(\d{2})", u)
-                if m:
-                    found[(kind, 2000 + int(m.group(1)))] = u
+        name = re.sub(r"[^a-z0-9]+", " ", u.rsplit("/", 1)[-1].replace("%20", " ").lower())
+        m = re.search(r"fy\s*(?:20)?(\d{2})\s*(?:20)?(\d{2})\b", name)
+        if not m or "fantasy" in name:
+            continue
+        for kind, ws in words.items():
+            if all(w in name.split() for w in ws):
+                found.setdefault((kind, 2000 + int(m.group(1))), u)
     # Closed fiscal years: probe the folders they are re-uploaded to.
     first = int(START_PERIOD[:4]) - (1 if int(START_PERIOD[5:]) < 7 else 0)
     cur = max([fy for (_, fy) in found] or [first])
@@ -184,6 +189,15 @@ def _drop_unreported(rows: list[Row]) -> list[Row]:
 def scrape():
     rows = []
     files = _find_files()
+    # fail loudly (not silently stale) if this fiscal year's workbooks can't be found; in
+    # July the new year's file isn't posted yet, so only check from August on
+    from datetime import date
+    t = date.today()
+    if t.month >= 8 or t.month <= 6:
+        fy = t.year if t.month >= 8 else t.year - 1
+        missing = [k for k in ("sw", "ig") if (k, fy) not in files]
+        if missing:
+            raise RuntimeError(f"PA: {_fy_label(fy)} workbook(s) {missing} not linked on {INDEX}")
     for (kind, fy), url in sorted(files.items()):
         if f"{fy + 1}-06" < START_PERIOD:
             continue

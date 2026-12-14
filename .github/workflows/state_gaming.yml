@@ -8,11 +8,12 @@ name: state-gaming
 
 on:
   schedule:
-    # Mon-Fri at 6am, 9am, noon and 3pm New York time (5 past, to dodge GitHub's top-of-hour
-    # queue). Cron is UTC, so both lines are listed and the "when" job below keeps only the
-    # one that matches New York's current offset: summer (EDT, UTC-4) or winter (EST, UTC-5).
-    - cron: "5 10,13,16,19 * * 1-5"   # EDT
-    - cron: "5 11,14,17,20 * * 1-5"   # EST
+    # Target: Mon-Fri at 6am, 9am, noon and 3pm New York time. GitHub often delays or drops
+    # scheduled runs (Dec 10-14 2026: most slots never fired), so this wakes up every hour on
+    # weekdays (10:23-23:23 UTC) and the "when" job below runs the update only if one of those
+    # four New York slots has passed since the last successful update. A dropped slot is
+    # caught up by the next hourly wake-up; still at most four updates a day.
+    - cron: "23 10-23 * * 1-5"
   workflow_dispatch: {}        # "Run workflow" button for manual / first runs
   push:                        # rebuild as soon as someone saves a hand-entered figure
     branches: [main]
@@ -20,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  actions: read          # the "when" job reads this workflow's past runs
 
 concurrency:
   group: state-gaming
@@ -29,21 +31,49 @@ jobs:
   when:
     runs-on: ubuntu-latest
     outputs:
-      go: ${{ steps.tz.outputs.go }}
+      go: ${{ steps.gate.outputs.go }}
     steps:
-      - id: tz
+      - id: gate
         env:
-          SCHED: ${{ github.event.schedule }}
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        shell: python
         run: |
-          # Non-scheduled runs (button, hand-entered data) always go ahead.
-          if [ -z "$SCHED" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          off=$(TZ=America/New_York date +%z)   # -0400 in summer, -0500 in winter
-          if { [ "$off" = "-0400" ] && [ "$SCHED" = "5 10,13,16,19 * * 1-5" ]; } || \
-             { [ "$off" = "-0500" ] && [ "$SCHED" = "5 11,14,17,20 * * 1-5" ]; }; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "go=false" >> "$GITHUB_OUTPUT"; echo "Skipping: not 6am/9am/noon/3pm in New York ($off)"
-          fi
+          import json, os, subprocess
+          from datetime import datetime, timedelta, timezone
+          from zoneinfo import ZoneInfo
+          out = open(os.environ["GITHUB_OUTPUT"], "a")
+          if os.environ["EVENT"] != "schedule":      # button / hand-entered data: always go
+              out.write("go=true\n"); raise SystemExit
+          ny = ZoneInfo("America/New_York")
+          now = datetime.now(ny)
+          # latest weekday slot (6, 9, 12, 15 New York time) at or before now
+          slot, d = None, now
+          while slot is None:
+              if d.weekday() < 5:
+                  for h in (15, 12, 9, 6):
+                      t = d.replace(hour=h, minute=0, second=0, microsecond=0)
+                      if t <= now:
+                          slot = t; break
+              d = (d - timedelta(days=1)).replace(hour=23, minute=59)
+          # start time of the last successful "update" job of this workflow
+          def api(path):
+              return json.loads(subprocess.check_output(["gh", "api", path]))
+          wf = api(f"repos/{os.environ['REPO']}/actions/runs/{os.environ['RUN_ID']}")["workflow_id"]
+          last = None
+          for r in api(f"repos/{os.environ['REPO']}/actions/workflows/{wf}/runs?status=completed&per_page=30")["workflow_runs"]:
+              for j in api(f"repos/{os.environ['REPO']}/actions/runs/{r['id']}/jobs")["jobs"]:
+                  if j["name"] == "update" and j["conclusion"] == "success":
+                      last = datetime.fromisoformat(j["started_at"].replace("Z", "+00:00"))
+                      break
+              if last:
+                  break
+          go = last is None or last < slot
+          print(f"now {now:%a %H:%M} NY; latest slot {slot:%a %H:%M}; last update "
+                f"{last.astimezone(ny):%a %d %b %H:%M} NY" if last else "never", "->", "run" if go else "skip")
+          out.write(f"go={'true' if go else 'false'}\n")
 
   update:
     needs: when

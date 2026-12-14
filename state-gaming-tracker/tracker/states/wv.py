@@ -108,6 +108,10 @@ def _from_weeks(weeks, after, product, url, what):
     for p, (vals, label, _) in to_months(weeks, what, "WV Lottery weekly summaries").items():
         if p <= after or p < START_PERIOD:
             continue
+        # WV publishes an official monthly by-app file later, so even a fully covered month is
+        # provisional until then: label it ESTIMATE (the dashboard marks those)
+        if label.startswith("DERIVED: "):
+            label = "ESTIMATE: pending the official monthly report; " + label[len("DERIVED: "):]
         for m, v in vals.items():
             rows.append(Row(STATE, p, product, m, v, url, label=label))
     return rows
