@@ -76,11 +76,33 @@ def _monthly(url, product_online, metric_rev):
     return out
 
 
-def _weekly(url, cols):
-    """[(week_end date, days in row, {metric: value})] from weekly summary zip; cols = {metric: header}."""
+def _casinos(url):
+    """{skin name as stored: casino name ("Charles Town", ...)} from the newest by-skin workbook;
+    row 1 names the casino over its skins' columns ("CHARLES TOWN (CTR)"), row 2 the skin."""
+    out = {}
+    for name, wb in _books(url):
+        ws = wb.worksheets[0]
+        casino = None
+        for c1, c2 in zip(ws[1], ws[2]):
+            if c1.value:
+                casino = re.sub(r"\s*\(.*", "", str(c1.value)).strip().title()
+            if c2.value and casino:
+                skin = str(c2.value).strip()
+                out[skin.title() if "RETAIL" in skin.upper() else skin] = casino
+    return out
+
+
+def _weekly(url, cols, sheet="Total"):
+    """[(week_end date, days in row, {metric: value})] from weekly summary zip; cols = {metric: header}.
+    sheet: "Total" (statewide) or a casino's sheet ("Charles Town", "Mardi Gras", ...)."""
     weeks = {}
     for name, wb in _books(url):
-        ws = wb["Total"] if "Total" in wb.sheetnames else wb.worksheets[0]
+        if sheet in wb.sheetnames:
+            ws = wb[sheet]
+        elif sheet == "Total":
+            ws = wb.worksheets[0]
+        else:
+            continue
         hdr = None
         for row in ws.iter_rows(values_only=True):
             if hdr is None:
@@ -147,5 +169,71 @@ def scrape():
         wurl = _zip_url(html, week_zip)
         if wurl:
             what = "online sports" if prod == "osb" else "iGaming"
-            rows += _from_weeks(_weekly(wurl, cols), last, prod, wurl, what)
+            new = _from_weeks(_weekly(wurl, cols), last, prod, wurl, what)
+            rows += new
+            rows += _weekly_detail(new, data, _casinos(url), wurl, prod, rev, rate, last)
     return rows
+
+
+RETAIL_COLS = {"handle": "Retail Gross Tickets Written", "ggr": "Retail Taxable Receipts"}
+MOBILE_COLS = {"handle": "Mobile Gross Tickets Written", "ggr": "Mobile Taxable Receipts"}
+IG_COLS = {"handle": "Wagers", "ngr": "Revenue"}
+
+
+def _weekly_detail(total_rows, data, casino_of, wurl, prod, rev, rate, last):
+    """For months built from weekly reports: retail by casino, apps, and tax.
+
+    The weekly files split by casino, not by app. A casino that hosts one app gives that app
+    exactly; a casino hosting several (Charles Town: DraftKings, Fanatics, theScore) is split
+    across them by each app's share of that casino over the last three official months.
+    Everything is labelled ESTIMATE and is replaced once the official monthly file has the month."""
+    months = sorted({r.period for r in total_rows})
+    if not months:
+        return []
+    out = []
+    official = sorted({p for (p, _, _, _) in data if p <= last})[-3:]
+    casinos = sorted(set(casino_of.values()))
+    # tax on the statewide online total
+    for r in total_rows:
+        if r.metric == rev and r.operator == "TOTAL":
+            out.append(Row(STATE, r.period, prod, "tax", round(r.value * rate, 2), wurl,
+                           label=f"ESTIMATE: pending the official monthly report; {rate:.0%} privilege tax "
+                                 "on taxable revenue from the weekly reports"))
+    online_cols = MOBILE_COLS if prod == "osb" else IG_COLS
+    retail = defaultdict(float)
+    for casino in casinos:
+        skins = [s for s, c in casino_of.items() if c == casino and "Retail" not in s
+                 and any((p, prod, s, "handle") in data for p in official)]
+        per = {p: v for p, (v, _, _) in to_months(_weekly(wurl, online_cols, casino), casino,
+                                                  "weekly").items() if p in months}
+        for p, vals in per.items():
+            for m, v in vals.items():
+                if not skins:
+                    continue
+                base = {s: sum(data.get((q, prod, s, m), 0.0) for q in official) for s in skins}
+                tot = sum(base.values())
+                if tot <= 0:  # e.g. a casino that lost money over the window: split by handle
+                    base = {s: sum(data.get((q, prod, s, "handle"), 0.0) for q in official) for s in skins}
+                    tot = sum(base.values()) or 1.0
+                how = ("the only app at " + casino if len(skins) == 1 else
+                       f"{casino}'s weekly total split by this app's share of {casino} in "
+                       f"{official[0]} to {official[-1]}")
+                for s in skins:
+                    out.append(Row(STATE, p, prod, m, round(v * base[s] / tot, 2), wurl, operator=s,
+                                   label=f"ESTIMATE: pending the official monthly report; weekly reports, {how}"))
+        if prod == "osb":
+            rs = [s for s, c in casino_of.items() if c == casino and "Retail" in s]
+            for p, (vals, _, _) in to_months(_weekly(wurl, RETAIL_COLS, casino), casino, "weekly").items():
+                if p not in months or not rs:
+                    continue
+                for m, v in vals.items():
+                    out.append(Row(STATE, p, "retail_sb", m, round(v, 2), wurl, operator=rs[0],
+                                   label="ESTIMATE: pending the official monthly report; retail, weekly reports"))
+                    retail[(p, m)] += v
+    for (p, m), v in retail.items():
+        out.append(Row(STATE, p, "retail_sb", m, round(v, 2), wurl,
+                       label="ESTIMATE: pending the official monthly report; retail, sum of casinos' weekly reports"))
+        if m == "ggr":
+            out.append(Row(STATE, p, "retail_sb", "tax", round(v * rate, 2), wurl,
+                           label=f"ESTIMATE: pending the official monthly report; {rate:.0%} privilege tax"))
+    return out
