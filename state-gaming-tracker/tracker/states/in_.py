@@ -2,7 +2,8 @@
 
 Monthly workbook (stable URL):
   https://www.in.gov/igc/files/reports/<YYYY>/<YYYY>-<MM>-Revenue.xlsx
-  index: https://www.in.gov/igc/publications/monthly-revenue/
+  index: https://www.in.gov/igc/publications/monthly-revenue/  (links are read from here;
+         the file name is not always the pattern above)
 Sheets used:
   "7 SW Tax Summary" - statewide Handle, Taxable AGR, Tax (online + retail)
   "8 SW Details"     - per casino: each online skin ("AS - Sportsbook.DraftKings.com")
@@ -16,6 +17,8 @@ Mapping
 
 import io
 import re
+
+from urllib.parse import urljoin
 
 import openpyxl
 
@@ -88,12 +91,40 @@ def _parse(body, p, url):
     return out
 
 
+INDEX = "https://www.in.gov/igc/publications/monthly-revenue/"
+
+
+def _links():
+    """Workbook links as posted on the index page. IGC is not consistent with file names
+    (Nov 2026 is "2026-11 Revenue.xlsx" with a space; others use a hyphen or a /dA/ path),
+    so read the real links instead of guessing them."""
+    try:
+        html = fetch(INDEX, max_age_days=0.1, binary=False)
+    except Exception as e:  # noqa: BLE001 - fall back to the URL pattern
+        print(f"  IN: index page unavailable ({e}); guessing file names")
+        return {}
+    out = {}
+    for href in re.findall(r'href="([^"]+?\.xlsx[^"]*)"', html, re.I):
+        m = re.search(r"(20\d\d)-(\d\d)(?:-|%20|\s)Revenue\.xlsx", href, re.I)
+        if m:
+            out.setdefault(f"{m[1]}-{m[2]}", urljoin(INDEX, href))
+    return out
+
+
 def scrape():
     rows = []
+    links = _links()
     for p in periods():
+        url = links.get(p, _url(p))
         try:
-            body = fetch(_url(p))
+            body = fetch(url)
         except FileNotFoundError:
+            if p in links:
+                raise
             continue
-        rows += _parse(body, p, _url(p))
+        if not body.startswith(b"PK"):  # an HTML "not found" page served with status 200
+            if p in links:
+                raise ValueError(f"IN {p}: {url} is not a workbook")
+            continue
+        rows += _parse(body, p, url)
     return rows
