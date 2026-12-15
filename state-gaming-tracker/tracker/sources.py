@@ -86,7 +86,7 @@ SOURCES = [
      "https://www.rilot.com/en-us/about-us/financials.html", "Fiscal-year PDFs (Sportsbook Summary, iGaming Website Data)",
      "Write/wagers, payouts/prizes, book revenue / NGR", "No promo figures.", "automated"),
     ("KS", "Kansas Lottery", "OSB, retail SB",
-     "https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/", "Monthly PDF (summary + detail)", "Settled wagers, promo deductions, net revenue, state share", "Regulator's site refuses automated downloads (bot challenge / firewall). Figures come from Covers.com's betting revenue tracker (compiled from these reports; combined online + retail up to Aug 2025, online only from Sep 2025), labelled SECONDARY; official numbers entered in data/manual/ks.csv replace them.", "secondary"),
+     "https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/", "Monthly PDF (summary + detail)", "Settled wagers, promo deductions, net revenue, state share", "Regulator's site refuses automated downloads (firewall), so the official monthly PDF is saved by hand into data/manual/pdfs/ks/ and read automatically: online and retail by app (settled wagers = handle; settled wagers minus prizes = GGR; promotional deductions; net revenues = NGR; state share = tax). Months without a PDF come from Covers.com's revenue tracker (combined online + retail up to Aug 2025, online only from Sep 2025), labelled SECONDARY.", "secondary"),
     ("IA", "Racing and Gaming Commission", "OSB, retail SB",
      "https://irgc.iowa.gov/publications-reports/sports-wagering-revenue", "Monthly PDF by casino (+ FY PDFs in archive)", "Handle, payouts, net receipts, state tax", "No promo figures.", "automated"),
     ("KY", "Horse Racing and Gaming Corp.", "OSB, retail SB",

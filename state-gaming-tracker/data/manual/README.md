@@ -5,6 +5,18 @@ These already update automatically from a secondary source (Covers.com). Covers'
 **online + retail combined through August 2025 and online only from September 2025**; the
 dashboard marks combined months with `*`.
 
+## 0. Kansas: just upload the PDF (30 seconds a month)
+
+1. Open https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/ in your browser and
+   download the month's **Sports Wagering Monthly Detail** PDF.
+2. On GitHub open `state-gaming-tracker/data/manual/pdfs/ks/`, click **Add file > Upload files**,
+   drop the PDF in and click **Commit changes** (any file name).
+
+The next run (started automatically by the upload) reads every PDF in that folder: online and
+retail by app, promos, net revenue and state share. It checks that the apps add up to the
+report's own subtotals and stops with an error if they don't. A month with a PDF replaces
+the Covers figure; `apps/ks.csv` is then not needed.
+
 ## 1. By app (best): `apps/<state>.csv` - feeds market share
 
 | file | state | regulator page (also in each row's `source_url`) | columns to fill |

@@ -11874,6 +11874,60 @@ KS,2026-09,osb,TOTAL,ggr,21167000.0,"SECONDARY: Covers.com betting revenue track
 KS,2026-09,osb,TOTAL,handle,263077000.0,"SECONDARY: Covers.com betting revenue tracker, compiled from Kansas Lottery reports; online only (Covers reports online only from September 2025). The regulator does not offer automated downloads.",https://www.covers.com/betting/betting-revenue-tracker
 KS,2026-10,osb,TOTAL,ggr,17939000.0,"SECONDARY: Covers.com betting revenue tracker, compiled from Kansas Lottery reports; online only (Covers reports online only from September 2025). The regulator does not offer automated downloads.",https://www.covers.com/betting/betting-revenue-tracker
 KS,2026-10,osb,TOTAL,handle,266602000.0,"SECONDARY: Covers.com betting revenue tracker, compiled from Kansas Lottery reports; online only (Covers reports online only from September 2025). The regulator does not offer automated downloads.",https://www.covers.com/betting/betting-revenue-tracker
+KS,2026-11,osb,TOTAL,ggr,13476716.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,TOTAL,handle,281548270.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,TOTAL,ngr,7599091.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,TOTAL,promo,4441909.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,TOTAL,tax,759909.0,State Share,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,BetMGM,ggr,1355838.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,BetMGM,handle,17805568.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,BetMGM,ngr,1055294.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,BetMGM,promo,257901.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,Caesars,ggr,653532.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,Caesars,handle,8717846.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,Caesars,ngr,209422.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,Caesars,promo,139618.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,DraftKings,ggr,4749865.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,DraftKings,handle,106829170.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,DraftKings,ngr,2939544.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,DraftKings,promo,1547113.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,FanDuel,ggr,4222318.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,FanDuel,handle,99364052.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,FanDuel,ngr,2397129.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,FanDuel,promo,1581254.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,Fanatics,ggr,1554782.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,Fanatics,handle,30819076.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,Fanatics,ngr,561195.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,Fanatics,promo,456925.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,bet365,ggr,705591.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,bet365,handle,12513950.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,bet365,ngr,295026.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,bet365,promo,379483.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,theScore Bet,ggr,234790.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,theScore Bet,handle,5498609.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,theScore Bet,ngr,141481.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,osb,theScore Bet,promo,79615.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,TOTAL,ggr,-99874.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,TOTAL,handle,4298609.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,TOTAL,ngr,29652.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,TOTAL,promo,400.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,TOTAL,tax,2965.0,State Share,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,Caesars,ggr,8028.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,Caesars,handle,514059.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,Caesars,ngr,4576.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,Caesars,promo,0.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,DraftKings,ggr,25967.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,DraftKings,handle,356274.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,DraftKings,ngr,25076.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,DraftKings,promo,0.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,FanDuel,ggr,-55878.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,FanDuel,handle,1239907.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,FanDuel,ngr,0.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,FanDuel,promo,400.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,theScore Bet,ggr,-77991.0,Settled Wagers minus Prizes (before promos and excise tax),https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,theScore Bet,handle,2188369.0,Settled Wagers,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,theScore Bet,ngr,0.0,"Net Revenues (after promos, federal excise tax and loss carryovers)",https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
+KS,2026-11,retail_sb,theScore Bet,promo,0.0,Promotional Deductions,https://www.kslottery.gov/publications/sports-monthly-detail-breakdown/
 KY,2024-01,sb_total,TOTAL,ggr,35967753.0,"SECONDARY: Covers.com betting revenue tracker, compiled from Kentucky Horse Racing and Gaming Corp. reports; online + retail combined (Covers' method until August 2025). The regulator does not offer automated downloads.",https://www.covers.com/betting/betting-revenue-tracker
 KY,2024-01,sb_total,TOTAL,handle,245604391.0,"SECONDARY: Covers.com betting revenue tracker, compiled from Kentucky Horse Racing and Gaming Corp. reports; online + retail combined (Covers' method until August 2025). The regulator does not offer automated downloads.",https://www.covers.com/betting/betting-revenue-tracker
 KY,2024-02,sb_total,TOTAL,ggr,19491638.0,"SECONDARY: Covers.com betting revenue tracker, compiled from Kentucky Horse Racing and Gaming Corp. reports; online + retail combined (Covers' method until August 2025). The regulator does not offer automated downloads.",https://www.covers.com/betting/betting-revenue-tracker
