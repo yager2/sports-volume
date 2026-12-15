@@ -3,21 +3,22 @@ name: state-gaming
 # Re-scrapes every state regulator, rebuilds the workbook and the dashboard,
 # and commits them. The website (GitHub Pages, folder /docs on main) then shows
 # the new months automatically. Regulators post between ~the 5th and 25th of
-# the following month, on business days; four weekday runs pick each report up
+# the following month, on business days; runs every 2 hours on weekdays (6am-6pm Central) pick each report up
 # within a few hours.
 
 on:
   schedule:
-    # Target: Mon-Fri at 6am, 9am, noon and 3pm New York time. GitHub often delays or drops
-    # scheduled runs (Dec 10-14 2026: most slots never fired), so this wakes up every hour on
-    # weekdays (10:23-23:23 UTC) and the "when" job below runs the update only if one of those
-    # four New York slots has passed since the last successful update. A dropped slot is
-    # caught up by the next hourly wake-up; still at most four updates a day.
-    - cron: "23 10-23 * * 1-5"
+    # Target: Mon-Fri every 2 hours from 6am to 6pm Central (6, 8, 10, 12, 2, 4, 6 Chicago time).
+    # GitHub often delays or drops scheduled runs, so this wakes up every hour across that window
+    # (11:23-00:23 UTC covers both CDT and CST) and the "when" job runs the update only if one of
+    # those Chicago slots has passed since the last successful update. A dropped slot is caught
+    # up by the next wake-up; still at most seven updates a day.
+    - cron: "23 11-23 * * 1-5"
+    - cron: "23 0 * * 2-6"      # 6pm CST = 00:00 UTC the next day
   workflow_dispatch:           # "Run workflow" button for manual / first runs
     inputs:
       catchup:
-        description: "Only run if a 6/9/12/3 New York slot was missed (used by the hourly backup)"
+        description: "Only run if a 6am-6pm Central every-2-hours slot was missed (used by the hourly backup)"
         type: boolean
         default: false
   push:                        # rebuild as soon as someone saves a hand-entered figure
@@ -53,13 +54,13 @@ jobs:
           out = open(os.environ["GITHUB_OUTPUT"], "a")
           if os.environ["EVENT"] != "schedule" and os.environ.get("CATCHUP") != "true":
               out.write("go=true\n"); raise SystemExit
-          ny = ZoneInfo("America/New_York")
+          ny = ZoneInfo("America/Chicago")
           now = datetime.now(ny)
-          # latest weekday slot (6, 9, 12, 15 New York time) at or before now
+          # latest weekday slot (every 2 hours, 6am-6pm Chicago time) at or before now
           slot, d = None, now
           while slot is None:
               if d.weekday() < 5:
-                  for h in (15, 12, 9, 6):
+                  for h in (18, 16, 14, 12, 10, 8, 6):
                       t = d.replace(hour=h, minute=0, second=0, microsecond=0)
                       if t <= now:
                           slot = t; break
@@ -77,8 +78,8 @@ jobs:
               if last:
                   break
           go = last is None or last < slot
-          print(f"now {now:%a %H:%M} NY; latest slot {slot:%a %H:%M}; last update "
-                f"{last.astimezone(ny):%a %d %b %H:%M} NY" if last else "never", "->", "run" if go else "skip")
+          print(f"now {now:%a %H:%M} CT; latest slot {slot:%a %H:%M}; last update "
+                f"{last.astimezone(ny):%a %d %b %H:%M} CT" if last else "never", "->", "run" if go else "skip")
           out.write(f"go={'true' if go else 'false'}\n")
 
   update:
