@@ -14,7 +14,12 @@ on:
     # four New York slots has passed since the last successful update. A dropped slot is
     # caught up by the next hourly wake-up; still at most four updates a day.
     - cron: "23 10-23 * * 1-5"
-  workflow_dispatch: {}        # "Run workflow" button for manual / first runs
+  workflow_dispatch:           # "Run workflow" button for manual / first runs
+    inputs:
+      catchup:
+        description: "Only run if a 6/9/12/3 New York slot was missed (used by the hourly backup)"
+        type: boolean
+        default: false
   push:                        # rebuild as soon as someone saves a hand-entered figure
     branches: [main]
     paths: ["state-gaming-tracker/data/manual/**", "state-gaming-tracker/data/operator_map_overrides.csv"]
@@ -37,6 +42,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           EVENT: ${{ github.event_name }}
+          CATCHUP: ${{ inputs.catchup }}
           REPO: ${{ github.repository }}
           RUN_ID: ${{ github.run_id }}
         shell: python
@@ -45,7 +51,7 @@ jobs:
           from datetime import datetime, timedelta, timezone
           from zoneinfo import ZoneInfo
           out = open(os.environ["GITHUB_OUTPUT"], "a")
-          if os.environ["EVENT"] != "schedule":      # button / hand-entered data: always go
+          if os.environ["EVENT"] != "schedule" and os.environ.get("CATCHUP") != "true":
               out.write("go=true\n"); raise SystemExit
           ny = ZoneInfo("America/New_York")
           now = datetime.now(ny)
