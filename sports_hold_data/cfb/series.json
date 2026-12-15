@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T23:06:38.202260+00:00",
+ "as_of": "2026-12-15T04:45:18.659124+00:00",
  "series": {
   "KXNCAAF1H": {
    "fee_multiplier": 1.0,
@@ -156,6 +156,12 @@
    "fee_type": "quadratic",
    "product": "game_prop",
    "title": "College Football Division II Game"
+  },
+  "KXNCAAFDIIIGAME": {
+   "fee_multiplier": 1.0,
+   "fee_type": "quadratic",
+   "product": "game_prop",
+   "title": "College Football Division III Game"
   },
   "KXNCAAFDSTTD": {
    "fee_multiplier": 1.0,

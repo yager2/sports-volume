@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T23:05:01.069567+00:00",
+ "as_of": "2026-12-15T03:55:06.047254+00:00",
  "series": {
   "KXNFL1H": {
    "fee_multiplier": 1.0,
@@ -18,6 +18,12 @@
    "fee_type": "quadratic",
    "product": "period",
    "title": "Pro Football 1st Half Spread"
+  },
+  "KXNFL1HTD": {
+   "fee_multiplier": 1.0,
+   "fee_type": "quadratic",
+   "product": "period",
+   "title": "1st Half Touchdown"
   },
   "KXNFL1HTEAMTOTAL": {
    "fee_multiplier": 1.0,
@@ -359,7 +365,7 @@
    "fee_multiplier": 1.0,
    "fee_type": "quadratic",
    "product": "game_prop",
-   "title": "Pro Football Longest Touchdown"
+   "title": "NFL Longest Touchdown"
   },
   "KXNFLLONGREC": {
    "fee_multiplier": 1.0,
