@@ -106,6 +106,11 @@ def fetch(url: str, *, max_age_days: float | None = None, binary: bool = True,
     max_age_days (None = forever) is reused. Report files for closed months
     rarely change, so modules pass max_age_days only for index pages and the
     newest files."""
+    # Anything that can change (index pages, the newest files) is re-downloaded after 30 minutes
+    # at most: runs are hourly, and a longer cache made new reports show up hours late
+    # (Michigan, Dec 2026). Closed months (max_age_days=None) stay cached for good.
+    if max_age_days is not None:
+        max_age_days = min(max_age_days, 0.02)
     os.makedirs(CACHE_DIR, exist_ok=True)
     key = hashlib.sha1(url.encode()).hexdigest()
     ext = os.path.splitext(url.split("?")[0])[1][:6]
