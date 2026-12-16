@@ -2039,3 +2039,63 @@ CT,2026-10,retail_sb,CT Lottery Corp,handle,8371466.0,Wagers,https://data.ct.gov
 CT,2026-10,retail_sb,CT Lottery Corp,ngr,1046716.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/yb54-t38r
 CT,2026-10,retail_sb,CT Lottery Corp,promo,0.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/yb54-t38r
 CT,2026-10,retail_sb,CT Lottery Corp,tax,143923.0,Payment to State,https://data.ct.gov/d/yb54-t38r
+CT,2026-11,igaming,TOTAL,ggr,74966453.0,Online Casino Gaming Win/(Loss) (sum of licensees),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,TOTAL,handle,2032301910.0,Wagers (sum of licensees),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,TOTAL,ngr,63708891.0,Total Gross Gaming Revenue (after promotional deduction) (sum of licensees),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,TOTAL,promo,15440493.0,Promotional Coupons or Credits Wagered (sum of licensees),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,TOTAL,tax,12766529.0,Payment to State (sum of licensees),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"MPI Master Wagering License CT, LLC",ggr,37561651.0,Online Casino Gaming Win/(Loss),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"MPI Master Wagering License CT, LLC",handle,1053442195.0,Wagers,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"MPI Master Wagering License CT, LLC",ngr,31927403.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"MPI Master Wagering License CT, LLC",promo,7578091.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"MPI Master Wagering License CT, LLC",tax,6385481.0,Payment to State,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,MPTN On-Reservation,ggr,138490.0,Online Casino Gaming Win/(Loss),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,MPTN On-Reservation,handle,7879489.0,Wagers,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,MPTN On-Reservation,ngr,123685.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,MPTN On-Reservation,promo,14805.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,MPTN On-Reservation,tax,24737.0,Payment to State,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"Mohegan Digital, LLC",ggr,37390062.0,Online Casino Gaming Win/(Loss),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"Mohegan Digital, LLC",handle,966395051.0,Wagers,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"Mohegan Digital, LLC",ngr,31781553.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"Mohegan Digital, LLC",promo,7832355.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,"Mohegan Digital, LLC",tax,6356311.0,Payment to State,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,Mohegan Tribe On-Reservation,ggr,-123750.0,Online Casino Gaming Win/(Loss),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,Mohegan Tribe On-Reservation,handle,4585175.0,Wagers,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,Mohegan Tribe On-Reservation,ngr,-123750.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,Mohegan Tribe On-Reservation,promo,15242.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,igaming,Mohegan Tribe On-Reservation,tax,0.0,Payment to State,https://data.ct.gov/d/imqd-at3c
+CT,2026-11,osb,TOTAL,ggr,20737665.0,Online Sports Wagering Win/(Loss) (sum of licensees),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,TOTAL,handle,267645951.0,Wagers (sum of licensees),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,TOTAL,ngr,17072089.0,Total Gross Gaming Revenue (after promotional deduction) (sum of licensees),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,TOTAL,promo,5970352.0,Promotional Coupons or Credits Wagered (sum of licensees),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,TOTAL,tax,2347412.0,Payment to State (sum of licensees),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,CT Lottery Corp,ggr,4134827.0,Online Sports Wagering Win/(Loss),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,CT Lottery Corp,handle,60333817.0,Wagers,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,CT Lottery Corp,ngr,3388807.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,CT Lottery Corp,promo,1049214.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,CT Lottery Corp,tax,465961.0,Payment to State,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"MPI Master Wagering License CT, LLC",ggr,7501527.0,Online Sports Wagering Win/(Loss),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"MPI Master Wagering License CT, LLC",handle,101348903.0,Wagers,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"MPI Master Wagering License CT, LLC",ngr,6165033.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"MPI Master Wagering License CT, LLC",promo,1686647.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"MPI Master Wagering License CT, LLC",tax,847692.0,Payment to State,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"Mohegan Digital, LLC",ggr,9101311.0,Online Sports Wagering Win/(Loss),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"Mohegan Digital, LLC",handle,105963231.0,Wagers,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"Mohegan Digital, LLC",ngr,7518249.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"Mohegan Digital, LLC",promo,3234491.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,osb,"Mohegan Digital, LLC",tax,1033759.0,Payment to State,https://data.ct.gov/d/xf6g-659c
+CT,2026-11,retail_sb,TOTAL,ggr,257900.0,Online Sports Wagering Win/(Loss) (sum of licensees),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,TOTAL,handle,9353089.49,Wagers (sum of licensees),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,TOTAL,ngr,234606.0,Total Gross Gaming Revenue (after promotional deduction) (sum of licensees),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,TOTAL,promo,0.0,Promotional Coupons or Credits Wagered (sum of licensees),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,TOTAL,tax,43089.0,Payment to State (sum of licensees),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CLC XL Center,ggr,-78027.0,Online Sports Wagering Win/(Loss),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CLC XL Center,handle,295603.0,Wagers,https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CLC XL Center,ngr,-78766.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CLC XL Center,promo,0.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CLC XL Center,tax,0.0,Payment to State,https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CT Lottery Corp,ggr,335927.0,Online Sports Wagering Win/(Loss),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CT Lottery Corp,handle,9057486.49,Wagers,https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CT Lottery Corp,ngr,313372.0,Total Gross Gaming Revenue (after promotional deduction),https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CT Lottery Corp,promo,0.0,Promotional Coupons or Credits Wagered,https://data.ct.gov/d/yb54-t38r
+CT,2026-11,retail_sb,CT Lottery Corp,tax,43089.0,Payment to State,https://data.ct.gov/d/yb54-t38r
