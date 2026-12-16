@@ -467,8 +467,8 @@ const fromHash=()=>{const m=location.hash.match(/^#st-([a-z]{2})$/);const st=m?m
 addEventListener("hashchange",fromHash);
 const ro=new ResizeObserver(()=>{if(!D)return;map();trend.draw&&trend.draw();companies.draw&&companies.draw()});
 (window.SGR_DATA?Promise.resolve(window.SGR_DATA):fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})).then(d=>{D=d;
-  const n=D.months.length,cnt=k=>Object.keys(D.states).filter(st=>["osb","igaming"].some(v=>val(st,v,"ggr",k)!=null||val(st,v,"handle",k)!=null)).length;
-  const full=cnt(n-1)>=cnt(n-2)-1?n-1:n-2;S.i=full;
+  const n=D.months.length;
+  S.i=n-1; // open on the newest month; states not reported yet are listed under "Not yet reported"
   $("month").innerHTML=D.months.map((m,k)=>`<option value="${k}">${esc(mLab(m))}</option>`).reverse().join("");$("month").value=S.i;
   $("load").textContent=`${Object.values(D.states).filter(c=>c.status==="automated").length} states update automatically, ${Object.values(D.states).filter(c=>c.status==="delayed").length} may be delayed, ${Object.values(D.states).filter(c=>c.status==="secondary").length} from a secondary source; ${mLab(D.months[0])} to ${mLab(D.months[n-1])}.`;
   $("built").textContent="Data built "+D.built+".";
