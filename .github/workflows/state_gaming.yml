@@ -3,22 +3,22 @@ name: state-gaming
 # Re-scrapes every state regulator, rebuilds the workbook and the dashboard,
 # and commits them. The website (GitHub Pages, folder /docs on main) then shows
 # the new months automatically. Regulators post between ~the 5th and 25th of
-# the following month, on business days; runs every 2 hours on weekdays (6am-6pm Central) pick each report up
-# within a few hours.
+# the following month, on business days; hourly weekday runs pick each report up
+# within the hour.
 
 on:
   schedule:
-    # Target: Mon-Fri every 2 hours from 6am to 6pm Central (6, 8, 10, 12, 2, 4, 6 Chicago time).
-    # GitHub often delays or drops scheduled runs, so this wakes up every hour across that window
-    # (11:23-00:23 UTC covers both CDT and CST) and the "when" job runs the update only if one of
-    # those Chicago slots has passed since the last successful update. A dropped slot is caught
-    # up by the next wake-up; still at most seven updates a day.
-    - cron: "23 11-23 * * 1-5"
-    - cron: "23 0 * * 2-6"      # 6pm CST = 00:00 UTC the next day
+    # Target: every hour, Monday-Friday (Central time). The main driver is the
+    # state-gaming-clock workflow, which starts this one at :05 past every hour; these cron
+    # lines are a second, independent source (GitHub often delays or drops them). The "when"
+    # job runs the update only if an hourly slot has passed since the last successful update,
+    # so the two sources never double up.
+    - cron: "23 * * * 1-5"
+    - cron: "23 0-6 * * 6"      # Friday evening Central = early Saturday UTC
   workflow_dispatch:           # "Run workflow" button for manual / first runs
     inputs:
       catchup:
-        description: "Only run if a 6am-6pm Central every-2-hours slot was missed (used by the hourly backup)"
+        description: "Only run if an hourly weekday slot was missed since the last update (used by the clock)"
         type: boolean
         default: false
   push:                        # rebuild as soon as someone saves a hand-entered figure
@@ -56,11 +56,11 @@ jobs:
               out.write("go=true\n"); raise SystemExit
           ny = ZoneInfo("America/Chicago")
           now = datetime.now(ny)
-          # latest weekday slot (every 2 hours, 6am-6pm Chicago time) at or before now
+          # latest weekday slot (top of every hour, Monday-Friday Chicago time) at or before now
           slot, d = None, now
           while slot is None:
               if d.weekday() < 5:
-                  for h in (18, 16, 14, 12, 10, 8, 6):
+                  for h in range(23, -1, -1):
                       t = d.replace(hour=h, minute=0, second=0, microsecond=0)
                       if t <= now:
                           slot = t; break

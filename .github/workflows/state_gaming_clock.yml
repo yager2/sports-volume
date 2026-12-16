@@ -1,0 +1,49 @@
+name: state-gaming-clock
+
+# Keeps the state-gaming refresh on an hourly beat without relying on GitHub's cron, which
+# often delays or drops scheduled runs. One job stays alive for up to ~5h50m and, at :05 past
+# every hour (Monday-Friday, Central time), starts state-gaming in catch-up mode. Before it
+# ends it starts a fresh copy of itself. If the chain ever breaks, the cron below restarts it
+# (any fire of it is enough). Only one clock runs at a time: a new one replaces the old one.
+# The repository is public, so the waiting costs no Actions minutes.
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "41 */3 * * *"     # restarts the chain if it ever stops
+
+permissions:
+  actions: write               # start state-gaming and the next clock
+
+concurrency:
+  group: state-gaming-clock
+  cancel-in-progress: true
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Start state-gaming at :05 past every hour on weekdays (Central)
+        run: |
+          stop=$(( $(date +%s) + 5*3600 + 40*60 ))
+          while :; do
+            now=$(date +%s)
+            next=$(( (now / 3600 + 1) * 3600 + 300 ))        # next hh:05 (UTC hours align with Central hours)
+            [ $(( now % 3600 )) -lt 300 ] && next=$(( (now / 3600) * 3600 + 300 ))
+            [ "$next" -gt "$stop" ] && break
+            sleep $(( next - now ))
+            dow=$(TZ=America/Chicago date +%u)              # 1 = Monday ... 7 = Sunday
+            if [ "$dow" -le 5 ]; then
+              gh api -X POST "repos/$REPO/actions/workflows/state_gaming.yml/dispatches" \
+                -f ref=main -f 'inputs[catchup]=true' \
+                && echo "$(TZ=America/Chicago date '+%a %H:%M CT'): started state-gaming" \
+                || echo "::warning::could not start state-gaming"
+            fi
+          done
+      - name: Hand over to a fresh clock
+        if: ${{ !cancelled() }}     # not when replaced by a newer clock (that would loop)
+        run: gh api -X POST "repos/$REPO/actions/workflows/state_gaming_clock.yml/dispatches" -f ref=main
