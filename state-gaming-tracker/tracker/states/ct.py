@@ -21,10 +21,12 @@ import io
 from ..common import Row, fetch, month_from_text, num, sum_operators, START_PERIOD
 
 STATE = "CT"
+# read through the portal's standard data address (/resource/<id>.csv). The old export address
+# (/api/views/<id>/rows.csv) was retired in Dec 2026 (410 Gone). Fields come as snake_case.
 DATASETS = {
-    "igaming": ("imqd-at3c", "Online Casino Gaming Win/(Loss)"),
-    "osb": ("xf6g-659c", "Online Sports Wagering Win/(Loss)"),
-    "retail_sb": ("yb54-t38r", "Online Sports Wagering Win/(Loss)"),  # sic: retail file reuses the header
+    "igaming": ("imqd-at3c", "online_casino_gaming_win", "Online Casino Gaming Win/(Loss)"),
+    "osb": ("xf6g-659c", "online_sports_wagering_win", "Online Sports Wagering Win/(Loss)"),
+    "retail_sb": ("yb54-t38r", "online_sports_wagering_win", "Online Sports Wagering Win/(Loss)"),  # sic: retail reuses it
 }
 
 
@@ -37,25 +39,29 @@ def _col(row, startswith):
 
 def scrape():
     rows = []
-    for product, (ds, win_col) in DATASETS.items():
-        url = f"https://data.ct.gov/api/views/{ds}/rows.csv?accessType=DOWNLOAD"
+    for product, (ds, win_col, win_label) in DATASETS.items():
+        url = f"https://data.ct.gov/resource/{ds}.csv?$limit=50000"
         src = f"https://data.ct.gov/d/{ds}"
         text = fetch(url, max_age_days=1, binary=False)
+        got = 0
         for r in csv.DictReader(io.StringIO(text)):
-            period = month_from_text(r["Month Ending"])
+            period = (r.get("month_ending") or "")[:7]
             if not period or period < START_PERIOD:
                 continue
-            op = r["Licensee"].strip()
+            op = r["licensee"].strip()
             vals = {
-                "handle": (r.get("Wagers"), "Wagers"),
-                "ggr": (_col(r, "Online") if win_col not in r else r[win_col], win_col),
-                "promo": (_col(r, "Promotional Coupons"), "Promotional Coupons or Credits Wagered"),
-                "ngr": (r.get("Total Gross Gaming Revenue"), "Total Gross Gaming Revenue (after promotional deduction)"),
-                "tax": (_col(r, "Payment"), "Payment to State"),
+                "handle": (r.get("wagers"), "Wagers"),
+                "ggr": (r.get(win_col), win_label),
+                "promo": (_col(r, "promotional_coupons"), "Promotional Coupons or Credits Wagered"),
+                "ngr": (r.get("total_gross_gaming"), "Total Gross Gaming Revenue (after promotional deduction)"),
+                "tax": (_col(r, "tax_payment") or _col(r, "payment"), "Payment to State"),
             }
             for metric, (v, label) in vals.items():
                 v = num(v)
                 if v is not None:
                     rows.append(Row(STATE, period, product, metric, v, src, op, label))
+                    got += 1
+        if not got:  # fail loudly if the fields are renamed again
+            raise RuntimeError(f"CT: no figures read from {url}")
     rows += sum_operators(rows)
     return rows
