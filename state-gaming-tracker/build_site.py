@@ -128,9 +128,22 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
             for (st2, prod, met), by_name in list(ops.items()):
                 if st2 == st and prod == "igaming" and met == "ngr" and (st, prod, "ggr") not in ops:
                     ops[(st, prod, "ggr")] = by_name
+    # Michigan publishes no promo line; its promo is DERIVED as gross minus adjusted gross
+    # receipts (see tracker/states/mi.py). Do the same per operator so promos can be compared
+    # by company.
+    for (st, prod, met) in list(ops):
+        if met != "ggr" or (st, prod, "promo") in ops or (st, prod, "ngr") not in ops:
+            continue
+        lab = next((r["label"] for r in rows if r["state"] == st and r["product"] == prod
+                    and r["metric"] == "promo" and r["operator"] == "TOTAL"), "")
+        if not lab.startswith("DERIVED: Gross"):
+            continue
+        g, n = ops[(st, prod, "ggr")], ops[(st, prod, "ngr")]
+        ops[(st, prod, "promo")] = {name: {p: g[name][p] - n[name][p] for p in g[name] if p in n.get(name, {})}
+                                    for name in g if name in n}
     op_out = {}
     for (st, prod, met), by_name in ops.items():
-        if met not in ("handle", "ggr", "ngr"):
+        if met not in ("handle", "ggr", "ngr", "promo"):
             continue
         lst = []
         for name, series in by_name.items():
