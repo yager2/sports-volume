@@ -73,6 +73,13 @@ svg text{font-family:Manrope,system-ui,sans-serif;fill:var(--ink)}
 .dl a:hover,.dl button:hover{border-color:var(--accent);color:var(--accent)}
 .cohead{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
 .h3{font-size:16px;font-weight:800;margin:0 0 6px}
+.hgrid{overflow-x:auto;margin-top:8px;border:1px solid var(--line);border-radius:10px}
+.hgrid table{border-collapse:separate;border-spacing:0;font-size:12px;font-variant-numeric:tabular-nums}
+.hgrid th,.hgrid td{padding:5px 6px;text-align:center;white-space:nowrap}
+.hgrid thead th{position:sticky;top:0;background:var(--bg2);color:var(--mute);font-weight:600}.hgrid thead th:first-child{left:0;z-index:2}
+.hgrid tbody th{position:sticky;left:0;background:var(--bg2);text-align:left;font-weight:700;z-index:1;cursor:pointer}
+.hgrid td{color:#06140d;font-weight:600;min-width:38px}.hgrid td.na{color:var(--mute);background:transparent;font-weight:400}
+.hgrid td.cur{outline:2px solid var(--ink);outline-offset:-2px}.hgrid tr.sel th{color:var(--accent)}
 .ptiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:8px}
 .ptile{padding:12px 14px 8px;background:var(--card);border:1px solid var(--line);border-radius:12px;cursor:pointer;text-align:left;font:inherit;color:var(--ink)}
 .ptile:hover{border-color:var(--mute)}.ptile[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
@@ -142,6 +149,18 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
   </div>
   <p class="note" id="trN"></p>
   <div class="fig" style="min-height:300px"><svg id="trend" role="img" aria-label="Monthly trend"></svg></div>
+</div></section>
+
+<section class="band" id="ho" hidden><div class="wrap">
+  <div class="cohead"><h2 id="hoT">Hold by month</h2>
+    <div class="ctl" style="margin:0"><div class="seg" id="hoW" role="group" aria-label="Compare"><button data-hw="state">By state</button><button data-hw="co">By company</button></div>
+    <div class="seg" id="hoR" role="group" aria-label="Smoothing"><button data-hr="1">Monthly</button><button data-hr="3">3-month rolling</button></div></div></div>
+  <p class="note" id="hoN"></p>
+  <div class="fig" style="min-height:320px"><svg id="hoL" role="img" aria-label="Online sports hold by month"></svg></div>
+  <div class="legend" id="hoLL"></div>
+  <h3 class="h3" style="margin-top:26px" id="hoGT">Every month at a glance</h3>
+  <p class="note" id="hoGN"></p>
+  <div class="hgrid" id="hoG"></div>
 </div></section>
 
 <section class="band" id="pr" hidden><div class="wrap">
@@ -536,7 +555,72 @@ function promoLines(scope,pm){const svg=$("prL"),W=svg.getBoundingClientRect().w
     showTip(e,`<b>${esc(mLab(D.months[a+k]))}</b><br>Promos as % of ${pm==="ggr"?"GGR":"handle"}, 3 months to this month<br>`+rows.map(([s,x])=>`<i class="sw" style="background:${s.f[2]}"></i> ${esc(s.f[1])}: ${pct(x)}`).join("<br>"))};
   hit.onmouseleave=()=>{cx.setAttribute("visibility","hidden");hideTip()};
 }
-function render(){if(!MET[S.v].some(x=>x[0]===S.m))S.m="ggr";controls();kpis();map();rank();trend();promo();companies();opsTable();notes();setHash();save()}
+// ---- hold by month: lines + grid, by state or by company ----
+const HPAL=["#4ea8ff","#a3e635","#ff6b6b","#f4b942","#c4a1ff","#2fd1b0","#f28cc0","#f08a4b","#9ad0ff","#e9e36a","#b0f0c8","#ff9ec7","#8fb3a2","#d1a06b","#7ee0ff","#e07ef0"];
+function holdSeries(w,r){const n=D.months.length,v="osb";
+  const rng=k=>[Math.max(0,k-r+1),k];
+  if(w==="co"){const ser=FOCUS_IG.map(f=>({key:f[0],label:f[1],color:f[2],pts:[],gh:[]}));
+    for(let k=0;k<n;k++){const[a,b]=rng(k),h=holdBy(v,a,b,S.st);ser.forEach(s=>{const x=h[s.key];s.pts.push(x&&x[1]>0?x[0]/x[1]:null);s.gh.push(x)})}
+    let G=[],ps=[];for(let k=0;k<n;k++){const[a,b]=rng(k),h=holdBy(v,a,b,S.st);let g=0,hh=0;for(const p in h){if(p==="n")continue;g+=h[p][0];hh+=h[p][1]}G.push(hh?g/hh:null);ps.push(h.n)}
+    return{ser:ser.filter(s=>s.pts.some(x=>x!=null)),all:{key:"_all",label:S.st?"All operators":"All operators (pooled)",color:"#ffffff",pts:G,bold:true}}}
+  const sts=(S.st?[S.st]:statesFor(v,"hold")).filter(st=>D.months.some((_,k)=>val(st,v,"hold",k)!=null&&!estLab(st,v,"ggr",k)));
+  const one=(st,k)=>{const[a,b]=rng(k);let g=0,h=0,c=0;for(let j=a;j<=b;j++){const x=raw(st,v,"ggr",j),y=raw(st,v,"handle",j);if(x==null||!y||estLab(st,v,"ggr",j))continue;g+=x;h+=y;c++}return c===b-a+1?g/h:null};
+  const ltm=st=>{let g=0,h=0;for(let j=Math.max(0,S.i-11);j<=S.i;j++){const x=raw(st,v,"ggr",j),y=raw(st,v,"handle",j);if(x==null||!y||estLab(st,v,"ggr",j))continue;g+=x;h+=y}return h?g/h:-1};
+  sts.sort((a,b)=>ltm(b)-ltm(a));
+  const ser=sts.map((st,q)=>({key:st,label:st,name:NAMES[st],color:HPAL[q%HPAL.length],pts:D.months.map((_,k)=>one(st,k))}));
+  const all=D.months.map((_,k)=>{let g=0,h=0;const[a,b]=rng(k);for(let j=a;j<=b;j++)for(const st of sts){const x=raw(st,v,"ggr",j),y=raw(st,v,"handle",j);if(x==null||!y||estLab(st,v,"ggr",j))continue;g+=x;h+=y}return h?g/h:null});
+  return{ser,all:{key:"_all",label:"All states (pooled)",color:"#ffffff",pts:all,bold:true}}}
+function holdView(){const sec=$("ho");if(S.v!=="osb"||S.m!=="hold"){sec.hidden=true;return}sec.hidden=false;
+  const w=S.hw||"state",r=+(S.hr||1);if(S.st&&w==="state"){}
+  $("hoW").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.hw===w));
+  $("hoR").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.hr===r));
+  const{ser,all}=holdSeries(w,r),first=D.months.findIndex((_,k)=>all.pts[k]!=null||ser.some(s=>s.pts[k]!=null));
+  $("hoT").textContent=`Online sports hold by month${S.st?": "+NAMES[S.st]:""}, ${w==="co"?"by company":"by state"}`;
+  $("hoN").innerHTML=(w==="co"?`Hold = GGR ÷ handle for each company, using only the states that report both GGR and handle by app in that month${S.st?"":" (the set can change month to month as states start or stop splitting by app)"}. New Jersey reports GGR by app but not handle, so it is not in this view.`:`Hold = GGR ÷ handle, as each state reports it. Estimated months (~) are left out. Delaware and Montana report online and retail together.`)+` ${r===3?"Each point is the 3 months to that month (sum of GGR ÷ sum of handle), which smooths out lucky or unlucky single months.":"Single months swing a lot with game results; switch to 3-month rolling to see the trend."} Coloured lines = the ones picked below${w==="state"&&!S.st&&(S.hs==null)?" (the five biggest states by handle to start)":""}; the rest stay as faint grey lines. Hover for the values; the grid underneath has every ${w==="co"?"company":"state"} and month.`;
+  holdView.draw=()=>holdLines(ser,all,Math.max(0,first),r);holdView.draw();
+  // grid: rows = series, columns = months (newest on the right)
+  const rows=[all,...ser],cols=[];for(let k=Math.max(0,first);k<D.months.length;k++)cols.push(k);
+  const xs=rows.flatMap(s=>cols.map(k=>s.pts[k])).filter(x=>x!=null).sort((a,b)=>a-b),lo=xs[Math.floor(xs.length*.05)]||0,hi=xs[Math.floor(xs.length*.95)]||.15;
+  const shade=x=>{const t=Math.max(0,Math.min(1,(x-lo)/((hi-lo)||1)));const c0=[47,79,63],c1=[191,243,120];return`rgb(${c0.map((c,j)=>Math.round(c+(c1[j]-c)*t)).join(",")})`};
+  $("hoGT").textContent=`Every month at a glance${r===3?" (3-month rolling)":""}`;
+  $("hoGN").textContent=`Darker = lower hold, brighter = higher. Outlined column = the month picked above. ${w==="state"?"Rows run from highest to lowest hold over the last 12 months. Click a state to open it.":"Pooled over the states that split by app that month."} The pooled row uses whichever ${w==="state"?"states":"states"} have reported that month, so the newest month can be partial (${esc(mLab(D.months[D.months.length-1]))}: ${statesFor("osb","hold").filter(st=>val(st,"osb","hold",D.months.length-1)!=null).length} states so far).`;
+  $("hoG").innerHTML=`<table><thead><tr><th></th>${cols.map(k=>`<th>${esc(mLab(D.months[k],true))}</th>`).join("")}</tr></thead><tbody>`+rows.map(s=>`<tr class="${S.st===s.key?"sel":""}"><th data-st="${s.key.length===2?s.key:""}" title="${esc(s.name||s.label)}"><i class="sw" style="background:${s.color}"></i> ${esc(s.label)}</th>${cols.map(k=>{const x=s.pts[k];return x==null?`<td class="na${k===S.i?" cur":""}">–</td>`:`<td class="${k===S.i?"cur":""}" style="background:${shade(x)}" title="${esc((s.name||s.label)+", "+mLab(D.months[k]))}: ${pct(x)}">${(x*100).toFixed(1)}</td>`}).join("")}</tr>`).join("")+`</tbody></table>`;
+  const g=$("hoG");g.scrollLeft=g.scrollWidth;
+  g.querySelectorAll("tbody th[data-st]").forEach(t=>{if(t.dataset.st)t.onclick=()=>pick(t.dataset.st)});
+}
+function holdSel(ser){ // keys drawn in colour; everything else is a faint grey line
+  if(S.hs===undefined||S.hs===null){if(S.hw==="co")return new Set(ser.map(s=>s.key));
+    const big=st=>{let h=0;for(let j=Math.max(0,S.i-11);j<=S.i;j++)h+=raw(st,"osb","handle",j)||0;return h};
+    return new Set(S.st?ser.map(s=>s.key):[...ser].sort((p,q)=>big(q.key)-big(p.key)).slice(0,5).map(s=>s.key))}
+  return new Set(S.hs)}
+function holdLines(ser,all,a,r){const svg=$("hoL"),W=svg.getBoundingClientRect().width||600,H=320,L=46,R=12,T=12,B=26,n=D.months.length-a;
+  const live=[all,...ser].filter(s=>s.pts.slice(a).some(x=>x!=null));svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  if(!live.length){svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="var(--mute)" font-size="13">No hold figures for this selection</text>`;$("hoLL").innerHTML="";return}
+  const sel=holdSel(ser),vis=live.filter(s=>s.bold||sel.has(s.key)),all2=vis.flatMap(s=>s.pts.slice(a).filter(x=>x!=null));
+  const top=Math.max(...all2),bot=Math.min(...all2),stp=top-bot>.12?.04:top-bot>.05?.02:.01,mx=Math.ceil(top/stp)*stp,mn=Math.min(0,Math.floor(bot/stp)*stp);
+  const X=k=>L+(n<2?0:k/(n-1)*(W-L-R)),Y=x=>T+(1-(x-mn)/((mx-mn)||1))*(H-T-B);
+  let g="";for(let t=mn;t<=mx+1e-9;t+=stp)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" fill="var(--mute)" font-size="11">${Math.round(t*100)}%</text>`;
+  const ev=W<500?6:3;for(let k=0;k<n;k+=ev)g+=`<text x="${X(k)}" y="${H-6}" text-anchor="middle" fill="var(--mute)" font-size="11">${esc(mLab(D.months[a+k],true))}</text>`;
+  g+=`<line x1="${X(S.i-a)}" x2="${X(S.i-a)}" y1="${T}" y2="${H-B}" stroke="var(--line)" stroke-width="6" opacity=".6"/>`;
+  const order=[...live].sort((p,q)=>(sel.has(p.key)||p.bold?1:0)-(sel.has(q.key)||q.bold?1:0)||(p.bold?1:0)-(q.bold?1:0));
+  g+=order.map(s=>{let d="",pen=false,dots="";s.pts.slice(a).forEach((x,k)=>{if(x==null){pen=false;return}d+=(pen?"L":"M")+X(k).toFixed(1)+" "+Y(x).toFixed(1);pen=true});
+    const on=s.bold||sel.has(s.key),sw=s.bold?3:on?2.4:1,col=on?s.color:"var(--mute)";
+    s.pts.slice(a).forEach((x,k)=>{if(x!=null&&(k===0||s.pts[a+k-1]==null)&&(a+k+1>=s.pts.length||s.pts[a+k+1]==null))dots+=`<circle cx="${X(k)}" cy="${Y(x)}" r="2.5" fill="${col}" opacity="${on?1:.2}"/>`});
+    return`<path d="${d}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linejoin="round" ${s.bold?'stroke-dasharray="6 3"':""} opacity="${on?1:.2}"/>${dots}`}).join("");
+  g+=`<line id="hoX" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/><rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" id="hoHit" style="cursor:pointer"/>`;
+  svg.innerHTML=g;
+  $("hoLL").innerHTML=`<span style="color:var(--ink);font-weight:700">Click to add or remove:</span> `+live.map(s=>`<button class="lg" data-p="${esc(s.key)}" aria-pressed="${s.bold||sel.has(s.key)}" title="${esc(s.name||s.label)}" style="opacity:${s.bold||sel.has(s.key)?1:.5}"><i class="sw" style="background:${s.bold||sel.has(s.key)?s.color:"var(--mute)"}${s.bold?";outline:1px dashed var(--mute)":""}"></i> ${esc(s.label)}</button>`).join(" ")+` <button class="lg" data-p="*all">All</button> <button class="lg" data-p="*none">None</button>`;
+  $("hoLL").querySelectorAll(".lg").forEach(b=>b.onclick=()=>{const k=b.dataset.p;if(k==="_all")return;if(k==="*all")S.hs=ser.map(s=>s.key);else if(k==="*none")S.hs=[];else{const t=holdSel(ser);t.has(k)?t.delete(k):t.add(k);S.hs=[...t]}holdLines(ser,all,a,r)});
+  const hit=$("hoHit"),cx=$("hoX"),kAt=e=>{const rc=svg.getBoundingClientRect();return Math.round(((e.clientX-rc.left)*W/rc.width-L)/((W-L-R)/Math.max(1,n-1)))};
+  hit.onmousemove=e=>{const k=kAt(e);if(k<0||k>=n)return;cx.setAttribute("x1",X(k));cx.setAttribute("x2",X(k));cx.setAttribute("visibility","visible");
+    const rows=live.map(s=>[s,s.pts[a+k]]).filter(x=>x[1]!=null).sort((p,q)=>q[1]-p[1]);
+    showTip(e,`<b>${esc(mLab(D.months[a+k]))}</b><br>Hold${r===3?", 3 months to this month":""}<br>`+rows.filter(([s])=>s.bold||sel.has(s.key)||rows.length<=12).map(([s,x])=>`<span style="${s.bold?"font-weight:700":""}"><i class="sw" style="background:${s.color}"></i> ${esc(s.name||s.label)}: ${pct(x)}</span>`).join("<br>")+`<br><small>Click to pick this month</small>`)};
+  hit.onmouseleave=()=>{cx.setAttribute("visibility","hidden");hideTip()};
+  hit.onclick=e=>{const k=kAt(e);if(k>=0&&k<n){S.i=a+k;$("month").value=S.i;render()}};
+}
+$("hoW").onclick=e=>{const b=e.target.closest("button");if(b){S.hw=b.dataset.hw;S.hs=null;holdView()}};
+$("hoR").onclick=e=>{const b=e.target.closest("button");if(b){S.hr=+b.dataset.hr;holdView()}};
+function render(){if(!MET[S.v].some(x=>x[0]===S.m))S.m="ggr";controls();kpis();map();rank();trend();holdView();promo();companies();opsTable();notes();setHash();save()}
 function pick(st){S.st=st&&S.st!==st?st:null;if(S.st){const has=v=>Object.keys(D.totals).some(k=>k.startsWith(S.st+'|'+v+'|'));if(!has(S.v)&&has(S.v==='osb'?'igaming':'osb'))S.v=S.v==='osb'?'igaming':'osb';if(!statesFor(S.v,S.m).includes(S.st)){const f=['ggr','handle','ngr'].find(m=>statesFor(S.v,m).includes(S.st));if(f)S.m=f}}render();if(S.st)$("drill").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
 $("vert").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.v=b.dataset.v;render()};
 $("met").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.m=b.dataset.m;render()};
@@ -553,7 +637,7 @@ $("rank").onclick=e=>{const r=e.target.closest(".row");if(r)pick(r.dataset.st)};
 $("rank").onkeydown=e=>{const r=e.target.closest(".row");if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(r.dataset.st)}};
 const fromHash=()=>{const m=location.hash.match(/^#st-([a-z]{2})$/);const st=m?m[1].toUpperCase():null;if(D&&st!==S.st&&(!st||D.states[st])){S.st=st;render()}};
 addEventListener("hashchange",fromHash);
-const ro=new ResizeObserver(()=>{if(!D)return;map();trend.draw&&trend.draw();companies.draw&&companies.draw();promo.draw&&!$("pr").hidden&&promo.draw()});
+const ro=new ResizeObserver(()=>{if(!D)return;map();trend.draw&&trend.draw();companies.draw&&companies.draw();promo.draw&&!$("pr").hidden&&promo.draw();holdView.draw&&!$("ho").hidden&&holdView.draw()});
 (window.SGR_DATA?Promise.resolve(window.SGR_DATA):fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})).then(d=>{D=d;
   const n=D.months.length;
   S.i=n-1; // open on the newest month; states not reported yet are listed under "Not yet reported"
