@@ -108,6 +108,7 @@ footer a, .sub a { color: inherit; }
     <h2>Operators: week ending <span id="tblWeek"></span></h2>
     <div class="note">Click a row to focus the tiles and trend charts on that operator. "LY" is the same week a year earlier (week ending 364 days before). Hold = GGR ÷ handle. pp = percentage points.</div>
     <div class="tablewrap"><table id="tbl"></table></div>
+    <div class="note" id="tblNote" style="margin-top:6px"></div>
   </div>
 
   <div class="grid2">
@@ -160,6 +161,8 @@ function val(op, m, wk) { const i = idx[wk]; if (i == null || !D.series[op]) ret
 function hold(op, wk) { const h = val(op, "handle", wk), g = val(op, "ggr", wk); return h ? g / h : null; }
 function sumN(op, m, wk, n) { let s = 0; for (let k = 0; k < n; k++) { const v = val(op, m, shift(wk, -7 * k)); if (v == null) return null; s += v; } return s; }
 const ly = wk => shift(wk, -364);
+const isDerived = (o, wk) => !!(D.derived && D.derived[o] && D.derived[o].includes(wk));
+const derivedNote = wk => Object.keys(D.derived || {}).filter(o => isDerived(o, wk)).map(o => `* ${o}: statewide minus the other operators. ` + (D.rejected && D.rejected[o] ? `NY's report link for ${o} currently gives the wrong file (${D.rejected[o]}).` : `NY's file for ${o} isn't available.`) + " Operators add up exactly to the statewide total in every week NY has published, so this matches what its own file would show.").join(" ");
 const kal = (wk, k) => (D.kalshi && D.kalshi[wk] && D.kalshi[wk][k] != null) ? D.kalshi[wk][k] : null;
 const ratio = (a, b) => a == null || !b ? null : a / b - 1;
 
@@ -247,13 +250,14 @@ function render() {
 
 function renderTable(wk, lw) {
   $("#tblWeek").textContent = dfmt(wk);
+  $("#tblNote").textContent = derivedNote(wk);
   const tot = { h: val("Statewide", "handle", wk), g: val("Statewide", "ggr", wk), hl: val("Statewide", "handle", lw), gl: val("Statewide", "ggr", lw) };
   const ops = D.operators.filter(o => o !== "Statewide" && (val(o, "handle", wk) || val(o, "handle", lw)))
     .sort((a, b) => (val(b, "handle", wk) || 0) - (val(a, "handle", wk) || 0));
   const maxShare = Math.max(...ops.map(o => (val(o, "handle", wk) || 0) / tot.h));
   const row = (o, h, g, hl, gl, isTot) => {
     const sh = h / tot.h, shl = hl / tot.hl, gs = g / tot.g;
-    return `<tr data-op="${o}" class="${state.op === o ? "sel" : ""}"><td>${isTot ? "" : `<span class="sw" style="background:${colorOf(o)}"></span>`}${o}</td>
+    return `<tr data-op="${o}" class="${state.op === o ? "sel" : ""}"><td>${isTot ? "" : `<span class="sw" style="background:${colorOf(o)}"></span>`}${o}${isDerived(o, wk) ? "*" : ""}</td>
       <td>${money(h)}</td><td>${span(ratio(h, hl), chg)}</td>
       <td>${isTot ? "" : pct(sh)}${isTot ? "" : `<span class="bar" style="width:${Math.max(1, 60 * sh / maxShare)}px"></span>`}</td><td>${isTot ? "" : span(sh - shl, pp)}</td>
       <td>${money(g)}</td><td>${span(ratio(g, gl), chg)}</td><td>${isTot ? "" : pct(gs)}</td>
@@ -437,7 +441,7 @@ async function downloadExcel() {
     titleBlock(ws1, `NY mobile sports betting: week ending ${dfmt(wk)}`, `Compared with the same week a year earlier (week ending ${dfmt(lw)}). ${built}`, 10);
     const rows1 = ops.filter(o => val(o, "handle", wk) || val(o, "handle", lw)).map(o => {
       const h = val(o, "handle", wk), g = val(o, "ggr", wk), hl = val(o, "handle", lw), gl = val(o, "ggr", lw);
-      return [o, nz(h), ratio(h, hl), h / th, hl ? (h / th - hl / thl) * 100 : null, h ? g : null, ratio(g, gl), h ? g / tg : null, h ? g / h : null, hl ? gl / hl : null];
+      return [o + (isDerived(o, wk) ? "*" : ""), nz(h), ratio(h, hl), h / th, hl ? (h / th - hl / thl) * 100 : null, h ? g : null, ratio(g, gl), h ? g / tg : null, h ? g / h : null, hl ? gl / hl : null];
     });
     const s1 = table(ws1, ["Operator", "Handle", "Handle vs LY", "Handle share", "Share vs LY", "GGR", "GGR vs LY", "GGR share", "Hold", "Hold, LY week"], rows1,
       [null, "money", "chg", "pct", "pp", "money", "chg", "pct", "pct", "pct"], [22, 13, 13, 13, 12, 12, 12, 12, 10, 13]);
@@ -445,6 +449,7 @@ async function downloadExcel() {
     const tot = ws1.addRow(["Statewide", hS, ratio(hS, hSl), 1, null, gS, ratio(gS, gSl), 1, gS / hS, gSl / hSl]);
     [null, "money", "chg", "pct", null, "money", "chg", "pct", "pct", "pct"].forEach((f, i) => { if (f) tot.getCell(i + 1).numFmt = FMT[f]; });
     tot.font = { bold: true }; tot.eachCell(c => c.border = { top: { style: "thin" } });
+    if (derivedNote(wk)) { ws1.addRow([]); const r = ws1.addRow([derivedNote(wk)]); r.font = { italic: true, color: { argb: "FF666666" } }; r.alignment = { wrapText: true, vertical: "top" }; r.height = 45; ws1.mergeCells(r.number, 1, r.number, 10); }
     if (kal(wk, "incl_parlays") != null) { ws1.addRow([]); const r = ws1.addRow(["Kalshi taker hold, same week (all sports incl. parlays)", null, null, null, null, null, null, null, kal(wk, "incl_parlays")]); r.getCell(9).numFmt = FMT.pct; r.font = { italic: true, color: { argb: "FF666666" } }; }
     ws1.getRow(s1).getCell(1).alignment = { horizontal: "left", vertical: "middle" };
 
@@ -485,6 +490,7 @@ async function downloadExcel() {
       ["pp", "Percentage points (difference between two percentages)."],
       ["Kalshi hold", "Taker hold on Kalshi for the same week, all sports including parlays, from this repo's Kalshi hold tracker (all_sports_hold_weekly.csv; method in NFL_HOLD_METHODOLOGY.md)."],
       ["Money format", "Shown in millions ($545.2M) but each cell holds the exact dollar figure; widen the format to see it."],
+      ["Calculated cells", Object.entries(D.derived || {}).map(([o, ws]) => `${o}, week(s) ending ${ws.join(", ")}: statewide minus the other operators, because NY's file for ${o} wasn't usable.`).join(" ") || "None."],
       ["Operators", "Blank = not operating that week. " + Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")],
       ["Built", ctTime(D.generated_utc) + ". Dashboard: " + location.href.split("?")[0]],
     ];
