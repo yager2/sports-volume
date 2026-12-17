@@ -8,10 +8,10 @@
    "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet_0.xlsx"
   },
   "BetMGM": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM.xlsx|Wed, 09 Dec 2026 20:41:05 GMT",
-   "last_modified": "Wed, 09 Dec 2026 20:41:05 GMT",
-   "latest_week": "2026-12-06",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM.xlsx"
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM_0.xlsx|Thu, 17 Dec 2026 19:05:45 GMT",
+   "last_modified": "Thu, 17 Dec 2026 19:05:45 GMT",
+   "latest_week": "2026-12-13",
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM_0.xlsx"
   },
   "BetRivers": {
    "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20RSI.xlsx|Wed, 09 Dec 2026 20:47:39 GMT",
@@ -118,6 +118,10 @@
    "Bally Bet": {
     "file_modified": "Thu, 17 Dec 2026 19:04:14 GMT",
     "seen_utc": "2026-12-17T19:05:16Z"
+   },
+   "BetMGM": {
+    "file_modified": "Thu, 17 Dec 2026 19:05:45 GMT",
+    "seen_utc": "2026-12-17T19:06:15Z"
    }
   }
  }
