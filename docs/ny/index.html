@@ -66,13 +66,8 @@ tfoot td { font-weight: 650; border-bottom: none; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--text-secondary); margin: 2px 0 4px; }
 .legend i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 5px; vertical-align: 3px; }
 .legend i.dash { border-top-style: dashed; }
-.dl { position: relative; margin-left: auto; }
-.dl summary { list-style: none; cursor: pointer; font-size: 13px; padding: 5px 12px; border-radius: 6px; background: var(--text-primary); color: var(--surface-1); font-weight: 600; user-select: none; }
-.dl summary::-webkit-details-marker { display: none; }
-.dlmenu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.14); padding: 6px; min-width: 300px; }
-.dlmenu button, .dlmenu a { display: block; width: 100%; text-align: left; font: inherit; font-size: 13px; color: var(--text-primary); background: none; border: 0; border-radius: 6px; padding: 7px 10px; cursor: pointer; text-decoration: none; }
-.dlmenu button:hover, .dlmenu a:hover { background: var(--surface-0); }
-.dlmenu small { display: block; color: var(--text-secondary); font-size: 11.5px; }
+.dlbtn { margin-left: auto; font: inherit; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 6px; border: 0; cursor: pointer; background: var(--text-primary); color: var(--surface-1); }
+.dlbtn:disabled { opacity: .6; cursor: wait; }
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; float: right; }
 .seg button { font: inherit; font-size: 12px; border: 0; background: var(--surface-1); color: var(--text-secondary); padding: 3px 9px; cursor: pointer; }
 .seg button.on { background: var(--text-primary); color: var(--surface-1); }
@@ -104,14 +99,7 @@ footer a, .sub a { color: inherit; }
     <span class="status" id="status"><span class="dot" id="dot"></span><span id="statusText">Loading…</span></span>
     <label>Week ending <select id="weekSel"></select></label>
     <label>View <select id="opSel"></select></label>
-    <details class="dl" id="dl"><summary>Download ▾</summary>
-      <div class="dlmenu">
-        <button data-dl="all">All weeks, every operator<small>Handle, GGR, hold, share, same week LY and y/y change (CSV)</small></button>
-        <button data-dl="week">Selected week's operator table<small>The table below, for the week you have selected (CSV)</small></button>
-        <button data-dl="kalshi">NY vs Kalshi hold by week<small>NY hold, the four Kalshi measures and the gap (CSV)</small></button>
-        <a href="data.json" download="ny_weekly_data.json">Raw page data<small>Everything the page uses (JSON)</small></a>
-      </div>
-    </details>
+    <button class="dlbtn" id="dlBtn" title="One Excel workbook: the selected week, statewide by week, and handle, GGR, hold and share by operator">Download Excel</button>
   </div>
 
   <div class="tiles" id="tiles"></div>
@@ -253,7 +241,7 @@ function render() {
   const files = D.files || {};
   $("#foot").innerHTML = `Source: NY State Gaming Commission, <a href="${D.source_page}" target="_blank" rel="noopener">Revenue Reports</a> → "Mobile Sports Wagering Weekly Reports" (one Excel file per operator plus a statewide file). Files used: ` +
     D.operators.filter(o => D.links[o]).map(o => `<a href="${D.links[o]}" target="_blank" rel="noopener">${o}</a>`).join(" · ") +
-    `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. Downloads (top right) are CSV files built from this page's data; shares and holds are decimals (0.105 = 10.5%). Kalshi hold: this repo's Kalshi hold tracker (<a href="https://github.com/yager2/sports-volume/blob/main/all_sports_hold_weekly.csv" target="_blank" rel="noopener">all_sports_hold_weekly.csv</a>, method in <a href="https://github.com/yager2/sports-volume/blob/main/NFL_HOLD_METHODOLOGY.md" target="_blank" rel="noopener">NFL_HOLD_METHODOLOGY.md</a>), built from Kalshi's public trade data. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
+    `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. "Download Excel" (top right) gives one workbook built from this page's data. Kalshi hold: this repo's Kalshi hold tracker (<a href="https://github.com/yager2/sports-volume/blob/main/all_sports_hold_weekly.csv" target="_blank" rel="noopener">all_sports_hold_weekly.csv</a>, method in <a href="https://github.com/yager2/sports-volume/blob/main/NFL_HOLD_METHODOLOGY.md" target="_blank" rel="noopener">NFL_HOLD_METHODOLOGY.md</a>), built from Kalshi's public trade data. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
     `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute Wednesday to Friday, 5am–7pm CT, and republishes this page about 2 minutes after a new file; in that window this page re-reads its data every minute.`;
 }
 
@@ -403,47 +391,117 @@ function scatter(sel, pts, st, cur) {
   svg.onmouseleave = () => tip.style.display = "none";
 }
 
-// ---------- downloads (built in the browser from data.json, so always current)
-const num = (v, d) => v == null || !isFinite(v) ? "" : d == null ? String(v) : (+v).toFixed(d);
-function rowsFor(wks) {
-  const out = [];
-  for (const w of wks) {
-    const lw = ly(w), th = val("Statewide", "handle", w), tg = val("Statewide", "ggr", w);
-    for (const o of D.operators) {
-      const h = val(o, "handle", w), g = val(o, "ggr", w);
-      if (h == null || (!h && !g)) continue;
-      const lh = val(o, "handle", lw), lg = val(o, "ggr", lw);
-      out.push([w, o, num(h), num(g), num(h ? g / h : null, 6), num(o === "Statewide" ? 1 : h / th, 6), num(o === "Statewide" ? 1 : tg ? g / tg : null, 6),
-        idx[lw] != null ? lw : "", num(lh), num(lg), num(lh ? lg / lh : null, 6), num(ratio(h, lh), 6), num(ratio(g, lg), 6)]);
-    }
-  }
-  return out;
+// ---------- download: one Excel workbook, built in the browser from data.json
+function loadScript(src) { return new Promise((ok, bad) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = bad; document.head.appendChild(s); }); }
+const FMT = { money: '"$"#,##0.0,,"M"', money0: '"$"#,##0', pct: "0.0%", pct2: "0.00%", chg: '+0.0%;[Red]-0.0%;0.0%', pp: '+0.0" pp";[Red]-0.0" pp";0.0" pp"', date: "ddd mmm d, yyyy" };
+const xdate = s => new Date(s + "T00:00:00Z");
+function styleHeader(row, fill) {
+  row.font = { bold: true, color: { argb: "FF191919" } };
+  row.alignment = { vertical: "middle", horizontal: "center", wrapText: true };
+  row.height = 32;
+  row.eachCell(c => { c.fill = { type: "pattern", pattern: "solid", fgColor: { argb: fill || "FFE9EEF5" } }; c.border = { bottom: { style: "thin", color: { argb: "FF9AA5B1" } } }; });
 }
-const OPCOLS = ["week_ending", "operator", "handle", "ggr", "hold", "handle_share", "ggr_share", "ly_week_ending", "ly_handle", "ly_ggr", "ly_hold", "handle_yoy", "ggr_yoy"];
-function saveCsv(name, cols, rows) {
-  const esc = v => /[",\n]/.test(v) ? '"' + String(v).replace(/"/g, '""') + '"' : v;
-  const text = "\ufeff" + [cols, ...rows].map(r => r.map(esc).join(",")).join("\r\n") + "\r\n";
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([text], { type: "text/csv;charset=utf-8" }));
-  a.download = name; document.body.appendChild(a); a.click();
-  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+function titleBlock(ws, title, sub, span) {
+  ws.addRow([title]).font = { bold: true, size: 14 };
+  const r2 = ws.addRow([sub]); r2.font = { italic: true, color: { argb: "FF666666" } };
+  r2.alignment = { wrapText: true, vertical: "top" }; r2.height = 30;
+  ws.mergeCells(1, 1, 1, span); ws.mergeCells(2, 1, 2, span);
+  ws.addRow([]);
 }
-$("#dl").onclick = e => {
-  const b = e.target.closest("button[data-dl]"); if (!b) return;
-  const latest = D.weeks[D.weeks.length - 1];
-  if (b.dataset.dl === "all") saveCsv(`ny_mobile_sports_weekly_through_${latest}.csv`, OPCOLS, rowsFor(D.weeks));
-  if (b.dataset.dl === "week") saveCsv(`ny_mobile_sports_week_ending_${state.week}.csv`, OPCOLS, rowsFor([state.week]).sort((p, q) => (q[1] === "Statewide") - (p[1] === "Statewide") || q[2] - p[2]));
-  if (b.dataset.dl === "kalshi") {
-    const kw = Object.keys(D.kalshi || {}).sort(), all = [...new Set([...kw.filter(w => w >= D.weeks[0]), ...D.weeks.filter(w => w >= (kw[0] || "9"))])].sort();
-    saveCsv(`ny_vs_kalshi_hold_through_${all[all.length - 1]}.csv`,
-      ["week_ending", "ny_handle", "ny_ggr", "ny_hold", "kalshi_hold_incl_parlays", "kalshi_hold_straight", "kalshi_hold_parlays", "kalshi_hold_nfl_straight", "kalshi_dollars_incl_parlays", "gap_ny_minus_kalshi_incl_parlays"],
-      all.map(w => { const nh = hold("Statewide", w), k = kal(w, "incl_parlays");
-        return [w, num(val("Statewide", "handle", w)), num(val("Statewide", "ggr", w)), num(nh, 6), num(k, 6), num(kal(w, "straight"), 6), num(kal(w, "parlays"), 6), num(kal(w, "nfl"), 6),
-          num(D.kalshi[w] && D.kalshi[w].dollars), num(nh != null && k != null ? nh - k : null, 6)]; }));
+function table(ws, headers, rows, fmts, widths, opts = {}) {
+  const start = ws.rowCount + 1;
+  styleHeader(ws.addRow(headers), opts.fill);
+  for (const r of rows) {
+    const row = ws.addRow(r.map(v => v == null || (typeof v === "number" && !isFinite(v)) ? null : v));
+    fmts.forEach((f, i) => { if (f) row.getCell(i + 1).numFmt = FMT[f]; });
   }
-  $("#dl").open = false;
-};
-document.addEventListener("click", e => { if (!e.target.closest("#dl")) $("#dl").open = false; });
+  widths.forEach((w, i) => ws.getColumn(i + 1).width = w);
+  ws.views = [{ state: "frozen", xSplit: opts.xSplit ?? 1, ySplit: start, showGridLines: false }];
+  if (opts.zebra !== false) for (let i = start + 1; i <= ws.rowCount; i++) if ((i - start) % 2 === 0) ws.getRow(i).eachCell({ includeEmpty: true }, c => c.fill = { type: "pattern", pattern: "solid", fgColor: { argb: "FFF6F7F9" } });
+  return start;
+}
+async function downloadExcel() {
+  const btn = $("#dlBtn"), label = btn.textContent;
+  btn.textContent = "Building…"; btn.disabled = true;
+  try {
+    if (!window.ExcelJS) await loadScript("vendor/exceljs-4.4.0.min.js");
+    const wb = new ExcelJS.Workbook(); wb.creator = "NY weekly tracker"; wb.created = new Date();
+    const latest = D.weeks[D.weeks.length - 1], newest = D.weeks.slice().reverse();
+    const built = `Source: NY State Gaming Commission weekly mobile sports wagering reports. Built ${ctTime(D.generated_utc)}.`;
+    const ops = D.operators.filter(o => o !== "Statewide").sort((a, b) => (val(b, "handle", latest) || 0) - (val(a, "handle", latest) || 0));
+    const nz = v => v ? v : null;   // an operator not yet live / gone shows blank, not 0
+
+    // 1. the selected week, like the table on the page
+    const wk = state.week, lw = ly(wk), th = val("Statewide", "handle", wk), tg = val("Statewide", "ggr", wk), thl = val("Statewide", "handle", lw);
+    const ws1 = wb.addWorksheet("Week ending " + dfmt(wk, false), { properties: { tabColor: { argb: "FF257DE0" } } });
+    titleBlock(ws1, `NY mobile sports betting: week ending ${dfmt(wk)}`, `Compared with the same week a year earlier (week ending ${dfmt(lw)}). ${built}`, 10);
+    const rows1 = ops.filter(o => val(o, "handle", wk) || val(o, "handle", lw)).map(o => {
+      const h = val(o, "handle", wk), g = val(o, "ggr", wk), hl = val(o, "handle", lw), gl = val(o, "ggr", lw);
+      return [o, nz(h), ratio(h, hl), h / th, hl ? (h / th - hl / thl) * 100 : null, h ? g : null, ratio(g, gl), h ? g / tg : null, h ? g / h : null, hl ? gl / hl : null];
+    });
+    const s1 = table(ws1, ["Operator", "Handle", "Handle vs LY", "Handle share", "Share vs LY", "GGR", "GGR vs LY", "GGR share", "Hold", "Hold, LY week"], rows1,
+      [null, "money", "chg", "pct", "pp", "money", "chg", "pct", "pct", "pct"], [22, 13, 13, 13, 12, 12, 12, 12, 10, 13]);
+    const hS = val("Statewide", "handle", wk), gS = val("Statewide", "ggr", wk), hSl = val("Statewide", "handle", lw), gSl = val("Statewide", "ggr", lw);
+    const tot = ws1.addRow(["Statewide", hS, ratio(hS, hSl), 1, null, gS, ratio(gS, gSl), 1, gS / hS, gSl / hSl]);
+    [null, "money", "chg", "pct", null, "money", "chg", "pct", "pct", "pct"].forEach((f, i) => { if (f) tot.getCell(i + 1).numFmt = FMT[f]; });
+    tot.font = { bold: true }; tot.eachCell(c => c.border = { top: { style: "thin" } });
+    if (kal(wk, "incl_parlays") != null) { ws1.addRow([]); const r = ws1.addRow(["Kalshi taker hold, same week (all sports incl. parlays)", null, null, null, null, null, null, null, kal(wk, "incl_parlays")]); r.getCell(9).numFmt = FMT.pct; r.font = { italic: true, color: { argb: "FF666666" } }; }
+    ws1.getRow(s1).getCell(1).alignment = { horizontal: "left", vertical: "middle" };
+
+    // 2. statewide, every week, newest first
+    const ws2 = wb.addWorksheet("Statewide by week");
+    titleBlock(ws2, "NY statewide mobile sports betting, by week (newest first)", `LY = the same week a year earlier (364 days before). Kalshi = taker hold from this repo's Kalshi hold tracker. ${built}`, 11);
+    table(ws2, ["Week ending", "Handle", "GGR", "Hold", "Handle, LY", "GGR, LY", "Hold, LY", "Handle vs LY", "GGR vs LY", "Kalshi hold (incl. parlays)", "NY hold minus Kalshi"],
+      newest.map(w => { const h = val("Statewide", "handle", w), g = val("Statewide", "ggr", w), l = ly(w), hl = val("Statewide", "handle", l), gl = val("Statewide", "ggr", l), k = kal(w, "incl_parlays");
+        return [xdate(w), h, g, g / h, hl, gl, hl ? gl / hl : null, ratio(h, hl), ratio(g, gl), k, k != null ? (g / h - k) * 100 : null]; }),
+      ["date", "money", "money", "pct", "money", "money", "pct", "chg", "chg", "pct", "pp"], [17, 12, 11, 9, 12, 11, 9, 12, 11, 14, 13]);
+
+    // 3-6. one grid per measure: weeks down, operators across
+    const grid = (name, title, f, fmt, w, withTotal = true) => {
+      const ws = wb.addWorksheet(name), cols = withTotal ? ["Statewide", ...ops] : ops;
+      titleBlock(ws, title, built, cols.length + 1);
+      table(ws, ["Week ending", ...cols], newest.map(wk2 => [xdate(wk2), ...cols.map(o => f(o, wk2))]),
+        ["date", ...cols.map(() => fmt)], [17, ...cols.map(o => o === "Statewide" ? 13 : w)]);
+    };
+    grid("Handle by operator", "Handle by operator, by week (newest first)", (o, w) => nz(val(o, "handle", w)), "money", 12);
+    grid("GGR by operator", "GGR by operator, by week (newest first)", (o, w) => val(o, "handle", w) ? val(o, "ggr", w) : null, "money", 12);
+    grid("Hold by operator", "Hold (GGR ÷ handle) by operator, by week (newest first)", (o, w) => { const h = val(o, "handle", w); return h ? val(o, "ggr", w) / h : null; }, "pct", 12);
+    grid("Handle share", "Share of statewide handle by operator, by week (newest first)", (o, w) => { const h = val(o, "handle", w); return h ? h / val("Statewide", "handle", w) : null; }, "pct", 12, false);
+
+    // 7. definitions and sources
+    const ws7 = wb.addWorksheet("About");
+    ws7.getColumn(1).width = 26; ws7.getColumn(2).width = 110;
+    ws7.addRow(["About this workbook"]).font = { bold: true, size: 14 };
+    ws7.addRow([]);
+    const about = [
+      ["Source", "NY State Gaming Commission, Revenue Reports > Mobile Sports Wagering Weekly Reports (one Excel file per operator plus a statewide file): " + D.source_page],
+      ["Coverage", `Mobile sports wagering only, weeks ending ${dfmt(D.weeks[0])} to ${dfmt(latest)}. Retail sportsbooks at NY casinos are reported separately.`],
+      ["Week", "Monday to Sunday; dated by the Sunday it ends on."],
+      ["Handle", "Amount wagered."],
+      ["GGR", "Gross gaming revenue: handle minus winnings paid."],
+      ["Hold", "GGR ÷ handle."],
+      ["Share", "Operator ÷ statewide total for the same week."],
+      ["LY / vs LY", "The same week a year earlier (week ending 364 days before), and the % change from it."],
+      ["pp", "Percentage points (difference between two percentages)."],
+      ["Kalshi hold", "Taker hold on Kalshi for the same week, all sports including parlays, from this repo's Kalshi hold tracker (all_sports_hold_weekly.csv; method in NFL_HOLD_METHODOLOGY.md)."],
+      ["Money format", "Shown in millions ($545.2M) but each cell holds the exact dollar figure; widen the format to see it."],
+      ["Operators", "Blank = not operating that week. " + Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")],
+      ["Built", ctTime(D.generated_utc) + ". Dashboard: " + location.href.split("?")[0]],
+    ];
+    for (const [k, v] of about) { const r = ws7.addRow([k, v]); r.getCell(1).font = { bold: true }; r.getCell(2).alignment = { wrapText: true, vertical: "top" }; r.alignment = { vertical: "top" }; }
+    ws7.views = [{ showGridLines: false }];
+
+    const buf = await wb.xlsx.writeBuffer();
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([buf], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }));
+    a.download = `NY_mobile_sports_betting_weekly_through_${latest}.xlsx`;
+    document.body.appendChild(a); a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  } catch (e) {
+    alert("Could not build the Excel file: " + e);
+  } finally { btn.textContent = label; btn.disabled = false; }
+}
+$("#dlBtn").onclick = downloadExcel;
 
 function niceTicks(lo, hi, n) {
   const raw = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), st = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => raw <= k);
