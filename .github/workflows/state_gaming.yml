@@ -97,7 +97,7 @@ jobs:
           python-version: "3.12"
 
       - name: System deps (pdftotext, OCR)
-        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils tesseract-ocr
+        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils tesseract-ocr libreoffice-calc
 
       - name: Python deps
         run: pip install --quiet -r state-gaming-tracker/requirements.txt

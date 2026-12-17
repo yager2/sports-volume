@@ -123,7 +123,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
     <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button></div>
     <div class="seg" id="met" role="group" aria-label="Metric"></div>
     <span><label class="l" for="month">Month</label><select id="month"></select></span>
-    <div class="dl" aria-label="Downloads"><a href="https://github.com/yager2/sports-volume/raw/main/state-gaming-tracker/state_gaming_tracker.xlsx" download title="Every sheet: states, market share, operators, sources. Refreshed 4 times each weekday.">⤓ Workbook (.xlsx)</a><a href="https://github.com/yager2/sports-volume/raw/main/state-gaming-tracker/data/all_states_long.csv" download title="Every figure for every state, operator and month, with the regulator's label and source file (about 8 MB)">⤓ All data (.csv)</a><button id="dlView" title="The selected vertical and measure for every state and month, with source links">⤓ This view (.csv)</button></div>
+    <div class="dl" aria-label="Downloads"><a href="https://github.com/yager2/sports-volume/raw/main/state-gaming-tracker/state_gaming_tracker.xlsx" download title="Every sheet: states, market share, operators, sources. Refreshed every hour on weekdays.">⤓ Workbook (.xlsx)</a><a href="https://github.com/yager2/sports-volume/raw/main/state-gaming-tracker/data/all_states_long.csv" download title="Every figure for every state, operator and month, with the regulator's label and source file (about 8 MB)">⤓ All data (.csv)</a><button id="dlView" title="The selected vertical and measure for every state and month, with source links">⤓ This view (.csv)</button></div>
   </div>
   <div class="kpis" id="kpis"></div>
 </div></header>
@@ -483,6 +483,8 @@ function coverage(){
 }
 function csvDl(name,rows){const q=x=>x==null?"":/[",\n]/.test(String(x))?'"'+String(x).replace(/"/g,'""')+'"':String(x);
   const blob=new Blob(["﻿"+rows.map(r=>r.map(q).join(",")).join("\r\n")],{type:"text/csv;charset=utf-8"});
+  // iPhone/iPad (incl. in-app browsers that can't save a generated file): use the share sheet ("Save to Files")
+  if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&navigator.canShare){const file=new File([blob],name,{type:"text/csv"});if(navigator.canShare({files:[file]})){navigator.share({files:[file],title:name}).catch(()=>{});return}}
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 function dlView(){const v=S.v,m=S.m,ml=MET[v].find(x=>x[0]===m)[1],out=[["state","state_name","vertical","measure","month","value","note","source_url"]];
   for(const st of statesFor(v,m).sort())D.months.forEach((mo,k)=>{const x=val(st,v,m,k);if(x==null)return;

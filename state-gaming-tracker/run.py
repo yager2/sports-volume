@@ -155,6 +155,11 @@ def main(argv):
     if "--no-excel" not in argv:
         import build_workbook
         print("workbook:", build_workbook.build())
+        try:  # store formula results so previews (phones, Gmail, Drive) aren't blank
+            from tracker.fill_values import fill
+            print("workbook values filled (cells, errors):", fill(os.path.join(os.path.dirname(os.path.abspath(__file__)), "state_gaming_tracker.xlsx")))
+        except Exception as e:
+            print("workbook values NOT filled:", e)
         import build_site
         print("dashboard data:", build_site.build())
 

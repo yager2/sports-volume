@@ -21,6 +21,7 @@ publishes no online/retail split), "igaming" (retail-only sportsbook figures are
 import csv
 import json
 import os
+import shutil
 from collections import defaultdict
 from datetime import date
 
@@ -30,6 +31,9 @@ from tracker.weekly import basis
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 METRICS = ["handle", "ggr", "ngr", "promo", "tax"]
+
+# where the standalone page links its downloads; the Pages copy uses its own downloads/ folder
+RAW = "https://github.com/yager2/sports-volume/raw/main/state-gaming-tracker/"
 
 
 def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
@@ -192,6 +196,15 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
     # GitHub Pages copy at the repository root (Settings > Pages > folder /docs).
     docs = os.path.join(os.path.dirname(HERE), "docs")
     if os.path.isdir(docs):
+        # Downloads served from the site itself: browsers ignore "download" on links to
+        # another site (the CSV opened as text, and phones often wouldn't save either file).
+        dl = os.path.join(docs, "downloads")
+        os.makedirs(dl, exist_ok=True)
+        for src in (os.path.join(HERE, "state_gaming_tracker.xlsx"), long_csv):
+            if os.path.exists(src):
+                shutil.copyfile(src, os.path.join(dl, os.path.basename(src)))
+        page = page.replace(RAW + "state_gaming_tracker.xlsx", "downloads/state_gaming_tracker.xlsx")
+        page = page.replace(RAW + "data/all_states_long.csv", "downloads/all_states_long.csv")
         with open(os.path.join(docs, "index.html"), "w", encoding="utf-8") as f:
             f.write(page)
         with open(os.path.join(docs, "data.json"), "w", encoding="utf-8") as f:
