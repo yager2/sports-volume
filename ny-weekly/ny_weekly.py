@@ -199,6 +199,8 @@ def load_kalshi():
 
 
 def write_page_data(rows, st):
+    derived = derived_rows(rows)
+    rows = {**rows, **derived}
     ops = [op for op in FILES]
     weeks = sorted({wk for (_, wk) in rows})
     series = {}
@@ -221,16 +223,68 @@ def write_page_data(rows, st):
         "series": series,
         "schedule": "Wednesday to Friday, 6am-6pm CT",
         "kalshi": load_kalshi(),
+        "derived": {op: sorted(wk for (o, wk) in derived if o == op) for op in {o for (o, _) in derived}},
+        "rejected": {op: f.get("rejected") for op, f in st["files"].items() if f.get("rejected")},
     }
     os.makedirs(DOCS, exist_ok=True)
     with open(os.path.join(DOCS, "data.json"), "w") as f:
         json.dump(data, f, separators=(",", ":"))
 
 
+def wrong_file(op, url, new, rows):
+    """Why an operator's file can't be that operator's (or None). NY has linked an
+    operator's report to a copy of the statewide report (theScore Bet, Dec 2026)."""
+    if op == "Statewide":
+        return None
+    if "statewide" in url.lower():
+        return "NY's link for this operator points to a statewide file"
+    same = sum(1 for (o, wk), v in new.items()
+               if ("Statewide", wk) in rows and v[0] and abs(v[0] - rows[("Statewide", wk)][0]) < 1)
+    if same >= 2:
+        return f"its figures equal the statewide totals ({same} weeks)"
+    return None
+
+
+def derived_rows(rows):
+    """Fill an operator's missing week as statewide minus every other operator, when the
+    statewide figure and all the other operators expected that week are in. Operators add up
+    to the statewide file exactly in every week NY has published, so this is the operator's
+    figure. Returns {(op, week): (handle, ggr)}."""
+    out = {}
+    for (o, wk), (sh, sg) in rows.items():
+        if o != "Statewide":
+            continue
+        week = date.fromisoformat(wk)
+        expected = [op for op in active_ops(rows, week) if op != "Statewide"]
+        missing = [op for op in expected if (op, wk) not in rows]
+        if len(missing) != 1:
+            continue
+        others = [rows[(op, wk)] for op in FILES if op not in ("Statewide", missing[0]) and (op, wk) in rows]
+        out[(missing[0], wk)] = (round(sh - sum(v[0] for v in others), 2), round(sg - sum(v[1] for v in others), 2))
+    return out
+
+
+def with_derived(rows):
+    return {**rows, **derived_rows(rows)}
+
+
+def sum_mismatch(rows, week):
+    """Operators (as published) vs the statewide figure for one week; text if they disagree."""
+    wk = week.isoformat()
+    s = rows.get(("Statewide", wk))
+    ops = [op for op in active_ops(rows, week) if op != "Statewide"]
+    if not s or any((op, wk) not in rows for op in ops):
+        return None
+    h = sum(rows[(op, wk)][0] for op in ops)
+    if abs(h - s[0]) > max(1000, 0.001 * s[0]):
+        return f"operators add up to ${h:,.0f} but the statewide handle is ${s[0]:,.0f}"
+    return None
+
+
 def poll(rows, st, ops, force=False):
     """Check each operator's file; download + parse any that changed.
     Returns the operators whose numbers changed."""
-    changed, poll.failed = [], []
+    changed, poll.failed, poll.rejected = [], [], []
     for op in ops:
         slug = FILES[op][0]
         try:
@@ -250,6 +304,14 @@ def poll(rows, st, ops, force=False):
             poll.failed.append(op)
             continue
         new = {(op, d.isoformat()): (round(v[0], 2), round(v[1], 2)) for d, v in got.items()}
+        why = wrong_file(op, url, new, rows)
+        if why:
+            # Keep this operator's existing history; remember the file so it isn't re-downloaded
+            # every minute, and keep checking the link for NY's fix.
+            st["files"][op] = {"key": key, "url": url, "last_modified": lm, "rejected": why}
+            poll.rejected.append((op, why, url))
+            print(f"  {op}: REJECTED {url.rsplit('/', 1)[-1]} ({why})", flush=True)
+            continue
         old = {k: v for k, v in rows.items() if k[0] == op}
         if new != old:
             for k in old:
@@ -299,6 +361,8 @@ PAGE_URL = os.environ.get("NY_PAGE_URL", "https://yager2.github.io/sports-volume
 
 def summary(rows, week):
     """Headline + plain-text body for a finished week."""
+    derived = derived_rows(rows)
+    rows = {**rows, **derived}
     wk, lw = week.isoformat(), (week - timedelta(days=364)).isoformat()
     g = lambda op, w: rows.get((op, w))
     def yoy(a, b):
@@ -327,7 +391,11 @@ def summary(rows, week):
     for op in ops:
         h, gg = g(op, wk)
         lh = g(op, lw)
-        lines.append(f"{op:<14} {m(h):>8} {yoy(h, lh and lh[0]):>7} {h / s[0] * 100:6.1f}% {m(gg):>8} {gg / h * 100:5.1f}%")
+        star = "*" if (op, wk) in derived else ""
+        lines.append(f"{op + star:<14} {m(h):>8} {yoy(h, lh and lh[0]):>7} {h / s[0] * 100:6.1f}% {m(gg):>8} {gg / h * 100:5.1f}%")
+    for (op, w) in derived:
+        if w == wk:
+            lines.append(f"* {op}: statewide minus the other operators (NY's file for {op} isn't available).")
     lines += ["", f"Dashboard: {PAGE_URL}", f"Source: {PAGE}"]
     return title, "\n".join(lines)
 
@@ -525,6 +593,25 @@ def watch(minutes, push, week=None):
                 notify("NY watcher: NY's site is reachable again", "The watcher is reading NY's files again.")
             fail_streak, fail_alerted = 0, False
         ping_health(ok=not failed)
+        for op, why, url in getattr(poll, "rejected", []):
+            seen = st.setdefault("problems", {})
+            if seen.get(f"rejected:{op}") != url:
+                seen[f"rejected:{op}"] = url
+                notify(f"NY watcher: wrong file for {op}",
+                       f"NY's weekly report link for {op} gives a file that isn't {op}'s ({why}):\n{url}\n\n"
+                       f"The dashboard keeps {op}'s earlier weeks and shows its new week as statewide minus the other "
+                       f"operators (marked *). The watcher keeps checking the link every minute in the window and "
+                       f"switches to {op}'s own file when NY fixes it.\n\nDashboard: {PAGE_URL}")
+                save_state(st)
+        if changed:
+            bad = sum_mismatch(rows, wk)
+            seen = st.setdefault("problems", {})
+            if bad and seen.get(f"sum:{wk}") != bad:
+                seen[f"sum:{wk}"] = bad
+                notify(f"NY watcher: week ending {wk:%b} {wk.day} doesn't add up",
+                       f"For the week ending {wk}, {bad}. One operator's file may be wrong; check the dashboard and "
+                       f"NY's reports.\n\nDashboard: {PAGE_URL}\nSource: {PAGE}")
+                save_state(st)
         if changed:
             note_release(rows, st, wk, changed)
             write_rows(rows)
