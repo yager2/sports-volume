@@ -66,6 +66,13 @@ tfoot td { font-weight: 650; border-bottom: none; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--text-secondary); margin: 2px 0 4px; }
 .legend i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 5px; vertical-align: 3px; }
 .legend i.dash { border-top-style: dashed; }
+.dl { position: relative; margin-left: auto; }
+.dl summary { list-style: none; cursor: pointer; font-size: 13px; padding: 5px 12px; border-radius: 6px; background: var(--text-primary); color: var(--surface-1); font-weight: 600; user-select: none; }
+.dl summary::-webkit-details-marker { display: none; }
+.dlmenu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.14); padding: 6px; min-width: 300px; }
+.dlmenu button, .dlmenu a { display: block; width: 100%; text-align: left; font: inherit; font-size: 13px; color: var(--text-primary); background: none; border: 0; border-radius: 6px; padding: 7px 10px; cursor: pointer; text-decoration: none; }
+.dlmenu button:hover, .dlmenu a:hover { background: var(--surface-0); }
+.dlmenu small { display: block; color: var(--text-secondary); font-size: 11.5px; }
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; float: right; }
 .seg button { font: inherit; font-size: 12px; border: 0; background: var(--surface-1); color: var(--text-secondary); padding: 3px 9px; cursor: pointer; }
 .seg button.on { background: var(--text-primary); color: var(--surface-1); }
@@ -97,6 +104,14 @@ footer a, .sub a { color: inherit; }
     <span class="status" id="status"><span class="dot" id="dot"></span><span id="statusText">Loading…</span></span>
     <label>Week ending <select id="weekSel"></select></label>
     <label>View <select id="opSel"></select></label>
+    <details class="dl" id="dl"><summary>Download ▾</summary>
+      <div class="dlmenu">
+        <button data-dl="all">All weeks, every operator<small>Handle, GGR, hold, share, same week LY and y/y change (CSV)</small></button>
+        <button data-dl="week">Selected week's operator table<small>The table below, for the week you have selected (CSV)</small></button>
+        <button data-dl="kalshi">NY vs Kalshi hold by week<small>NY hold, the four Kalshi measures and the gap (CSV)</small></button>
+        <a href="data.json" download="ny_weekly_data.json">Raw page data<small>Everything the page uses (JSON)</small></a>
+      </div>
+    </details>
   </div>
 
   <div class="tiles" id="tiles"></div>
@@ -238,7 +253,7 @@ function render() {
   const files = D.files || {};
   $("#foot").innerHTML = `Source: NY State Gaming Commission, <a href="${D.source_page}" target="_blank" rel="noopener">Revenue Reports</a> → "Mobile Sports Wagering Weekly Reports" (one Excel file per operator plus a statewide file). Files used: ` +
     D.operators.filter(o => D.links[o]).map(o => `<a href="${D.links[o]}" target="_blank" rel="noopener">${o}</a>`).join(" · ") +
-    `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. Kalshi hold: this repo's Kalshi hold tracker (<a href="https://github.com/yager2/sports-volume/blob/main/all_sports_hold_weekly.csv" target="_blank" rel="noopener">all_sports_hold_weekly.csv</a>, method in <a href="https://github.com/yager2/sports-volume/blob/main/NFL_HOLD_METHODOLOGY.md" target="_blank" rel="noopener">NFL_HOLD_METHODOLOGY.md</a>), built from Kalshi's public trade data. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
+    `.<br>${Object.entries(D.notes).map(([o, n]) => `${o}: ${n}.`).join(" ")} Operator figures add up to the statewide file. Downloads (top right) are CSV files built from this page's data; shares and holds are decimals (0.105 = 10.5%). Kalshi hold: this repo's Kalshi hold tracker (<a href="https://github.com/yager2/sports-volume/blob/main/all_sports_hold_weekly.csv" target="_blank" rel="noopener">all_sports_hold_weekly.csv</a>, method in <a href="https://github.com/yager2/sports-volume/blob/main/NFL_HOLD_METHODOLOGY.md" target="_blank" rel="noopener">NFL_HOLD_METHODOLOGY.md</a>), built from Kalshi's public trade data. Mobile only: retail sportsbooks at NY's casinos are reported separately.` +
     `<br>Data built ${ctTime(D.generated_utc)}. NY posts ${D.schedule}; a GitHub Actions job checks every minute Wednesday to Friday, 5am–7pm CT, and republishes this page about 2 minutes after a new file; in that window this page re-reads its data every minute.`;
 }
 
@@ -387,6 +402,48 @@ function scatter(sel, pts, st, cur) {
   };
   svg.onmouseleave = () => tip.style.display = "none";
 }
+
+// ---------- downloads (built in the browser from data.json, so always current)
+const num = (v, d) => v == null || !isFinite(v) ? "" : d == null ? String(v) : (+v).toFixed(d);
+function rowsFor(wks) {
+  const out = [];
+  for (const w of wks) {
+    const lw = ly(w), th = val("Statewide", "handle", w), tg = val("Statewide", "ggr", w);
+    for (const o of D.operators) {
+      const h = val(o, "handle", w), g = val(o, "ggr", w);
+      if (h == null || (!h && !g)) continue;
+      const lh = val(o, "handle", lw), lg = val(o, "ggr", lw);
+      out.push([w, o, num(h), num(g), num(h ? g / h : null, 6), num(o === "Statewide" ? 1 : h / th, 6), num(o === "Statewide" ? 1 : tg ? g / tg : null, 6),
+        idx[lw] != null ? lw : "", num(lh), num(lg), num(lh ? lg / lh : null, 6), num(ratio(h, lh), 6), num(ratio(g, lg), 6)]);
+    }
+  }
+  return out;
+}
+const OPCOLS = ["week_ending", "operator", "handle", "ggr", "hold", "handle_share", "ggr_share", "ly_week_ending", "ly_handle", "ly_ggr", "ly_hold", "handle_yoy", "ggr_yoy"];
+function saveCsv(name, cols, rows) {
+  const esc = v => /[",\n]/.test(v) ? '"' + String(v).replace(/"/g, '""') + '"' : v;
+  const text = "\ufeff" + [cols, ...rows].map(r => r.map(esc).join(",")).join("\r\n") + "\r\n";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type: "text/csv;charset=utf-8" }));
+  a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+$("#dl").onclick = e => {
+  const b = e.target.closest("button[data-dl]"); if (!b) return;
+  const latest = D.weeks[D.weeks.length - 1];
+  if (b.dataset.dl === "all") saveCsv(`ny_mobile_sports_weekly_through_${latest}.csv`, OPCOLS, rowsFor(D.weeks));
+  if (b.dataset.dl === "week") saveCsv(`ny_mobile_sports_week_ending_${state.week}.csv`, OPCOLS, rowsFor([state.week]).sort((p, q) => (q[1] === "Statewide") - (p[1] === "Statewide") || q[2] - p[2]));
+  if (b.dataset.dl === "kalshi") {
+    const kw = Object.keys(D.kalshi || {}).sort(), all = [...new Set([...kw.filter(w => w >= D.weeks[0]), ...D.weeks.filter(w => w >= (kw[0] || "9"))])].sort();
+    saveCsv(`ny_vs_kalshi_hold_through_${all[all.length - 1]}.csv`,
+      ["week_ending", "ny_handle", "ny_ggr", "ny_hold", "kalshi_hold_incl_parlays", "kalshi_hold_straight", "kalshi_hold_parlays", "kalshi_hold_nfl_straight", "kalshi_dollars_incl_parlays", "gap_ny_minus_kalshi_incl_parlays"],
+      all.map(w => { const nh = hold("Statewide", w), k = kal(w, "incl_parlays");
+        return [w, num(val("Statewide", "handle", w)), num(val("Statewide", "ggr", w)), num(nh, 6), num(k, 6), num(kal(w, "straight"), 6), num(kal(w, "parlays"), 6), num(kal(w, "nfl"), 6),
+          num(D.kalshi[w] && D.kalshi[w].dollars), num(nh != null && k != null ? nh - k : null, 6)]; }));
+  }
+  $("#dl").open = false;
+};
+document.addEventListener("click", e => { if (!e.target.closest("#dl")) $("#dl").open = false; });
 
 function niceTicks(lo, hi, n) {
   const raw = (hi - lo) / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), st = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => raw <= k);
