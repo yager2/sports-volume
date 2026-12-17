@@ -2,10 +2,10 @@
  "alert_baseline": "2026-12-09T18:07:20Z",
  "files": {
   "Bally Bet": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet.xlsx|Wed, 09 Dec 2026 20:39:08 GMT",
-   "last_modified": "Wed, 09 Dec 2026 20:39:08 GMT",
-   "latest_week": "2026-12-06",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet.xlsx"
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet_0.xlsx|Thu, 17 Dec 2026 19:04:14 GMT",
+   "last_modified": "Thu, 17 Dec 2026 19:04:14 GMT",
+   "latest_week": "2026-12-13",
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet_0.xlsx"
   },
   "BetMGM": {
    "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM.xlsx|Wed, 09 Dec 2026 20:41:05 GMT",
@@ -20,10 +20,10 @@
    "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20RSI.xlsx"
   },
   "Caesars": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars.xlsx|Wed, 09 Dec 2026 20:42:23 GMT",
-   "last_modified": "Wed, 09 Dec 2026 20:42:23 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars%20%281%29.xlsx|Thu, 10 Dec 2026 20:43:11 GMT",
+   "last_modified": "Thu, 10 Dec 2026 20:43:11 GMT",
    "latest_week": "2026-12-06",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars%20%281%29.xlsx"
   },
   "DraftKings": {
    "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20DraftKings.xlsx|Wed, 09 Dec 2026 20:43:42 GMT",
@@ -112,6 +112,12 @@
    "theScore Bet": {
     "file_modified": "Wed, 09 Dec 2026 20:50:13 GMT",
     "seen_utc": "2026-12-09T20:51:21Z"
+   }
+  },
+  "2026-12-13": {
+   "Bally Bet": {
+    "file_modified": "Thu, 17 Dec 2026 19:04:14 GMT",
+    "seen_utc": "2026-12-17T19:05:16Z"
    }
   }
  }
