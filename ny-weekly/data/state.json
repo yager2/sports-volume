@@ -56,11 +56,10 @@
    "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_1.xlsx"
   },
   "theScore Bet": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_0.xlsx|Thu, 17 Dec 2026 19:22:21 GMT",
-   "last_modified": "Thu, 17 Dec 2026 19:22:21 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20theScore%20Bet_0.xlsx|Fri, 18 Dec 2026 14:18:41 GMT",
+   "last_modified": "Fri, 18 Dec 2026 14:18:41 GMT",
    "latest_week": "2026-12-13",
-   "rejected": "NY's link for this operator points to a statewide file",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_0.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20theScore%20Bet_0.xlsx"
   }
  },
  "problems": {
@@ -151,7 +150,11 @@
     "file_modified": "Thu, 17 Dec 2026 19:25:05 GMT",
     "seen_utc": "2026-12-17T19:26:11Z"
    },
-   "alerted": "2026-12-17T19:26:13Z"
+   "alerted": "2026-12-17T19:26:13Z",
+   "theScore Bet": {
+    "file_modified": "Fri, 18 Dec 2026 14:18:41 GMT",
+    "seen_utc": "2026-12-18T14:19:01Z"
+   }
   }
  }
 }
