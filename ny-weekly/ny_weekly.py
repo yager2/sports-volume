@@ -400,6 +400,24 @@ def summary(rows, week):
     return title, "\n".join(lines)
 
 
+def heads_up(rows, week, ops):
+    """First alert of the week: NY has started posting; the first operator(s)' numbers."""
+    wk, lw = week.isoformat(), (week - timedelta(days=364)).isoformat()
+    def m(v):
+        return f"${v / 1e6:,.1f}M"
+    lines = []
+    for op in ops:
+        h, g = rows[(op, wk)]
+        l = rows.get((op, lw))
+        yoy = f" ({(h / l[0] - 1) * 100:+.1f}% vs same week LY)" if l and l[0] else ""
+        lines.append(f"{op}: handle {m(h)}{yoy}, GGR {m(g)}, hold {g / h * 100:.1f}%" if h else f"{op}: no handle")
+    title = f"NY is posting week ending {week:%b} {week.day}: {', '.join(ops)} in"
+    body = ("NY has started posting the weekly mobile sports wagering reports.\n\n" + "\n".join(lines) +
+            "\n\nThe other operators usually follow within ~20 minutes, with the statewide file near the end. "
+            f"A full summary follows when the statewide file lands.\n\nDashboard: {PAGE_URL}\nSource: {PAGE}")
+    return title, body
+
+
 def notify(title, body):
     """Phone push via ntfy (NTFY_TOPIC) and email via Gmail SMTP
     (GMAIL_USER + GMAIL_APP_PASSWORD, to NOTIFY_EMAIL_TO or GMAIL_USER).
@@ -613,7 +631,17 @@ def watch(minutes, push, week=None):
                        f"NY's reports.\n\nDashboard: {PAGE_URL}\nSource: {PAGE}")
                 save_state(st)
         if changed:
+            rel = st["releases"].setdefault(wk.isoformat(), {})
+            first_file = not any(isinstance(v, dict) for v in rel.values())
             note_release(rows, st, wk, changed)
+            new_ops = [op for op in changed if have(rows, op, wk) and op != "Statewide"]
+            # Heads-up on the week's first operator file. Skipped when the statewide file is
+            # already in: then the full summary below goes out in the same minute.
+            if first_file and new_ops and not have(rows, "Statewide", wk) and not rel.get("first_alerted"):
+                title, body = heads_up(rows, wk, new_ops)
+                print(body, flush=True)
+                notify(title, body)
+                rel["first_alerted"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             write_rows(rows)
             save_state(st)
             write_page_data(rows, st)

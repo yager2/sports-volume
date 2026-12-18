@@ -40,8 +40,11 @@ Mobile only; retail sportsbooks are inside each casino's report.
 
 ## Alerts (phone push + email)
 
-When the statewide figure for the new week lands, the watcher sends one alert:
-headline numbers, every operator's handle / y/y / share / GGR / hold, and the page link.
+Two alerts a week: a heads-up when the first operator's file for the new week appears
+(that operator's handle, GGR and hold), then the full summary when the statewide figure
+lands (headline numbers, Kalshi hold, every operator's handle / y/y / share / GGR / hold,
+and the page link). If the statewide file is already in when NY first posts, only the
+summary is sent.
 Set these as repository secrets (Settings → Secrets and variables → Actions →
 New repository secret). Any channel without its secrets is skipped.
 
