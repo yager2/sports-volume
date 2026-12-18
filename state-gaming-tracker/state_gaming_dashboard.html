@@ -165,16 +165,28 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
 
 <section class="band" id="pr" hidden><div class="wrap">
   <div class="cohead"><h2 id="prT">Promotions</h2>
-    <div class="ctl" style="margin:0"><div class="seg" id="prM" role="group" aria-label="Promos as a share of"><button data-pm="ggr">% of GGR</button><button data-pm="handle">% of handle</button></div>
+    <div class="ctl" style="margin:0"><div class="seg" id="prM" role="group" aria-label="State tiles and company bars as a share of"><button data-pm="ggr">% of GGR</button><button data-pm="handle">% of handle</button></div>
     <div class="seg" id="prW" role="group" aria-label="Period"><button data-pw="1">Month</button><button data-pw="12">Last 12 months</button></div></div></div>
   <p class="note" id="prN"></p>
   <h3 class="h3" style="margin-top:18px">By state <span class="note" style="font-weight:400">· click a state to see its companies</span></h3>
   <div class="ptiles" id="prS"></div>
-  <div class="grid2" style="margin-top:28px">
-    <div><h3 class="h3" id="prCT">By company</h3><p class="note" id="prCN"></p><div class="pbars" id="prC"></div></div>
-    <div><h3 class="h3" id="prLT">By company, by month <span class="note" style="font-weight:400">· 3-month rolling · click a name to highlight it</span></h3>
-      <div class="fig" style="min-height:280px"><svg id="prL" role="img" aria-label="Promotions as a share of revenue by company, by month"></svg></div>
-      <div class="legend" id="prLL"></div></div>
+  <div style="margin-top:28px;max-width:720px"><h3 class="h3" id="prCT">By company</h3><p class="note" id="prCN"></p><div class="pbars" id="prC"></div></div>
+  <h3 class="h3" style="margin-top:30px">By month <span class="note" style="font-weight:400">· 3-month rolling (3 months of promos ÷ 3 months of GGR or handle) · click a name to highlight it in both charts · hover for values</span></h3>
+  <div class="grid2" style="margin-top:6px">
+    <div><h3 class="h3">Promos as % of GGR, by company</h3><p class="note" style="margin:2px 0 6px">How much of what the company kept went back to players as promos. bet365's spike in spring 2026 is its Michigan launch: Michigan reports bet365's taxable revenue as negative in April–June 2026 (promos larger than its winnings).</p>
+      <div class="fig" style="min-height:260px"><svg id="pl-co-ggr" role="img" aria-label="Promos as % of GGR, by company"></svg></div>
+      <div class="legend" id="pll-co-ggr"></div></div>
+    <div><h3 class="h3">Promos as % of handle, by company</h3><p class="note" style="margin:2px 0 6px">Promos per dollar bet: comparable across companies whatever their hold.</p>
+      <div class="fig" style="min-height:260px"><svg id="pl-co-handle" role="img" aria-label="Promos as % of handle, by company"></svg></div>
+      <div class="legend" id="pll-co-handle"></div></div>
+  </div>
+  <div class="grid2" style="margin-top:22px">
+    <div><h3 class="h3">Promos as % of GGR, by state</h3><p class="note" style="margin:2px 0 6px">Statewide totals. Dashed white = all these states pooled. Months a state reports $0 promos are left out.</p>
+      <div class="fig" style="min-height:260px"><svg id="pl-st-ggr" role="img" aria-label="Promos as % of GGR, by state"></svg></div>
+      <div class="legend" id="pll-st-ggr"></div></div>
+    <div><h3 class="h3">Promos as % of handle, by state</h3><p class="note" style="margin:2px 0 6px">Statewide totals. Dashed white = all these states pooled. Months a state reports $0 promos are left out.</p>
+      <div class="fig" style="min-height:260px"><svg id="pl-st-handle" role="img" aria-label="Promos as % of handle, by state"></svg></div>
+      <div class="legend" id="pll-st-handle"></div></div>
   </div>
 </div></section>
 
@@ -534,28 +546,40 @@ function promo(){
   $("prCT").textContent=`By company, ${per}`;
   $("prCN").textContent=!scope.length?`${NAMES[S.st]} doesn't report promotions by company.`:ag.n.length?`Promos ÷ ${den} for each company, across ${ag.n.join(", ")} (state-months that split both by company). Others = every other brand.`:`No state splits promotions and ${den} by company for ${per}.`;
   $("prC").innerHTML=scope.length?rows.map(r=>{const x=r.a[0]/r.a[1];return`<span class="nm"><i class="sw" style="background:${r.f[2]}"></i>${esc(r.f[1])}</span><span><div class="bt" style="width:${Math.max(0,x/mxr*100)}%;background:${r.f[2]}"></div></span><span class="vl">${pct(x)} <small>${esc(money(r.a[0]))} of ${esc(money(r.a[1]))}</small></span>`}).join(""):"";
-  promo.draw=()=>promoLines(scope,pm);promo.draw();
+  promo.draw=()=>promoLines(scope);promo.draw();
 }
-function promoLines(scope,pm){const svg=$("prL"),W=svg.getBoundingClientRect().width||600,H=280,L=46,R=12,T=12,B=26,i=S.i,a=Math.max(0,i-23),n=i-a+1;
-  const ser=FOCUS_IG.concat([["Others",OTH[1],OTH[2]]]).map(f=>({f,pts:[]}));
-  for(let k=a;k<=i;k++){const ag=promoCo(scope,pm,Math.max(0,k-2),k);ser.forEach(s=>{const x=ag[s.f[0]];s.pts.push(x&&x[1]>0?x[0]/x[1]:null)})}
-  const live=ser.filter(s=>s.pts.some(x=>x!=null));svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
-  if(!live.length){svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="var(--mute)" font-size="13">No company split for this selection</text>`;$("prLL").innerHTML="";return}
-  const all=live.flatMap(s=>s.pts.filter(x=>x!=null)),raw0=Math.max(...all)||0.01,mn=Math.min(0,...all);
-  const e10=Math.pow(10,Math.floor(Math.log10(raw0/4))),stp=[1,2,2.5,5,10].map(f=>f*e10).find(q=>q*4>=raw0)||e10*10,mx=Math.ceil(raw0/stp)*stp;
-  const X=k=>L+(n<2?0:k/(n-1)*(W-L-R)),Y=x=>T+(1-(x-mn)/(mx-mn))*(H-T-B);
-  const ticks=[];for(let t=mn;t<=mx+1e-9;t+=stp)ticks.push(t);
-  let g=ticks.map(t=>`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" fill="var(--mute)" font-size="11">${(t*100).toFixed(stp*100<1?1:0)}%</text>`).join("");
-  for(let k=0;k<n;k+=6)g+=`<text x="${X(k)}" y="${H-6}" text-anchor="middle" fill="var(--mute)" font-size="11">${esc(mLab(D.months[a+k],true))}</text>`;
-  g+=live.map(s=>{let d="",pen=false;s.pts.forEach((x,k)=>{if(x==null){pen=false;return}d+=(pen?"L":"M")+X(k).toFixed(1)+" "+Y(x).toFixed(1);pen=true});const on=!S.pf||S.pf===s.f[0];return`<path d="${d}" fill="none" stroke="${s.f[2]}" stroke-width="${S.pf&&on?3:2}" stroke-linejoin="round" opacity="${on?1:.15}"/>`}).join("");
-  g+=`<line id="prX" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/><rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" id="prHit"/>`;
+function promoSeries(kind,scope,pm,a,i){
+  if(kind==="co"){const ser=FOCUS_IG.concat([["Others",OTH[1],OTH[2]]]).map(f=>({key:f[0],label:f[1],color:f[2],pts:[]}));
+    for(let k=a;k<=i;k++){const ag=promoCo(scope,pm,Math.max(0,k-2),k);ser.forEach(s=>{const x=ag[s.key];s.pts.push(x&&x[1]>0?x[0]/x[1]:null)})}
+    return ser.filter(s=>s.pts.some(x=>x!=null))}
+  const sts=(S.st?[S.st]:statesFor("osb","promo")).filter(st=>{for(let k=a;k<=i;k++)if(val(st,"osb","promo",k)&&val(st,"osb",pm,k))return true;return false});
+  const ok=(st,k)=>val(st,"osb","promo",k)>0&&val(st,"osb",pm,k)>0; // a $0 promo month = not reported (e.g. NJ, VA)
+  const roll=(st,k)=>{let P=0,Dn=0;for(let j=Math.max(0,k-2);j<=k;j++){if(!ok(st,j))return null;P+=val(st,"osb","promo",j);Dn+=val(st,"osb",pm,j)}return{P,D:Dn,r:P/Dn}};
+  const ser=sts.map((st,q)=>({key:st,label:st,name:NAMES[st],color:HPAL[q%HPAL.length],pts:[]})),all={key:"_all",label:"All (pooled)",color:"#ffffff",bold:true,pts:[]};
+  for(let k=a;k<=i;k++){let P=0,Dn=0;ser.forEach(s=>{const r=roll(s.key,k);s.pts.push(r?r.r:null);if(r){P+=r.P;Dn+=r.D}});all.pts.push(Dn?P/Dn:null)}
+  return(ser.length>1?[all]:[]).concat(ser.filter(s=>s.pts.some(x=>x!=null)))}
+function promoLines(scope){const i=S.i,a=Math.max(0,i-23);
+  for(const kind of["co","st"])for(const pm of["ggr","handle"])promoChart(kind,pm,promoSeries(kind,kind==="co"?scope:null,pm,a,i),a,i)}
+function promoChart(kind,pm,live,a,i){const key=kind+"-"+pm,svg=$("pl-"+key),leg=$("pll-"+key),W=svg.getBoundingClientRect().width||600,H=260,L=46,R=12,T=12,B=26,n=i-a+1,hk=kind==="co"?"pf":"pfs",hl=S[hk];
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  if(!live.length){svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="var(--mute)" font-size="13">${kind==="co"?"No company split":"No state reports promos and "+(pm==="ggr"?"GGR":"handle")} for this selection</text>`;leg.innerHTML="";return}
+  const vals=live.filter(s=>!hl||s.key===hl||s.bold).flatMap(s=>s.pts.filter(x=>x!=null)),raw0=Math.max(...vals)||0.01;
+  const e10=Math.pow(10,Math.floor(Math.log10(raw0/4))),stp=[1,2,2.5,5,10].map(f=>f*e10).find(q=>q*4>=raw0)||e10*10,mx=Math.ceil(raw0/stp)*stp,mn=0;
+  const X=k=>L+(n<2?0:k/(n-1)*(W-L-R)),Y=x=>T+(1-(Math.max(mn,Math.min(x,mx))-mn)/(mx-mn))*(H-T-B);
+  const dp=Math.abs(stp*100-Math.round(stp*100))<1e-9?0:Math.abs(stp*1000-Math.round(stp*1000))<1e-9?1:2;
+  let g="";for(let q=0;q*stp<=mx+1e-9;q++){const t=q*stp;g+=`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" fill="var(--mute)" font-size="11">${(t*100).toFixed(dp)}%</text>`}
+  for(let k=0;k<n;k+=W<450?12:6)g+=`<text x="${X(k)}" y="${H-6}" text-anchor="middle" fill="var(--mute)" font-size="11">${esc(mLab(D.months[a+k],true))}</text>`;
+  const ord=[...live].sort((p,q)=>(p.key===hl)-(q.key===hl)||(p.bold?1:0)-(q.bold?1:0));
+  g+=ord.map(s=>{let d="",pen=false;s.pts.forEach((x,k)=>{if(x==null){pen=false;return}d+=(pen?"L":"M")+X(k).toFixed(1)+" "+Y(x).toFixed(1);pen=true});const on=!hl||hl===s.key||s.bold;
+    return`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="${s.bold?2.5:hl&&on?3:2}" ${s.bold?'stroke-dasharray="6 3"':""} stroke-linejoin="round" opacity="${on?1:.15}"/>`}).join("");
+  g+=`<line class="cx" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-dasharray="3 3" visibility="hidden"/><rect class="hit" x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent"/>`;
   svg.innerHTML=g;
-  $("prLL").innerHTML=live.map(s=>`<button class="lg" data-p="${esc(s.f[0])}" aria-pressed="${S.pf===s.f[0]}" style="opacity:${!S.pf||S.pf===s.f[0]?1:.45}"><i class="sw" style="background:${s.f[2]}"></i> ${esc(s.f[1])}</button>`).join(" ")+(S.pf?` <button class="lg" data-p="">Show all</button>`:"");
-  $("prLL").querySelectorAll(".lg").forEach(b=>b.onclick=()=>{S.pf=b.dataset.p&&S.pf!==b.dataset.p?b.dataset.p:null;promoLines(scope,pm)});
-  const hit=$("prHit"),cx=$("prX");
-  hit.onmousemove=e=>{const r=svg.getBoundingClientRect(),k=Math.round((e.clientX-r.left-L)/((W-L-R)/Math.max(1,n-1)));if(k<0||k>=n)return;cx.setAttribute("x1",X(k));cx.setAttribute("x2",X(k));cx.setAttribute("visibility","visible");
+  leg.innerHTML=live.map(s=>`<button class="lg" data-p="${esc(s.key)}" title="${esc(s.name||s.label)}" aria-pressed="${hl===s.key}" style="opacity:${!hl||hl===s.key||s.bold?1:.45}"><i class="sw" style="background:${s.color}${s.bold?";outline:1px dashed var(--mute)":""}"></i> ${esc(s.label)}</button>`).join(" ")+(hl?` <button class="lg" data-p="">Show all</button>`:"");
+  leg.querySelectorAll(".lg").forEach(b=>b.onclick=()=>{const k=b.dataset.p;if(k==="_all")return;S[hk]=k&&S[hk]!==k?k:null;promo.draw()});
+  const hit=svg.querySelector(".hit"),cx=svg.querySelector(".cx");
+  hit.onmousemove=e=>{const r=svg.getBoundingClientRect(),k=Math.round(((e.clientX-r.left)*W/r.width-L)/((W-L-R)/Math.max(1,n-1)));if(k<0||k>=n)return;cx.setAttribute("x1",X(k));cx.setAttribute("x2",X(k));cx.setAttribute("visibility","visible");
     const rows=live.map(s=>[s,s.pts[k]]).filter(x=>x[1]!=null).sort((p,q)=>q[1]-p[1]);
-    showTip(e,`<b>${esc(mLab(D.months[a+k]))}</b><br>Promos as % of ${pm==="ggr"?"GGR":"handle"}, 3 months to this month<br>`+rows.map(([s,x])=>`<i class="sw" style="background:${s.f[2]}"></i> ${esc(s.f[1])}: ${pct(x)}`).join("<br>"))};
+    showTip(e,`<b>${esc(mLab(D.months[a+k]))}</b><br>Promos as % of ${pm==="ggr"?"GGR":"handle"}, 3 months to this month<br>`+rows.map(([s,x])=>`<span style="${s.bold||s.key===hl?"font-weight:700":""}"><i class="sw" style="background:${s.color}"></i> ${esc(s.name||s.label)}: ${pct(x,pm==="handle"?2:1)}</span>`).join("<br>"))};
   hit.onmouseleave=()=>{cx.setAttribute("visibility","hidden");hideTip()};
 }
 // ---- hold by month: lines + grid, by state or by company ----
