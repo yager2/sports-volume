@@ -40,7 +40,7 @@ Mobile only; retail sportsbooks are inside each casino's report.
 
 ## Alerts (phone push + email)
 
-Two alerts a week: a heads-up when the first operator's file for the new week appears
+Two alerts a week: a heads-up titled "NEW YORK IS OUT" when the first operator's file for the new week appears
 (that operator's handle, GGR and hold), then the full summary when the statewide figure
 lands (headline numbers, Kalshi hold, every operator's handle / y/y / share / GGR / hold,
 and the page link). If the statewide file is already in when NY first posts, only the

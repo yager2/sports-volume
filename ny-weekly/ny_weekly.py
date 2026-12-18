@@ -411,8 +411,9 @@ def heads_up(rows, week, ops):
         l = rows.get((op, lw))
         yoy = f" ({(h / l[0] - 1) * 100:+.1f}% vs same week LY)" if l and l[0] else ""
         lines.append(f"{op}: handle {m(h)}{yoy}, GGR {m(g)}, hold {g / h * 100:.1f}%" if h else f"{op}: no handle")
-    title = f"NY is posting week ending {week:%b} {week.day}: {', '.join(ops)} in"
-    body = ("NY has started posting the weekly mobile sports wagering reports.\n\n" + "\n".join(lines) +
+    title = "NEW YORK IS OUT"
+    body = (f"NY has started posting the weekly mobile sports wagering reports (week ending {week:%b} {week.day}, {week.year}). "
+            f"First in: {', '.join(ops)}.\n\n" + "\n".join(lines) +
             "\n\nThe other operators usually follow within ~20 minutes, with the statewide file near the end. "
             f"A full summary follows when the statewide file lands.\n\nDashboard: {PAGE_URL}\nSource: {PAGE}")
     return title, body
