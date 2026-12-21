@@ -58,6 +58,7 @@ WORKERS = 8                      # concurrent requests; nh's shared limiter stil
 
 PARLAY_DIR = os.path.join(nh.DATA_DIR, "parlays")
 SAMPLE_MIN = 10                  # minutes sampled per hour
+FULL_PIECE_MIN = 10              # --full reads each hour as 10-minute pieces
 DAILY_DAYS = 4                   # daily run re-checks this many trailing trade days
 PARLAY_PREFIXES = ("KXMVE",)
 PARLAY_SERIES = {"KXNFLCOMBO", "KXNFLPREPACK", "KXNFLPREPACK1HFT"}
@@ -87,7 +88,10 @@ def windows(day: datetime, full: bool) -> list[tuple[int, int]]:
     for h in range(24):
         start = int((day + timedelta(hours=h)).timestamp())
         if full:
-            out.append((start, start + 3600))
+            # 10-minute pieces: process_day() streams these a few at a time so
+            # a whole day's trades never sit in memory together.
+            out.extend((start + m * 60, start + (m + FULL_PIECE_MIN) * 60)
+                       for m in range(0, 60, FULL_PIECE_MIN))
             continue
         hour_index = start // 3600
         off = (hour_index * 23) % (60 - SAMPLE_MIN + 1)
@@ -114,17 +118,18 @@ def sweep(day: datetime, full: bool) -> list[tuple]:
     keeping Kalshi's full trade dicts used 2+ GB and pushed the laptop into
     swapping (2026-10-12: one day took 2 hours).
     """
-    cutoff = archive_cutoff()
-
-    def one(w):
-        a, b = w
-        path = "/historical/trades" if b <= cutoff else "/markets/trades"
-        return [(t["ticker"], t["created_time"], t.get("taker_outcome_side") or t["taker_side"],
-                 float(t.get("count_fp") or 0), float(t["yes_price_dollars"]), float(t["no_price_dollars"]))
-                for t in nh.paginate(path, {"min_ts": a, "max_ts": b, "limit": 1000}, "trades")
-                if is_parlay(t["ticker"])]
     with ThreadPoolExecutor(WORKERS) as ex:
-        return [t for ts_ in ex.map(one, windows(day, full)) for t in ts_]
+        return [t for ts_ in ex.map(sweep_window, windows(day, full)) for t in ts_]
+
+
+def sweep_window(w: tuple[int, int]) -> list[tuple]:
+    """Every parlay trade in one [start, end) epoch window, as compact tuples."""
+    a, b = w
+    path = "/historical/trades" if b <= archive_cutoff() else "/markets/trades"
+    return [(t["ticker"], t["created_time"], t.get("taker_outcome_side") or t["taker_side"],
+             float(t.get("count_fp") or 0), float(t["yes_price_dollars"]), float(t["no_price_dollars"]))
+            for t in nh.paginate(path, {"min_ts": a, "max_ts": b, "limit": 1000}, "trades")
+            if is_parlay(t["ticker"])]
 
 
 def _slim(m: dict) -> dict:
@@ -255,18 +260,26 @@ def _settled(m: dict) -> bool:
     return m.get("status") in ("finalized", "settled") and m.get("settlement_value_dollars") not in (None, "")
 
 
-def _accumulate(t: list, m: dict, gi: GameIndex, rows, tix, counted: set) -> None:
-    """Add one settled parlay trade (compact PENDING_COLS form) to the rollups."""
-    ticker, created, side, c, yes_p, no_p = t
+_KEEP_SIDE = object()
+
+
+def _summary(m: dict, gi: GameIndex) -> tuple | None:
+    """Everything _add_trade needs from a SETTLED parlay market, as a small tuple:
+    (category, leg bucket, last leg date, settlement value, first kickoff, fair yes price,
+    side override). None for a voided / fair-price settlement (not counted). Kept per
+    ticker instead of the market dict so a big day's lookups stay small in memory.
+
+    side override: the leg loop below has always reused the name `side`, so the
+    last leg side it reached replaced the trade's taker side in _accumulate's
+    math. Kept as-is so every day is computed the same way; see the PR notes."""
     cat, lb, date_key, codes = _nfl_info(m)
     sv = float(m["settlement_value_dollars"])
     if sv not in (0.0, 1.0):
-        return                                  # voided / fair-price parlay
+        return None                             # voided / fair-price parlay
     kicks = [g["kickoff"] for g in (gi.get(x) for x in codes) if g]
-    when = nh.ts(created)
-    phase = ("pre" if when < min(kicks) else "live") if kicks else "unknown"
     # independent-legs fair price, from each leg's closing price
     q_yes = 1.0
+    side_override = _KEEP_SIDE
     for l in m.get("mve_selected_legs") or []:
         mm = LEG_GAME_RE.match(l.get("event_ticker") or "")
         g = gi.get(mm.group(2)) if mm else None
@@ -274,11 +287,29 @@ def _accumulate(t: list, m: dict, gi: GameIndex, rows, tix, counted: set) -> Non
         if cl is None:
             q_yes = None
             break
-        side = l.get("side")
+        side = side_override = l.get("side")
         if side not in ("yes", "no"):      # a few World Cup legs carry no side - skip the fair-price reference
             q_yes = None
             break
         q_yes *= cl if side == "yes" else 1 - cl
+    return (cat, lb, date_key, sv, min(kicks) if kicks else None, q_yes, side_override)
+
+
+def _accumulate(t: list, m: dict, gi: GameIndex, rows, tix, counted: set) -> None:
+    """Add one settled parlay trade (compact PENDING_COLS form) to the rollups."""
+    summ = _summary(m, gi)
+    if summ is not None:
+        _add_trade(t, summ, rows, tix, counted)
+
+
+def _add_trade(t: list, summ: tuple, rows, tix, counted: set) -> None:
+    """Add one settled parlay trade, given its market's _summary(), to the rollups."""
+    ticker, created, side, c, yes_p, no_p = t
+    cat, lb, date_key, sv, kick, q_yes, side_override = summ
+    if side_override is not _KEEP_SIDE:
+        side = side_override
+    when = nh.ts(created)
+    phase = ("pre" if when < kick else "live") if kick is not None else "unknown"
     p = yes_p if side == "yes" else no_p
     s = sv if side == "yes" else 1 - sv
     r = rows[(cat, lb, date_key, phase, side, nh.bucket_of(c * p))]
@@ -321,34 +352,61 @@ def _finish(d: dict, rows, tix, pending: list, info: dict) -> dict:
     return d
 
 
+# What process_day keeps per parlay ticker, instead of Kalshi's market dict.
+_MISSING, _SKIP = "missing", "skip"            # not found / not a sports parlay or voided
+
+
 def process_day(day: datetime, full: bool, gi: GameIndex) -> dict:
+    """Sweep one trade day and roll it up.
+
+    Streams: WORKERS windows of trades at a time are pulled, their new parlay
+    markets looked up and reduced to a small per-ticker tuple, the trades
+    added to the rollups, and the raw trades dropped before the next batch.
+    (Holding the whole day at once - millions of parlay trades plus every
+    market's legs - most likely ran GitHub's runner out of memory on Sunday
+    2026-12-20: three runs died mid-pull with "lost communication".)
+    """
     t0 = time.time()
-    trades = sweep(day, full)
-    tickers = sorted({t[0] for t in trades})
-    mk = lookup(tickers)
     rows = defaultdict(lambda: [0.0] * 7)      # key -> n, contracts, $, pnl, fee, exp_$, exp_pnl
     tix = defaultdict(lambda: [0, 0.0])        # (cat, legs, date) -> parlays, parlays won
     counted, pending, info = set(), [], {}
-    missing = 0
-    for t in trades:
-        m = mk.get(t[0])
-        if m is None:
-            missing += 1
-            continue
-        ni = _nfl_info(m)
-        if ni is None:
-            continue
-        info[t[0]] = ni
-        compact = list(t)
-        if _settled(m):
-            _accumulate(compact, m, gi, rows, tix, counted)
-        else:
-            pending.append(compact)
+    known: dict[str, object] = {}              # ticker -> _summary tuple | "pending" | _MISSING | _SKIP
+    missing = n_trades = 0
+    wins = windows(day, full)
+    with ThreadPoolExecutor(WORKERS) as ex:
+        for i in range(0, len(wins), WORKERS):
+            trades = [t for ts_ in ex.map(sweep_window, wins[i:i + WORKERS]) for t in ts_]
+            n_trades += len(trades)
+            new = sorted({t[0] for t in trades if t[0] not in known})
+            mk = lookup(new)
+            for tk in new:
+                m = mk.get(tk)
+                if m is None:
+                    known[tk] = _MISSING
+                    continue
+                ni = _nfl_info(m)
+                if ni is None:
+                    known[tk] = _SKIP
+                elif _settled(m):
+                    known[tk] = _summary(m, gi) or _SKIP
+                else:
+                    known[tk] = "pending"
+                    info[tk] = ni
+            del mk
+            for t in trades:
+                k = known[t[0]]
+                if k is _MISSING:
+                    missing += 1
+                elif k == "pending":
+                    pending.append(list(t))
+                elif k is not _SKIP:
+                    _add_trade(list(t), k, rows, tix, counted)
+            del trades
     d = {
         "day": day.strftime("%Y-%m-%d"),
         "sample_frac": 1.0 if full else SAMPLE_MIN / 60,
         "missing": missing,
-        "parlay_trades_seen": len(trades), "parlay_markets_seen": len(tickers),
+        "parlay_trades_seen": n_trades, "parlay_markets_seen": len(known),
         "processed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "seconds": round(time.time() - t0),
     }
