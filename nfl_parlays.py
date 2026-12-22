@@ -260,18 +260,11 @@ def _settled(m: dict) -> bool:
     return m.get("status") in ("finalized", "settled") and m.get("settlement_value_dollars") not in (None, "")
 
 
-_KEEP_SIDE = object()
-
-
 def _summary(m: dict, gi: GameIndex) -> tuple | None:
     """Everything _add_trade needs from a SETTLED parlay market, as a small tuple:
-    (category, leg bucket, last leg date, settlement value, first kickoff, fair yes price,
-    side override). None for a voided / fair-price settlement (not counted). Kept per
-    ticker instead of the market dict so a big day's lookups stay small in memory.
-
-    side override: the leg loop below has always reused the name `side`, so the
-    last leg side it reached replaced the trade's taker side in _accumulate's
-    math. Kept as-is so every day is computed the same way; see the PR notes."""
+    (category, leg bucket, last leg date, settlement value, first kickoff, fair yes price).
+    None for a voided / fair-price settlement (not counted). Kept per ticker instead
+    of the market dict so a big day's lookups stay small in memory."""
     cat, lb, date_key, codes = _nfl_info(m)
     sv = float(m["settlement_value_dollars"])
     if sv not in (0.0, 1.0):
@@ -279,7 +272,6 @@ def _summary(m: dict, gi: GameIndex) -> tuple | None:
     kicks = [g["kickoff"] for g in (gi.get(x) for x in codes) if g]
     # independent-legs fair price, from each leg's closing price
     q_yes = 1.0
-    side_override = _KEEP_SIDE
     for l in m.get("mve_selected_legs") or []:
         mm = LEG_GAME_RE.match(l.get("event_ticker") or "")
         g = gi.get(mm.group(2)) if mm else None
@@ -287,12 +279,12 @@ def _summary(m: dict, gi: GameIndex) -> tuple | None:
         if cl is None:
             q_yes = None
             break
-        side = side_override = l.get("side")
-        if side not in ("yes", "no"):      # a few World Cup legs carry no side - skip the fair-price reference
+        leg_side = l.get("side")
+        if leg_side not in ("yes", "no"):  # a few World Cup legs carry no side - skip the fair-price reference
             q_yes = None
             break
-        q_yes *= cl if side == "yes" else 1 - cl
-    return (cat, lb, date_key, sv, min(kicks) if kicks else None, q_yes, side_override)
+        q_yes *= cl if leg_side == "yes" else 1 - cl
+    return (cat, lb, date_key, sv, min(kicks) if kicks else None, q_yes)
 
 
 def _accumulate(t: list, m: dict, gi: GameIndex, rows, tix, counted: set) -> None:
@@ -305,9 +297,10 @@ def _accumulate(t: list, m: dict, gi: GameIndex, rows, tix, counted: set) -> Non
 def _add_trade(t: list, summ: tuple, rows, tix, counted: set) -> None:
     """Add one settled parlay trade, given its market's _summary(), to the rollups."""
     ticker, created, side, c, yes_p, no_p = t
-    cat, lb, date_key, sv, kick, q_yes, side_override = summ
-    if side_override is not _KEEP_SIDE:
-        side = side_override
+    # `side` is the TAKER's side of this trade. (Before 2026-12-22 the leg loop
+    # reused the name, so a leg's side could replace it. Day files swept since
+    # the fix carry "taker_side_fixed": true.)
+    cat, lb, date_key, sv, kick, q_yes = summ
     when = nh.ts(created)
     phase = ("pre" if when < kick else "live") if kick is not None else "unknown"
     p = yes_p if side == "yes" else no_p
@@ -407,6 +400,7 @@ def process_day(day: datetime, full: bool, gi: GameIndex) -> dict:
         "sample_frac": 1.0 if full else SAMPLE_MIN / 60,
         "missing": missing,
         "parlay_trades_seen": n_trades, "parlay_markets_seen": len(known),
+        "taker_side_fixed": True,
         "processed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "seconds": round(time.time() - t0),
     }
