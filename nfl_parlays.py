@@ -457,6 +457,31 @@ def save(d: dict, full: bool) -> None:
     os.replace(p + ".tmp", p)
 
 
+SIDE_FIX_LOG = os.path.join(nh.DATA_DIR, "parlay_side_fix_log.csv")
+
+
+def _stakes_hold(d: dict, cats) -> tuple[float, float]:
+    stakes = pnl = fee = 0.0
+    for cat, legs, date, phase, side, b, n, c, dol, p, f, ed, ep in d.get("rows") or []:
+        if cats is None or cat in cats:
+            stakes += dol if side == "yes" else 0
+            pnl += p
+            fee += f
+    return stakes / d["sample_frac"], (-(pnl - fee) / stakes if stakes else 0.0)
+
+
+def log_side_fix(old: dict, new: dict) -> None:
+    """One CSV row per re-swept day: parlay stakes and hold before / after the taker-side fix."""
+    first = not os.path.exists(SIDE_FIX_LOG)
+    with open(SIDE_FIX_LOG, "a", encoding="utf-8") as f:
+        if first:
+            f.write("day,group,stakes_before,hold_before,stakes_after,hold_after,swept_at\n")
+        for name, cats in (("nfl", {"nfl"}), ("six_leagues", SIX_PARLAY_CATS), ("all", None)):
+            sb, hb = _stakes_hold(old, cats)
+            sa, ha = _stakes_hold(new, cats)
+            f.write(f"{new['day']},{name},{sb:.2f},{hb:.5f},{sa:.2f},{ha:.5f},{new['processed_at']}\n")
+
+
 def summarize(d: dict) -> str:
     agg = defaultdict(lambda: [0.0, 0.0, 0.0])
     for cat, legs, date, phase, side, b, n, c, dol, pnl, fee, ed, ep in d["rows"]:
@@ -476,6 +501,9 @@ def main():
     ap.add_argument("--day", help="single trade day YYYY-MM-DD")
     ap.add_argument("--full", action="store_true", help="read every minute (exact; ~6x slower)")
     ap.add_argument("--redo", action="store_true")
+    ap.add_argument("--redo-unfixed", action="store_true",
+                    help="re-sweep days computed before the taker-side fix (no taker_side_fixed flag)")
+    ap.add_argument("--newest-first", action="store_true")
     args = ap.parse_args()
     today = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
     if args.day:
@@ -492,8 +520,11 @@ def main():
     # resolve() existed (no pending_trades) are re-swept.
     def needs_sweep(d):
         got = load_day(d.strftime("%Y-%m-%d"), args.full)
-        return args.redo or got is None or "pending_trades" not in got
+        return (args.redo or got is None or "pending_trades" not in got
+                or (args.redo_unfixed and not got.get("taker_side_fixed")))
     todo = [d for d in days if needs_sweep(d)]
+    if args.newest_first:
+        todo.reverse()
     print(f"{len(todo)} trade day(s) to pull ({'full' if args.full else f'{SAMPLE_MIN} min/hour sample'})")
     nh._keep_awake(True)
     try:
@@ -504,7 +535,10 @@ def main():
             except (Exception, SystemExit) as e:
                 print(f"  [{i}/{len(todo)}] {d:%Y-%m-%d}: FAILED ({e}) - will retry next run", flush=True)
                 continue
+            old = load_day(out["day"], args.full) if args.redo_unfixed else None
             save(out, args.full)
+            if old is not None:
+                log_side_fix(old, out)
             print(f"  [{i}/{len(todo)}] {out['day']}: {out['parlay_trades_seen']:,} parlay trades sampled, "
                   f"{out['seconds']}s, complete={out['complete']} (open {out['pending']}, blocking {out['blocking']})  "
                   f"{summarize(out)}",
