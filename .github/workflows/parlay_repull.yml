@@ -96,6 +96,14 @@ jobs:
                   print(f"  {label}: stakes ${a['stakes']:,.0f}  house won ${-(a['pnl'] - a['fee']):,.0f}  "
                         f"hold incl fees {hold:.2%}  yes-side trades {yes_share:.1%}")
           EOF
+          # Also as run annotations, readable from the API without downloading the artifact.
+          python - <<'EOF'
+          import re
+          text = open("repull/compare.txt").read().strip()
+          blocks = re.split(r"\n\s*\n", text)
+          for b in blocks[:9]:
+              print("::notice title=parlay re-pull::" + b.replace("%", "%25").replace("\r", "").replace("\n", "%0A"))
+          EOF
 
       - uses: actions/upload-artifact@v4
         with:
