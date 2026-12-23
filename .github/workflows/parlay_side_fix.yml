@@ -47,6 +47,10 @@ jobs:
       - name: Re-pull unfixed days (about 5 hours, resumable)
         if: steps.done.outputs.finished != 'yes'
         run: |
+          # A queued run can check out main seconds before the previous run's push
+          # lands (2026-12-23: one batch re-pulled days already fixed). Start from
+          # the latest main.
+          git fetch -q origin main && git reset -q --hard origin/main
           end=$(( $(date +%s) + 290 * 60 ))
           left() { echo $(( (end - $(date +%s)) / 60 )); }
           ok=0
