@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write               # to start the next batch as soon as this one ends
 
 concurrency:
   group: parlay-side-fix
@@ -97,3 +98,12 @@ jobs:
             sleep 20
           done
           echo "::warning::could not push progress this run; the next run redoes it"
+
+      - name: Start the next batch
+        # The 3-hourly schedule alone left gaps of hours between batches.
+        if: always() && steps.done.outputs.finished != 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f parlay_side_fix_done ]; then echo "all done"; exit 0; fi
+          gh workflow run parlay_side_fix.yml --ref main --repo "$GITHUB_REPOSITORY"
