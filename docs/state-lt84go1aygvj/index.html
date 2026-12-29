@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gambling Data Dashboard</title>
-<meta name="claude:search" content="Interactive dashboard of US state online sports betting and online casino revenue, built from each regulator's monthly reports. Pick a month, vertical and metric to color a tile map of states, rank them, drill into one state's operators and parent companies, and follow every figure to its source document. Similar to a gaming revenue terminal or market-share tracker.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -115,15 +116,73 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
+<style>
+body.pl-locked>*:not(#pl-lock){display:none!important}
+#pl-lock{display:none;min-height:100vh;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body.pl-locked #pl-lock{display:flex}
+#pl-lock form{background:var(--panel,#fff);color:var(--ink,#191919);border:1px solid var(--line,#e3e3e0);border-radius:12px;padding:24px;width:100%;max-width:340px;display:flex;flex-direction:column;gap:12px}
+#pl-lock h2{margin:0;font-size:17px}#pl-lock p{margin:0;font-size:13px;opacity:.8}
+#pl-lock input{font:inherit;font-size:15px;padding:9px 11px;border:1px solid var(--line,#ccc);border-radius:8px;background:transparent;color:inherit}
+#pl-lock button{font:inherit;font-size:14px;font-weight:600;padding:9px;border:0;border-radius:8px;background:#257de0;color:#fff;cursor:pointer}
+#pl-lock button:disabled{opacity:.6;cursor:wait}#pl-msg{min-height:1.2em;color:#e04848!important;opacity:1!important}
+</style>
+<div id="pl-lock"><form id="pl-form" autocomplete="on">
+<h2>Passcode required</h2><p>Enter the passcode to open the dashboard. This browser will remember it.</p>
+<input type="text" name="username" value="dashboard" autocomplete="username" hidden>
+<input type="password" id="pl-pw" autocomplete="current-password" placeholder="Passcode" required>
+<button id="pl-btn" type="submit">Unlock</button><p id="pl-msg"></p></form></div>
+<script>
+window.PAGE_LOCK=(()=>{
+const KEY_STORE="stateDashKey",FILE="data.enc.json",el=id=>document.getElementById(id);
+const b64d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),b64e=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
+let ENC=null,RAW=null;
+document.body.classList.add("pl-locked");
+const getEnc=async()=>{const r=await fetch(FILE+"?cb="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("dashboard data not published yet (HTTP "+r.status+")");return r.json()};
+const derive=async(pw,enc)=>{const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveBits"]);return crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:b64d(enc.salt),iterations:enc.iterations},base,256)};
+const aes=async(raw,iv,ct)=>crypto.subtle.decrypt({name:"AES-GCM",iv},await crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]),ct);
+const open=async(raw,enc)=>JSON.parse(new TextDecoder().decode(await aes(raw,b64d(enc.iv),b64d(enc.ct))));
+const saved=enc=>{try{const k=JSON.parse(localStorage.getItem(KEY_STORE)||"null");return k&&k.salt===enc.salt?b64d(k.key):null}catch(e){return null}};
+const lock=msg=>{document.body.classList.add("pl-locked");el("pl-msg").textContent=msg||"";el("pl-pw").focus()};
+const unlocked=()=>document.body.classList.remove("pl-locked");
+function data(){return new Promise(async(resolve,reject)=>{
+  try{ENC=await getEnc()}catch(e){lock("Could not load: "+e.message);return reject(e)}
+  const k=saved(ENC);
+  if(k){try{const d=await open(k,ENC);RAW=k;unlocked();watch();return resolve(d)}catch(e){localStorage.removeItem(KEY_STORE)}}
+  lock(sessionStorage.getItem(KEY_STORE+"-changed")?"The passcode has changed. Enter the new one.":"");sessionStorage.removeItem(KEY_STORE+"-changed");
+  el("pl-form").onsubmit=async ev=>{ev.preventDefault();const btn=el("pl-btn");btn.disabled=true;btn.textContent="Checking…";el("pl-msg").textContent="";
+    try{const raw=await derive(el("pl-pw").value,ENC),d=await open(raw,ENC);
+      localStorage.setItem(KEY_STORE,JSON.stringify({salt:ENC.salt,key:b64e(raw)}));el("pl-pw").value="";RAW=raw;unlocked();watch();resolve(d)}
+    catch(e){el("pl-msg").textContent=e.name==="OperationError"?"Wrong passcode.":"Could not open: "+e.message}
+    finally{btn.disabled=false;btn.textContent="Unlock"}};
+})}
+let watching=false;
+function watch(){if(watching)return;watching=true;setInterval(async()=>{try{const e=await getEnc();
+  if(e.salt!==ENC.salt){localStorage.removeItem(KEY_STORE);sessionStorage.setItem(KEY_STORE+"-changed","1");location.reload()}
+  else if(e.fp!==ENC.fp||JSON.stringify(e.files||{})!==JSON.stringify(ENC.files||{}))location.reload()}catch(err){}},600e3)}
+async function download(name,mime){
+  if(!RAW)throw new Error("locked");
+  const r=await fetch(name+".enc?cb="+(ENC.files&&ENC.files[name]?ENC.files[name].fp.slice(0,12):Date.now()));if(!r.ok)throw new Error("HTTP "+r.status);
+  const b=new Uint8Array(await r.arrayBuffer()),blob=new Blob([await aes(RAW,b.slice(0,12),b.slice(12))],{type:mime||"application/octet-stream"});
+  if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&navigator.canShare){const f=new File([blob],name,{type:blob.type});if(navigator.canShare({files:[f]})){navigator.share({files:[f],title:name}).catch(()=>{});return}}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
+function saveText(name,text,mime){const blob=new Blob([text],{type:mime||"text/plain"});
+  if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&navigator.canShare){const f=new File([blob],name,{type:blob.type});if(navigator.canShare({files:[f]})){navigator.share({files:[f],title:name}).catch(()=>{});return}}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
+document.addEventListener("click",ev=>{const a=ev.target.closest("[data-enc]");if(!a)return;ev.preventDefault();
+  const t=a.textContent;a.textContent="Decrypting…";download(a.dataset.enc,a.dataset.mime).catch(e=>alert("Download failed: "+e.message)).finally(()=>{a.textContent=t})});
+return{data,download,saveText};
+})();
+</script>
+
 <div class="topbar"><div class="wrap topin"><span class="logo" aria-hidden="true"><svg viewBox="0 0 26 26"><g transform="rotate(-14 9 16)"><rect x="3.5" y="5" width="11" height="15" rx="1.8" fill="#f4f1e8" stroke="#0b2a1a" stroke-width=".6"/><path d="M9 9.2c-.9 1.3-2.6 2.2-2.6 3.6 0 .9.7 1.5 1.5 1.5.4 0 .8-.2 1-.5-.1.8-.4 1.3-.9 1.7h2c-.5-.4-.8-.9-.9-1.7.2.3.6.5 1 .5.8 0 1.5-.6 1.5-1.5 0-1.4-1.7-2.3-2.6-3.6z" fill="#14221a"/></g><g transform="rotate(12 17 15)"><rect x="11.5" y="4" width="11" height="15" rx="1.8" fill="#fffdf6" stroke="#0b2a1a" stroke-width=".6"/><path d="M17 15.2l-2.6-2.7c-.8-.8-.8-2 0-2.6.7-.6 1.8-.5 2.6.4.8-.9 1.9-1 2.6-.4.8.6.8 1.8 0 2.6z" fill="#e0484e"/></g></svg></span><span class="brand">Gambling Data Dashboard</span><span class="tag">State regulator data · online sports · online casino</span></div></div>
 <header class="band"><div class="wrap">
     <h1 id="title">US online gaming revenue, state by state</h1>
-  <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports (six states that block downloads via a secondary source, marked ●). <span id="load">Loading data…</span> <a href="us-revenue/" style="white-space:nowrap">DraftKings / FanDuel / Rush Street revenue model →</a></p>
+  <p class="sub" id="lede">Monthly online sports betting and online casino figures, taken from each state regulator's own reports (six states that block downloads via a secondary source, marked ●). <span id="load">Loading data…</span> <a href="../usrev-dcd0uqctkgth/" style="white-space:nowrap">DraftKings / FanDuel / Rush Street revenue model →</a></p>
   <div class="ctl">
     <div class="seg" id="vert" role="group" aria-label="Vertical"><button data-v="osb">Online sports</button><button data-v="igaming">Online casino</button></div>
     <div class="seg" id="met" role="group" aria-label="Metric"></div>
     <span><label class="l" for="month">Month</label><select id="month"></select></span>
-    <div class="dl" aria-label="Downloads"><a href="downloads/state_gaming_tracker.xlsx" download title="Every sheet: states, market share, operators, sources. Refreshed every hour on weekdays.">⤓ Workbook (.xlsx)</a><a href="downloads/all_states_long.csv" download title="Every figure for every state, operator and month, with the regulator's label and source file (about 8 MB)">⤓ All data (.csv)</a><button id="dlView" title="The selected vertical and measure for every state and month, with source links">⤓ This view (.csv)</button></div>
+    <div class="dl" aria-label="Downloads"><a href="#" data-enc="state_gaming_tracker.xlsx" data-mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" title="Every sheet: states, market share, operators, sources. Refreshed every hour on weekdays.">⤓ Workbook (.xlsx)</a><a href="#" data-enc="all_states_long.csv" data-mime="text/csv" title="Every figure for every state, operator and month, with the regulator's label and source file (about 8 MB)">⤓ All data (.csv)</a><button id="dlView" title="The selected vertical and measure for every state and month, with source links">⤓ This view (.csv)</button></div>
   </div>
   <div class="kpis" id="kpis"></div>
 </div></header>
@@ -664,7 +723,7 @@ $("rank").onkeydown=e=>{const r=e.target.closest(".row");if(r&&(e.key==="Enter"|
 const fromHash=()=>{const m=location.hash.match(/^#st-([a-z]{2})$/);const st=m?m[1].toUpperCase():null;if(D&&st!==S.st&&(!st||D.states[st])){S.st=st;render()}};
 addEventListener("hashchange",fromHash);
 const ro=new ResizeObserver(()=>{if(!D)return;map();trend.draw&&trend.draw();companies.draw&&companies.draw();promo.draw&&!$("pr").hidden&&promo.draw();holdView.draw&&!$("ho").hidden&&holdView.draw()});
-(window.SGR_DATA?Promise.resolve(window.SGR_DATA):fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})).then(d=>{D=d;
+(window.SGR_DATA?Promise.resolve(window.SGR_DATA):PAGE_LOCK.data()).then(d=>{D=d;
   const n=D.months.length;
   S.i=n-1; // open on the newest month; states not reported yet are listed under "Not yet reported"
   $("month").innerHTML=D.months.map((m,k)=>`<option value="${k}">${esc(mLab(m))}</option>`).reverse().join("");$("month").value=S.i;

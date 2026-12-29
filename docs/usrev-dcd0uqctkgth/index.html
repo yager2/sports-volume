@@ -1,8 +1,10 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>US online revenue: state data vs reported</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Dashboard</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1d15;--panel:#112a1f;--card:#143326;--ink:#e6f2ea;--mute:#93b3a2;--line:#1f3f30;--accent:#5fd38d;--slab:#e9c46a;--up:#6be29a;--down:#ff8a7a}
+:root{color-scheme:dark;--ink:#e6f2ea;--line:#1f3f30;--bg:#0b1d15;--panel:#112a1f;--card:#143326;--ink:#e6f2ea;--mute:#93b3a2;--line:#1f3f30;--accent:#5fd38d;--slab:#e9c46a;--up:#6be29a;--down:#ff8a7a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px}header{background:var(--panel);border-bottom:1px solid var(--line);padding:14px 0}
 h1{font-size:20px;margin:0}h2{font-size:17px;margin:28px 0 6px}h3{font-size:14px;margin:0 0 6px}a{color:var(--accent)}
@@ -18,8 +20,66 @@ th:first-child,td:first-child{text-align:left}th{color:var(--mute);font-weight:6
 .leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute)}.leg i{display:inline-block;width:12px;height:3px;vertical-align:middle;margin-right:5px}
 .note{background:var(--panel);border-left:3px solid var(--slab);padding:8px 12px;margin:8px 0;font-size:13px}
 </style></head><body>
+<style>
+body.pl-locked>*:not(#pl-lock){display:none!important}
+#pl-lock{display:none;min-height:100vh;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body.pl-locked #pl-lock{display:flex}
+#pl-lock form{background:var(--panel,#fff);color:var(--ink,#191919);border:1px solid var(--line,#e3e3e0);border-radius:12px;padding:24px;width:100%;max-width:340px;display:flex;flex-direction:column;gap:12px}
+#pl-lock h2{margin:0;font-size:17px}#pl-lock p{margin:0;font-size:13px;opacity:.8}
+#pl-lock input{font:inherit;font-size:15px;padding:9px 11px;border:1px solid var(--line,#ccc);border-radius:8px;background:transparent;color:inherit}
+#pl-lock button{font:inherit;font-size:14px;font-weight:600;padding:9px;border:0;border-radius:8px;background:#257de0;color:#fff;cursor:pointer}
+#pl-lock button:disabled{opacity:.6;cursor:wait}#pl-msg{min-height:1.2em;color:#e04848!important;opacity:1!important}
+</style>
+<div id="pl-lock"><form id="pl-form" autocomplete="on">
+<h2>Passcode required</h2><p>Enter the passcode to open the dashboard. This browser will remember it.</p>
+<input type="text" name="username" value="dashboard" autocomplete="username" hidden>
+<input type="password" id="pl-pw" autocomplete="current-password" placeholder="Passcode" required>
+<button id="pl-btn" type="submit">Unlock</button><p id="pl-msg"></p></form></div>
+<script>
+window.PAGE_LOCK=(()=>{
+const KEY_STORE="usrevDashKey",FILE="data.enc.json",el=id=>document.getElementById(id);
+const b64d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),b64e=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
+let ENC=null,RAW=null;
+document.body.classList.add("pl-locked");
+const getEnc=async()=>{const r=await fetch(FILE+"?cb="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("dashboard data not published yet (HTTP "+r.status+")");return r.json()};
+const derive=async(pw,enc)=>{const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveBits"]);return crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:b64d(enc.salt),iterations:enc.iterations},base,256)};
+const aes=async(raw,iv,ct)=>crypto.subtle.decrypt({name:"AES-GCM",iv},await crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]),ct);
+const open=async(raw,enc)=>JSON.parse(new TextDecoder().decode(await aes(raw,b64d(enc.iv),b64d(enc.ct))));
+const saved=enc=>{try{const k=JSON.parse(localStorage.getItem(KEY_STORE)||"null");return k&&k.salt===enc.salt?b64d(k.key):null}catch(e){return null}};
+const lock=msg=>{document.body.classList.add("pl-locked");el("pl-msg").textContent=msg||"";el("pl-pw").focus()};
+const unlocked=()=>document.body.classList.remove("pl-locked");
+function data(){return new Promise(async(resolve,reject)=>{
+  try{ENC=await getEnc()}catch(e){lock("Could not load: "+e.message);return reject(e)}
+  const k=saved(ENC);
+  if(k){try{const d=await open(k,ENC);RAW=k;unlocked();watch();return resolve(d)}catch(e){localStorage.removeItem(KEY_STORE)}}
+  lock(sessionStorage.getItem(KEY_STORE+"-changed")?"The passcode has changed. Enter the new one.":"");sessionStorage.removeItem(KEY_STORE+"-changed");
+  el("pl-form").onsubmit=async ev=>{ev.preventDefault();const btn=el("pl-btn");btn.disabled=true;btn.textContent="Checking…";el("pl-msg").textContent="";
+    try{const raw=await derive(el("pl-pw").value,ENC),d=await open(raw,ENC);
+      localStorage.setItem(KEY_STORE,JSON.stringify({salt:ENC.salt,key:b64e(raw)}));el("pl-pw").value="";RAW=raw;unlocked();watch();resolve(d)}
+    catch(e){el("pl-msg").textContent=e.name==="OperationError"?"Wrong passcode.":"Could not open: "+e.message}
+    finally{btn.disabled=false;btn.textContent="Unlock"}};
+})}
+let watching=false;
+function watch(){if(watching)return;watching=true;setInterval(async()=>{try{const e=await getEnc();
+  if(e.salt!==ENC.salt){localStorage.removeItem(KEY_STORE);sessionStorage.setItem(KEY_STORE+"-changed","1");location.reload()}
+  else if(e.fp!==ENC.fp||JSON.stringify(e.files||{})!==JSON.stringify(ENC.files||{}))location.reload()}catch(err){}},600e3)}
+async function download(name,mime){
+  if(!RAW)throw new Error("locked");
+  const r=await fetch(name+".enc?cb="+(ENC.files&&ENC.files[name]?ENC.files[name].fp.slice(0,12):Date.now()));if(!r.ok)throw new Error("HTTP "+r.status);
+  const b=new Uint8Array(await r.arrayBuffer()),blob=new Blob([await aes(RAW,b.slice(0,12),b.slice(12))],{type:mime||"application/octet-stream"});
+  if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&navigator.canShare){const f=new File([blob],name,{type:blob.type});if(navigator.canShare({files:[f]})){navigator.share({files:[f],title:name}).catch(()=>{});return}}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
+function saveText(name,text,mime){const blob=new Blob([text],{type:mime||"text/plain"});
+  if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&navigator.canShare){const f=new File([blob],name,{type:blob.type});if(navigator.canShare({files:[f]})){navigator.share({files:[f],title:name}).catch(()=>{});return}}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
+document.addEventListener("click",ev=>{const a=ev.target.closest("[data-enc]");if(!a)return;ev.preventDefault();
+  const t=a.textContent;a.textContent="Decrypting…";download(a.dataset.enc,a.dataset.mime).catch(e=>alert("Download failed: "+e.message)).finally(()=>{a.textContent=t})});
+return{data,download,saveText};
+})();
+</script>
+
 <header><div class="wrap"><h1>US online revenue: state data vs reported</h1>
-<div class="mute small">DraftKings, Flutter (FanDuel) and Rush Street Interactive · <a href="../">← state tracker</a> · <a href="model.json">model.json</a> · <a href="reported.csv">reported revenue CSV</a></div></div></header>
+<div class="mute small">DraftKings, Flutter (FanDuel) and Rush Street Interactive · <a href="../state-lt84go1aygvj/">← state tracker</a> · <a href="#" id="dlModel">model.json</a> · <a href="#" id="dlRep">reported revenue CSV</a></div></div></header>
 <main class="wrap">
 
 <h2 id="est">Estimate for <span id="curq"></span></h2>
@@ -61,7 +121,7 @@ const NOTES=[
 const $=s=>document.querySelector(s),M=v=>v==null?"–":"$"+(v/1e6).toFixed(0)+"M",P=v=>v==null?"–":(v>=0?"+":"")+(v*100).toFixed(1)+"%",esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const NAME={DKNG:"DraftKings",FLUT:"Flutter (FanDuel US)",RSI:"Rush Street"},PROD={igaming:"iGaming",osb:"Sportsbook",online:"Online total"};
 let D,R,sel=null;
-Promise.all([fetch("model.json").then(r=>r.json()),fetch("reported.csv").then(r=>r.text())]).then(([d,csv])=>{D=d;R=parseCSV(csv);draw()});
+PAGE_LOCK.data().then(x=>{D=x.model;R=parseCSV(x.reported_csv);draw();$("#dlModel").onclick=e=>{e.preventDefault();PAGE_LOCK.saveText("model.json",JSON.stringify(x.model,null,1),"application/json")};$("#dlRep").onclick=e=>{e.preventDefault();PAGE_LOCK.saveText("reported.csv",x.reported_csv,"text/csv")}});
 function parseCSV(t){const L=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==","){row.push(f);f=""}else if(c=="\n"){row.push(f);L.push(row);row=[];f=""}else if(c!="\r")f+=c}if(f||row.length){row.push(f);L.push(row)}const h=L.shift();return L.filter(r=>r.length==h.length).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]])))}
 function lineChart(el,qs,series,o={}){const W=1100,H=o.h||260,l=60,r=10,t=10,b=26;let vals=series.flatMap(s=>s.v).filter(v=>v!=null);let mx=Math.max(...vals),mn=o.zero===false?Math.min(...vals):0;if(o.zero===false){const p=(mx-mn)*.1;mx+=p;mn-=p}
 const x=i=>l+(W-l-r)*(qs.length<2?.5:i/(qs.length-1)),y=v=>t+(H-t-b)*(1-(v-mn)/(mx-mn||1));let g="";for(let k=0;k<=4;k++){const v=mn+(mx-mn)*k/4;g+=`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="#1f3f30"/><text x="${l-6}" y="${y(v)+4}" text-anchor="end">${o.fmt?o.fmt(v):(v/1e6).toFixed(0)}</text>`}

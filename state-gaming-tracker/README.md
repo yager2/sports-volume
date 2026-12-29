@@ -34,10 +34,29 @@ the regulator document it came from.
 - `run.py` rewrites `site/data.json` on every run (`python build_site.py` does it alone).
 - **No hosting needed:** `state_gaming_dashboard.html` is the same page with the data built in.
   Download it and double-click; it opens in any browser, offline.
-- **Free website:** `docs/` at the repository root holds a copy for GitHub Pages. In the repo's
-  Settings > Pages choose "Deploy from a branch", pick `main` and the `/docs` folder; the site
-  appears at https://yager2.github.io/sports-volume/.
+- **Website (passcode):** `docs/state-lt84go1aygvj/` at the repository root holds the GitHub
+  Pages copy (Settings > Pages: branch `main`, folder `/docs`), at
+  https://yager2.github.io/sports-volume/state-lt84go1aygvj/ . See "Passcode" below.
 - To view the `site` folder locally: `python -m http.server -d site`, then open http://localhost:8000.
+
+## Passcode
+
+The Pages copy sits in a hard-to-guess folder, is marked `noindex`, and its data
+(`data.enc.json`, plus the workbook and CSV downloads as `*.enc`) is encrypted (AES-256-GCM,
+key from PBKDF2-SHA256 with 600,000 rounds) with the passcode in the `NY_DASH_PASSWORD`
+repository secret, the same one as the NY weekly page (`tracker/pagecrypt.py`). The build never
+writes the Pages data unencrypted; without the secret it skips it. Visitors type the passcode
+once per browser; the page checks for new data every 10 minutes and reloads itself.
+The US revenue model page (`docs/usrev-dcd0uqctkgth/`, built by `us-revenue/build_page.py`)
+works the same way.
+
+To change the passcode: update `NY_DASH_PASSWORD`, then run `state-gaming` (Actions >
+state-gaming > Run workflow) and `ny-weekly`. Browsers holding the old passcode are asked
+for the new one.
+
+Note: the repo is public. The folder names, the page code, and this tracker's raw outputs
+(`data/all_states_long.csv`, `site/data.json`, `state_gaming_tracker.xlsx`,
+`state_gaming_dashboard.html`) are visible on GitHub. The passcode protects the website copy.
 
 ## Coverage
 

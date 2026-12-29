@@ -2,7 +2,8 @@ name: state-gaming
 
 # Re-scrapes every state regulator, rebuilds the workbook and the dashboard,
 # and commits them. The website (GitHub Pages, folder /docs on main) then shows
-# the new months automatically. Regulators post between ~the 5th and 25th of
+# the new months automatically. The Pages copies sit behind a passcode: their data is
+# encrypted with the NY_DASH_PASSWORD secret (state-gaming-tracker/tracker/pagecrypt.py). Regulators post between ~the 5th and 25th of
 # the following month, on business days; hourly weekday runs pick each report up
 # within the hour.
 
@@ -119,6 +120,14 @@ jobs:
         working-directory: state-gaming-tracker
         run: python run.py
         continue-on-error: true   # one state's site being down shouldn't block the rest
+        env:
+          NY_DASH_PASSWORD: ${{ secrets.NY_DASH_PASSWORD }}   # dashboard passcode; the Pages data is encrypted with it
+
+      - name: US revenue page (encrypted data)
+        run: python us-revenue/build_page.py
+        continue-on-error: true
+        env:
+          NY_DASH_PASSWORD: ${{ secrets.NY_DASH_PASSWORD }}
 
       - name: Commit refreshed data
         if: ${{ always() }}

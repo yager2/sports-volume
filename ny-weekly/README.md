@@ -46,7 +46,8 @@ rounds) with the passcode saved in the `NY_DASH_PASSWORD` repository secret. The
 watcher never writes the data unencrypted; without the secret it skips the page.
 Visitors type the passcode once per browser.
 
-To change the passcode: update the `NY_DASH_PASSWORD` secret, then start the
+To change the passcode: update the `NY_DASH_PASSWORD` secret (it also protects the state
+tracker and US revenue pages: run `state-gaming` too), then start the
 `ny-weekly` workflow (Actions > ny-weekly > Run workflow). Its first step re-encrypts
 the data, and browsers holding the old passcode are asked for the new one.
 

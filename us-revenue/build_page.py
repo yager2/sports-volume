@@ -1,16 +1,23 @@
-"""Write the US revenue page: docs/us-revenue/index.html plus its data (model.json, reported.csv)."""
+"""Write the US revenue page to docs/<PAGE_DIR>/: index.html plus data.enc.json, which holds
+model.json and reported.csv encrypted with the dashboard passcode (NY_DASH_PASSWORD secret; see
+state-gaming-tracker/tracker/pagecrypt.py). Nothing is written to docs unencrypted; without the
+secret the data file is left as it is."""
 import json
 import os
-import shutil
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "docs", "us-revenue")
+sys.path.insert(0, os.path.join(HERE, "..", "state-gaming-tracker"))
+from tracker import pagecrypt  # noqa: E402
+from build_site import PAGE_DIR as STATE_DIR, USREV_DIR as PAGE_DIR  # noqa: E402
+
+OUT = os.path.join(HERE, "..", "docs", PAGE_DIR)
 
 PAGE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>US online revenue: state data vs reported</title>
+__HEAD__<title>Dashboard</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1d15;--panel:#112a1f;--card:#143326;--ink:#e6f2ea;--mute:#93b3a2;--line:#1f3f30;--accent:#5fd38d;--slab:#e9c46a;--up:#6be29a;--down:#ff8a7a}
+:root{color-scheme:dark;--ink:#e6f2ea;--line:#1f3f30;--bg:#0b1d15;--panel:#112a1f;--card:#143326;--ink:#e6f2ea;--mute:#93b3a2;--line:#1f3f30;--accent:#5fd38d;--slab:#e9c46a;--up:#6be29a;--down:#ff8a7a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px}header{background:var(--panel);border-bottom:1px solid var(--line);padding:14px 0}
 h1{font-size:20px;margin:0}h2{font-size:17px;margin:28px 0 6px}h3{font-size:14px;margin:0 0 6px}a{color:var(--accent)}
@@ -26,8 +33,9 @@ th:first-child,td:first-child{text-align:left}th{color:var(--mute);font-weight:6
 .leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute)}.leg i{display:inline-block;width:12px;height:3px;vertical-align:middle;margin-right:5px}
 .note{background:var(--panel);border-left:3px solid var(--slab);padding:8px 12px;margin:8px 0;font-size:13px}
 </style></head><body>
+__LOCK__
 <header><div class="wrap"><h1>US online revenue: state data vs reported</h1>
-<div class="mute small">DraftKings, Flutter (FanDuel) and Rush Street Interactive · <a href="../">← state tracker</a> · <a href="model.json">model.json</a> · <a href="reported.csv">reported revenue CSV</a></div></div></header>
+<div class="mute small">DraftKings, Flutter (FanDuel) and Rush Street Interactive · <a href="../__STATE__/">← state tracker</a> · <a href="#" id="dlModel">model.json</a> · <a href="#" id="dlRep">reported revenue CSV</a></div></div></header>
 <main class="wrap">
 
 <h2 id="est">Estimate for <span id="curq"></span></h2>
@@ -69,7 +77,7 @@ const NOTES=[
 const $=s=>document.querySelector(s),M=v=>v==null?"–":"$"+(v/1e6).toFixed(0)+"M",P=v=>v==null?"–":(v>=0?"+":"")+(v*100).toFixed(1)+"%",esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const NAME={DKNG:"DraftKings",FLUT:"Flutter (FanDuel US)",RSI:"Rush Street"},PROD={igaming:"iGaming",osb:"Sportsbook",online:"Online total"};
 let D,R,sel=null;
-Promise.all([fetch("model.json").then(r=>r.json()),fetch("reported.csv").then(r=>r.text())]).then(([d,csv])=>{D=d;R=parseCSV(csv);draw()});
+PAGE_LOCK.data().then(x=>{D=x.model;R=parseCSV(x.reported_csv);draw();$("#dlModel").onclick=e=>{e.preventDefault();PAGE_LOCK.saveText("model.json",JSON.stringify(x.model,null,1),"application/json")};$("#dlRep").onclick=e=>{e.preventDefault();PAGE_LOCK.saveText("reported.csv",x.reported_csv,"text/csv")}});
 function parseCSV(t){const L=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==","){row.push(f);f=""}else if(c=="\n"){row.push(f);L.push(row);row=[];f=""}else if(c!="\r")f+=c}if(f||row.length){row.push(f);L.push(row)}const h=L.shift();return L.filter(r=>r.length==h.length).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]])))}
 function lineChart(el,qs,series,o={}){const W=1100,H=o.h||260,l=60,r=10,t=10,b=26;let vals=series.flatMap(s=>s.v).filter(v=>v!=null);let mx=Math.max(...vals),mn=o.zero===false?Math.min(...vals):0;if(o.zero===false){const p=(mx-mn)*.1;mx+=p;mn-=p}
 const x=i=>l+(W-l-r)*(qs.length<2?.5:i/(qs.length-1)),y=v=>t+(H-t-b)*(1-(v-mn)/(mx-mn||1));let g="";for(let k=0;k<=4;k++){const v=mn+(mx-mn)*k/4;g+=`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="#1f3f30"/><text x="${l-6}" y="${y(v)+4}" text-anchor="end">${o.fmt?o.fmt(v):(v/1e6).toFixed(0)}</text>`}
@@ -108,11 +116,13 @@ $("#srctab").innerHTML=`<tr><th>Company</th><th>Quarter</th><th>Line item (as pr
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    shutil.copy(os.path.join(HERE, "data", "model.json"), os.path.join(OUT, "model.json"))
-    shutil.copy(os.path.join(HERE, "data", "reported.csv"), os.path.join(OUT, "reported.csv"))
+    page = (PAGE.replace("__HEAD__", pagecrypt.HEAD_META).replace("__LOCK__", pagecrypt.lock_html("usrevDashKey"))
+            .replace("__STATE__", STATE_DIR))
     with open(os.path.join(OUT, "index.html"), "w") as f:
-        f.write(PAGE)
-    print("wrote", OUT)
+        f.write(page)
+    data = {"model": json.load(open(os.path.join(HERE, "data", "model.json"))),
+            "reported_csv": open(os.path.join(HERE, "data", "reported.csv"), encoding="utf-8", newline="").read()}
+    print("encrypted page data written:", pagecrypt.publish(OUT, data))
 
 
 if __name__ == "__main__":

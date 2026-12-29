@@ -21,7 +21,7 @@ publishes no online/retail split), "igaming" (retail-only sportsbook figures are
 import csv
 import json
 import os
-import shutil
+import re
 from collections import defaultdict
 from datetime import date
 
@@ -32,8 +32,12 @@ from tracker.weekly import basis
 HERE = os.path.dirname(os.path.abspath(__file__))
 METRICS = ["handle", "ggr", "ngr", "promo", "tax"]
 
-# where the standalone page links its downloads; the Pages copy uses its own downloads/ folder
+# where the standalone page links its downloads; the Pages copy serves encrypted copies instead
 RAW = "https://github.com/yager2/sports-volume/raw/main/state-gaming-tracker/"
+XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+# GitHub Pages folders (docs/<folder>/), hard to guess on purpose; the pages ask for a passcode
+PAGE_DIR = "state-lt84go1aygvj"
+USREV_DIR = "usrev-dcd0uqctkgth"   # the US revenue model page (us-revenue/build_page.py)
 
 
 def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
@@ -193,23 +197,41 @@ def build(long_csv=os.path.join(HERE, "data", "all_states_long.csv"),
     standalone = page.replace("<script>\n{", inline + "\n{", 1)
     with open(os.path.join(HERE, "state_gaming_dashboard.html"), "w", encoding="utf-8") as f:
         f.write(standalone)
-    # GitHub Pages copy at the repository root (Settings > Pages > folder /docs).
+    # GitHub Pages copy, behind a passcode in a hard-to-guess folder (see tracker/pagecrypt.py).
+    # Only the page itself and encrypted files go there: never the data in the clear.
     docs = os.path.join(os.path.dirname(HERE), "docs")
     if os.path.isdir(docs):
-        # Downloads served from the site itself: browsers ignore "download" on links to
-        # another site (the CSV opened as text, and phones often wouldn't save either file).
-        dl = os.path.join(docs, "downloads")
-        os.makedirs(dl, exist_ok=True)
-        for src in (os.path.join(HERE, "state_gaming_tracker.xlsx"), long_csv):
-            if os.path.exists(src):
-                shutil.copyfile(src, os.path.join(dl, os.path.basename(src)))
-        page = page.replace(RAW + "state_gaming_tracker.xlsx", "downloads/state_gaming_tracker.xlsx")
-        page = page.replace(RAW + "data/all_states_long.csv", "downloads/all_states_long.csv")
-        with open(os.path.join(docs, "index.html"), "w", encoding="utf-8") as f:
-            f.write(page)
-        with open(os.path.join(docs, "data.json"), "w", encoding="utf-8") as f:
-            f.write(blob)
+        publish_pages(page, data, long_csv, os.path.join(docs, PAGE_DIR))
     return out
+
+
+def publish_pages(page, data, long_csv, page_dir):
+    from tracker import pagecrypt
+    os.makedirs(page_dir, exist_ok=True)
+    head = page.index("<title>")
+    page = (page[:head] + pagecrypt.HEAD_META + "<title>Dashboard</title>"
+            + page[page.index("</title>") + len("</title>"):])
+    page = re.sub(r'<meta name="claude:search"[^>]*>\n?', "", page)
+    page = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + pagecrypt.lock_html("stateDashKey"), page, count=1)
+    load = 'fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})'
+    assert page.count(load) == 1, "data loading line changed in site/index.html"
+    page = page.replace(load, "PAGE_LOCK.data()")
+    for name, mime in (("state_gaming_tracker.xlsx", XLSX), ("data/all_states_long.csv", "text/csv")):
+        a = f'<a href="{RAW}{name}" download'
+        assert page.count(a) == 1, "download link changed in site/index.html: " + name
+        page = page.replace(a, f'<a href="#" data-enc="{os.path.basename(name)}" data-mime="{mime}"')
+    page = page.replace('href="us-revenue/"', f'href="../{USREV_DIR}/"')
+    with open(os.path.join(page_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(page)
+    files = {}
+    xlsx = os.path.join(HERE, "state_gaming_tracker.xlsx")
+    if os.path.exists(xlsx):
+        raw = open(xlsx, "rb").read()
+        files["state_gaming_tracker.xlsx"] = (raw, pagecrypt.xlsx_fingerprint_source(raw))
+    if os.path.exists(long_csv):
+        raw = open(long_csv, "rb").read()
+        files["all_states_long.csv"] = (raw, None)
+    print("encrypted page data written:", pagecrypt.publish(page_dir, data, files))
 
 
 if __name__ == "__main__":
