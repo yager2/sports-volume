@@ -1,0 +1,35 @@
+[
+ {
+  "kickoff_utc": "2026-12-25T18:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 16,
+  "away": "GB",
+  "home": "CHI",
+  "away_score": 19,
+  "home_score": 21,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-25T21:30Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 16,
+  "away": "BUF",
+  "home": "DEN",
+  "away_score": 24,
+  "home_score": 20,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-26T01:15Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 16,
+  "away": "LAR",
+  "home": "SEA",
+  "away_score": 13,
+  "home_score": 20,
+  "final": true
+ }
+]

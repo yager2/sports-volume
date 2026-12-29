@@ -1,0 +1,24 @@
+[
+ {
+  "kickoff_utc": "2026-12-26T21:30Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 16,
+  "away": "CIN",
+  "home": "IND",
+  "away_score": 41,
+  "home_score": 23,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-27T01:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 16,
+  "away": "WSH",
+  "home": "MIN",
+  "away_score": 17,
+  "home_score": 10,
+  "final": true
+ }
+]

@@ -1,6 +1,6 @@
 # NY weekly mobile sports betting
 
-Live page: `docs/ny/` on GitHub Pages (`<pages-url>/ny/`).
+Live page: `docs/ny-bqypxs9jzbil/` on GitHub Pages (`<pages-url>/ny-bqypxs9jzbil/`), passcode-protected (see below).
 
 ![preview](preview.png)
 
@@ -16,7 +16,7 @@ Operator rows add up to the statewide file for every week (checked on each build
 once a minute every operator file still missing the newest week (HEAD requests with a
 cache-busting query, since the site's Cloudflare cache holds the links 15 min and the
 files up to a day); the first minute of each run re-downloads every file, which also
-picks up revised or late weeks. When a file changes it rewrites `docs/ny/data.json` and
+picks up revised or late weeks. When a file changes it rewrites the dashboard's encrypted data file and
 pushes; Pages republishes in ~1 minute. Outside the window it makes no requests.
 
 GitHub stops a job after 6 hours, so each run lasts ~5h35m and starts the next (about a
@@ -37,6 +37,32 @@ alerted, the next Wednesday at 5am CT.
 Definitions: hold = GGR / handle. "LY" = the week ending 364 days earlier (same
 weekday alignment). Index = this week / LY week × 100. Share = operator / statewide.
 Mobile only; retail sportsbooks are inside each casino's report.
+
+## Passcode
+
+The page sits in a hard-to-guess folder, is marked `noindex`, and its data file
+(`data.enc.json`) is encrypted (AES-256-GCM, key from PBKDF2-SHA256 with 600,000
+rounds) with the passcode saved in the `NY_DASH_PASSWORD` repository secret. The
+watcher never writes the data unencrypted; without the secret it skips the page.
+Visitors type the passcode once per browser.
+
+To change the passcode: update the `NY_DASH_PASSWORD` secret, then start the
+`ny-weekly` workflow (Actions > ny-weekly > Run workflow). Its first step re-encrypts
+the data, and browsers holding the old passcode are asked for the new one.
+
+Note: the repo is public, so the folder name and the raw CSV (`ny-weekly/data/`, public
+NY data) are visible on GitHub. The passcode protects the dashboard itself.
+
+## Wrong files from NY
+
+NY's links sometimes point at the wrong report (theScore's link served the statewide
+file; on Dec 24, 2026 the statewide link served the retail casino report). The
+watcher rejects a file whose name marks another report (commercial / casino / video
+gaming / monthly), that would change 3+ weeks already on file by over 1%, or (for an
+operator) that equals the statewide figures. It keeps the history, sends a one-time
+alert, and fills the gap: a missing operator = statewide minus the others; a missing
+statewide = the sum of the operators. Placeholder rows ($0 weeks NY adds for the rest
+of the fiscal year, or weeks that haven't ended) are ignored.
 
 ## Alerts (phone push + email)
 

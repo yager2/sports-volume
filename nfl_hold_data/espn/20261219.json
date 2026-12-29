@@ -1,0 +1,24 @@
+[
+ {
+  "kickoff_utc": "2026-12-19T22:00Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 15,
+  "away": "SEA",
+  "home": "PHI",
+  "away_score": 25,
+  "home_score": 17,
+  "final": true
+ },
+ {
+  "kickoff_utc": "2026-12-20T01:20Z",
+  "season": 2026,
+  "season_type": "reg",
+  "week": 15,
+  "away": "CHI",
+  "home": "BUF",
+  "away_score": 28,
+  "home_score": 34,
+  "final": true
+ }
+]
