@@ -123,8 +123,8 @@ jobs:
         env:
           NY_DASH_PASSWORD: ${{ secrets.NY_DASH_PASSWORD }}   # dashboard passcode; the Pages data is encrypted with it
 
-      - name: US revenue page (encrypted data)
-        run: python us-revenue/build_page.py
+      - name: US revenue model (state panel, backtest, current-quarter estimate, encrypted page)
+        run: python us-revenue/refresh.py
         continue-on-error: true
         env:
           NY_DASH_PASSWORD: ${{ secrets.NY_DASH_PASSWORD }}
@@ -135,7 +135,8 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add state-gaming-tracker/data state-gaming-tracker/site state-gaming-tracker/state_gaming_dashboard.html \
-                  state-gaming-tracker/state_gaming_tracker.xlsx state-gaming-tracker/SOURCES.md docs
+                  state-gaming-tracker/state_gaming_tracker.xlsx state-gaming-tracker/SOURCES.md docs \
+                  us-revenue/data
           git commit -m "state gaming refresh $(date -u +'%Y-%m-%d %H:%M UTC')" || { echo "nothing to commit"; exit 0; }
           git fetch origin main
           if ! git rebase origin/main; then
