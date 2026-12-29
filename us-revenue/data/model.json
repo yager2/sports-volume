@@ -3385,9 +3385,9 @@
   {
    "ticker": "FLUT",
    "quarter": "2026Q4",
-   "estimate": 1973949666,
-   "range_low": 1851065578,
-   "range_high": 2096833754,
+   "estimate": 1974949666,
+   "range_low": 1852065578,
+   "range_high": 2097833754,
    "parts": [
     {
      "label": "Sportsbook (state data)",
@@ -3405,14 +3405,14 @@
     },
     {
      "label": "Other revenue (U.S. Other)",
-     "amount": 125000000,
+     "amount": 126000000,
      "kind": "input",
      "applies_to": "other",
      "note": "User estimate, 29 Dec 2026"
     }
    ],
    "sportsbook_net": 1215007172,
-   "other": 125000000,
+   "other": 126000000,
    "last_year": {
     "osb": 1497000000.0,
     "igaming": 586000000.0,
