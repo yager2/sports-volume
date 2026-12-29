@@ -1,0 +1,4 @@
+ticker,quarter,item,amount,applies_to,note
+DKNG,2026Q4,"Other revenue (DFS, Jackpocket lottery, other)",140000000,other,"User estimate, 29 Dec 2026"
+DKNG,2026Q4,Prediction markets contra-revenue,-25000000,osb,"User estimate, 29 Dec 2026; DraftKings reports prediction markets inside Sports revenue from Q2 2026"
+FLUT,2026Q4,Other revenue (U.S. Other),125000000,other,"User estimate, 29 Dec 2026"

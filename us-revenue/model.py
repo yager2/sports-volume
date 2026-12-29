@@ -163,6 +163,40 @@ def fill_quarter(q, mon, kal, fits):
     return out
 
 
+def company_totals(cur, current, rep):
+    """Total US revenue for the current quarter: the state-based sportsbook and iGaming
+    estimates plus the hand-entered items in data/adjustments.csv (other revenue, contra-revenue).
+    The range covers the state-based parts only (sportsbook and iGaming ranges combined)."""
+    adj = []
+    p = os.path.join(DATA, "adjustments.csv")
+    if os.path.exists(p):
+        adj = [r for r in csv.DictReader(open(p, newline="")) if r["quarter"] == cur]
+    by = {(c["ticker"], c["product"]): c for c in current if c.get("estimate_final")}
+    out = []
+    for t in TICKERS:
+        a = [r for r in adj if r["ticker"] == t]
+        if (t, "osb") not in by or (t, "igaming") not in by or not a:
+            continue
+        sb, ig = by[(t, "osb")], by[(t, "igaming")]
+        parts = [{"label": "Sportsbook (state data)", "amount": sb["estimate_final"], "kind": "state",
+                  "low": sb["range_low"], "high": sb["range_high"]},
+                 {"label": "iGaming (state data)", "amount": ig["estimate_final"], "kind": "state",
+                  "low": ig["range_low"], "high": ig["range_high"]}]
+        for r in a:
+            parts.append({"label": r["item"], "amount": round(float(r["amount"])), "kind": "input",
+                          "applies_to": r["applies_to"], "note": r["note"]})
+        est = sum(x["amount"] for x in parts)
+        spread = sum(((x["high"] - x["low"]) / 2) ** 2 for x in parts if x["kind"] == "state") ** .5
+        ly = quarters_before(cur, 4)[-1]
+        lyv = {k: float(rep[(t, ly, k)]["revenue"]) for k in ("osb", "igaming", "other", "total") if (t, ly, k) in rep}
+        out.append({"ticker": t, "quarter": cur, "estimate": est, "range_low": round(est - spread),
+                    "range_high": round(est + spread), "parts": parts,
+                    "sportsbook_net": sb["estimate_final"] + sum(x["amount"] for x in parts if x.get("applies_to") == "osb"),
+                    "other": sum(x["amount"] for x in parts if x.get("applies_to") == "other"),
+                    "last_year": lyv, "last_year_quarter": ly})
+    return out
+
+
 def main():
     si, mon, rep, kal = load()
     fits, _, _ = kalshi_fit(mon, kal)
@@ -255,7 +289,8 @@ def main():
         if c["estimate_final"] and c["range_pct"] is not None:
             c["range_low"] = round(c["estimate_final"] * (1 - c["range_pct"]))
             c["range_high"] = round(c["estimate_final"] * (1 + c["range_pct"]))
-    out = {"rows": rows, "current": current, "kalshi_fit": fits,
+    totals = company_totals(cur, current, rep)
+    out = {"rows": rows, "current": current, "totals": totals, "kalshi_fit": fits,
            "kalshi_month": {m: v for m, v in sorted(kal.items())}}
     with open(os.path.join(DATA, "model.json"), "w") as f:
         json.dump(out, f, indent=1)

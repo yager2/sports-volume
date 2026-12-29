@@ -3335,6 +3335,93 @@
    "range_high": 307961252
   }
  ],
+ "totals": [
+  {
+   "ticker": "DKNG",
+   "quarter": "2026Q4",
+   "estimate": 1744895253,
+   "range_low": 1617502850,
+   "range_high": 1872287656,
+   "parts": [
+    {
+     "label": "Sportsbook (state data)",
+     "amount": 1072511886,
+     "kind": "state",
+     "low": 946456478,
+     "high": 1198567294
+    },
+    {
+     "label": "iGaming (state data)",
+     "amount": 557383367,
+     "kind": "state",
+     "low": 538975262,
+     "high": 575791472
+    },
+    {
+     "label": "Other revenue (DFS, Jackpocket lottery, other)",
+     "amount": 140000000,
+     "kind": "input",
+     "applies_to": "other",
+     "note": "User estimate, 29 Dec 2026"
+    },
+    {
+     "label": "Prediction markets contra-revenue",
+     "amount": -25000000,
+     "kind": "input",
+     "applies_to": "osb",
+     "note": "User estimate, 29 Dec 2026; DraftKings reports prediction markets inside Sports revenue from Q2 2026"
+    }
+   ],
+   "sportsbook_net": 1047511886,
+   "other": 140000000,
+   "last_year": {
+    "osb": 1351143000.0,
+    "igaming": 500182000.0,
+    "other": 137868000.0,
+    "total": 1989193000.0
+   },
+   "last_year_quarter": "2025Q4"
+  },
+  {
+   "ticker": "FLUT",
+   "quarter": "2026Q4",
+   "estimate": 1973949666,
+   "range_low": 1851065578,
+   "range_high": 2096833754,
+   "parts": [
+    {
+     "label": "Sportsbook (state data)",
+     "amount": 1215007172,
+     "kind": "state",
+     "low": 1093116751,
+     "high": 1336897593
+    },
+    {
+     "label": "iGaming (state data)",
+     "amount": 633942494,
+     "kind": "state",
+     "low": 618346844,
+     "high": 649538144
+    },
+    {
+     "label": "Other revenue (U.S. Other)",
+     "amount": 125000000,
+     "kind": "input",
+     "applies_to": "other",
+     "note": "User estimate, 29 Dec 2026"
+    }
+   ],
+   "sportsbook_net": 1215007172,
+   "other": 125000000,
+   "last_year": {
+    "osb": 1497000000.0,
+    "igaming": 586000000.0,
+    "other": 59000000.0,
+    "total": 2142000000.0
+   },
+   "last_year_quarter": "2025Q4"
+  }
+ ],
  "kalshi_fit": {
   "DKNG": {
    "a": 0.06337650456568494,

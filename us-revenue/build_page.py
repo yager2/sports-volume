@@ -32,37 +32,30 @@ th:first-child,td:first-child{text-align:left}th{color:var(--mute);font-weight:6
 .up{color:var(--up)}.down{color:var(--down)}svg text{fill:var(--mute);font-size:11px}
 .leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute)}.leg i{display:inline-block;width:12px;height:3px;vertical-align:middle;margin-right:5px}
 .note{background:var(--panel);border-left:3px solid var(--slab);padding:8px 12px;margin:8px 0;font-size:13px}
+.co{border-left:4px solid var(--c);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 10%,transparent),transparent 40%);border-radius:10px;padding:4px 16px 16px;margin:22px 0}
+.co h2{display:flex;align-items:center;gap:10px}.dot{width:12px;height:12px;border-radius:50%;background:var(--c);display:inline-block}
+.co .card{border-top:3px solid var(--c)}.co .card.tot{background:color-mix(in srgb,var(--c) 18%,var(--card))}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.nav a{text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:3px 12px;font-size:13px}
+.nav a.cc{border-color:var(--c);background:color-mix(in srgb,var(--c) 22%,transparent)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:12px}
+tr.cr td:first-child{border-left:4px solid var(--c);padding-left:8px;font-weight:600}
+.inp{color:var(--slab)}.chip{font-size:11px;border:1px solid var(--line);border-radius:10px;padding:0 6px;color:var(--mute)}
+details summary{cursor:pointer;margin:6px 0}
 </style></head><body>
 __LOCK__
 <header><div class="wrap"><h1>US online revenue: state data vs reported</h1>
-<div class="mute small">DraftKings, Flutter (FanDuel) and Rush Street Interactive · <a href="../__STATE__/">← state tracker</a> · <a href="#" id="dlModel">model.json</a> · <a href="#" id="dlRep">reported revenue CSV</a></div></div></header>
+<div class="mute small">Estimates from state regulator data, checked against what the companies report to the SEC · <a href="../__STATE__/">← state tracker</a> · <a href="#" id="dlModel">model.json</a> · <a href="#" id="dlRep">reported revenue CSV</a></div>
+<nav class="nav" id="nav"></nav></div></header>
 <main class="wrap">
-
-<h2 id="est">Estimate for <span id="curq"></span></h2>
+<h2>Estimate for <span id="curq"></span> at a glance</h2>
 <div class="mute small" id="estnote"></div>
-<div class="grid" id="tiles"></div>
-<h3 style="margin-top:14px">Where the estimate comes from, by month (state GGR, $M)</h3>
-<div class="scroll"><table id="mtab"></table></div>
-
-<h2 id="bt">How close state data gets to reported revenue</h2>
-<div class="mute small">Each quarter: company GGR added up across the states it operates in, then multiplied by the revenue ÷ GGR ratio of earlier quarters (only quarters already reported before that one). The gap to what the company then reported is the out-of-sample error.</div>
-<div class="tabs" id="btabs"></div>
-<div class="leg"><span><i style="background:#5fd38d"></i>Reported revenue</span><span><i style="background:#e9c46a"></i>Estimate (state GGR × prior ratio)</span><span><i style="background:#93b3a2"></i>State GGR</span></div>
-<div id="btchart"></div>
-<div class="leg"><span><i style="background:#7fb8ff"></i>Revenue ÷ state GGR</span></div>
-<div id="ratiochart"></div>
-<div class="scroll"><table id="bttab"></table></div>
-
-<h2 id="err">Error summary</h2>
-<div class="scroll"><table id="errtab"></table></div>
-
+<div class="scroll"><table id="glance"></table></div>
+<div id="cos"></div>
 <h2 id="kal">Kalshi hold vs sportsbook hold</h2>
-<div class="mute small">Each dot is a month: Kalshi straight hold (your file, kalshi_hold_monthly.csv) against the company's sportsbook hold in the states that report handle by operator. The line is what the model uses for months states haven't published yet.</div>
+<div class="mute small">Each dot is a month: Kalshi straight hold (kalshi_hold_monthly.csv) against the company's sportsbook hold in states that report handle by operator. The line is what the model uses for months states haven't published yet.</div>
 <div class="grid" id="kalgrid"></div>
-
 <h2 id="src">Sources: reported revenue</h2>
-<details><summary class="mute">Every reported figure used, with a link to the SEC filing it came from (click to open)</summary><div class="scroll"><table id="srctab"></table></div></details>
-
+<div id="srcs"></div>
 <h2 id="how">Method and caveats</h2>
 <div id="notes"></div>
 </main>
@@ -72,44 +65,61 @@ const NOTES=[
 "<b>Reported side.</b> DraftKings: Sportsbook / iGaming revenue (company-wide, includes Ontario; 'Sports' from 2026 also includes retail and prediction markets). Flutter: US segment Sportsbook / iGaming (iGaming includes poker; PokerStars US is in International during 2024–Mar 2026). Rush Street: no casino/sports split is reported, so it is compared on total 'United States and Canada' revenue (includes Ontario and retail).",
 "<b>Why revenue is below GGR.</b> Reported revenue is after promotional credits and (for iGaming) some state taxes are netted differently, and excludes Ontario on the state side. The ratio captures all of that; it moves slowly, so last year's ratio predicts this year's well.",
 "<b>Current quarter.</b> Months states have published are used as reported. Missing months: the average of the last two published months × how that month compared with those two months a year and two years earlier (handle for sportsbook, GGR for casino). For sportsbook the hold is then swapped for the Kalshi-implied hold of the month (fit line above). Hide-one-month tests: casino months land within about 4–5%; sportsbook months within about 17% with the Kalshi hold vs 20–22% without it.",
+"<b>Your inputs.</b> Other revenue and prediction-market contra-revenue for the current quarter are typed in by hand (us-revenue/data/adjustments.csv) and shown in yellow; they are added to the state-based sportsbook and iGaming estimates to give total US revenue. The range covers the state-based parts only.",
 "<b>Range.</b> Combines the backtest error of the revenue ratio with the error of the estimated months (weighted by how much of the quarter is estimated).",
 "<b>Checks and gaps.</b> Flutter: 2024 and 2025 quarters add exactly to the full-year US figures in the FY2025 10-K; Q4 2023 is that 10-K's FY2023 column minus Q1–Q3 2023, and its total ($1,408M) matches the Q4 2024 earnings release. Flutter 2022 quarters are not on EDGAR (it filed in the US only from 2024). Rush Street: every year's Q1–Q3 add exactly to the nine-month figure printed in that year's Q3 10-Q; Q4s are not used because the annual geographic split could not be read. DraftKings: 2023–2025 from the quarterly tables in its 10-Ks; Q1 2026 read word for word; from Q2 2026 'Sports' includes prediction markets (moved from Other), which state data does not cover. Ontario is in reported revenue but not in state data."];
-const $=s=>document.querySelector(s),M=v=>v==null?"–":"$"+(v/1e6).toFixed(0)+"M",P=v=>v==null?"–":(v>=0?"+":"")+(v*100).toFixed(1)+"%",esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const NAME={DKNG:"DraftKings",FLUT:"Flutter (FanDuel US)",RSI:"Rush Street"},PROD={igaming:"iGaming",osb:"Sportsbook",online:"Online total"};
-let D,R,sel=null;
+const $=s=>document.querySelector(s),M=v=>v==null?"–":(v<0?"−$":"$")+Math.round(Math.abs(v/1e6)).toLocaleString("en-US")+"M",P=v=>v==null?"–":(v>=0?"+":"")+(v*100).toFixed(1)+"%",esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CO={DKNG:{n:"DraftKings",c:"#53b83a"},FLUT:{n:"FanDuel (Flutter US)",c:"#1e8fff"},RSI:{n:"Rush Street (BetRivers)",c:"#9b6bff"}};
+const NAME=Object.fromEntries(Object.entries(CO).map(([k,v])=>[k,v.n])),PROD={igaming:"iGaming",osb:"Sportsbook",online:"Online total"};
+let D,R;
 PAGE_LOCK.data().then(x=>{D=x.model;R=parseCSV(x.reported_csv);draw();$("#dlModel").onclick=e=>{e.preventDefault();PAGE_LOCK.saveText("model.json",JSON.stringify(x.model,null,1),"application/json")};$("#dlRep").onclick=e=>{e.preventDefault();PAGE_LOCK.saveText("reported.csv",x.reported_csv,"text/csv")}});
 function parseCSV(t){const L=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==","){row.push(f);f=""}else if(c=="\n"){row.push(f);L.push(row);row=[];f=""}else if(c!="\r")f+=c}if(f||row.length){row.push(f);L.push(row)}const h=L.shift();return L.filter(r=>r.length==h.length).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]])))}
-function lineChart(el,qs,series,o={}){const W=1100,H=o.h||260,l=60,r=10,t=10,b=26;let vals=series.flatMap(s=>s.v).filter(v=>v!=null);let mx=Math.max(...vals),mn=o.zero===false?Math.min(...vals):0;if(o.zero===false){const p=(mx-mn)*.1;mx+=p;mn-=p}
+function lineChart(el,qs,series,o={}){const W=o.w||1100,H=o.h||260,l=60,r=10,t=10,b=26;let vals=series.flatMap(s=>s.v).filter(v=>v!=null);let mx=Math.max(...vals),mn=o.zero===false?Math.min(...vals):0;if(o.zero===false){const p=(mx-mn)*.1;mx+=p;mn-=p}
 const x=i=>l+(W-l-r)*(qs.length<2?.5:i/(qs.length-1)),y=v=>t+(H-t-b)*(1-(v-mn)/(mx-mn||1));let g="";for(let k=0;k<=4;k++){const v=mn+(mx-mn)*k/4;g+=`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="#1f3f30"/><text x="${l-6}" y="${y(v)+4}" text-anchor="end">${o.fmt?o.fmt(v):(v/1e6).toFixed(0)}</text>`}
-qs.forEach((q,i)=>{if(qs.length<14||i%2==0)g+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${q.replace("Q"," Q")}</text>`});
+qs.forEach((q,i)=>{if(qs.length<(o.w?8:14)||i%(o.w?3:2)==0)g+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${q.replace("Q"," Q")}</text>`});
 for(const s of series){let d="",pen=false;s.v.forEach((v,i)=>{if(v==null){pen=false;return}d+=(pen?"L":"M")+x(i)+","+y(v);pen=true});g+=`<path d="${d}" fill="none" stroke="${s.c}" stroke-width="${s.w||2}" ${s.dash?'stroke-dasharray="5 4"':""}/>`;s.v.forEach((v,i)=>{if(v!=null)g+=`<circle cx="${x(i)}" cy="${y(v)}" r="${s.r||2.5}" fill="${s.c}"><title>${qs[i]} ${s.n}: ${o.fmt?o.fmt(v):M(v)}</title></circle>`})}
 el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
-function draw(){const cur=D.current[0].quarter;$("#curq").textContent=cur.replace("Q"," Q");
-$("#estnote").innerHTML=`Months already published by states are used as reported; the rest are estimated (see method). Latest Kalshi month: ${Object.keys(D.kalshi_month).slice(-1)[0]} straight hold ${(Object.values(D.kalshi_month).slice(-1)[0]*100).toFixed(2)}%.`;
-const C=D.current.filter(c=>c.estimate_final);
-$("#tiles").innerHTML=C.map(c=>`<div class="card"><h3>${NAME[c.ticker]} · ${PROD[c.product]}</h3><div class="big">${M(c.estimate_final)}</div><div class="rng small">range ${M(c.range_low)} – ${M(c.range_high)} (±${(c.range_pct*100).toFixed(1)}%)</div>
-<div class="small mute">State GGR ${M(c.state_ggr)} (${Math.round(c.estimated_part/c.state_ggr*100)}% estimated) × ${c.ratio_used.toFixed(3)} (${c.method}; backtest error ${(c.mape_used*100).toFixed(1)}%)</div>${yoy(c)}</div>`).join("");
-const ms=[...new Set(C.flatMap(c=>Object.keys(c.months)))].sort();
-$("#mtab").innerHTML=`<tr><th>Company · product</th>${ms.map(m=>`<th>${m}</th>`).join("")}<th>Quarter</th></tr>`+C.filter(c=>c.product!="online"||c.ticker=="RSI").map(c=>`<tr><td>${NAME[c.ticker]} · ${PROD[c.product]}</td>${ms.map(m=>{const e=c.est_months[m]>0;return`<td class="${e?"rng":""}" title="${e?"estimated":"published by states"}">${M(c.months[m])}${e?" est":""}</td>`}).join("")}<td>${M(c.state_ggr)}</td></tr>`).join("");
-const keys=[...new Set(D.rows.filter(r=>r.reported).map(r=>r.ticker+"|"+r.product))];sel=sel||keys[0];
-$("#btabs").innerHTML=keys.map(k=>{const[t,p]=k.split("|");return`<button class="${k==sel?"on":""}" data-k="${k}">${NAME[t]} · ${PROD[p]}</button>`}).join("");
-document.querySelectorAll("#btabs button").forEach(b=>b.onclick=()=>{sel=b.dataset.k;draw()});drawBT();drawErr();drawKal();drawSrc();$("#notes").innerHTML=NOTES.map(n=>`<div class="note">${n}</div>`).join("")}
-function yoy(c){const ly=c.quarter.replace(/^(\d{4})/,y=>y-1),r=D.rows.find(x=>x.ticker==c.ticker&&x.product==c.product&&x.quarter==ly);return r&&r.reported?`<div class="small">vs ${ly.replace("Q"," Q")} reported ${M(r.reported)}: <span class="${c.estimate_final>=r.reported?"up":"down"}">${P(c.estimate_final/r.reported-1)}</span></div>`:""}
-function drawBT(){const[t,p]=sel.split("|");const rows=D.rows.filter(r=>r.ticker==t&&r.product==p);const cur=D.current.find(c=>c.ticker==t&&c.product==p);const qs=rows.map(r=>r.quarter);
-const est=rows.map(r=>{const m=r.error_seasonal!=null&&cur&&cur.method.startsWith("same")?r.estimate_seasonal:r.estimate;return m});if(cur){const i=qs.indexOf(cur.quarter);if(i>=0)est[i]=cur.estimate_final}
-const ggr=rows.map((r,i)=>cur&&r.quarter==cur.quarter?cur.state_ggr:r.state_ggr);
-lineChart($("#btchart"),qs,[{n:"State GGR",v:ggr,c:"#93b3a2",w:1.5,dash:1},{n:"Reported",v:rows.map(r=>r.reported),c:"#5fd38d",w:2.5,r:3.5},{n:"Estimate",v:est,c:"#e9c46a"}]);
-lineChart($("#ratiochart"),qs,[{n:"Ratio",v:rows.map(r=>r.ratio),c:"#7fb8ff"}],{h:150,zero:false,fmt:v=>v.toFixed(2)});
-$("#bttab").innerHTML=`<tr><th>Quarter</th><th>State GGR</th><th title="share of GGR from states reporting the company directly / from share estimates / back-filled">direct · share · back-filled</th><th>Reported</th><th>Ratio</th><th>Estimate (4Q avg)</th><th>Error</th><th>Estimate (same Q LY)</th><th>Error</th><th>Source</th></tr>`+rows.map(r=>{const g=r.state_ggr||1,src=r.source?`<a href="${esc(r.source)}" target="_blank" rel="noopener">filing</a>`:"";return`<tr><td>${r.quarter}</td><td>${M(r.state_ggr)}</td><td class="mute">${Math.round(r.ggr_direct/g*100)} · ${Math.round(r.ggr_share/g*100)} · ${Math.round(r.ggr_backcast/g*100)}%</td><td>${M(r.reported)}</td><td>${r.ratio?r.ratio.toFixed(3):"–"}</td><td>${M(r.estimate)}</td><td class="${cls(r.error)}">${P(r.error)}</td><td>${M(r.estimate_seasonal)}</td><td class="${cls(r.error_seasonal)}">${P(r.error_seasonal)}</td><td>${src}</td></tr>`}).reverse().join("")}
 const cls=e=>e==null?"":Math.abs(e)<.05?"up":Math.abs(e)>.1?"down":"";
-function drawErr(){const keys=[...new Set(D.rows.filter(r=>r.error!=null).map(r=>r.ticker+"|"+r.product))];const mean=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
-$("#errtab").innerHTML=`<tr><th>Company · product</th><th>Quarters tested</th><th>Mean abs error (4Q avg ratio)</th><th>Mean abs error (same Q last year)</th><th>Within 5%</th><th>Worst quarter</th></tr>`+keys.map(k=>{const[t,p]=k.split("|"),r=D.rows.filter(x=>x.ticker==t&&x.product==p&&x.error!=null),e=r.map(x=>Math.abs(x.error)),s=D.rows.filter(x=>x.ticker==t&&x.product==p&&x.error_seasonal!=null).map(x=>Math.abs(x.error_seasonal)),w=r.reduce((a,b)=>Math.abs(b.error)>Math.abs(a.error)?b:a);return`<tr><td>${NAME[t]} · ${PROD[p]}</td><td>${r.length}</td><td>${(mean(e)*100).toFixed(1)}%</td><td>${s.length?(mean(s)*100).toFixed(1)+"%":"–"}</td><td>${e.filter(x=>x<.05).length} of ${e.length}</td><td>${w.quarter} (${P(w.error)})</td></tr>`}).join("")}
-function drawKal(){$("#kalgrid").innerHTML=Object.entries(D.kalshi_fit).map(([t,f])=>{const W=360,H=240,l=40,b=28,pts=f.points,xs=pts.map(p=>p[1]),ys=pts.map(p=>p[2]),x0=Math.min(...xs)*.9,x1=Math.max(...xs)*1.05,y0=Math.min(...ys)*.9,y1=Math.max(...ys)*1.05,X=v=>l+(W-l-8)*(v-x0)/(x1-x0),Y=v=>8+(H-8-b)*(1-(v-y0)/(y1-y0));
-let g=`<line x1="${X(x0)}" x2="${X(x1)}" y1="${Y(f.a+f.b*x0)}" y2="${Y(f.a+f.b*x1)}" stroke="#e9c46a" stroke-width="2"/>`;pts.forEach(p=>g+=`<circle cx="${X(p[1])}" cy="${Y(p[2])}" r="4" fill="#5fd38d"><title>${p[0]}: Kalshi ${(p[1]*100).toFixed(2)}%, ${t} ${(p[2]*100).toFixed(1)}%</title></circle>`);
-g+=`<text x="${l}" y="${H-6}">Kalshi straight hold ${(x0*100).toFixed(1)}% → ${(x1*100).toFixed(1)}%</text><text x="4" y="14">${(y1*100).toFixed(0)}%</text><text x="4" y="${H-b}">${(y0*100).toFixed(0)}%</text>`;
-return`<div class="card"><h3>${NAME[t]}</h3><svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg><div class="small mute">book hold = ${(f.a*100).toFixed(1)}% + ${f.b.toFixed(2)} × Kalshi · r = ${f.r.toFixed(2)} · ${f.n} months</div></div>`}).join("")}
-function drawSrc(){const rows=R.filter(r=>r.product!="online").sort((a,b)=>a.ticker.localeCompare(b.ticker)||b.quarter.localeCompare(a.quarter));
-$("#srctab").innerHTML=`<tr><th>Company</th><th>Quarter</th><th>Line item (as printed)</th><th>Revenue</th><th>Filing</th><th>Notes</th></tr>`+rows.map(r=>`<tr><td>${r.ticker}</td><td>${r.quarter}</td><td>${esc(r.line_item)}</td><td>${M(+r.revenue)}</td><td><a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(r.source_url.split("/").pop())}</a></td><td style="text-align:left;white-space:normal" class="small mute">${esc(r.note)}</td></tr>`).join("")}
+const mean=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
+const cur=t=>D.current.filter(c=>c.ticker==t&&c.estimate_final),tot=t=>(D.totals||[]).find(x=>x.ticker==t);
+const ly=(t,p)=>{const q=D.current[0].quarter.replace(/^(\d{4})/,y=>y-1),r=R.find(x=>x.ticker==t&&x.product==p&&x.quarter==q);return r?+r.revenue:null};
+const vs=(v,l)=>l?`<span class="${v>=l?"up":"down"}">${P(v/l-1)}</span>`:"–";
+function draw(){const q=D.current[0].quarter;$("#curq").textContent=q.replace("Q"," Q");
+ const km=Object.keys(D.kalshi_month).slice(-1)[0];
+ $("#estnote").innerHTML=`State-based figures use every month states have published so far; missing months are estimated (yellow). Latest Kalshi month: ${km}, straight hold ${(D.kalshi_month[km]*100).toFixed(2)}%. Yellow amounts are your inputs.`;
+ $("#nav").innerHTML=Object.entries(CO).map(([t,c])=>`<a class="cc" style="--c:${c.c}" href="#co-${t}">${c.n}</a>`).join("")+`<a href="#kal">Kalshi hold</a><a href="#src">Sources</a><a href="#how">Method</a>`;
+ // at a glance: one row per company
+ $("#glance").innerHTML=`<tr><th>Company</th><th>Total US revenue</th><th>Range</th><th>vs ${q.replace(/^(\d{4})/,y=>y-1).replace("Q"," Q")}</th><th>Sportsbook</th><th>iGaming</th><th>Other</th></tr>`+Object.keys(CO).map(t=>{const T=tot(t),c=Object.fromEntries(cur(t).map(x=>[x.product,x]));
+  if(T)return`<tr class="cr" style="--c:${CO[t].c}"><td>${CO[t].n}</td><td><b>${M(T.estimate)}</b></td><td class="mute">${M(T.range_low)} – ${M(T.range_high)}</td><td>${vs(T.estimate,T.last_year.total)}</td><td>${M(T.sportsbook_net)}</td><td>${M(c.igaming&&c.igaming.estimate_final)}</td><td class="inp">${M(T.other)}</td></tr>`;
+  const o=c.online;return o?`<tr class="cr" style="--c:${CO[t].c}"><td>${CO[t].n}</td><td><b>${M(o.estimate_final)}</b> <span class="chip">US + Canada online</span></td><td class="mute">${M(o.range_low)} – ${M(o.range_high)}</td><td>${vs(o.estimate_final,ly(t,"online"))}</td><td colspan="3" class="mute small">Rush Street reports no sportsbook / casino split</td></tr>`:""}).join("");
+ $("#cos").innerHTML=Object.keys(CO).map(section).join("");
+ Object.keys(CO).forEach(t=>prods(t).forEach(p=>drawChart(t,p)));
+ drawKal();drawSrc();$("#notes").innerHTML=NOTES.map(n=>`<div class="note">${n}</div>`).join("")}
+const prods=t=>t=="RSI"?["online"]:["osb","igaming"];
+function section(t){const c=CO[t],T=tot(t),C=Object.fromEntries(cur(t).map(x=>[x.product,x])),q=D.current[0].quarter;
+ let tiles="";
+ if(T){tiles+=`<div class="card tot"><h3>Total US revenue</h3><div class="big">${M(T.estimate)}</div><div class="small mute">range ${M(T.range_low)} – ${M(T.range_high)}</div><div class="small">vs ${T.last_year_quarter.replace("Q"," Q")} reported ${M(T.last_year.total)}: ${vs(T.estimate,T.last_year.total)}</div></div>`}
+ for(const p of prods(t)){const x=C[p];if(!x)continue;const contra=T&&p=="osb"?T.parts.filter(z=>z.applies_to=="osb"):[];const net=x.estimate_final+contra.reduce((a,z)=>a+z.amount,0);
+  tiles+=`<div class="card"><h3>${PROD[p]}</h3><div class="big">${M(contra.length?net:x.estimate_final)}</div><div class="small mute">range ${M(x.range_low+(net-x.estimate_final))} – ${M(x.range_high+(net-x.estimate_final))}</div>${contra.map(z=>`<div class="small inp">incl. ${M(z.amount)} ${esc(z.label.toLowerCase())}</div>`).join("")}<div class="small mute">State GGR ${M(x.state_ggr)} (${Math.round(x.estimated_part/x.state_ggr*100)}% estimated) × ${x.ratio_used.toFixed(3)} (${x.method})</div><div class="small">vs last year ${vs(contra.length?net:x.estimate_final,ly(t,p))}</div></div>`}
+ if(T)tiles+=`<div class="card"><h3>Other revenue</h3><div class="big inp">${M(T.other)}</div><div class="small mute">your input · ${esc(T.parts.filter(z=>z.applies_to=="other").map(z=>z.label).join(", "))}</div><div class="small">vs last year ${M(T.last_year.other)}: ${vs(T.other,T.last_year.other)}</div></div>`;
+ const build=T?`<h3 style="margin-top:14px">How the total adds up</h3><table style="max-width:560px">${T.parts.map(z=>`<tr><td class="${z.kind=="input"?"inp":""}">${esc(z.label)}${z.kind=="input"?' <span class="chip">your input</span>':""}</td><td class="${z.kind=="input"?"inp":""}">${M(z.amount)}</td></tr>`).join("")}<tr><td><b>Total US revenue</b></td><td><b>${M(T.estimate)}</b></td></tr></table>`:"";
+ const ms=[...new Set(Object.values(C).flatMap(x=>Object.keys(x.months)))].sort();
+ const mt=`<h3 style="margin-top:14px">State GGR by month ($M)</h3><div class="scroll"><table><tr><th></th>${ms.map(m=>`<th>${m}</th>`).join("")}<th>Quarter</th></tr>${prods(t).filter(p=>C[p]).map(p=>`<tr><td>${PROD[p]}</td>${ms.map(m=>{const e=C[p].est_months[m]>0;return`<td class="${e?"rng":""}" title="${e?"estimated":"published by states"}">${M(C[p].months[m])}${e?" est":""}</td>`}).join("")}<td>${M(C[p].state_ggr)}</td></tr>`).join("")}</table></div>`;
+ const charts=prods(t).map(p=>{const r=D.rows.filter(x=>x.ticker==t&&x.product==p&&x.error!=null),e=r.map(x=>Math.abs(x.error));
+  return`<div><h3>${PROD[p]}: state estimate vs reported</h3><div class="leg"><span><i style="background:${c.c}"></i>Reported</span><span><i style="background:#e9c46a"></i>Estimate</span><span><i style="background:#93b3a2"></i>State GGR</span></div><div id="ch-${t}-${p}"></div><div class="small mute">Average miss ${e.length?(mean(e)*100).toFixed(1)+"%":"–"} over ${e.length} quarters · within 5% in ${e.filter(x=>x<.05).length}</div>${qtable(t,p)}</div>`}).join("");
+ return`<section class="co" id="co-${t}" style="--c:${c.c}"><h2><span class="dot"></span>${c.n} · ${q.replace("Q"," Q")}</h2><div class="grid">${tiles}</div>${build}${mt}<h3 style="margin-top:18px">Track record</h3><div class="two">${charts}</div></section>`}
+function qtable(t,p){const rows=D.rows.filter(r=>r.ticker==t&&r.product==p);
+ return`<details><summary class="small mute">Quarter by quarter</summary><div class="scroll"><table><tr><th>Quarter</th><th>State GGR</th><th>Reported</th><th>Ratio</th><th>Estimate</th><th>Miss</th><th></th></tr>${rows.slice().reverse().map(r=>`<tr><td>${r.quarter}</td><td>${M(r.state_ggr)}</td><td>${M(r.reported)}</td><td>${r.ratio?r.ratio.toFixed(3):"–"}</td><td>${M(r.estimate)}</td><td class="${cls(r.error)}">${P(r.error)}</td><td>${r.source?`<a href="${esc(r.source)}" target="_blank" rel="noopener">filing</a>`:""}</td></tr>`).join("")}</table></div></details>`}
+function drawChart(t,p){const rows=D.rows.filter(r=>r.ticker==t&&r.product==p),c=D.current.find(x=>x.ticker==t&&x.product==p),qs=rows.map(r=>r.quarter);
+ const est=rows.map(r=>r.estimate);if(c){const i=qs.indexOf(c.quarter);if(i>=0)est[i]=c.estimate_final}
+ const ggr=rows.map(r=>c&&r.quarter==c.quarter?c.state_ggr:r.state_ggr);
+ lineChart($(`#ch-${t}-${p}`),qs,[{n:"State GGR",v:ggr,c:"#93b3a2",w:1.5,dash:1},{n:"Reported",v:rows.map(r=>r.reported),c:CO[t].c,w:2.5,r:3.5},{n:"Estimate",v:est,c:"#e9c46a"}],prods(t).length>1?{w:540,h:230}:{h:230})}
+function drawKal(){$("#kalgrid").innerHTML=Object.entries(D.kalshi_fit).map(([t,f])=>{const col=CO[t].c,W=360,H=240,l=40,b=28,pts=f.points,xs=pts.map(p=>p[1]),ys=pts.map(p=>p[2]),x0=Math.min(...xs)*.9,x1=Math.max(...xs)*1.05,y0=Math.min(...ys)*.9,y1=Math.max(...ys)*1.05,X=v=>l+(W-l-8)*(v-x0)/(x1-x0),Y=v=>8+(H-8-b)*(1-(v-y0)/(y1-y0));
+ let g=`<line x1="${X(x0)}" x2="${X(x1)}" y1="${Y(f.a+f.b*x0)}" y2="${Y(f.a+f.b*x1)}" stroke="#e9c46a" stroke-width="2"/>`;pts.forEach(p=>g+=`<circle cx="${X(p[1])}" cy="${Y(p[2])}" r="4" fill="${col}"><title>${p[0]}: Kalshi ${(p[1]*100).toFixed(2)}%, ${t} ${(p[2]*100).toFixed(1)}%</title></circle>`);
+ g+=`<text x="${l}" y="${H-6}">Kalshi straight hold ${(x0*100).toFixed(1)}% → ${(x1*100).toFixed(1)}%</text><text x="4" y="14">${(y1*100).toFixed(0)}%</text><text x="4" y="${H-b}">${(y0*100).toFixed(0)}%</text>`;
+ return`<div class="card" style="border-top:3px solid ${col}"><h3>${CO[t].n}</h3><svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg><div class="small mute">book hold = ${(f.a*100).toFixed(1)}% + ${f.b.toFixed(2)} × Kalshi · r = ${f.r.toFixed(2)} · ${f.n} months</div></div>`}).join("")}
+function drawSrc(){$("#srcs").innerHTML=Object.keys(CO).map(t=>{const rows=R.filter(r=>r.ticker==t&&(r.product!="online"||t=="RSI")).sort((a,b)=>b.quarter.localeCompare(a.quarter));
+ return`<details style="border-left:4px solid ${CO[t].c};padding-left:10px;margin:6px 0"><summary>${CO[t].n}: ${rows.length} figures from SEC filings</summary><div class="scroll"><table><tr><th>Quarter</th><th>Line item (as printed)</th><th>Revenue</th><th>Filing</th><th>Notes</th></tr>${rows.map(r=>`<tr><td>${r.quarter}</td><td>${esc(r.line_item)}</td><td>${M(+r.revenue)}</td><td><a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(r.source_url.split("/").pop())}</a></td><td style="text-align:left;white-space:normal" class="small mute">${esc(r.note)}</td></tr>`).join("")}</table></div></details>`}).join("")}
 </script></body></html>
 """
 
