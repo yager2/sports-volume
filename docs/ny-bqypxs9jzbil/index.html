@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NY Mobile Sports Betting - Weekly</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Weekly dashboard</title>
 <style>
 .viz-root {
   color-scheme: light;
@@ -25,6 +27,16 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--surface-0); }
+body.locked .wrap { display: none; }
+#lock { display: none; min-height: 100vh; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; }
+body.locked #lock { display: flex; }
+#lock form { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 24px; width: 100%; max-width: 340px; display: flex; flex-direction: column; gap: 12px; }
+#lock h2 { margin: 0; font-size: 17px; color: var(--text-primary); }
+#lock p { margin: 0; font-size: 13px; color: var(--text-secondary); }
+#lock input { font: inherit; font-size: 15px; padding: 9px 11px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-0); color: var(--text-primary); }
+#lock button { font: inherit; font-size: 14px; font-weight: 600; padding: 9px; border: 0; border-radius: 8px; background: var(--s1); color: #fff; cursor: pointer; }
+#lock button:disabled { opacity: .6; cursor: wait; }
+#lockMsg { min-height: 1.2em; font-size: 13px; color: var(--bad) !important; }
 .viz-root { font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text-primary); background: var(--surface-0); min-height: 100vh; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 20px 40px; }
 header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 6px; }
@@ -88,8 +100,18 @@ footer a, .sub a { color: inherit; }
 @media (max-width: 860px) { .tiles { grid-template-columns: 1fr 1fr; } .grid2 { grid-template-columns: 1fr; } .tablewrap { overflow-x: auto; } }
 </style>
 </head>
-<body>
+<body class="locked">
 <div class="viz-root">
+<div id="lock">
+  <form id="lockForm" autocomplete="on">
+    <h2>Passcode required</h2>
+    <p>Enter the passcode to open the dashboard. This browser will remember it.</p>
+    <input type="text" name="username" value="dashboard" autocomplete="username" hidden>
+    <input type="password" id="pw" autocomplete="current-password" placeholder="Passcode" required>
+    <button id="pwBtn" type="submit">Unlock</button>
+    <p id="lockMsg"></p>
+  </form>
+</div>
 <div class="wrap">
   <header>
     <h1>New York mobile sports betting: weekly</h1>
@@ -187,9 +209,54 @@ function renderStatus() {
   $("#statusText").textContent = txt;
   $("#dot").className = "dot" + (wait ? " wait" : "");
 }
+// ---------- passcode: data.enc.json is AES-256-GCM, key = PBKDF2-SHA256(passcode, salt)
+const KEY_STORE = "nyDashKey";
+const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const b64e = b => btoa(String.fromCharCode(...new Uint8Array(b)));
+let ENC = null;
+async function deriveKey(pw, enc) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+  return crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: b64d(enc.salt), iterations: enc.iterations }, base, 256);
+}
+async function decrypt(raw, enc) {
+  const key = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64d(enc.iv) }, key, b64d(enc.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function savedKey(enc) {
+  try { const k = JSON.parse(localStorage.getItem(KEY_STORE) || "null"); return k && k.salt === enc.salt ? b64d(k.key) : null; } catch (e) { return null; }
+}
+async function fetchData() {
+  const r = await fetch("data.enc.json?cb=" + Date.now(), { cache: "no-store" });
+  if (!r.ok) throw new Error("dashboard data not published yet (HTTP " + r.status + ")");
+  ENC = await r.json();
+  const k = savedKey(ENC);
+  if (!k) throw Object.assign(new Error("locked"), { locked: true });
+  try { return await decrypt(k, ENC); }
+  catch (e) { localStorage.removeItem(KEY_STORE); throw Object.assign(new Error("locked"), { locked: true }); }
+}
+function lock(msg) {
+  document.body.classList.add("locked");
+  $("#lockMsg").textContent = msg || "";
+  $("#pw").focus();
+}
+$("#lockForm").onsubmit = async ev => {
+  ev.preventDefault();
+  const btn = $("#pwBtn"); btn.disabled = true; btn.textContent = "Checking…"; $("#lockMsg").textContent = "";
+  try {
+    if (!ENC) await fetchData().catch(e => { if (!e.locked) throw e; });
+    const raw = await deriveKey($("#pw").value, ENC);
+    await decrypt(raw, ENC);
+    localStorage.setItem(KEY_STORE, JSON.stringify({ salt: ENC.salt, key: b64e(raw) }));
+    $("#pw").value = "";
+    document.body.classList.remove("locked");
+    await load(true); schedule();
+  } catch (e) {
+    $("#lockMsg").textContent = e.name === "OperationError" ? "Wrong passcode." : "Could not open: " + e.message;
+  } finally { btn.disabled = false; btn.textContent = "Unlock"; }
+};
 async function load(first) {
-  const r = await fetch("data.json?cb=" + Date.now(), { cache: "no-store" });
-  const nd = await r.json();
+  const nd = await fetchData();
   const isNew = D && nd.weeks.length !== D.weeks.length || (D && JSON.stringify(nd.releases) !== JSON.stringify(D.releases));
   if (!first && !isNew) { renderStatus(); return; }
   D = nd; idx = {}; D.weeks.forEach((w, i) => idx[w] = i);
@@ -198,7 +265,14 @@ async function load(first) {
   if (!first) { $("#tiles").classList.remove("flash"); void $("#tiles").offsetWidth; $("#tiles").classList.add("flash"); }
 }
 function watching() { const n = ctNow(), d = n.getDay(), h = n.getHours(); return d >= 3 && d <= 5 && h >= 5 && h < 19; }
-function schedule() { setTimeout(async () => { try { await load(false); } catch (e) {} schedule(); }, watching() ? 60e3 : 600e3); }
+let scheduled = false;
+function schedule() { if (!scheduled) { scheduled = true; tick(); } }
+function tick() {
+  setTimeout(async () => {
+    try { await load(false); } catch (e) { if (e.locked) lock("The passcode has changed. Enter the new one."); }
+    tick();
+  }, watching() ? 60e3 : 600e3);
+}
 
 // ---------- controls
 function fillSelectors() {
@@ -514,7 +588,8 @@ function niceTicks(lo, hi, n) {
   const out = []; for (let v = Math.ceil(lo / st) * st; v <= hi + 1e-9; v += st) out.push(+v.toFixed(10)); return out;
 }
 
-load(true).then(schedule).catch(e => { $("#statusText").textContent = "Could not load data.json: " + e; });
+load(true).then(() => { document.body.classList.remove("locked"); schedule(); })
+  .catch(e => { if (e.locked) lock(); else lock("Could not load: " + e.message); });
 addEventListener("resize", () => { clearTimeout(window._rz); window._rz = setTimeout(() => D && render(), 150); });
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => D && render());
 </script>

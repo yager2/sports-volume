@@ -27,6 +27,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
@@ -41,7 +42,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CSV_OUT = os.path.join(HERE, "data", "ny_weekly.csv")
 STATE = os.path.join(HERE, "data", "state.json")
-DOCS = os.path.join(ROOT, "docs", "ny")
+# The dashboard lives in a hard-to-guess folder and its data is encrypted with the
+# passcode in the NY_DASH_PASSWORD secret (the page asks for it once per browser).
+PAGE_DIR = "ny-bqypxs9jzbil"
+DOCS = os.path.join(ROOT, "docs", PAGE_DIR)
+DATA_FILE = "data.enc.json"
+KDF_ITERATIONS = 600_000
 CT = ZoneInfo("America/Chicago")
 BASE = "https://gaming.ny.gov/"
 PAGE = "https://gaming.ny.gov/revenue-reports"
@@ -119,7 +125,22 @@ def parse(body):
                 d = c[0].date()
                 out[d][0] += float(c[1])
                 out[d][1] += float(c[2])
-    return dict(out)
+    return drop_placeholders(dict(out))
+
+
+def drop_placeholders(weeks):
+    """{week: (handle, ggr)} without NY's placeholder rows: weeks that haven't ended
+    yet, and recent $0/$0 weeks after the last real one (NY's files can carry zero
+    rows for the rest of the fiscal year, e.g. the statewide file of Dec 24, 2026).
+    Older zero weeks are real (an operator that paused or left, e.g. Resorts World
+    Bet from mid-2025) and are kept."""
+    today = datetime.now(CT).date()
+    key = lambda d: d if isinstance(d, date) else date.fromisoformat(d)
+    real = [key(d) for d, v in weeks.items() if v[0] or v[1]]
+    last = max(real) if real else date.min
+    recent = today - timedelta(days=60)
+    return {d: v for d, v in weeks.items()
+            if key(d) <= today and (v[0] or v[1] or key(d) < last or key(d) < recent)}
 
 
 # ---------------------------------------------------------------- state + data
@@ -141,7 +162,11 @@ def load_rows():
         with open(CSV_OUT) as f:
             for r in csv.DictReader(f):
                 rows[(r["operator"], r["week_end"])] = (float(r["handle"]), float(r["ggr"]))
-    return rows
+    clean = {}
+    for op in {op for (op, _) in rows}:
+        keep = drop_placeholders({wk: v for (o, wk), v in rows.items() if o == op})
+        clean.update({(op, wk): v for wk, v in keep.items()})
+    return clean
 
 
 def write_rows(rows):
@@ -226,17 +251,63 @@ def write_page_data(rows, st):
         "derived": {op: sorted(wk for (o, wk) in derived if o == op) for op in {o for (o, _) in derived}},
         "rejected": {op: f.get("rejected") for op, f in st["files"].items() if f.get("rejected")},
     }
+    write_encrypted(data)
+
+
+def write_encrypted(data):
+    """Encrypt the page data (AES-256-GCM, key = PBKDF2-SHA256 of the passcode) into
+    DATA_FILE. Never writes the data unencrypted. Rewrites only when the content
+    (ignoring the timestamp) or the passcode changed, so idle runs make no commits."""
+    import base64, hashlib, hmac
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    pw = os.environ.get("NY_DASH_PASSWORD", "")
+    if not pw:
+        print("::warning::NY_DASH_PASSWORD is not set: dashboard data not written", flush=True)
+        return False
+    path = os.path.join(DOCS, DATA_FILE)
+    try:
+        with open(path) as f:
+            old = json.load(f)
+    except (OSError, ValueError):
+        old = {}
+    def derive(salt):
+        key = hashlib.pbkdf2_hmac("sha256", pw.encode(), salt, KDF_ITERATIONS, 32)
+        return key, hmac.new(key, b"passcode-check", hashlib.sha256).hexdigest()
+    salt = base64.b64decode(old["salt"]) if old.get("salt") else os.urandom(16)
+    key, check = derive(salt)
+    same_pw = old.get("check") == check
+    if not same_pw:   # first write or a new passcode: fresh salt
+        salt = os.urandom(16)
+        key, check = derive(salt)
+    body = {k: v for k, v in data.items() if k != "generated_utc"}
+    fp = hmac.new(key, json.dumps(body, sort_keys=True).encode(), hashlib.sha256).hexdigest()
+    if same_pw and old.get("fp") == fp:
+        return False
+    iv = os.urandom(12)
+    ct = AESGCM(key).encrypt(iv, json.dumps(data, separators=(",", ":")).encode(), None)
+    b64 = lambda b: base64.b64encode(b).decode()
     os.makedirs(DOCS, exist_ok=True)
-    with open(os.path.join(DOCS, "data.json"), "w") as f:
-        json.dump(data, f, separators=(",", ":"))
+    with open(path, "w") as f:
+        json.dump({"v": 1, "kdf": "PBKDF2-SHA256", "iterations": KDF_ITERATIONS, "salt": b64(salt),
+                   "iv": b64(iv), "ct": b64(ct), "check": check, "fp": fp}, f)
+    return True
 
 
 def wrong_file(op, url, new, rows):
-    """Why an operator's file can't be that operator's (or None). NY has linked an
-    operator's report to a copy of the statewide report (theScore Bet, Dec 2026)."""
+    """Why a file can't be the right one for `op` (or None). NY has linked an
+    operator's report to a copy of the statewide report (theScore Bet, Dec 2026)
+    and the statewide mobile report to the retail casino report (Dec 24, 2026)."""
+    name = urllib.parse.unquote(url).lower()
+    if any(w in name for w in ("commercial", "casino", "video gaming", "monthly")):
+        return "NY's link points to a different report: " + url.rsplit("/", 1)[-1]
+    # a real update adds a week and may revise one or two; it doesn't rewrite history
+    rewritten = sum(1 for k, v in new.items() if k in rows and rows[k][0] > 0
+                    and abs(v[0] - rows[k][0]) > max(1000, 0.01 * rows[k][0]))
+    if rewritten >= 3:
+        return f"it would change {rewritten} weeks already on file by more than 1%"
     if op == "Statewide":
         return None
-    if "statewide" in url.lower():
+    if "statewide" in name:
         return "NY's link for this operator points to a statewide file"
     same = sum(1 for (o, wk), v in new.items()
                if ("Statewide", wk) in rows and v[0] and abs(v[0] - rows[("Statewide", wk)][0]) < 1)
@@ -339,7 +410,7 @@ def note_release(rows, st, week, changed):
 def git_push(msg):
     def run(*a):
         return subprocess.run(a, cwd=ROOT, capture_output=True, text=True)
-    run("git", "add", "ny-weekly/data", "docs/ny")
+    run("git", "add", "-A", "ny-weekly/data", "docs/" + PAGE_DIR)
     if run("git", "diff", "--cached", "--quiet").returncode == 0:
         return
     run("git", "commit", "-m", msg)
@@ -356,7 +427,7 @@ def git_push(msg):
 
 
 # ---------------------------------------------------------------- alerts
-PAGE_URL = os.environ.get("NY_PAGE_URL", "https://yager2.github.io/sports-volume/ny/")
+PAGE_URL = os.environ.get("NY_PAGE_URL", f"https://yager2.github.io/sports-volume/{PAGE_DIR}/")
 
 
 def summary(rows, week):
@@ -547,7 +618,8 @@ def alert_due(rows, st):
     """Weeks with a statewide figure that have not been alerted (recent ones only)."""
     cutoff = (datetime.now(CT).date() - timedelta(days=ALERT_LOOKBACK_DAYS)).isoformat()
     return sorted(wk for (op, wk) in rows
-                  if op == "Statewide" and wk >= cutoff and not st["releases"].get(wk, {}).get("alerted"))
+                  if op == "Statewide" and wk >= cutoff and rows[(op, wk)][0] > 0
+                  and not st["releases"].get(wk, {}).get("alerted"))
 
 
 def _output(**kv):
@@ -570,6 +642,9 @@ def watch(minutes, push, week=None):
             st["releases"].setdefault(wk, {})["alerted"] = "baseline"
         st["alert_baseline"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         save_state(st)
+    write_page_data(rows, st)   # picks up a new passcode or new Kalshi weeks
+    if push:
+        git_push("NY weekly: refresh dashboard data")
     stop = time.time() + minutes * 60
     print(f"leg runs until {datetime.fromtimestamp(stop, CT):%a %H:%M} CT; "
           f"watch window Wed-Fri {WATCH_HOURS[0]}:00-{WATCH_HOURS[1]}:00 CT", flush=True)
@@ -616,12 +691,23 @@ def watch(minutes, push, week=None):
             seen = st.setdefault("problems", {})
             if seen.get(f"rejected:{op}") != url:
                 seen[f"rejected:{op}"] = url
+                fallback = ("uses the sum of the operators for the new week (they have matched the statewide "
+                            "file in every week NY has published)") if op == "Statewide" else (
+                            f"shows {op}'s new week as statewide minus the other operators (marked *)")
                 notify(f"NY watcher: wrong file for {op}",
-                       f"NY's weekly report link for {op} gives a file that isn't {op}'s ({why}):\n{url}\n\n"
-                       f"The dashboard keeps {op}'s earlier weeks and shows its new week as statewide minus the other "
-                       f"operators (marked *). The watcher keeps checking the link every minute in the window and "
-                       f"switches to {op}'s own file when NY fixes it.\n\nDashboard: {PAGE_URL}")
+                       f"NY's weekly report link for {op} gives a file that isn't the right one ({why}):\n{url}\n\n"
+                       f"Nothing on file was changed. The dashboard keeps {op}'s earlier weeks and {fallback}. "
+                       f"The watcher keeps checking the link every minute in the window and switches back to "
+                       f"NY's file when it is fixed.\n\nDashboard: {PAGE_URL}")
                 save_state(st)
+        if (changed and st["files"].get("Statewide", {}).get("rejected")
+                and missing_ops(rows, wk) == ["Statewide"]):
+            # NY's statewide link is wrong but every operator is in: statewide = their sum
+            ops_in = [op for op in active_ops(rows, wk) if op != "Statewide"]
+            rows[("Statewide", wk.isoformat())] = (round(sum(rows[(op, wk.isoformat())][0] for op in ops_in), 2),
+                                                   round(sum(rows[(op, wk.isoformat())][1] for op in ops_in), 2))
+            st["releases"].setdefault(wk.isoformat(), {})["statewide_from_operators"] = True
+            print(f"statewide for {wk} = sum of operators (NY's statewide file is rejected)", flush=True)
         if changed:
             bad = sum_mismatch(rows, wk)
             seen = st.setdefault("problems", {})

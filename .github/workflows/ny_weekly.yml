@@ -2,7 +2,7 @@ name: ny-weekly
 
 # Watches New York's weekly mobile sports wagering files Wednesday to Friday,
 # 5am-7pm CT (NY posts the prior week Wed-Fri, 6am-6pm CT). In that window it
-# checks once a minute and, the moment a file changes, commits docs/ny/data.json
+# checks once a minute and, the moment a file changes, commits the dashboard's encrypted data
 # (GitHub Pages republishes in ~1 min) and sends the alert. Outside the window it
 # makes no requests.
 #
@@ -46,6 +46,7 @@ jobs:
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_EMAIL_TO: ${{ secrets.NOTIFY_EMAIL_TO }}
       HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+      NY_DASH_PASSWORD: ${{ secrets.NY_DASH_PASSWORD }}   # dashboard passcode; the data is encrypted with it
     steps:
       - uses: actions/checkout@v4
         with:
@@ -54,7 +55,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet openpyxl
+      - run: pip install --quiet openpyxl cryptography
       - name: Git identity
         run: |
           git config user.name  "github-actions[bot]"
