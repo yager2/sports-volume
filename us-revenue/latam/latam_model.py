@@ -72,18 +72,28 @@ def main():
     nxt = f"{int(Q[-1][:4]) + (Q[-1][5] == '4')}Q{int(Q[-1][5]) % 4 + 1}"
     f = forecast(nxt)
     summ = {}
-    for k in ("naive", "seasonal", "mau_arp"):
+    for r in rows:
+        if "mau_arp" in r:
+            r["blend"] = (r["naive"] + r["mau_arp"]) / 2
+            r["err_blend"] = r["blend"] / r["actual"] - 1
+    for k in ("naive", "seasonal", "mau_arp", "blend"):
         e = [abs(r[f"err_{k}"]) for r in rows if f"err_{k}" in r]
         e2 = [abs(r[f"err_{k}"]) for r in rows if f"err_{k}" in r and r["quarter"] not in ("2025Q1", "2026Q1")]
-        summ[k] = {"mape": S.mean(e), "n": len(e), "mape_ex_tax_switch": S.mean(e2), "n_ex": len(e2)}
+        summ[k] = {"mape": S.mean(e), "n": len(e), "mape_ex_tax_switch": S.mean(e2), "n_ex": len(e2),
+                   "bias": S.mean(r[f"err_{k}"] for r in rows if f"err_{k}" in r)}
+    est = (f["naive"] + f["mau_arp"]) / 2
+    rp = summ["blend"]["mape_ex_tax_switch"]
+    f.update({"estimate": est, "range_pct": rp, "range_low": est * (1 - rp), "range_high": est * (1 + rp),
+              "mau": f.pop("_mau"), "arpmau": f.pop("_arp"), "luck_elasticity": f.pop("_b"),
+              "luck_prev": LUCK.get(Q[-1])})
     out = {"history": H, "luck_quarterly": LUCK, "backtest": rows, "summary": summ,
            "next": {"quarter": nxt, "luck": LUCK.get(nxt), **f}}
     json.dump(out, open(os.path.join(HERE, "latam_model.json"), "w"), indent=1)
     for r in rows:
-        print(r["quarter"], f"{r['actual']/1e6:6.1f}", " ".join(f"{k} {r[k]/1e6:6.1f} ({r['err_'+k]:+.0%})" for k in ("naive", "seasonal", "mau_arp") if k in r))
+        print(r["quarter"], f"{r['actual']/1e6:6.1f}", " ".join(f"{k} {r[k]/1e6:6.1f} ({r['err_'+k]:+.0%})" for k in ("naive", "seasonal", "mau_arp", "blend") if k in r))
     for k, v in summ.items():
         print(k, f"MAPE {v['mape']:.1%} (n={v['n']}); excluding the two tax-switch quarters {v['mape_ex_tax_switch']:.1%} (n={v['n_ex']})")
-    print("NEXT", nxt, {k: (round(v / 1e6, 1) if k in ("naive", "seasonal", "mau_arp") else round(v, 3)) for k, v in f.items()}, "luck", LUCK.get(nxt))
+    print("NEXT", nxt, {k: round(v, 3) for k, v in f.items() if v is not None}, "luck", LUCK.get(nxt))
 
 
 if __name__ == "__main__":

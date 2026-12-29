@@ -4,7 +4,8 @@
    START_PERIOD, 2024-01). Months before that are kept from the committed history in
    data/state_implied*.csv (built once from a 2022+ backfill).
 2. model.py: backtest and the current-quarter estimate (uses kalshi_hold_monthly.csv).
-3. build_page.py: the passcode page (needs the NY_DASH_PASSWORD secret; skipped without it).
+3. latam/: soccer-luck months for this season and the RSI Latin America estimate.
+4. build_page.py: the passcode page (needs the NY_DASH_PASSWORD secret; skipped without it).
 """
 import csv
 import json
@@ -59,6 +60,15 @@ def main():
         shutil.rmtree(tmp, ignore_errors=True)
     import model
     model.main()
+    # RSI Latin America: refresh this season's soccer-luck months, then re-run the estimate
+    sys.path.insert(0, os.path.join(HERE, "latam"))
+    try:
+        import soccer_luck
+        print("soccer luck refreshed from", soccer_luck.refresh())
+    except Exception as e:
+        print("::warning::soccer luck refresh failed, keeping committed months:", e)
+    import latam_model
+    latam_model.main()
     import build_page
     build_page.main()
 

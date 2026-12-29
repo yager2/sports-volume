@@ -83,3 +83,32 @@ if __name__ == "__main__":
         if m >= "2021-01":
             w.writerow([g, m, v["n"], round(v["fav_edge"], 4), round(v["sim_hold"], 4)])
     print("rows", sum(1 for k in res if k[1] >= "2021-01"))
+
+
+def refresh(today=None):
+    """Re-download the current season (Liga MX file has every season) and rewrite the months
+    from this season's July onward; earlier months stay as committed. Network failures leave
+    the CSV untouched."""
+    import tempfile, urllib.request
+    from datetime import date
+    today = today or date.today()
+    start = today.year if today.month >= 7 else today.year - 1
+    season = f"{start % 100:02d}{(start + 1) % 100:02d}"
+    tmp = tempfile.mkdtemp()
+    urls = ["https://www.football-data.co.uk/new/MEX.csv"] + [
+        f"https://www.football-data.co.uk/mmz4281/{season}/{lg}.csv" for lg in ("E0", "SP1", "I1", "D1", "F1")]
+    for u in urls:
+        req = urllib.request.Request(u, headers={"User-Agent": "state-gaming-tracker/1.0"})
+        with urllib.request.urlopen(req, timeout=60) as r, open(os.path.join(tmp, u.rsplit("/", 1)[1]), "wb") as f:
+            f.write(r.read())
+    cut = f"{start}-07"
+    new = monthly(matches(tmp))
+    path = os.path.join(HERE, "soccer_luck_monthly.csv")
+    old = [r for r in csv.DictReader(open(path)) if r["month"] < cut]
+    w = csv.writer(open(path, "w", newline=""))
+    w.writerow(["group", "month", "matches", "fav_edge", "sim_hold"])
+    rows = [[r["group"], r["month"], r["matches"], r["fav_edge"], r["sim_hold"]] for r in old]
+    rows += [[g, m, v["n"], round(v["fav_edge"], 4), round(v["sim_hold"], 4)] for (g, m), v in new.items() if m >= cut]
+    for r in sorted(rows, key=lambda r: (r[0], r[1])):
+        w.writerow(r)
+    return cut
