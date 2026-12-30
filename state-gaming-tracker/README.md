@@ -86,9 +86,12 @@ map, and the Status column of the workbook's Sources sheet):
 The scrapers identify themselves honestly (`User-Agent: state-gaming-tracker/1.0`) and do not try to
 get past bot protection.
 
-Weekly-only states (MT, and WV's newest month) are turned into calendar months by splitting each
+Weekly-only states (MT, and the newest months of WV and NY) are turned into calendar months by splitting each
 week evenly over its days (`tracker/weekly.py`); a month with missing days is scaled up and marked
-ESTIMATE. Tennessee's online GGR (it publishes handle only) is estimated from the other states'
+ESTIMATE. NY's weekly figures come from `ny-weekly/data/ny_weekly.csv` (kept up to date by the
+ny-weekly workflow) and fill each operator's months until the Commission's monthly report replaces
+them; back-tested on Jan 2025 to Nov 2026, handle was within ~1% of the monthly report and GGR ~3-4%.
+Tennessee's online GGR (it publishes handle only) is estimated from the other states'
 pooled hold (`tracker/estimates.py`). Every estimate is labelled as such in the data and dashboard.
 
 Full detail, with links, is in [SOURCES.md](SOURCES.md).

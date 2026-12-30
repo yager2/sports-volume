@@ -10,7 +10,18 @@ Columns: Month | Handle | GGR | Net Revenue to Platform Provider |
 Tax = "Net Revenue to Education" (51% of GGR plus any adjustments / fines).
 Only mobile is published here; retail sportsbooks are reported inside each
 casino's own gaming report and are not split out.
+
+Months after the latest monthly report are filled from the weekly reports that
+ny-weekly/ collects (ny-weekly/data/ny_weekly.csv, same Commission, week ending
+Sunday), split into calendar months by tracker.weekly.to_months and labelled
+DERIVED / ESTIMATE until the official month replaces them. Back-test, Jan 2025 to
+Nov 2026 (23 months): weekly-built handle within ~1% of the monthly report per
+operator, GGR within ~3-4% (the weeks straddling month ends are split evenly by day).
+Tax for those months = 51% of GGR (the statutory rate, no adjustments).
 """
+import csv
+import os
+from datetime import date
 import io
 import re
 from datetime import datetime
@@ -75,6 +86,41 @@ def parse(body, url, operator):
     return rows
 
 
+WEEKLY_CSV = os.path.join(os.path.dirname(__file__), "..", "..", "..", "ny-weekly", "data", "ny_weekly.csv")
+WEEKLY_URL = "https://gaming.ny.gov/revenue-reports"
+# weekly-report operator name -> monthly-report operator name (theScore Bet runs the
+# licence the monthly files still call "wynn-interactive"; handle matches within ~2%)
+WEEKLY_NAMES = {"Statewide": "TOTAL", "Caesars": "Caesars Sportsbook",
+                "BetRivers": "BetRivers (Rush Street)", "theScore Bet": "WynnBET"}
+TAX_RATE = 0.51
+
+
+def weekly_rows(after, path=WEEKLY_CSV):
+    """Rows for months after `after` (the latest monthly report) from the weekly reports."""
+    from ..weekly import to_months
+    if not os.path.exists(path):
+        return []
+    weeks = {}
+    for r in csv.DictReader(open(path, newline="")):
+        try:
+            v = {"handle": float(r["handle"]), "ggr": float(r["ggr"])}
+        except (TypeError, ValueError):
+            continue
+        weeks.setdefault(r["operator"], []).append((date.fromisoformat(r["week_end"]), 7, v))
+    rows = []
+    for wop, wk in weeks.items():
+        op = WEEKLY_NAMES.get(wop, wop)
+        for period, (vals, label, _) in to_months(sorted(wk), "mobile sports wagering",
+                                                   "NY Gaming Commission weekly reports").items():
+            if period <= after or period < START_PERIOD:
+                continue
+            rows.append(Row(STATE, period, "osb", "handle", vals["handle"], WEEKLY_URL, operator=op, label=label))
+            rows.append(Row(STATE, period, "osb", "ggr", vals["ggr"], WEEKLY_URL, operator=op, label=label))
+            rows.append(Row(STATE, period, "osb", "tax", round(vals["ggr"] * TAX_RATE, 2), WEEKLY_URL, operator=op,
+                            label="ESTIMATE: pending the official monthly report; 51% of GGR from the weekly reports"))
+    return rows
+
+
 def scrape():
     out = {}
     for op, slug in FILES.items():
@@ -87,4 +133,7 @@ def scrape():
             continue
         for r in parse(body, url, op):
             out[(r.period, r.product, r.operator, r.metric)] = r
+    last = max((k[0] for k in out if k[2] == "TOTAL"), default="0000-00")
+    for r in weekly_rows(last):
+        out.setdefault((r.period, r.product, r.operator, r.metric), r)
     return list(out.values())
