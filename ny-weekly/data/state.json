@@ -32,16 +32,16 @@
    "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20DraftKings_3.xlsx"
   },
   "FanDuel": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel_2.xlsx|Thu, 31 Dec 2026 15:21:24 GMT",
-   "last_modified": "Thu, 31 Dec 2026 15:21:24 GMT",
-   "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel_2.xlsx"
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel_3.xlsx|Thu, 31 Dec 2026 17:34:48 GMT",
+   "last_modified": "Thu, 31 Dec 2026 17:34:48 GMT",
+   "latest_week": "2026-12-27",
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel_3.xlsx"
   },
   "Fanatics": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Fanatics_2.xlsx|Thu, 31 Dec 2026 15:20:34 GMT",
-   "last_modified": "Thu, 31 Dec 2026 15:20:34 GMT",
-   "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Fanatics_2.xlsx"
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Fanatics_3.xlsx|Thu, 31 Dec 2026 17:34:02 GMT",
+   "last_modified": "Thu, 31 Dec 2026 17:34:02 GMT",
+   "latest_week": "2026-12-27",
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Fanatics_3.xlsx"
   },
   "Resorts World Bet": {
    "key": "https://gaming.ny.gov/system/files/documents/2026/05/copy-of-weekly-mobile-sports-wagering-report-resortsworldbet.xlsx|Tue, 19 May 2026 14:26:14 GMT",
@@ -213,6 +213,14 @@
    "DraftKings": {
     "file_modified": "Thu, 31 Dec 2026 17:33:07 GMT",
     "seen_utc": "2026-12-31T17:33:58Z"
+   },
+   "FanDuel": {
+    "file_modified": "Thu, 31 Dec 2026 17:34:48 GMT",
+    "seen_utc": "2026-12-31T17:34:58Z"
+   },
+   "Fanatics": {
+    "file_modified": "Thu, 31 Dec 2026 17:34:02 GMT",
+    "seen_utc": "2026-12-31T17:34:58Z"
    },
    "first_alerted": "2026-12-31T17:31:01Z"
   }
