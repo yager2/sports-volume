@@ -50,10 +50,10 @@
    "url": "https://gaming.ny.gov/system/files/documents/2026/05/copy-of-weekly-mobile-sports-wagering-report-resortsworldbet.xlsx"
   },
   "Statewide": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_4.xlsx|Thu, 31 Dec 2026 15:28:09 GMT",
-   "last_modified": "Thu, 31 Dec 2026 15:28:09 GMT",
-   "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_4.xlsx"
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_5.xlsx|Thu, 31 Dec 2026 17:36:45 GMT",
+   "last_modified": "Thu, 31 Dec 2026 17:36:45 GMT",
+   "latest_week": "2026-12-27",
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_5.xlsx"
   },
   "theScore Bet": {
    "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20theScore%20Bet_2.xlsx|Thu, 31 Dec 2026 15:29:10 GMT",
@@ -225,6 +225,10 @@
    "Fanatics": {
     "file_modified": "Thu, 31 Dec 2026 17:34:02 GMT",
     "seen_utc": "2026-12-31T17:34:58Z"
+   },
+   "Statewide": {
+    "file_modified": "Thu, 31 Dec 2026 17:36:45 GMT",
+    "seen_utc": "2026-12-31T17:36:56Z"
    },
    "first_alerted": "2026-12-31T17:31:01Z"
   }
