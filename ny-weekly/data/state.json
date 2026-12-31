@@ -2,46 +2,46 @@
  "alert_baseline": "2026-12-09T18:07:20Z",
  "files": {
   "Bally Bet": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet_1.xlsx|Wed, 23 Dec 2026 17:34:42 GMT",
-   "last_modified": "Wed, 23 Dec 2026 17:34:42 GMT",
-   "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet_1.xlsx"
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet_3.xlsx|Thu, 31 Dec 2026 17:30:21 GMT",
+   "last_modified": "Thu, 31 Dec 2026 17:30:21 GMT",
+   "latest_week": "2026-12-27",
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BallyBet_3.xlsx"
   },
   "BetMGM": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM_1.xlsx|Wed, 23 Dec 2026 17:35:56 GMT",
-   "last_modified": "Wed, 23 Dec 2026 17:35:56 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM_2.xlsx|Thu, 31 Dec 2026 15:16:52 GMT",
+   "last_modified": "Thu, 31 Dec 2026 15:16:52 GMT",
    "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM_1.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20BetMGM_2.xlsx"
   },
   "BetRivers": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20RSI_1.xlsx|Wed, 23 Dec 2026 17:41:37 GMT",
-   "last_modified": "Wed, 23 Dec 2026 17:41:37 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20RSI_2.xlsx|Thu, 31 Dec 2026 15:22:29 GMT",
+   "last_modified": "Thu, 31 Dec 2026 15:22:29 GMT",
    "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20RSI_1.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20RSI_2.xlsx"
   },
   "Caesars": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars_1.xlsx|Wed, 23 Dec 2026 17:37:05 GMT",
-   "last_modified": "Wed, 23 Dec 2026 17:37:05 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars_2.xlsx|Thu, 31 Dec 2026 15:18:01 GMT",
+   "last_modified": "Thu, 31 Dec 2026 15:18:01 GMT",
    "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars_1.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Caesars_2.xlsx"
   },
   "DraftKings": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20DraftKings_1.xlsx|Wed, 23 Dec 2026 17:38:17 GMT",
-   "last_modified": "Wed, 23 Dec 2026 17:38:17 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20DraftKings_2.xlsx|Thu, 31 Dec 2026 15:19:18 GMT",
+   "last_modified": "Thu, 31 Dec 2026 15:19:18 GMT",
    "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20DraftKings_1.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20DraftKings_2.xlsx"
   },
   "FanDuel": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel_1.xlsx|Wed, 23 Dec 2026 17:40:33 GMT",
-   "last_modified": "Wed, 23 Dec 2026 17:40:33 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel_2.xlsx|Thu, 31 Dec 2026 15:21:24 GMT",
+   "last_modified": "Thu, 31 Dec 2026 15:21:24 GMT",
    "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel_1.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel_2.xlsx"
   },
   "Fanatics": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Fanatics_1.xlsx|Wed, 23 Dec 2026 17:39:23 GMT",
-   "last_modified": "Wed, 23 Dec 2026 17:39:23 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Fanatics_2.xlsx|Thu, 31 Dec 2026 15:20:34 GMT",
+   "last_modified": "Thu, 31 Dec 2026 15:20:34 GMT",
    "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Fanatics_1.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Fanatics_2.xlsx"
   },
   "Resorts World Bet": {
    "key": "https://gaming.ny.gov/system/files/documents/2026/05/copy-of-weekly-mobile-sports-wagering-report-resortsworldbet.xlsx|Tue, 19 May 2026 14:26:14 GMT",
@@ -50,16 +50,16 @@
    "url": "https://gaming.ny.gov/system/files/documents/2026/05/copy-of-weekly-mobile-sports-wagering-report-resortsworldbet.xlsx"
   },
   "Statewide": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_3.xlsx|Tue, 29 Dec 2026 14:45:08 GMT",
-   "last_modified": "Tue, 29 Dec 2026 14:45:08 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_4.xlsx|Thu, 31 Dec 2026 15:28:09 GMT",
+   "last_modified": "Thu, 31 Dec 2026 15:28:09 GMT",
    "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_3.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20Statewide_4.xlsx"
   },
   "theScore Bet": {
-   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20theScore%20Bet_1.xlsx|Wed, 23 Dec 2026 17:42:37 GMT",
-   "last_modified": "Wed, 23 Dec 2026 17:42:37 GMT",
+   "key": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20theScore%20Bet_2.xlsx|Thu, 31 Dec 2026 15:29:10 GMT",
+   "last_modified": "Thu, 31 Dec 2026 15:29:10 GMT",
    "latest_week": "2026-12-20",
-   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20theScore%20Bet_1.xlsx"
+   "url": "https://gaming.ny.gov/system/files/documents/2026/12/Weekly%20Mobile%20Sports%20Wagering%20Report%20theScore%20Bet_2.xlsx"
   }
  },
  "problems": {
@@ -196,6 +196,13 @@
     "file_modified": "Wed, 23 Dec 2026 17:42:37 GMT",
     "seen_utc": "2026-12-23T17:43:13Z"
    }
+  },
+  "2026-12-27": {
+   "Bally Bet": {
+    "file_modified": "Thu, 31 Dec 2026 17:30:21 GMT",
+    "seen_utc": "2026-12-31T17:30:59Z"
+   },
+   "first_alerted": "2026-12-31T17:31:01Z"
   }
  }
 }
