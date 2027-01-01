@@ -3095,64 +3095,64 @@
   {
    "method": "average of last 4 quarters",
    "ratio_used": 0.7212217823586657,
-   "estimate_final": 1056816352,
+   "estimate_final": 1055559016,
    "fill_error": 0.17,
-   "range_pct": 0.10729309846940185,
+   "range_pct": 0.10721577745551036,
    "mape_used": 0.08218337304099978,
    "ticker": "DKNG",
    "product": "osb",
    "quarter": "2026Q4",
-   "state_ggr": 1465313969,
+   "state_ggr": 1463570626,
    "reported_part": 870774905,
-   "estimated_part": 594539063,
+   "estimated_part": 592795721,
    "months": {
     "2026-10": 534942685,
-    "2026-11": 451500227,
-    "2026-12": 478871056
+    "2026-11": 451499439,
+    "2026-12": 477128502
    },
    "est_months": {
-    "2026-11": 191319503,
-    "2026-12": 403219560
+    "2026-11": 191318715,
+    "2026-12": 401477006
    },
    "ratio_4q": 0.7212217823586657,
    "ratio_ly": 0.7488991390881095,
-   "estimate": 1056816352,
-   "estimate_ly_ratio": 1097372370,
+   "estimate": 1055559016,
+   "estimate_ly_ratio": 1096066782,
    "backtest_mape": 0.08218337304099978,
    "backtest_n": 13,
-   "range_low": 943427251,
-   "range_high": 1170205453
+   "range_low": 942386435,
+   "range_high": 1168731597
   },
   {
    "method": "same quarter last year",
    "ratio_used": 0.7674025376421038,
-   "estimate_final": 1681115101,
+   "estimate_final": 1679777255,
    "fill_error": 0.09,
-   "range_pct": 0.06216580661656043,
+   "range_pct": 0.06214124724389262,
    "mape_used": 0.05161585923172423,
    "ticker": "DKNG",
    "product": "online",
    "quarter": "2026Q4",
-   "state_ggr": 2190656166,
+   "state_ggr": 2188912823,
    "reported_part": 1347335001,
-   "estimated_part": 843321164,
+   "estimated_part": 841577822,
    "months": {
     "2026-10": 772793026,
-    "2026-11": 679203221,
-    "2026-12": 738659918
+    "2026-11": 679202433,
+    "2026-12": 736917364
    },
    "est_months": {
-    "2026-11": 191319503,
-    "2026-12": 652001661
+    "2026-11": 191318715,
+    "2026-12": 650259107
    },
    "ratio_4q": 0.7356627656944644,
    "ratio_ly": 0.7674025376421038,
-   "estimate": 1611584173,
-   "estimate_ly_ratio": 1681115101,
+   "estimate": 1610301661,
+   "estimate_ly_ratio": 1679777255,
    "backtest_mape": 0.05535764165455142,
    "backtest_n": 13,
-   "range_low": 1576607225,
-   "range_high": 1785622977
+   "range_low": 1575393801,
+   "range_high": 1784160709
   },
   {
    "method": "average of last 4 quarters",
@@ -3187,64 +3187,64 @@
   {
    "method": "same quarter last year",
    "ratio_used": 0.7382305040425492,
-   "estimate_final": 1201632223,
+   "estimate_final": 1200540518,
    "fill_error": 0.17,
-   "range_pct": 0.08688504157549996,
+   "range_pct": 0.08681344852338749,
    "mape_used": 0.05714719669446779,
    "ticker": "FLUT",
    "product": "osb",
    "quarter": "2026Q4",
-   "state_ggr": 1627719548,
+   "state_ggr": 1626240736,
    "reported_part": 1001083668,
-   "estimated_part": 626635881,
+   "estimated_part": 625157069,
    "months": {
     "2026-10": 608450084,
-    "2026-11": 485195209,
-    "2026-12": 534074256
+    "2026-11": 485148781,
+    "2026-12": 532641872
    },
    "est_months": {
-    "2026-11": 191576229,
-    "2026-12": 435059652
+    "2026-11": 191529801,
+    "2026-12": 433627268
    },
    "ratio_4q": 0.7394734003961623,
    "ratio_ly": 0.7382305040425492,
-   "estimate": 1203655309,
-   "estimate_ly_ratio": 1201632223,
+   "estimate": 1202561767,
+   "estimate_ly_ratio": 1200540518,
    "backtest_mape": 0.07505117779318794,
    "backtest_n": 13,
-   "range_low": 1097228357,
-   "range_high": 1306036089
+   "range_low": 1096317456,
+   "range_high": 1304763580
   },
   {
    "method": "same quarter last year",
    "ratio_used": 0.7492506614212256,
-   "estimate_final": 1832522901,
+   "estimate_final": 1831414901,
    "fill_error": 0.09,
-   "range_pct": 0.049351557909258666,
+   "range_pct": 0.049328476987066674,
    "mape_used": 0.03660806731367278,
    "ticker": "FLUT",
    "product": "online",
    "quarter": "2026Q4",
-   "state_ggr": 2445807519,
+   "state_ggr": 2444328707,
    "reported_part": 1546369535,
-   "estimated_part": 899437984,
+   "estimated_part": 897959172,
    "months": {
     "2026-10": 877305124,
-    "2026-11": 750354691,
-    "2026-12": 818147705
+    "2026-11": 750308263,
+    "2026-12": 816715321
    },
    "est_months": {
-    "2026-11": 191576229,
-    "2026-12": 707861756
+    "2026-11": 191529801,
+    "2026-12": 706429372
    },
    "ratio_4q": 0.7517154686479883,
    "ratio_ly": 0.7492506614212256,
-   "estimate": 1838551346,
-   "estimate_ly_ratio": 1832522901,
+   "estimate": 1837439700,
+   "estimate_ly_ratio": 1831414901,
    "backtest_mape": 0.0511662874224108,
    "backtest_n": 13,
-   "range_low": 1742085041,
-   "range_high": 1922960761
+   "range_low": 1741073993,
+   "range_high": 1921755809
   },
   {
    "method": "average of last 4 quarters",
@@ -3279,22 +3279,22 @@
    "ratio_used": null,
    "estimate_final": null,
    "fill_error": 0.17,
-   "range_pct": 0.07606825550725144,
+   "range_pct": 0.07601478325568906,
    "mape_used": null,
    "ticker": "RSI",
    "product": "osb",
    "quarter": "2026Q4",
-   "state_ggr": 66798635,
+   "state_ggr": 66760630,
    "reported_part": 36908896,
-   "estimated_part": 29889739,
+   "estimated_part": 29851734,
    "months": {
     "2026-10": 22919564,
-    "2026-11": 21774566,
-    "2026-12": 22104505
+    "2026-11": 21772664,
+    "2026-12": 22068402
    },
    "est_months": {
-    "2026-11": 11586943,
-    "2026-12": 18302796
+    "2026-11": 11585041,
+    "2026-12": 18266693
    },
    "ratio_4q": null,
    "ratio_ly": null,
@@ -3306,49 +3306,49 @@
   {
    "method": "average of last 4 quarters",
    "ratio_used": 0.829193543494108,
-   "estimate_final": 293897848,
+   "estimate_final": 293866335,
    "fill_error": 0.09,
-   "range_pct": 0.043331434094901145,
+   "range_pct": 0.0433268624427769,
    "mape_used": 0.029571725354111893,
    "ticker": "RSI",
    "product": "online",
    "quarter": "2026Q4",
-   "state_ggr": 354438177,
+   "state_ggr": 354400172,
    "reported_part": 229706782,
-   "estimated_part": 124731395,
+   "estimated_part": 124693391,
    "months": {
     "2026-10": 117322515,
-    "2026-11": 113913744,
-    "2026-12": 123201918
+    "2026-11": 113911842,
+    "2026-12": 123165816
    },
    "est_months": {
-    "2026-11": 11586943,
-    "2026-12": 113144452
+    "2026-11": 11585041,
+    "2026-12": 113108350
    },
    "ratio_4q": 0.829193543494108,
    "ratio_ly": null,
-   "estimate": 293897848,
+   "estimate": 293866335,
    "estimate_ly_ratio": null,
    "backtest_mape": 0.029571725354111893,
    "backtest_n": 13,
-   "range_low": 281162833,
-   "range_high": 306632863
+   "range_low": 281134029,
+   "range_high": 306598641
   }
  ],
  "totals": [
   {
    "ticker": "DKNG",
    "quarter": "2026Q4",
-   "estimate": 1729199719,
-   "range_low": 1614326108,
-   "range_high": 1844073330,
+   "estimate": 1727942383,
+   "range_low": 1613282488,
+   "range_high": 1842602278,
    "parts": [
     {
      "label": "Sportsbook (state data)",
-     "amount": 1056816352,
+     "amount": 1055559016,
      "kind": "state",
-     "low": 943427251,
-     "high": 1170205453
+     "low": 942386435,
+     "high": 1168731597
     },
     {
      "label": "iGaming (state data)",
@@ -3372,7 +3372,7 @@
      "note": "User estimate, 29 Dec 2026; DraftKings reports prediction markets inside Sports revenue from Q2 2026"
     }
    ],
-   "sportsbook_net": 1031816352,
+   "sportsbook_net": 1030559016,
    "other": 140000000,
    "last_year": {
     "osb": 1351143000.0,
@@ -3385,16 +3385,16 @@
   {
    "ticker": "FLUT",
    "quarter": "2026Q4",
-   "estimate": 1961574717,
-   "range_low": 1856012453,
-   "range_high": 2067136981,
+   "estimate": 1960483012,
+   "range_low": 1855099565,
+   "range_high": 2065866459,
    "parts": [
     {
      "label": "Sportsbook (state data)",
-     "amount": 1201632223,
+     "amount": 1200540518,
      "kind": "state",
-     "low": 1097228357,
-     "high": 1306036089
+     "low": 1096317456,
+     "high": 1304763580
     },
     {
      "label": "iGaming (state data)",
@@ -3411,7 +3411,7 @@
      "note": "User estimate, 29 Dec 2026"
     }
    ],
-   "sportsbook_net": 1201632223,
+   "sportsbook_net": 1200540518,
    "other": 126000000,
    "last_year": {
     "osb": 1497000000.0,
@@ -3424,9 +3424,9 @@
  ],
  "kalshi_fit": {
   "DKNG": {
-   "a": 0.06275364359428345,
-   "b": 0.951857396920023,
-   "r": 0.5402532717001698,
+   "a": 0.06276725594524707,
+   "b": 0.9521967019653944,
+   "r": 0.5397458378975263,
    "n": 17,
    "points": [
     [
@@ -3511,15 +3511,15 @@
     ],
     [
      "2026-12",
-     0.03795,
+     0.0375,
      0.10114103143389062
     ]
    ]
   },
   "FLUT": {
-   "a": 0.07829017334755667,
-   "b": 1.0185142750846865,
-   "r": 0.4091806889396222,
+   "a": 0.07809650978370239,
+   "b": 1.0249766135686291,
+   "r": 0.41124352975763884,
    "n": 17,
    "points": [
     [
@@ -3604,15 +3604,15 @@
     ],
     [
      "2026-12",
-     0.03795,
+     0.0375,
      0.10257923806193095
     ]
    ]
   },
   "RSI": {
-   "a": 0.07290075905576152,
-   "b": 0.48769344830355293,
-   "r": 0.34118133519366406,
+   "a": 0.07278994319952183,
+   "b": 0.4913175077263644,
+   "r": 0.34327145912792506,
    "n": 17,
    "points": [
     [
@@ -3697,7 +3697,7 @@
     ],
     [
      "2026-12",
-     0.03795,
+     0.0375,
      0.08307317624468964
     ]
    ]
@@ -3720,6 +3720,6 @@
   "2026-09": 0.02797,
   "2026-10": 0.02749,
   "2026-11": 0.02396,
-  "2026-12": 0.03795
+  "2026-12": 0.0375
  }
 }
