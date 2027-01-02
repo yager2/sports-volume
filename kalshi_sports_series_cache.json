@@ -153,7 +153,7 @@
   },
   {
     "ticker": "KXWTA",
-    "title": "Women's Tournament Winner"
+    "title": "WTA Tournament Winner"
   },
   {
     "ticker": "KXWT20WORLDCUP",
@@ -850,6 +850,10 @@
   {
     "ticker": "KXWKBLGAME",
     "title": "Korea KBL (W) Game"
+  },
+  {
+    "ticker": "KXWJC",
+    "title": "World Junior Hockey Championship Future"
   },
   {
     "ticker": "KXWINSTREAKOKC",
@@ -1882,6 +1886,10 @@
   {
     "ticker": "KXUNRIVALEDGAME",
     "title": "Unrivaled Basketball Game"
+  },
+  {
+    "ticker": "KXUNITEDCUPSETWINNER",
+    "title": "United Cup Set Winner"
   },
   {
     "ticker": "KXUNITEDCUPMATCH",
@@ -3600,6 +3608,10 @@
     "title": "Six Kings Slam Winner"
   },
   {
+    "ticker": "KXSIXKINGSSETWINNER",
+    "title": "Six Kings Set Winner"
+  },
+  {
     "ticker": "KXSIXKINGSSEMI",
     "title": "Six Kings Slam Semifinals"
   },
@@ -3610,6 +3622,10 @@
   {
     "ticker": "KXSIXKINGSMATCH",
     "title": "Six Kings Slam Match"
+  },
+  {
+    "ticker": "KXSIXKINGS",
+    "title": "Six Kings Slam Champion"
   },
   {
     "ticker": "KXSINQUEFIELDCHESS",
@@ -5570,6 +5586,14 @@
   {
     "ticker": "KXNFLWEEKCOMPETE",
     "title": "NFL Player to Play in Week"
+  },
+  {
+    "ticker": "KXNFLWCSB",
+    "title": "NFL Wild Card Team to Win Championship"
+  },
+  {
+    "ticker": "KXNFLWCSATURDAY",
+    "title": "NFL Teams to Play on Wild Card Saturday"
   },
   {
     "ticker": "KXNFLVIEWERSHIP",
@@ -10676,6 +10700,10 @@
     "title": "Pro Baseball Hits"
   },
   {
+    "ticker": "KXMLBHALLOFFAME",
+    "title": "Pro Baseball Hall of Fame"
+  },
+  {
     "ticker": "KXMLBHA",
     "title": "Pro Baseball Hits Allowed"
   },
@@ -14744,6 +14772,10 @@
     "title": "Ekstraklasa Champion"
   },
   {
+    "ticker": "KXEIHLGAME",
+    "title": "EILH Game"
+  },
+  {
     "ticker": "KXEGYPLTOTAL",
     "title": "Point Total"
   },
@@ -15994,6 +16026,10 @@
   {
     "ticker": "KXCOACHONDATE",
     "title": "Coach on Date"
+  },
+  {
+    "ticker": "KXCNBLGAME",
+    "title": "China NBL Game"
   },
   {
     "ticker": "KXCLUBWCTOTAL",
@@ -17365,7 +17401,7 @@
   },
   {
     "ticker": "KXATP",
-    "title": "Men's Tournament Winner"
+    "title": "ATP Tournament Winner"
   },
   {
     "ticker": "KXATLCOACH",
